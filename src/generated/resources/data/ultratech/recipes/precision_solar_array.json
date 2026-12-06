@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:advanced_circuit"
+    },
+    "F": {
+      "item": "ultratech:advanced_mechanical_frame"
+    },
+    "G": {
+      "item": "ultratech:gas_turbine"
+    },
+    "T": {
+      "item": "ultratech:thermoelectric_generator"
+    }
+  },
+  "pattern": [
+    "FGF",
+    "TCT",
+    "FGF"
+  ],
+  "result": {
+    "item": "ultratech:precision_solar_array"
+  },
+  "show_notification": true
+}

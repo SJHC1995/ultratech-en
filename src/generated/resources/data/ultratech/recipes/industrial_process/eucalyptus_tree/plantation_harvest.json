@@ -1,0 +1,24 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 0,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:eucalyptus_sapling"
+      }
+    }
+  ],
+  "machine": "eucalyptus_plantation",
+  "processing_time": 96000,
+  "results": [
+    {
+      "count": 3,
+      "item": "ultratech:eucalyptus_log"
+    },
+    {
+      "count": 2,
+      "item": "ultratech:eucalyptus_branch_leaf"
+    }
+  ]
+}

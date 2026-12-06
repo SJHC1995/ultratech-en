@@ -1,0 +1,18 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 8,
+  "fluid_inputs": [
+    {
+      "amount": 1000,
+      "fluid": "ultratech:crude_oil"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 1000,
+      "fluid": "ultratech:crude_oil"
+    }
+  ],
+  "machine": "petroleum_storage_tank",
+  "processing_time": 80
+}

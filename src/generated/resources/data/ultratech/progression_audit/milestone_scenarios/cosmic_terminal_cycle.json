@@ -1,0 +1,9 @@
+{
+  "failure_state": "compute_starvation_or_terminal_backpressure",
+  "id": "cosmic_terminal_cycle",
+  "kind": "terminal_cycle",
+  "milestone": "cosmic_industry",
+  "recovery_action": "restore_compute_reservation_and_fragment_recovery",
+  "route": "terminal_compression",
+  "success_condition": "controlled_terminal_output_and_reclaim"
+}

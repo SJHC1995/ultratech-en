@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:tungsten_strain_conduit"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tungsten_wire": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:tungsten_wire"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_tungsten_wire",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:tungsten_strain_conduit"
+    ]
+  },
+  "sends_telemetry_event": false
+}

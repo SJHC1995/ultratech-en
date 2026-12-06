@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 120,
+  "fluid_inputs": [
+    {
+      "amount": 100,
+      "fluid": "ultratech:pneumatic_clean_air"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:dried_sisal_fiber"
+      }
+    }
+  ],
+  "integration_route": "precision_campus",
+  "machine": "fiber_opener",
+  "minimum_flops": 512,
+  "processing_time": 93,
+  "results": [
+    {
+      "item": "ultratech:opened_fiber"
+    }
+  ],
+  "unlock_stage": 16
+}

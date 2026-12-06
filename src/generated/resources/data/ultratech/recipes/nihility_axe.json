@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "A": {
+      "item": "ultratech:endgame_nihility_alloy"
+    },
+    "C": {
+      "item": "ultratech:endgame_nihility_cable"
+    },
+    "F": {
+      "item": "ultratech:endgame_nihility_frame"
+    },
+    "X": {
+      "item": "ultratech:endgame_spacetime_crystal"
+    }
+  },
+  "pattern": [
+    "AX",
+    "AF",
+    " C"
+  ],
+  "result": {
+    "item": "ultratech:nihility_axe"
+  },
+  "show_notification": true
+}

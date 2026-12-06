@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "ultratech:iron_bolt"
+    },
+    "C": {
+      "item": "ultratech:steel_casing"
+    },
+    "D": {
+      "item": "ultratech:pressure_gauge"
+    },
+    "G": {
+      "item": "ultratech:steel_gear"
+    },
+    "H": {
+      "item": "ultratech:advanced_circuit"
+    },
+    "M": {
+      "item": "ultratech:dc_converter_station"
+    },
+    "R": {
+      "item": "ultratech:research_data_stage_14"
+    },
+    "W": {
+      "item": "ultratech:copper_wire"
+    }
+  },
+  "pattern": [
+    "WCW",
+    "GMH",
+    "RDB"
+  ],
+  "result": {
+    "item": "ultratech:ac_substation_tower"
+  },
+  "show_notification": true
+}

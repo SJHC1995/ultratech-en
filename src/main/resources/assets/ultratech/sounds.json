@@ -1,0 +1,26 @@
+{
+  "cdk.amur_butter": {
+    "subtitle": "subtitles.ultratech.cdk.amur_butter",
+    "sounds": [
+      "ultratech:cdk/amur_butter"
+    ]
+  },
+  "cdk.scales": {
+    "subtitle": "subtitles.ultratech.cdk.scales",
+    "sounds": [
+      "ultratech:cdk/scales"
+    ]
+  },
+  "cdk.exactly_right": {
+    "subtitle": "subtitles.ultratech.cdk.exactly_right",
+    "sounds": [
+      "ultratech:cdk/exactly_right"
+    ]
+  },
+  "cdk.microcontroller_chiptune": {
+    "subtitle": "subtitles.ultratech.cdk.microcontroller_chiptune",
+    "sounds": [
+      "ultratech:cdk/microcontroller_chiptune"
+    ]
+  }
+}

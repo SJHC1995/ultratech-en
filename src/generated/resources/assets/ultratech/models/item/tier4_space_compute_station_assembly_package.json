@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "ultratech:item/tier4_space_compute_station_assembly_package"
+  }
+}

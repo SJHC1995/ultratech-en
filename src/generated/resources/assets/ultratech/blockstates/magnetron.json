@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/magnetron",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/magnetron"
+    },
+    "facing=south": {
+      "model": "ultratech:block/magnetron",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/magnetron",
+      "y": 270
+    }
+  }
+}

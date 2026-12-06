@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 50,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:sponge_cadmium"
+      }
+    }
+  ],
+  "machine": "dispersed_reduction_furnace",
+  "processing_time": 210,
+  "results": [
+    {
+      "item": "ultratech:cadmium_ingot_cast"
+    }
+  ]
+}

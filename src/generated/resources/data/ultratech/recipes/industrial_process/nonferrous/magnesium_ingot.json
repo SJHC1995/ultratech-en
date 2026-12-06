@@ -1,0 +1,34 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 600,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:magnesium_chloride_melt"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:chlor_alkali_chlorine"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:anhydrous_magnesium_chloride"
+      }
+    }
+  ],
+  "machine": "molten_salt_electrolytic_cell",
+  "processing_time": 280,
+  "results": [
+    {
+      "item": "ultratech:molten_magnesium_charge"
+    },
+    {
+      "item": "ultratech:magnesium_ingot_cast"
+    }
+  ]
+}

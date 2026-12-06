@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 52,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:aluminum_ingot_cast"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:titanium_ingot"
+      }
+    }
+  ],
+  "machine": "aluminum_alloy_furnace",
+  "processing_time": 220,
+  "results": [
+    {
+      "item": "ultratech:aluminum_alloy"
+    }
+  ]
+}

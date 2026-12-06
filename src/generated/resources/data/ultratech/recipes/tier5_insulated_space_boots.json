@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "P": {
+      "tag": "ultratech:future/plates/nickel_superalloy"
+    },
+    "S": {
+      "tag": "ultratech:future/seals/high"
+    }
+  },
+  "pattern": [
+    "S S",
+    "P P",
+    "P P"
+  ],
+  "result": {
+    "item": "ultratech:tier5_insulated_space_boots"
+  },
+  "show_notification": true
+}

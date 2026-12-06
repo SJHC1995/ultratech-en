@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 400,
+  "fluid_inputs": [
+    {
+      "amount": 50,
+      "fluid": "ultratech:precision_hydraulic_oil"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:composite_laminate"
+      }
+    }
+  ],
+  "integration_route": "precision_campus",
+  "machine": "composite_molding_press",
+  "minimum_flops": 512,
+  "processing_time": 173,
+  "results": [
+    {
+      "item": "ultratech:composite_molded_part"
+    }
+  ],
+  "unlock_stage": 16
+}

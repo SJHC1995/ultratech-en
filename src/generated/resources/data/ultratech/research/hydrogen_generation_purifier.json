@@ -1,0 +1,39 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.hydrogen_generation_purifier.complete",
+    "research.ultratech.hydrogen_generation_purifier.archive"
+  ],
+  "completion_key": "research.ultratech.hydrogen_generation_purifier.complete",
+  "compute_cost": 96000000000000000,
+  "intro_key": "research.ultratech.hydrogen_generation_purifier.intro",
+  "introduction": [
+    "research.ultratech.hydrogen_generation_purifier.intro",
+    "research.ultratech.hydrogen_generation_purifier.intro_detail"
+  ],
+  "kind": "archive",
+  "minimum_compute_per_tick": 4000000000000,
+  "prerequisites": [
+    "stage:16"
+  ],
+  "preview_item": "ultratech:hydrogen_generation_purifier",
+  "quote_key": "research.ultratech.hydrogen_generation_purifier.quote",
+  "required_mods": [],
+  "research_id": "hydrogen_generation_purifier",
+  "research_points": {
+    "base": 1000,
+    "factor": 51,
+    "total": 51000
+  },
+  "research_points_formula": "1000 * 51",
+  "researchable": false,
+  "stage": 16,
+  "stage_machine": false,
+  "technology_level": "9.1",
+  "theory": true,
+  "tier": "tier_2-2",
+  "title_key": "research.ultratech.hydrogen_generation_purifier.title",
+  "unlock_recipes": [
+    "ultratech:hydrogen_generation_purifier"
+  ]
+}

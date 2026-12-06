@@ -1,0 +1,370 @@
+{
+  "blocks": [
+    {
+      "type": "port",
+      "port": "item_input",
+      "tier": "advanced",
+      "x": -2,
+      "y": 0,
+      "z": -2
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "advanced",
+      "x": -2,
+      "y": 0,
+      "z": -1
+    },
+    {
+      "type": "component",
+      "component": "machine_circuitry",
+      "tier": "advanced",
+      "x": -2,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "advanced",
+      "x": -2,
+      "y": 0,
+      "z": 1
+    },
+    {
+      "type": "component",
+      "component": "machine_vent",
+      "tier": "advanced",
+      "x": -2,
+      "y": 0,
+      "z": 2
+    },
+    {
+      "type": "port",
+      "port": "energy_input",
+      "tier": "advanced",
+      "x": -1,
+      "y": 0,
+      "z": -2
+    },
+    {
+      "type": "air",
+      "x": -1,
+      "y": 0,
+      "z": -1
+    },
+    {
+      "type": "air",
+      "x": -1,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "type": "air",
+      "x": -1,
+      "y": 0,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "advanced",
+      "x": -1,
+      "y": 0,
+      "z": 2
+    },
+    {
+      "type": "controller",
+      "x": 0,
+      "y": 0,
+      "z": -2
+    },
+    {
+      "type": "air",
+      "x": 0,
+      "y": 0,
+      "z": -1
+    },
+    {
+      "type": "air",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "type": "air",
+      "x": 0,
+      "y": 0,
+      "z": 1
+    },
+    {
+      "type": "port",
+      "port": "fluid_output",
+      "tier": "advanced",
+      "x": 0,
+      "y": 0,
+      "z": 2
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "advanced",
+      "x": 1,
+      "y": 0,
+      "z": -2
+    },
+    {
+      "type": "air",
+      "x": 1,
+      "y": 0,
+      "z": -1
+    },
+    {
+      "type": "air",
+      "x": 1,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "type": "air",
+      "x": 1,
+      "y": 0,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "advanced",
+      "x": 1,
+      "y": 0,
+      "z": 2
+    },
+    {
+      "type": "port",
+      "port": "fluid_input",
+      "tier": "advanced",
+      "x": 2,
+      "y": 0,
+      "z": -2
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "advanced",
+      "x": 2,
+      "y": 0,
+      "z": -1
+    },
+    {
+      "type": "component",
+      "component": "firebox_casing",
+      "tier": "advanced",
+      "x": 2,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "advanced",
+      "x": 2,
+      "y": 0,
+      "z": 1
+    },
+    {
+      "type": "component",
+      "component": "machine_vent",
+      "tier": "advanced",
+      "x": 2,
+      "y": 0,
+      "z": 2
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "advanced",
+      "x": -2,
+      "y": 1,
+      "z": -2
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "advanced",
+      "x": -2,
+      "y": 1,
+      "z": -1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "advanced",
+      "x": -2,
+      "y": 1,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "advanced",
+      "x": -2,
+      "y": 1,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "advanced",
+      "x": -2,
+      "y": 1,
+      "z": 2
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "advanced",
+      "x": -1,
+      "y": 1,
+      "z": -2
+    },
+    {
+      "type": "air",
+      "x": -1,
+      "y": 1,
+      "z": -1
+    },
+    {
+      "type": "air",
+      "x": -1,
+      "y": 1,
+      "z": 0
+    },
+    {
+      "type": "air",
+      "x": -1,
+      "y": 1,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "advanced",
+      "x": -1,
+      "y": 1,
+      "z": 2
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "advanced",
+      "x": 0,
+      "y": 1,
+      "z": -2
+    },
+    {
+      "type": "air",
+      "x": 0,
+      "y": 1,
+      "z": -1
+    },
+    {
+      "type": "air",
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    {
+      "type": "air",
+      "x": 0,
+      "y": 1,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "advanced",
+      "x": 0,
+      "y": 1,
+      "z": 2
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "advanced",
+      "x": 1,
+      "y": 1,
+      "z": -2
+    },
+    {
+      "type": "air",
+      "x": 1,
+      "y": 1,
+      "z": -1
+    },
+    {
+      "type": "air",
+      "x": 1,
+      "y": 1,
+      "z": 0
+    },
+    {
+      "type": "air",
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "advanced",
+      "x": 1,
+      "y": 1,
+      "z": 2
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "advanced",
+      "x": 2,
+      "y": 1,
+      "z": -2
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "advanced",
+      "x": 2,
+      "y": 1,
+      "z": -1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "advanced",
+      "x": 2,
+      "y": 1,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "advanced",
+      "x": 2,
+      "y": 1,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "advanced",
+      "x": 2,
+      "y": 1,
+      "z": 2
+    }
+  ],
+  "id": "ultratech:eucalyptus_tannin_extraction_tank",
+  "name": "Tannin Extraction Plant",
+  "name_zh": "Tannin Extraction Plant",
+  "tier": "advanced"
+}

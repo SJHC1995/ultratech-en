@@ -1,0 +1,26 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 100,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:seal_blank"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:industrial_rubber"
+      }
+    }
+  ],
+  "machine": "seal_vulcanizer",
+  "processing_time": 200,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:vulcanized_seal"
+    }
+  ]
+}

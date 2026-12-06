@@ -1,0 +1,31 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 580,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:quantum_dot_solvent"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:dna_scaffold"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:metal_nanoparticles"
+      }
+    }
+  ],
+  "machine": "self_assembly_nano_reactor",
+  "processing_time": 420,
+  "results": [
+    {
+      "item": "ultratech:self_assembled_nanostructure"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 46,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:indium_leachate"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:lead_anode_slime"
+      }
+    }
+  ],
+  "machine": "dispersed_metal_leaching_tank",
+  "processing_time": 230,
+  "results": [
+    {
+      "item": "ultratech:indium_bearing_dust"
+    },
+    {
+      "item": "ultratech:crude_indium"
+    }
+  ]
+}

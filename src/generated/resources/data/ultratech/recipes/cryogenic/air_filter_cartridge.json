@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": {
+      "item": "ultratech:basic_circuit"
+    },
+    "I": {
+      "item": "ultratech:iron_plate"
+    },
+    "P": {
+      "item": "ultratech:filter_paper"
+    }
+  },
+  "pattern": [
+    "PIP",
+    "IFI",
+    "PIP"
+  ],
+  "result": {
+    "item": "ultratech:air_filter_cartridge"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 30,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:powder_metallurgy_gear"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:machined_gear_blank"
+      }
+    }
+  ],
+  "integration_link": "powder_precision_parts",
+  "machine": "parts_packaging_machine",
+  "processing_time": 120,
+  "research_cost": 1500,
+  "results": [
+    {
+      "item": "ultratech:precision_gear"
+    }
+  ],
+  "unlock_stage": 15
+}

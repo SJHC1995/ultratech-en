@@ -1,0 +1,8 @@
+{
+  "name": "UltraTech Engineer Handbook",
+  "landing_text": "Reference material for UltraTech machines, multiblocks, and industrial infrastructure.",
+  "version": 1,
+  "model": "patchouli:book_blue",
+  "show_progress": false,
+  "use_resource_pack": true
+}

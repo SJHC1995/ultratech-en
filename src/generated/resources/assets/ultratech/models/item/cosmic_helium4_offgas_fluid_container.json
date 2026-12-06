@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "ultratech:item/cosmic_helium4_offgas_fluid_container"
+  }
+}

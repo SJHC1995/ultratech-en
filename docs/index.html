@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="page.title">UltraTech Development status | 2026-07-24</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #070a0f;
+      --panel: #101821;
+      --panel-2: #152331;
+      --line: #314253;
+      --text: #f3f8ff;
+      --muted: #b9c7d5;
+      --accent: #58d8ff;
+      --gold: #ffd36a;
+      --green: #7ee2a0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Microsoft YaHei", "Segoe UI", Arial, sans-serif;
+      color: var(--text);
+      line-height: 1.72;
+      background:
+        radial-gradient(circle at 18% -8%, rgba(88, 216, 255, .18), transparent 30rem),
+        radial-gradient(circle at 82% 4%, rgba(255, 211, 106, .12), transparent 28rem),
+        linear-gradient(180deg, #0e1620 0%, var(--bg) 58%, #040609 100%);
+    }
+    header {
+      min-height: 58vh;
+      display: flex;
+      align-items: end;
+      border-bottom: 1px solid var(--line);
+      background:
+        linear-gradient(90deg, rgba(5, 8, 12, .84) 0%, rgba(5, 8, 12, .54) 48%, rgba(5, 8, 12, .18) 100%),
+        url("./assets/ultratech_promo.png") center / cover no-repeat;
+    }
+    main, .inner { width: min(1180px, calc(100% - 32px)); margin: 0 auto; }
+    .hero { padding: 64px 0 44px; }
+    .brand { width: min(440px, 90vw); margin-bottom: 24px; }
+    .eyebrow { color: var(--accent); font-size: 13px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+    h1 { margin: 12px 0 16px; max-width: 960px; font-size: clamp(34px, 6vw, 62px); line-height: 1.08; }
+    h2 { margin: 48px 0 16px; padding-bottom: 10px; border-bottom: 1px solid var(--line); font-size: 28px; }
+    p { margin: 0 0 14px; color: var(--muted); }
+    a { color: var(--accent); text-decoration: none; }
+    code { padding: 1px 6px; border: 1px solid var(--line); border-radius: 6px; background: #070b10; color: #e9f4ff; }
+    .lead { max-width: 900px; color: #e5edf6; font-size: 18px; }
+    .meta, .chips { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+    .pill, .chip { border: 1px solid var(--line); border-radius: 999px; background: rgba(8, 12, 18, .72); padding: 6px 12px; color: #d7e2ee; font-size: 13px; }
+    .ok { color: var(--green); }
+    .callout { margin: 20px 0; border-left: 4px solid var(--accent); border-radius: 6px; background: rgba(88, 216, 255, .08); padding: 14px 16px; color: #e4f7ff; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; margin: 18px 0; }
+    .card { min-height: 150px; border: 1px solid var(--line); border-radius: 8px; background: linear-gradient(180deg, var(--panel) 0%, #0f1721 100%); padding: 18px; }
+    .card strong { display: block; margin-bottom: 8px; color: var(--text); font-size: 18px; }
+    table { width: 100%; margin: 18px 0; border: 1px solid var(--line); border-collapse: collapse; border-radius: 8px; overflow: hidden; }
+    th, td { border-bottom: 1px solid var(--line); padding: 10px 12px; text-align: left; vertical-align: top; }
+    th { background: var(--panel-2); color: #f8fbff; }
+    td { color: var(--muted); }
+    footer { margin-top: 56px; border-top: 1px solid var(--line); padding: 28px 24px; color: var(--muted); text-align: center; }
+    @media (max-width: 760px) {
+      header { min-height: 62vh; background-position: center right; }
+      .hero { padding: 42px 0 34px; }
+      th, td { font-size: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="inner hero">
+      <img class="brand" src="./assets/ultratech_logo.png" alt="UltraTech">
+      <div class="eyebrow" data-i18n="hero.eyebrow">UltraTech Development Journal</div>
+      <h1 data-i18n="hero.title">2026-07-24: 512 Line integration product and tiered assembly facility on line</h1>
+      <p class="lead" data-i18n="hero.lead">Extended Crafting x Mystical Agriculture Integration Directory, L2-L8 Crafting Table, Precision assembly lines and industrial assembly units are in contact DataGen; All content is in place 30 Stage, 17 Industrial routes and 6 Within a milestone. </p>
+      <div class="meta">
+        <span class="pill">Forge 1.20.1 / 47.4.4</span>
+        <span class="pill">modid: ultratech</span>
+        <span class="pill" data-i18n="meta.updated">Recent Update: 2026-07-24</span>
+        <span class="pill" data-i18n-html="meta.build">Build Status: <span class="ok">Pass</span></span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <h2 data-i18n="section.updates">Recent Update</h2>
+      <div class="callout" data-i18n-html="updates.callout">2026-07-24: Release <a href="./BLOG_2026-07-24_FUSION_ASSEMBLY_AND_CLIENT_COMPATIBILITY.md">Combining assembly infrastructure with extended client logs</a>, , and archive <a href="./ULTRATECH_EXTENDED_AGRICULTURE_FUSION_CATALOG.md">512 Item Extended Crafting x Mystical Agriculture Integration Directory</a>. </div>
+      <div class="chips">
+        <span class="chip" data-i18n="chip.samples">512 The product of the integration</span>
+        <span class="chip" data-i18n="chip.analysis">DataGen Auto Directory</span>
+        <span class="chip" data-i18n="chip.routes">17 Industrial routes</span>
+        <span class="chip" data-i18n="chip.acceptance">6 A receiving scene</span>
+        <span class="chip" data-i18n="chip.stages">30 Phase baseline remains unchanged</span>
+        <span class="chip" data-i18n="chip.hours">700 The hourly budget remains unchanged</span>
+      </div>
+    </section>
+
+    <section>
+      <h2 data-i18n="section.status">Status today</h2>
+      <div class="grid">
+        <div class="card">
+          <strong data-i18n="card.archive.title">Blog Archive</strong>
+          <p data-i18n-html="card.archive.body">Full integration directory and day log at site <code>docs/</code>, Maintaining as an open blog resource, Do not put the module resource directory or game again JAR. </p>
+        </div>
+        <div class="card">
+          <strong data-i18n="card.boundary.title">Studying the boundary</strong>
+          <p data-i18n="card.boundary.body">The report only translates the open archiving structure into the original industrial rhythm, Restore, Automation and Guidance Rules; Do not reset the external integration package contents. </p>
+        </div>
+        <div class="card">
+          <strong data-i18n="card.system.title">Optimization of the existing system</strong>
+          <p data-i18n="card.system.body">Integration items only serve existing ones IndustrialRoute, RecipeArchetype, Research on trees and milestones, No parallel industrial systems to be built. </p>
+        </div>
+        <div class="card">
+          <strong data-i18n="card.acceptance.title">Direction of acceptance</strong>
+          <p data-i18n="card.acceptance.body">The route must be the first consumer, Continuing constraints, Bulk exports, Byproducts going, Reason for the shutdown, Restore action and next target. </p>
+        </div>
+        <div class="card">
+          <strong data-i18n="card.tools.title">Pages: UltraTexture Studio</strong>
+          <p data-i18n-html="card.tools.body">Face-to-Purpose Minecraft Local image workstation of the resource pack has supported the Ventura, Image to Image, MC Paste, Batch puzzle, Progress Status and Local MCP Bridge. <a href="./tools.html">View Tool Page -></a></p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2 data-i18n="section.checklist">Receiving and inspection list</h2>
+      <table>
+        <thead><tr><th data-i18n="table.module">Modules</th><th data-i18n="table.criteria">Receiving and Inspection Point</th><th data-i18n="table.status">Status</th></tr></thead>
+        <tbody>
+          <tr><td data-i18n="row.samples.module">Integration Directory</td><td data-i18n="row.samples.criteria">512 All items have one ID, Classification, Facilities, Stage, Study Map, Conditional formulations and industrial uses. </td><td class="ok" data-i18n="row.samples.status">Generated</td></tr>
+          <tr><td data-i18n="row.routes.module">Route Map</td><td data-i18n="row.routes.criteria">The results are now being mapped 17 Industrial routes and existing systems. </td><td class="ok" data-i18n="row.routes.status">Audited</td></tr>
+          <tr><td data-i18n="row.publication.module">Organisation</td><td data-i18n-html="row.publication.criteria">Full report included in <code>docs/</code> Blog Resource; Game Resource Pack No More Report. </td><td class="ok" data-i18n="row.publication.status">Adjusted</td></tr>
+          <tr><td data-i18n="row.compliance.module">Content compliance</td><td data-i18n="row.compliance.criteria">Only original conclusions and certification rules are retained, Do not include reusable third party content. </td><td class="ok" data-i18n="row.compliance.status">Checked</td></tr>
+          <tr><td data-i18n="row.build.module">Build</td><td data-i18n="row.build.criteria">Integration of resources, Research map and workstation controller executed DataGen, Build and audit. </td><td class="ok" data-i18n="row.build.status">Its passed</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2 data-i18n="section.documents">Document Entry</h2>
+      <p data-i18n-html="document.report">Updates on the day: <a href="./BLOG_2026-07-24_FUSION_ASSEMBLY_AND_CLIENT_COMPATIBILITY.md">BLOG_2026-07-24_FUSION_ASSEMBLY_AND_CLIENT_COMPATIBILITY.md</a>. </p>
+      <p data-i18n-html="document.fusion">Integration Directory: <a href="./ULTRATECH_EXTENDED_AGRICULTURE_FUSION_CATALOG.md">ULTRATECH_EXTENDED_AGRICULTURE_FUSION_CATALOG.md</a>(512 Item). </p>
+      <p data-i18n-html="document.scorecards">P0-P4 Rating Mode Card: <a href="./ULTRATECH_P0_P4_PRIORITY_SCORECARDS_257_PACKS_2026-07-21.md">ULTRATECH_P0_P4_PRIORITY_SCORECARDS_257_PACKS_2026-07-21.md</a>(1,075,036 Character). </p>
+      <p data-i18n-html="document.thesis">Rating Reshaping Discussion: <a href="./ULTRATECH_P0_P4_PRIORITY_SAMPLING_THESIS_2026-07-21.md">ULTRATECH_P0_P4_PRIORITY_SAMPLING_THESIS_2026-07-21.md</a>(100,035 Character). </p>
+      <p data-i18n-html="document.workbench">Workstations and sampling methods: <a href="./ULTRATECH_MODPACK_100_BENCHMARK_AND_WORKBENCH_2026-07-21.md">ULTRATECH_MODPACK_100_BENCHMARK_AND_WORKBENCH_2026-07-21.md</a>. </p>
+      <p class="callout" data-i18n="document.note">The first page of the blog automatically matches the browser language; Full archive body is still published in original Chinese. </p>
+    </section>
+  </main>
+
+  <footer data-i18n="footer">UltraTech Development Journal / GitHub Pages / 2026-07-24</footer>
+  <script id="ultratech-i18n" type="application/json">
+    {
+      "sourceLocale": "en",
+      "translations": {
+        "en": {
+          "page.title": "UltraTech Development Status | 2026-07-24",
+          "hero.eyebrow": "UltraTech Development Journal",
+          "hero.title": "2026-07-24: 512 Fusion Products and Staged Assembly Facilities",
+          "hero.lead": "The Extended Crafting x Mystical Agriculture catalogue, L2-L8 workbenches, Precision Assembly Line, and Industrial Assembler now run through DataGen while retaining the existing 30 stages, 17 industrial routes, and 6 milestones.",
+          "meta.updated": "Last updated: 2026-07-24",
+          "meta.build": "Build status: <span class=\"ok\">Passed</span>",
+          "section.updates": "Latest update",
+          "updates.callout": "2026-07-24: Published the <a href=\"./BLOG_2026-07-24_FUSION_ASSEMBLY_AND_CLIENT_COMPATIBILITY.md\">fusion-assembly and client-compatibility log</a>, together with the <a href=\"./ULTRATECH_EXTENDED_AGRICULTURE_FUSION_CATALOG.md\">512-entry Extended Crafting x Mystical Agriculture catalogue</a>.",
+          "chip.samples": "512 fusion products",
+          "chip.analysis": "DataGen catalogue",
+          "chip.routes": "17 industrial routes",
+          "chip.acceptance": "6 acceptance scenarios",
+          "chip.stages": "30-stage baseline retained",
+          "chip.hours": "700-hour budget retained",
+          "section.status": "Current status",
+          "card.archive.title": "Blog archive",
+          "card.archive.body": "The full fusion catalogue and daily integration log are maintained in <code>docs/</code> as public blog resources, rather than inside the mod resources or game JAR.",
+          "card.boundary.title": "Research boundary",
+          "card.boundary.body": "The report converts public archive structures only into original rules for industrial pacing, recovery, automation, and guidance; it does not recreate external modpack content.",
+          "card.system.title": "Improve the existing system",
+          "card.system.body": "Fusion products serve the existing IndustrialRoute, RecipeArchetype, research tree, and milestones; no parallel industrial system is introduced.",
+          "card.acceptance.title": "Acceptance direction",
+          "card.acceptance.body": "Every route must identify its first consumer, ongoing constraint, bulk outlet, by-product destination, shutdown cause, recovery action, and next objective.",
+          "card.tools.title": "Tool page: UltraTexture Studio",
+          "card.tools.body": "The local image workbench for Minecraft resource packs supports text-to-image, image-to-image, MC textures, batch grids, progress states, and a local MCP bridge. <a href=\"./tools.html\">View the tools page -></a>",
+          "section.checklist": "Acceptance checklist",
+          "table.module": "Area",
+          "table.criteria": "Acceptance criterion",
+          "table.status": "Status",
+          "row.samples.module": "Fusion catalogue",
+          "row.samples.criteria": "All 512 entries have a unique ID, category, facility, stage, research mapping, conditional recipe, and industrial purpose.",
+          "row.samples.status": "Generated",
+          "row.routes.module": "Route mapping",
+          "row.routes.criteria": "Study results are mapped to the existing 17 industrial routes and current stage system.",
+          "row.routes.status": "Audited",
+          "row.publication.module": "Publication location",
+          "row.publication.criteria": "The complete report belongs to the <code>docs/</code> blog archive and is no longer carried in the game resource pack.",
+          "row.publication.status": "Updated",
+          "row.compliance.module": "Content compliance",
+          "row.compliance.criteria": "Only original conclusions and verification rules are retained; no reusable third-party content is included.",
+          "row.compliance.status": "Checked",
+          "row.build.module": "Build",
+          "row.build.criteria": "Fusion resources, research mappings, and assembly controllers are checked with DataGen, build, and audits.",
+          "row.build.status": "Passed",
+          "section.documents": "Documents",
+          "document.report": "Today's update: <a href=\"./BLOG_2026-07-24_FUSION_ASSEMBLY_AND_CLIENT_COMPATIBILITY.md\">BLOG_2026-07-24_FUSION_ASSEMBLY_AND_CLIENT_COMPATIBILITY.md</a>.",
+          "document.fusion": "Fusion catalogue: <a href=\"./ULTRATECH_EXTENDED_AGRICULTURE_FUSION_CATALOG.md\">ULTRATECH_EXTENDED_AGRICULTURE_FUSION_CATALOG.md</a> (512 entries).",
+          "document.scorecards": "P0-P4 priority scorecards: <a href=\"./ULTRATECH_P0_P4_PRIORITY_SCORECARDS_257_PACKS_2026-07-21.md\">ULTRATECH_P0_P4_PRIORITY_SCORECARDS_257_PACKS_2026-07-21.md</a> (1,075,036 characters).",
+          "document.thesis": "Priority-score reconstruction thesis: <a href=\"./ULTRATECH_P0_P4_PRIORITY_SAMPLING_THESIS_2026-07-21.md\">ULTRATECH_P0_P4_PRIORITY_SAMPLING_THESIS_2026-07-21.md</a> (100,035 characters).",
+          "document.workbench": "Workbench and sampling method: <a href=\"./ULTRATECH_MODPACK_100_BENCHMARK_AND_WORKBENCH_2026-07-21.md\">ULTRATECH_MODPACK_100_BENCHMARK_AND_WORKBENCH_2026-07-21.md</a>.",
+          "document.note": "The blog portal automatically follows the browser language; complete archive bodies are currently published in their original Chinese.",
+          "footer": "UltraTech Development Journal / GitHub Pages / 2026-07-24"
+        }
+      }
+    }
+  </script>
+  <script src="./i18n.js"></script>
+</body>
+</html>

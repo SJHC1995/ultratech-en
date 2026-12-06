@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/draconic_mineralizer",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/draconic_mineralizer"
+    },
+    "facing=south": {
+      "model": "ultratech:block/draconic_mineralizer",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/draconic_mineralizer",
+      "y": 270
+    }
+  }
+}

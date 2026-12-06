@@ -1,0 +1,31 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 300,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:optical_coating_precursor"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:high_purity_quartz_tube"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:rare_earth_optical_dopant"
+      }
+    }
+  ],
+  "machine": "fiber_preform_fabrication_station",
+  "processing_time": 300,
+  "results": [
+    {
+      "item": "ultratech:fiber_preform"
+    }
+  ]
+}

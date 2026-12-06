@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_nihility_thermal_dissipation_component": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:nihility_thermal_dissipation_component"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:nihility_firebox_component"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_nihility_thermal_dissipation_component",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:nihility_firebox_component"
+    ]
+  },
+  "sends_telemetry_event": false
+}

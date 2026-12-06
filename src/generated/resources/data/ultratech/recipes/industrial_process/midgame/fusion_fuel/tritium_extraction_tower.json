@@ -1,0 +1,20 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 200,
+  "fluid_results": [
+    {
+      "amount": 150,
+      "fluid": "ultratech:fusion_tritium_gas"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:tritium_breeding_blanket_module"
+      }
+    }
+  ],
+  "machine": "tritium_extraction_tower",
+  "processing_time": 260
+}

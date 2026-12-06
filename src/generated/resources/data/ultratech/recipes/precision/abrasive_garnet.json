@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:red_sand"
+    },
+    {
+      "item": "minecraft:quartz"
+    },
+    {
+      "item": "ultratech:barite_powder"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "item": "ultratech:abrasive_garnet"
+  }
+}

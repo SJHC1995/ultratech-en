@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "ultratech:item/high_temperature_superconductor_fractal_coil"
+  }
+}

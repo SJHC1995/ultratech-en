@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 380,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:semiconductor_cvd_gas"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:microstructured_wafer"
+      }
+    }
+  ],
+  "machine": "cvd_furnace",
+  "processing_time": 360,
+  "results": [
+    {
+      "item": "ultratech:oxide_film_wafer"
+    }
+  ]
+}

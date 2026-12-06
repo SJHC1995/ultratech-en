@@ -1,0 +1,31 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 60,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:neutralized_wastewater"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 220,
+      "fluid": "ultratech:flotation_effluent"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:water_coagulant"
+      }
+    }
+  ],
+  "machine": "dissolved_air_flotation_unit",
+  "processing_time": 220,
+  "results": [
+    {
+      "item": "ultratech:water_treatment_sludge"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 58,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:fluoride_tantalum_solution"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:niobium_pentoxide"
+      }
+    }
+  ],
+  "machine": "fluoride_extraction_column",
+  "processing_time": 260,
+  "results": [
+    {
+      "item": "ultratech:potassium_fluorotantalate"
+    },
+    {
+      "item": "ultratech:tantalum_metal_powder"
+    }
+  ]
+}

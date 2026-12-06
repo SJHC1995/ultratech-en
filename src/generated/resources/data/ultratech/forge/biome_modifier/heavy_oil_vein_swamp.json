@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "minecraft:swamp",
+  "features": "ultratech:heavy_oil_vein_swamp",
+  "step": "underground_ores"
+}

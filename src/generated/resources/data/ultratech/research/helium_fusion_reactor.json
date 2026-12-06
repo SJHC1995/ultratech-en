@@ -1,0 +1,41 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.helium_fusion_reactor.complete",
+    "research.ultratech.helium_fusion_reactor.archive"
+  ],
+  "completion_key": "research.ultratech.helium_fusion_reactor.complete",
+  "compute_cost": 48000000000000000000,
+  "intro_key": "research.ultratech.helium_fusion_reactor.intro",
+  "introduction": [
+    "research.ultratech.helium_fusion_reactor.intro",
+    "research.ultratech.helium_fusion_reactor.intro_detail"
+  ],
+  "kind": "mainline",
+  "minimum_compute_per_tick": 4000000000000000,
+  "prerequisites": [
+    "stage:20",
+    "theory_fusion_39",
+    "theory_magnet_40"
+  ],
+  "preview_item": "ultratech:helium_fusion_reactor",
+  "quote_key": "research.ultratech.helium_fusion_reactor.quote",
+  "required_mods": [],
+  "research_id": "helium_fusion_reactor",
+  "research_points": {
+    "base": 1000,
+    "factor": 66,
+    "total": 1073741825
+  },
+  "research_points_formula": "1000 * 66",
+  "researchable": true,
+  "stage": 21,
+  "stage_machine": true,
+  "technology_level": "12.0",
+  "theory": false,
+  "tier": "tier_3-1",
+  "title_key": "research.ultratech.helium_fusion_reactor.title",
+  "unlock_recipes": [
+    "ultratech:helium_fusion_reactor"
+  ]
+}

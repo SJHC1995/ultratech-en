@@ -1,0 +1,32 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 352,
+  "fluid_inputs": [
+    {
+      "amount": 150,
+      "fluid": "ultratech:industrial_cooling_water"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "ultratech:modified_plastic_pellet"
+      }
+    }
+  ],
+  "integration_route": "electrochemical_polymer",
+  "machine": "plastic_pipe_extrusion_line",
+  "minimum_flops": 32,
+  "processing_time": 165,
+  "results": [
+    {
+      "item": "ultratech:plastic_pipe_stock"
+    },
+    {
+      "count": 2,
+      "item": "ultratech:plastic_pipe"
+    }
+  ],
+  "unlock_stage": 12
+}

@@ -1,0 +1,38 @@
+{
+  "parent": "ultratech:industrial/root",
+  "criteria": {
+    "route_complete": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:chlor_alkali_vinyl_chloride_bucket"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "integration.ultratech.chlorine_pvc.recommendation"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:chlor_alkali_vinyl_chloride_bucket"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "integration.ultratech.chlorine_pvc.title"
+    }
+  },
+  "requirements": [
+    [
+      "route_complete"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

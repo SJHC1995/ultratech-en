@@ -1,0 +1,26 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 14,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:glucose_solution"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:ethanol_fermentation_broth"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:yeast"
+      }
+    }
+  ],
+  "machine": "fermentation_tank",
+  "processing_time": 240
+}

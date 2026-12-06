@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "ultratech:controlled_energy_transformer"
+    },
+    "C": {
+      "item": "ultratech:cosmic_alloy_casing"
+    },
+    "D": {
+      "item": "ultratech:ultimate_topological_composite"
+    },
+    "G": {
+      "item": "ultratech:cosmic_alloy_gear"
+    },
+    "H": {
+      "item": "ultratech:micro_singularity_core"
+    },
+    "M": {
+      "item": "ultratech:cosmic_gate"
+    },
+    "P": {
+      "item": "ultratech:cosmic_string_fragment"
+    },
+    "R": {
+      "item": "ultratech:research_data_stage_30"
+    }
+  },
+  "pattern": [
+    "CGC",
+    "PMH",
+    "RDB"
+  ],
+  "result": {
+    "item": "ultratech:nihility_engine"
+  },
+  "show_notification": true
+}

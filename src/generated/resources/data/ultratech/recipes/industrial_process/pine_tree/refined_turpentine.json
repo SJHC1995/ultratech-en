@@ -1,0 +1,21 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 100,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:crude_turpentine"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 225,
+      "fluid": "ultratech:refined_turpentine"
+    }
+  ],
+  "integration_link": "tree_extract_chemicals",
+  "machine": "turpentine_rectifier",
+  "processing_time": 250,
+  "research_cost": 1200,
+  "unlock_stage": 12
+}

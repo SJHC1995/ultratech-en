@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 60,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:washed_quartz_sand"
+      }
+    }
+  ],
+  "machine": "silicon_acid_wash_tank",
+  "processing_time": 150,
+  "results": [
+    {
+      "item": "ultratech:acid_washed_silicon"
+    }
+  ]
+}

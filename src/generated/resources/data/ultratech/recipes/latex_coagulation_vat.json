@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:basic_circuit"
+    },
+    "F": {
+      "item": "ultratech:iron_bolt"
+    },
+    "G": {
+      "item": "ultratech:wooden_gear"
+    },
+    "P": {
+      "item": "ultratech:wooden_frame"
+    },
+    "W": {
+      "item": "ultratech:copper_wire"
+    }
+  },
+  "pattern": [
+    "PFP",
+    "GCG",
+    "PWP"
+  ],
+  "result": {
+    "item": "ultratech:latex_coagulation_vat"
+  },
+  "show_notification": true
+}

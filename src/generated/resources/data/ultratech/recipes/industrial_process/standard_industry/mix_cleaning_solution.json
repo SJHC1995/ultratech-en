@@ -1,0 +1,26 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 70,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "minecraft:water"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:parts_cleaning_solution"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:soap_bar"
+      }
+    }
+  ],
+  "machine": "parts_washer",
+  "processing_time": 120
+}

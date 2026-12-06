@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 180,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:shaft_blank"
+      }
+    }
+  ],
+  "machine": "precision_grinder",
+  "processing_time": 260,
+  "results": [
+    {
+      "item": "ultratech:precision_shaft"
+    }
+  ]
+}

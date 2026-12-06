@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_research_stage_22": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:research_data_stage_22"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:cryostat_array"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_research_stage_22",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:cryostat_array"
+    ]
+  },
+  "sends_telemetry_event": false
+}

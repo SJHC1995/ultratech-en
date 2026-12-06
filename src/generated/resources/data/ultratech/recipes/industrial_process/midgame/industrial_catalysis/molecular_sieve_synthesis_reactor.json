@@ -1,0 +1,37 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 180,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:high_purity_water"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:catalyst_impregnation_liquor"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:silica_carrier_powder"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:molecular_sieve_carrier_powder"
+      }
+    }
+  ],
+  "machine": "molecular_sieve_synthesis_reactor",
+  "processing_time": 280,
+  "results": [
+    {
+      "item": "ultratech:zeolite_raw_powder"
+    }
+  ]
+}

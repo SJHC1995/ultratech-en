@@ -1,0 +1,23 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 40,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:crude_palm_oil"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 420,
+      "fluid": "ultratech:degummed_palm_oil"
+    }
+  ],
+  "machine": "palm_clarification_pool",
+  "processing_time": 150,
+  "results": [
+    {
+      "item": "ultratech:palm_sludge"
+    }
+  ]
+}

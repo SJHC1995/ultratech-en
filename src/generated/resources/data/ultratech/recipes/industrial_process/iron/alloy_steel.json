@@ -1,0 +1,31 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 42,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:rolled_steel_stock"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:chromium_ingot"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:nickel_ingot"
+      }
+    }
+  ],
+  "machine": "iron_alloy_furnace",
+  "processing_time": 220,
+  "results": [
+    {
+      "item": "ultratech:alloy_steel"
+    }
+  ]
+}

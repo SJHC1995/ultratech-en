@@ -1,0 +1,21 @@
+{
+  "type": "ultratech:industrial_loop",
+  "energy_cost": 48000000,
+  "inputs": {
+    "items": [
+      {
+        "count": 4,
+        "ingredient": {
+          "item": "ultratech:cosmic_string_fragment"
+        }
+      }
+    ]
+  },
+  "integration_link": "scifi_cosmic_machine",
+  "output": {
+    "item": "ultratech:cosmic_string_wire"
+  },
+  "processing_time": 800,
+  "research_cost": 3000,
+  "unlock_stage": 30
+}

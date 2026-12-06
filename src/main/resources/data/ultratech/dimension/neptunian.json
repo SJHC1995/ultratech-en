@@ -1,0 +1,11 @@
+{
+  "type": "ultratech:neptunian",
+  "generator": {
+    "type": "ultratech:neptunian",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "ultratech:neptunian_storm_ice"
+    },
+    "salt": 20260712
+  }
+}

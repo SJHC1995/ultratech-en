@@ -1,0 +1,38 @@
+{
+  "parent": "ultratech:hidden/root",
+  "criteria": {
+    "kilo_vision5": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:kilo_vision5"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.hidden.cdk.description"
+    },
+    "frame": "challenge",
+    "hidden": true,
+    "icon": {
+      "item": "ultratech:kilo_vision5"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.hidden.cdk.title"
+    }
+  },
+  "requirements": [
+    [
+      "kilo_vision5"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

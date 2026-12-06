@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "ultratech:rare_earth_solvent_extraction_tower"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ]
+}

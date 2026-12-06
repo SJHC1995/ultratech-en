@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 120,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:polysilicon_rod"
+      }
+    }
+  ],
+  "machine": "wafer_grinding_machine",
+  "processing_time": 180,
+  "results": [
+    {
+      "item": "ultratech:ground_silicon_wafer"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 180,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:bearing_ring_blank"
+      }
+    }
+  ],
+  "machine": "bearing_grinder",
+  "processing_time": 240,
+  "results": [
+    {
+      "item": "ultratech:precision_bearing_ring"
+    }
+  ]
+}

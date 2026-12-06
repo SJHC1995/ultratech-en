@@ -1,0 +1,23 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 160,
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "ultratech:dry_plastic_pellet"
+      }
+    }
+  ],
+  "machine": "cast_film_machine",
+  "processing_time": 220,
+  "results": [
+    {
+      "item": "ultratech:plastic_sheet"
+    },
+    {
+      "count": 2,
+      "item": "ultratech:plastic_film"
+    }
+  ]
+}

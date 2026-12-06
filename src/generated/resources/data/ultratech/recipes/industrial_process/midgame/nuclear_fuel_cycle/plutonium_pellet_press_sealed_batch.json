@@ -1,0 +1,26 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 480,
+  "fluid_inputs": [
+    {
+      "amount": 50,
+      "fluid": "ultratech:precision_hydraulic_oil"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "ultratech:plutonium_dioxide"
+      }
+    }
+  ],
+  "machine": "plutonium_pellet_press",
+  "processing_time": 120,
+  "results": [
+    {
+      "count": 8,
+      "item": "ultratech:plutonium_fuel_pellet"
+    }
+  ]
+}

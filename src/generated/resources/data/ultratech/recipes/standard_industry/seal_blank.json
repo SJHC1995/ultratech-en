@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ultratech:industrial_rubber"
+    },
+    {
+      "item": "ultratech:steel_plate"
+    }
+  ],
+  "result": {
+    "count": 2,
+    "item": "ultratech:seal_blank"
+  }
+}

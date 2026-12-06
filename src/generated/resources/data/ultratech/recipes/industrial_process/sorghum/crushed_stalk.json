@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 10,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:sorghum_stalk"
+      }
+    }
+  ],
+  "machine": "sorghum_crusher",
+  "processing_time": 120,
+  "results": [
+    {
+      "item": "ultratech:crushed_sorghum_stalk"
+    }
+  ]
+}

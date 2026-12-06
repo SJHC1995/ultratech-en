@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": {
+      "item": "ultratech:optical_glass_ingot"
+    },
+    "L": {
+      "item": "ultratech:optical_lens"
+    },
+    "M": {
+      "item": "ultratech:optical_mirror"
+    }
+  },
+  "pattern": [
+    "MLM",
+    "LGL",
+    "MLM"
+  ],
+  "result": {
+    "item": "ultratech:optical_microcavity"
+  },
+  "show_notification": true
+}

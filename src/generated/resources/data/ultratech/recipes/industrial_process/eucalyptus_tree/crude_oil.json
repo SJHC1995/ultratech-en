@@ -1,0 +1,26 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 100,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "minecraft:water"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 300,
+      "fluid": "ultratech:crude_eucalyptus_oil"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "ultratech:eucalyptus_branch_leaf"
+      }
+    }
+  ],
+  "machine": "eucalyptus_leaf_distillation_kettle",
+  "processing_time": 300
+}

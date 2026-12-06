@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "tag": "ultratech:future/fluid_channels/flow_2x"
+    },
+    "F": {
+      "item": "ultratech:stainless_steel_bolt"
+    },
+    "M": {
+      "tag": "ultratech:future/connector_housings/fluid_coupler"
+    },
+    "S": {
+      "item": "ultratech:carbon_fiber_medium_pressure_seal"
+    }
+  },
+  "pattern": [
+    "FSF",
+    "CMC",
+    "FSF"
+  ],
+  "result": {
+    "item": "ultratech:flow_2x_fluid_coupler"
+  },
+  "show_notification": true
+}

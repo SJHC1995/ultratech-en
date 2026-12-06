@@ -1,0 +1,38 @@
+{
+  "parent": "ultratech:energy/fusion_deuterium",
+  "criteria": {
+    "tokamak_ring": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:tokamak_ring"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.energy.tokamak.description"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:tokamak_ring"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.energy.tokamak.title"
+    }
+  },
+  "requirements": [
+    [
+      "tokamak_ring"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

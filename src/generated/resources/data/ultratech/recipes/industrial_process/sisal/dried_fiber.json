@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 8,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:washed_sisal_fiber"
+      }
+    }
+  ],
+  "machine": "sisal_drying_kiln",
+  "processing_time": 180,
+  "results": [
+    {
+      "item": "ultratech:dried_sisal_fiber"
+    }
+  ]
+}

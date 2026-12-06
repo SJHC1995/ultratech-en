@@ -1,0 +1,38 @@
+{
+  "parent": "ultratech:energy/first_fe",
+  "criteria": {
+    "antimatter_collector": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:antimatter_collector"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.energy.antimatter.description"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:antimatter_collector"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.energy.antimatter.title"
+    }
+  },
+  "requirements": [
+    [
+      "antimatter_collector"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

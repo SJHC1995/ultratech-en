@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_research_stage_30": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:research_data_stage_30"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:cosmic_gate"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_research_stage_30",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:cosmic_gate"
+    ]
+  },
+  "sends_telemetry_event": false
+}

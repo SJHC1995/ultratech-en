@@ -1,0 +1,29 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 800,
+  "fluid_inputs": [
+    {
+      "amount": 100,
+      "fluid": "ultratech:liquid_nitrogen"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:lunar_regolith_dust"
+      }
+    }
+  ],
+  "integration_route": "cryogenic_field_infrastructure",
+  "machine": "lunar_mining_platform",
+  "minimum_flops": 131072,
+  "processing_time": 266,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:lunar_regolith"
+    }
+  ],
+  "unlock_stage": 22
+}

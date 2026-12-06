@@ -1,0 +1,98 @@
+{
+  "parent": "ultratech:materials/endgame_nihility",
+  "criteria": {
+    "cosmic": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:cosmic_alloy_ingot"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "nihility": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:nihility_alloy_ingot"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "quantum": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:quantum_alloy_ingot"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "shadow": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:shadow_alloy_ingot"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "spacetime": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:spacetime_alloy_ingot"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.materials.all_endgame.description"
+    },
+    "frame": "challenge",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:nihility_alloy_ingot"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.materials.all_endgame.title"
+    }
+  },
+  "requirements": [
+    [
+      "shadow"
+    ],
+    [
+      "quantum"
+    ],
+    [
+      "spacetime"
+    ],
+    [
+      "cosmic"
+    ],
+    [
+      "nihility"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

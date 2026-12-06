@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/fluid_distributor_4",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/fluid_distributor_4"
+    },
+    "facing=south": {
+      "model": "ultratech:block/fluid_distributor_4",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/fluid_distributor_4",
+      "y": 270
+    }
+  }
+}

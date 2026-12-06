@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/refrigerant_condenser",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/refrigerant_condenser"
+    },
+    "facing=south": {
+      "model": "ultratech:block/refrigerant_condenser",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/refrigerant_condenser",
+      "y": 270
+    }
+  }
+}

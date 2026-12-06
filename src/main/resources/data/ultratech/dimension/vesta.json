@@ -1,0 +1,11 @@
+{
+  "type": "ultratech:vesta",
+  "generator": {
+    "type": "ultratech:vesta",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "ultratech:vesta_plains"
+    },
+    "salt": 20260709
+  }
+}

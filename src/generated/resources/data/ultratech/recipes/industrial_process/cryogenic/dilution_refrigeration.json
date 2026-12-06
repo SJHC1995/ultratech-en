@@ -1,0 +1,31 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 200,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:liquid_helium"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 400,
+      "fluid": "ultratech:cryogenic_coolant"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:silica_aerogel"
+      }
+    }
+  ],
+  "machine": "dilution_refrigerator",
+  "processing_time": 300,
+  "results": [
+    {
+      "item": "ultratech:millikelvin_environment_module"
+    }
+  ]
+}

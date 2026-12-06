@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 800,
+  "fluid_inputs": [
+    {
+      "amount": 100,
+      "fluid": "ultratech:industrial_cooling_water"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:hvof_coated_component"
+      }
+    }
+  ],
+  "integration_route": "precision_campus",
+  "machine": "laser_cladding_machine",
+  "minimum_flops": 512,
+  "processing_time": 200,
+  "results": [
+    {
+      "item": "ultratech:laser_clad_component"
+    }
+  ],
+  "unlock_stage": 16
+}

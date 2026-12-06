@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "item": "ultratech:uranium_plate"
+    },
+    "R": {
+      "item": "ultratech:uranium_ring"
+    },
+    "S": {
+      "item": "ultratech:uranium_screw"
+    }
+  },
+  "pattern": [
+    "PSP",
+    "R R",
+    "PSP"
+  ],
+  "result": {
+    "count": 4,
+    "item": "ultratech:uranium_casing"
+  },
+  "show_notification": true
+}

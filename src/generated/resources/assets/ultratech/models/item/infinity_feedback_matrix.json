@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "ultratech:item/infinity_feedback_matrix"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ultratech:bronze_block"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "item": "ultratech:bronze_ingot"
+  }
+}

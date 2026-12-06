@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:component_tungsten_rhenium_ring"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tungsten_rhenium_plate": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:tungsten_rhenium_plate"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_tungsten_rhenium_plate",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:component_tungsten_rhenium_ring"
+    ]
+  },
+  "sends_telemetry_event": false
+}

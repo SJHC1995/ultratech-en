@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "minecraft:bowl"
+    },
+    "F": {
+      "item": "ultratech:wooden_gear"
+    },
+    "P": {
+      "tag": "minecraft:planks"
+    },
+    "S": {
+      "item": "minecraft:string"
+    }
+  },
+  "pattern": [
+    "PFP",
+    "SBS",
+    "PPP"
+  ],
+  "result": {
+    "item": "ultratech:primitive_wooden_tank"
+  },
+  "show_notification": true
+}

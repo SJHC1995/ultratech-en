@@ -1,0 +1,26 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 100,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:nitric_acid"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:uranium_plutonium_nitrate_solution"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "ultratech:spent_fuel_segments"
+      }
+    }
+  ],
+  "machine": "spent_fuel_dissolver",
+  "processing_time": 200
+}

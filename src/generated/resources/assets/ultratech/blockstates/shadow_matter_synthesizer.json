@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/shadow_matter_synthesizer",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/shadow_matter_synthesizer"
+    },
+    "facing=south": {
+      "model": "ultratech:block/shadow_matter_synthesizer",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/shadow_matter_synthesizer",
+      "y": 270
+    }
+  }
+}

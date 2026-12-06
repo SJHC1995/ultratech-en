@@ -1,0 +1,20 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 42,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:ammonium_tungstate_solution"
+    }
+  ],
+  "machine": "mineral_ion_exchange_column",
+  "processing_time": 230,
+  "results": [
+    {
+      "item": "ultratech:ammonium_paratungstate"
+    },
+    {
+      "item": "ultratech:tungsten_oxide"
+    }
+  ]
+}

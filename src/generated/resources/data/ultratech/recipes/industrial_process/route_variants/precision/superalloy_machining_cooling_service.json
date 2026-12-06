@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 400,
+  "fluid_inputs": [
+    {
+      "amount": 150,
+      "fluid": "ultratech:industrial_cooling_water"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:heat_treated_superalloy_part"
+      }
+    }
+  ],
+  "integration_route": "precision_campus",
+  "machine": "superalloy_machining_center",
+  "minimum_flops": 8192,
+  "processing_time": 146,
+  "results": [
+    {
+      "item": "ultratech:precision_superalloy_part"
+    }
+  ],
+  "unlock_stage": 20
+}

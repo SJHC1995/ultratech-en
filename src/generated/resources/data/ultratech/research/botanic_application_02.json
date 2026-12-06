@@ -1,0 +1,41 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.botanic_application_02.complete",
+    "research.ultratech.botanic_application_02.archive"
+  ],
+  "completion_key": "research.ultratech.botanic_application_02.complete",
+  "compute_cost": 96000000000000000,
+  "intro_key": "research.ultratech.botanic_application_02.intro",
+  "introduction": [
+    "research.ultratech.botanic_application_02.intro",
+    "research.ultratech.botanic_application_02.intro_detail"
+  ],
+  "kind": "archive",
+  "minimum_compute_per_tick": 4000000000000,
+  "prerequisites": [
+    "botanic_energy_infusion"
+  ],
+  "preview_item": "ultratech:botanic_metal_substrate",
+  "quote_key": "research.ultratech.botanic_application_02.quote",
+  "required_mods": [
+    "botania"
+  ],
+  "research_id": "botanic_application_02",
+  "research_points": {
+    "base": 1000,
+    "factor": 51,
+    "total": 51000
+  },
+  "research_points_formula": "1000 * 51",
+  "researchable": false,
+  "stage": 16,
+  "stage_machine": false,
+  "technology_level": "9.1",
+  "theory": true,
+  "tier": "tier_2-2",
+  "title_key": "research.ultratech.botanic_application_02.title",
+  "unlock_recipes": [
+    "ultratech:botanic_metallurgical_infuser"
+  ]
+}

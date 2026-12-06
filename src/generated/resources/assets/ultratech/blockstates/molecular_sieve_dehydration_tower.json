@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/molecular_sieve_dehydration_tower",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/molecular_sieve_dehydration_tower"
+    },
+    "facing=south": {
+      "model": "ultratech:block/molecular_sieve_dehydration_tower",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/molecular_sieve_dehydration_tower",
+      "y": 270
+    }
+  }
+}

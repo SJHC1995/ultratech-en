@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 150,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:laser_clad_component"
+      }
+    }
+  ],
+  "machine": "hardfacing_welder",
+  "processing_time": 200,
+  "results": [
+    {
+      "item": "ultratech:hardfaced_component"
+    }
+  ]
+}

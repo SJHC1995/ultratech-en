@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/rubber_sheet_roller",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/rubber_sheet_roller"
+    },
+    "facing=south": {
+      "model": "ultratech:block/rubber_sheet_roller",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/rubber_sheet_roller",
+      "y": 270
+    }
+  }
+}

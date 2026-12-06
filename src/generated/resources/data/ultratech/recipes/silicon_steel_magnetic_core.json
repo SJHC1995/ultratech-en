@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "M": {
+      "tag": "ultratech:future/magnetic_core_materials/silicon_steel"
+    }
+  },
+  "pattern": [
+    "MMM",
+    "M M",
+    "MMM"
+  ],
+  "result": {
+    "item": "ultratech:silicon_steel_magnetic_core"
+  },
+  "show_notification": true
+}

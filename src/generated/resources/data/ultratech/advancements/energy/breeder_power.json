@@ -1,0 +1,38 @@
+{
+  "parent": "ultratech:energy/fission_power",
+  "criteria": {
+    "breeder_reactor": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:breeder_reactor"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.energy.breeder_power.description"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:breeder_reactor"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.energy.breeder_power.title"
+    }
+  },
+  "requirements": [
+    [
+      "breeder_reactor"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

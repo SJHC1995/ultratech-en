@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/bioplastic_molder",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/bioplastic_molder"
+    },
+    "facing=south": {
+      "model": "ultratech:block/bioplastic_molder",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/bioplastic_molder",
+      "y": 270
+    }
+  }
+}

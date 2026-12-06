@@ -1,0 +1,26 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 500,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:liquid_methane"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:nano_carbon_feedstock"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "minecraft:coal"
+      }
+    }
+  ],
+  "machine": "nano_plasma_reactor",
+  "processing_time": 320
+}

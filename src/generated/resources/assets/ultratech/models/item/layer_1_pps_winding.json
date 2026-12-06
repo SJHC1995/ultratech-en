@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "ultratech:item/layer_1_pps_winding"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ultratech:tungsten_rhenium_block"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "item": "ultratech:tungsten_rhenium_ingot"
+  }
+}

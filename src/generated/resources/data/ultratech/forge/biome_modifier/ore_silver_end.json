@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_end",
+  "features": "ultratech:ore_silver_end",
+  "step": "underground_ores"
+}

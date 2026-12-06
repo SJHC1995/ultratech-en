@@ -1,0 +1,34 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 400,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:quantum_dot_laser"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:optical_cable"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:independent_packaged_chip"
+      }
+    }
+  ],
+  "integration_link": "silicon_quantum",
+  "machine": "quantum_communication_module_assembler",
+  "processing_time": 340,
+  "research_cost": 2200,
+  "results": [
+    {
+      "item": "ultratech:quantum_communication_module"
+    }
+  ],
+  "unlock_stage": 22
+}

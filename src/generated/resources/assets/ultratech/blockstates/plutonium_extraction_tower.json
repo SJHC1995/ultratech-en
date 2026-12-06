@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/plutonium_extraction_tower",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/plutonium_extraction_tower"
+    },
+    "facing=south": {
+      "model": "ultratech:block/plutonium_extraction_tower",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/plutonium_extraction_tower",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "ultratech:steel_bolt",
+    "ultratech:steel_nut",
+    "ultratech:steel_rivet",
+    "ultratech:steel_screw",
+    "ultratech:steel_washer",
+    "ultratech:steel_pin",
+    "ultratech:steel_key",
+    "ultratech:steel_circlip",
+    "ultratech:steel_expansion_bolt",
+    "ultratech:steel_self_tapping_screw"
+  ]
+}

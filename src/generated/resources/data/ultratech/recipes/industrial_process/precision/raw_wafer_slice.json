@@ -1,0 +1,26 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 210,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:semiconductor_cutting_fluid"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:monocrystal_silicon_boule"
+      }
+    }
+  ],
+  "machine": "wafer_slicing_machine",
+  "processing_time": 260,
+  "results": [
+    {
+      "count": 4,
+      "item": "ultratech:raw_wafer_slice"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "type": "ultratech:research_shaped",
+  "ingredient_counts": {
+    "C": 4,
+    "F": 2,
+    "G": 1,
+    "M": 2
+  },
+  "key": {
+    "C": {
+      "item": "ultratech:advanced_machine_casing"
+    },
+    "F": {
+      "item": "ultratech:advanced_mechanical_frame"
+    },
+    "G": {
+      "item": "ultratech:advanced_gear"
+    },
+    "M": {
+      "item": "ultratech:advanced_machine_circuit_board"
+    }
+  },
+  "pattern": [
+    "CMC",
+    "FGF",
+    "CMC"
+  ],
+  "prerequisite": {
+    "item": "ultratech:reinforced_mechanical_frame"
+  },
+  "research_cost": 60,
+  "research_data": {
+    "item": "ultratech:research_data_stage_12"
+  },
+  "result": {
+    "item": "ultratech:eucalyptus_tannin_extraction_tank"
+  },
+  "stage": 12
+}

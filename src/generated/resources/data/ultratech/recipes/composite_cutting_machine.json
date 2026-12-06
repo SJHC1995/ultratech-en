@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:advanced_circuit"
+    },
+    "F": {
+      "item": "ultratech:iron_bolt"
+    },
+    "G": {
+      "item": "ultratech:steel_gear"
+    },
+    "P": {
+      "item": "ultratech:steel_plate"
+    },
+    "R": {
+      "item": "ultratech:research_data_stage_18"
+    },
+    "W": {
+      "item": "ultratech:copper_wire"
+    }
+  },
+  "pattern": [
+    "PRP",
+    "GCG",
+    "PWF"
+  ],
+  "result": {
+    "item": "ultratech:composite_cutting_machine"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,46 @@
+{
+  "parent": "minecraft:block/block",
+  "elements": [
+    {
+      "faces": {
+        "down": {
+          "texture": "#bottom"
+        },
+        "east": {
+          "texture": "#right"
+        },
+        "north": {
+          "texture": "#front"
+        },
+        "south": {
+          "texture": "#back"
+        },
+        "up": {
+          "texture": "#top"
+        },
+        "west": {
+          "texture": "#left"
+        }
+      },
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ]
+    }
+  ],
+  "textures": {
+    "back": "ultratech:block/nuclear_salt_power_complex_back",
+    "bottom": "ultratech:block/nuclear_salt_power_complex_bottom",
+    "front": "ultratech:block/nuclear_salt_power_complex",
+    "left": "ultratech:block/nuclear_salt_power_complex_left",
+    "particle": "ultratech:block/nuclear_salt_power_complex",
+    "right": "ultratech:block/nuclear_salt_power_complex_right",
+    "top": "ultratech:block/nuclear_salt_power_complex_top"
+  }
+}

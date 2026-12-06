@@ -1,0 +1,11 @@
+{
+  "type": "ultratech:crushing",
+  "ingredient": {
+    "item": "minecraft:raw_gold"
+  },
+  "processing_time": 120,
+  "result": {
+    "count": 2,
+    "item": "ultratech:gold_dust"
+  }
+}

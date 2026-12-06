@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "item": "ultratech:brass_ingot"
+    },
+    "P": {
+      "item": "ultratech:brass_plate"
+    }
+  },
+  "pattern": [
+    " P ",
+    "PIP",
+    " P "
+  ],
+  "result": {
+    "item": "ultratech:brass_gear"
+  },
+  "show_notification": true
+}

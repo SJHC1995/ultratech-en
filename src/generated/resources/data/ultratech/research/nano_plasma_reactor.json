@@ -1,0 +1,39 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.nano_plasma_reactor.complete",
+    "research.ultratech.nano_plasma_reactor.archive"
+  ],
+  "completion_key": "research.ultratech.nano_plasma_reactor.complete",
+  "compute_cost": 96000000000000000000,
+  "intro_key": "research.ultratech.nano_plasma_reactor.intro",
+  "introduction": [
+    "research.ultratech.nano_plasma_reactor.intro",
+    "research.ultratech.nano_plasma_reactor.intro_detail"
+  ],
+  "kind": "archive",
+  "minimum_compute_per_tick": 4000000000000000,
+  "prerequisites": [
+    "stage:22"
+  ],
+  "preview_item": "ultratech:nano_plasma_reactor",
+  "quote_key": "research.ultratech.nano_plasma_reactor.quote",
+  "required_mods": [],
+  "research_id": "nano_plasma_reactor",
+  "research_points": {
+    "base": 1000,
+    "factor": 69,
+    "total": 69000
+  },
+  "research_points_formula": "1000 * 69",
+  "researchable": false,
+  "stage": 22,
+  "stage_machine": false,
+  "technology_level": "12.1",
+  "theory": true,
+  "tier": "tier_3-1",
+  "title_key": "research.ultratech.nano_plasma_reactor.title",
+  "unlock_recipes": [
+    "ultratech:nano_plasma_reactor"
+  ]
+}

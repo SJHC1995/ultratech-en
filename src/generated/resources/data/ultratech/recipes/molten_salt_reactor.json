@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "ultratech:iron_bolt"
+    },
+    "C": {
+      "item": "ultratech:stainless_steel_casing"
+    },
+    "D": {
+      "item": "ultratech:pressure_gauge"
+    },
+    "G": {
+      "item": "ultratech:stainless_steel_gear"
+    },
+    "H": {
+      "item": "ultratech:advanced_circuit"
+    },
+    "M": {
+      "item": "ultratech:breeder_reactor"
+    },
+    "P": {
+      "item": "ultratech:steel_pressure_vessel"
+    },
+    "R": {
+      "item": "ultratech:research_data_stage_19"
+    }
+  },
+  "pattern": [
+    "CGC",
+    "PMH",
+    "RDB"
+  ],
+  "result": {
+    "item": "ultratech:molten_salt_reactor"
+  },
+  "show_notification": true
+}

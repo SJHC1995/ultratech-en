@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/microwave_radar_station",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/microwave_radar_station"
+    },
+    "facing=south": {
+      "model": "ultratech:block/microwave_radar_station",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/microwave_radar_station",
+      "y": 270
+    }
+  }
+}

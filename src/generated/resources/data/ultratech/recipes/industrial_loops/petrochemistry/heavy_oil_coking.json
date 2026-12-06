@@ -1,0 +1,24 @@
+{
+  "type": "ultratech:industrial_loop",
+  "byproducts": [
+    {
+      "amount": 300,
+      "fluid": "ultratech:petroleum_asphalt"
+    }
+  ],
+  "energy_cost": 13000,
+  "inputs": {
+    "fluids": [
+      {
+        "amount": 800,
+        "fluid": "ultratech:petroleum_heavy_oil"
+      }
+    ]
+  },
+  "loop_condition": "recipe.ultratech.industrial_loop.petrochemistry.heavy_oil_coking.condition",
+  "output": {
+    "count": 2,
+    "item": "ultratech:petroleum_coke"
+  },
+  "processing_time": 260
+}

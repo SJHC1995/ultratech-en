@@ -1,0 +1,26 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 400,
+  "fluid_inputs": [
+    {
+      "amount": 50,
+      "fluid": "ultratech:precision_hydraulic_oil"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "ultratech:uranium_dioxide_powder"
+      }
+    }
+  ],
+  "machine": "fuel_pellet_press",
+  "processing_time": 100,
+  "results": [
+    {
+      "count": 8,
+      "item": "ultratech:fuel_pellet"
+    }
+  ]
+}

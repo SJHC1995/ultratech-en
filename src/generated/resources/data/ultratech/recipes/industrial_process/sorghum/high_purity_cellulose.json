@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 20,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:bleach"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:cellulose_slurry"
+      }
+    }
+  ],
+  "machine": "bleaching_system",
+  "processing_time": 160,
+  "results": [
+    {
+      "item": "ultratech:high_purity_cellulose"
+    }
+  ]
+}

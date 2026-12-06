@@ -1,0 +1,23 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 50,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:eucalyptus_log"
+      }
+    }
+  ],
+  "machine": "eucalyptus_chipper",
+  "processing_time": 120,
+  "results": [
+    {
+      "count": 5,
+      "item": "ultratech:eucalyptus_chip"
+    },
+    {
+      "item": "ultratech:eucalyptus_bark"
+    }
+  ]
+}

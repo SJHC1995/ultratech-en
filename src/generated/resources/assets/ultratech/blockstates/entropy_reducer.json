@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/entropy_reducer",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/entropy_reducer"
+    },
+    "facing=south": {
+      "model": "ultratech:block/entropy_reducer",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/entropy_reducer",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "ultratech:block/helium3_collector"
+    },
+    "facing=south": {
+      "model": "ultratech:block/helium3_collector",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "ultratech:block/helium3_collector",
+      "y": 90
+    },
+    "facing=west": {
+      "model": "ultratech:block/helium3_collector",
+      "y": 270
+    }
+  }
+}

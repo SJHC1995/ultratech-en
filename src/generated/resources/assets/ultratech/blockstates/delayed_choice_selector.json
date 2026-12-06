@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/delayed_choice_selector",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/delayed_choice_selector"
+    },
+    "facing=south": {
+      "model": "ultratech:block/delayed_choice_selector",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/delayed_choice_selector",
+      "y": 270
+    }
+  }
+}

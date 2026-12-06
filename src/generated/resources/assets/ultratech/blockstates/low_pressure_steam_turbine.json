@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "active=false,facing=east": {
+      "model": "ultratech:block/low_pressure_steam_turbine",
+      "y": 90
+    },
+    "active=false,facing=north": {
+      "model": "ultratech:block/low_pressure_steam_turbine"
+    },
+    "active=false,facing=south": {
+      "model": "ultratech:block/low_pressure_steam_turbine",
+      "y": 180
+    },
+    "active=false,facing=west": {
+      "model": "ultratech:block/low_pressure_steam_turbine",
+      "y": 270
+    },
+    "active=true,facing=east": {
+      "model": "ultratech:block/low_pressure_steam_turbine",
+      "y": 90
+    },
+    "active=true,facing=north": {
+      "model": "ultratech:block/low_pressure_steam_turbine"
+    },
+    "active=true,facing=south": {
+      "model": "ultratech:block/low_pressure_steam_turbine",
+      "y": 180
+    },
+    "active=true,facing=west": {
+      "model": "ultratech:block/low_pressure_steam_turbine",
+      "y": 270
+    }
+  }
+}

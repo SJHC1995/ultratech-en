@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "ultratech:item/titanium_chlor_alkali_chlorine_fluid_container"
+  }
+}

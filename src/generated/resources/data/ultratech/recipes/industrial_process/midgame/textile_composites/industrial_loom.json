@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 120,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:ply_yarn"
+      }
+    }
+  ],
+  "machine": "industrial_loom",
+  "processing_time": 220,
+  "results": [
+    {
+      "item": "ultratech:industrial_fabric"
+    }
+  ]
+}

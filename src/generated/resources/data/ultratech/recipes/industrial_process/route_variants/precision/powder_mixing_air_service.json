@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 100,
+  "fluid_inputs": [
+    {
+      "amount": 100,
+      "fluid": "ultratech:pneumatic_clean_air"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:iron_dust"
+      }
+    }
+  ],
+  "integration_route": "precision_campus",
+  "machine": "powder_mixer",
+  "minimum_flops": 512,
+  "processing_time": 80,
+  "results": [
+    {
+      "item": "ultratech:mixed_metal_powder"
+    }
+  ],
+  "unlock_stage": 16
+}

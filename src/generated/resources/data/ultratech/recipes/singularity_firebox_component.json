@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": {
+      "item": "ultratech:singularity_mechanical_frame"
+    },
+    "M": {
+      "item": "ultratech:niobium_titanium_ingot"
+    },
+    "T": {
+      "item": "ultratech:singularity_thermal_dissipation_component"
+    }
+  },
+  "pattern": [
+    "MMM",
+    "FTF",
+    "MMM"
+  ],
+  "result": {
+    "item": "ultratech:singularity_firebox_component"
+  },
+  "show_notification": true
+}

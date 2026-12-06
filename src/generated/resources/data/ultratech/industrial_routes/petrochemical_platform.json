@@ -1,0 +1,37 @@
+{
+  "alternative_route": "bio_based_chemical_feed",
+  "archetype": "petrochemical_cracking",
+  "automation_exit": "continuous_fractionation_and_scrubbing",
+  "batch_boundary": "cracking_fraction_batch",
+  "batch_guideline": "800 mB fraction -> 320-480 mB primary product + off-gas",
+  "capability": "bulk_olefin_and_aromatic_supply",
+  "core_facility": "high_purity_materials_plant",
+  "core_facility_bottleneck_removed": "mixed_grade_feed_and_contaminated_catalysts",
+  "core_facility_operating_constraint": "stable_power_clean_feed_and_recovery_capacity",
+  "core_facility_primary_role": "purity",
+  "core_facility_recovery_outlet": "reject_material_recovery",
+  "core_facility_secondary_benefit": "prior_chemical_lines_supply_bulk_precursors",
+  "core_facility_startup_contract": "classified_feed_clean_water_and_reject_buffer",
+  "energy_logistics_constraint": "bulk_fluid_gas_and_scrubber_capacity",
+  "evidence_tags": [
+    "batch_boundary",
+    "logistics_constraint",
+    "recovery_outlet"
+  ],
+  "failure_recovery_state": "gas_backpressure_or_missing_scrubber",
+  "failure_state": "waiting_for_catalyst_or_feedstock",
+  "first_consumer": "electrochemical_polymer",
+  "first_stage": 12,
+  "id": "petrochemical_platform",
+  "integration_links": [
+    "chlorine_pvc",
+    "caustic_pulp_alumina"
+  ],
+  "jei_category": "industrial_loop",
+  "last_stage": 18,
+  "next_objective": "corrosion_resistant_polymer_line",
+  "recovery_action": "off_gas_scrubbing",
+  "recovery_route": "off_gas_scrubbing",
+  "route_variants": [],
+  "status_icon": "chemical"
+}

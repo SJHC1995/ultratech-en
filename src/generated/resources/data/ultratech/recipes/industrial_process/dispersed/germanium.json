@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 54,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:germanium_chloride_solution"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:indium_bearing_dust"
+      }
+    }
+  ],
+  "machine": "chlorination_distillation_column",
+  "processing_time": 250,
+  "results": [
+    {
+      "item": "ultratech:germanium_bearing_dust"
+    },
+    {
+      "item": "ultratech:germanium_hydrolysate"
+    }
+  ]
+}

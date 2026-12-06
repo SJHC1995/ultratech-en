@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "item": "ultratech:hastelloy_ingot"
+    },
+    "P": {
+      "item": "ultratech:hastelloy_plate"
+    }
+  },
+  "pattern": [
+    " P ",
+    "PIP",
+    " P "
+  ],
+  "result": {
+    "item": "ultratech:hastelloy_gear"
+  },
+  "show_notification": true
+}

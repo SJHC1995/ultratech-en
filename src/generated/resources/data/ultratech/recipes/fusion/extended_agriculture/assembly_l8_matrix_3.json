@@ -1,0 +1,33 @@
+{
+  "type": "ultratech:fusion_assembly",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "extendedcrafting"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "avaritia"
+    }
+  ],
+  "facility": "l8_10x10",
+  "ingredients": [
+    {
+      "count": 1,
+      "item": "extendedcrafting:crafting_core"
+    },
+    {
+      "count": 1,
+      "item": "avaritia:neutron_ingot"
+    }
+  ],
+  "required_mods": [
+    "extendedcrafting",
+    "avaritia"
+  ],
+  "research": "extended_crafting_stage_27",
+  "result": {
+    "item": "ultratech:assembly_l8_matrix_3"
+  },
+  "unlock_stage": 27
+}

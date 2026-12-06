@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "A": {
+      "item": "ultratech:endgame_nihility_alloy"
+    },
+    "C": {
+      "item": "ultratech:endgame_nihility_casing"
+    },
+    "F": {
+      "item": "ultratech:endgame_nihility_frame"
+    },
+    "R": {
+      "item": "ultratech:endgame_nihility_ring"
+    }
+  },
+  "pattern": [
+    "A A",
+    "CFC",
+    "ARA"
+  ],
+  "result": {
+    "item": "ultratech:nihility_chestplate"
+  },
+  "show_notification": true
+}

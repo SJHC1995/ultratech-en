@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 0,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "minecraft:water"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:scraped_sisal_fiber"
+      }
+    }
+  ],
+  "machine": "sisal_washing_trough",
+  "processing_time": 140,
+  "results": [
+    {
+      "item": "ultratech:washed_sisal_fiber"
+    },
+    {
+      "item": "ultratech:short_sisal_fiber"
+    }
+  ]
+}

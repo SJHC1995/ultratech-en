@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 48,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:ammonia"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:sebacic_acid"
+      }
+    }
+  ],
+  "machine": "castor_isocyanate_synthesis_tower",
+  "processing_time": 260,
+  "results": [
+    {
+      "item": "ultratech:polyurethane_prepolymer"
+    }
+  ]
+}

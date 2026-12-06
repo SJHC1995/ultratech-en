@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "ultratech:item/shadow_pneumatic_condensate_fluid_container"
+  }
+}

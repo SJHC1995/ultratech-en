@@ -1,0 +1,41 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.singularity_generator.complete",
+    "research.ultratech.singularity_generator.archive"
+  ],
+  "completion_key": "research.ultratech.singularity_generator.complete",
+  "compute_cost": 768000000000000000000000,
+  "intro_key": "research.ultratech.singularity_generator.intro",
+  "introduction": [
+    "research.ultratech.singularity_generator.intro",
+    "research.ultratech.singularity_generator.intro_detail"
+  ],
+  "kind": "mainline",
+  "minimum_compute_per_tick": 64000000000000000000,
+  "prerequisites": [
+    "stage:28",
+    "theory_antimatter_55",
+    "theory_vacuum_56"
+  ],
+  "preview_item": "ultratech:singularity_generator",
+  "quote_key": "research.ultratech.singularity_generator.quote",
+  "required_mods": [],
+  "research_id": "singularity_generator",
+  "research_points": {
+    "base": 1000,
+    "factor": 90,
+    "total": 1073741825
+  },
+  "research_points_formula": "1000 * 90",
+  "researchable": true,
+  "stage": 29,
+  "stage_machine": true,
+  "technology_level": "14.1",
+  "theory": false,
+  "tier": "tier_5-0",
+  "title_key": "research.ultratech.singularity_generator.title",
+  "unlock_recipes": [
+    "ultratech:singularity_generator"
+  ]
+}

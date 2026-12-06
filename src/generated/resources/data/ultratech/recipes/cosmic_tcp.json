@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "minecraft:ender_eye"
+    },
+    "B": {
+      "item": "minecraft:echo_shard"
+    },
+    "C": {
+      "item": "ultratech:etching_solution"
+    },
+    "E": {
+      "item": "ultratech:cosmic_etched_wafer"
+    }
+  },
+  "pattern": [
+    "ABA",
+    "CEC",
+    "ABA"
+  ],
+  "result": {
+    "item": "ultratech:cosmic_tcp"
+  },
+  "show_notification": true
+}

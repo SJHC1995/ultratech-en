@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "minecraft:brick"
+    },
+    "C": {
+      "item": "ultratech:ceramic_bowl"
+    },
+    "F": {
+      "item": "minecraft:clay_ball"
+    },
+    "S": {
+      "item": "minecraft:string"
+    }
+  },
+  "pattern": [
+    "BFB",
+    "BCB",
+    "BSB"
+  ],
+  "result": {
+    "item": "ultratech:primitive_ceramic_tank"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:precision/time_crystal_seed"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_topological_quantum_material": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:topological_quantum_material"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_topological_quantum_material",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:precision/time_crystal_seed"
+    ]
+  },
+  "sends_telemetry_event": false
+}

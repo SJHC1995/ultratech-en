@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ultratech:process_tungsten_powder"
+    },
+    {
+      "item": "ultratech:aluminum_alloy"
+    },
+    {
+      "item": "ultratech:carbon_powder"
+    }
+  ],
+  "result": {
+    "item": "ultratech:stress_forming_powder"
+  }
+}

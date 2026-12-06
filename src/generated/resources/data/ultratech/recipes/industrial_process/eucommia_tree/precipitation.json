@@ -1,0 +1,18 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 60,
+  "fluid_inputs": [
+    {
+      "amount": 400,
+      "fluid": "ultratech:crude_eucommia_rubber_liquor"
+    }
+  ],
+  "machine": "eucommia_precipitation_tank",
+  "processing_time": 200,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:crude_eucommia_rubber"
+    }
+  ]
+}

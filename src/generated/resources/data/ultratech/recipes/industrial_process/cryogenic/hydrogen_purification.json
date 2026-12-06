@@ -1,0 +1,23 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 80,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:chlor_alkali_hydrogen"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 450,
+      "fluid": "ultratech:high_purity_hydrogen"
+    }
+  ],
+  "machine": "hydrogen_purifier",
+  "processing_time": 200,
+  "results": [
+    {
+      "item": "ultratech:high_purity_hydrogen_cartridge"
+    }
+  ]
+}

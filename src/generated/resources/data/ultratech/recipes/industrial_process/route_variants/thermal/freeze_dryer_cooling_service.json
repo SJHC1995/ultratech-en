@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 230,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:cooling_water"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:cellulose_slurry"
+      }
+    }
+  ],
+  "integration_route": "thermal_logistics",
+  "machine": "freeze_dryer",
+  "minimum_flops": 32,
+  "processing_time": 221,
+  "results": [
+    {
+      "item": "ultratech:freeze_dried_material"
+    }
+  ],
+  "unlock_stage": 12
+}

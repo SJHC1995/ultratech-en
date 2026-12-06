@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "ultratech:rubber_extreme_seal",
+    "ultratech:silicone_extreme_seal",
+    "ultratech:ptfe_extreme_seal",
+    "ultratech:metal_graphite_extreme_seal",
+    "ultratech:carbon_fiber_extreme_seal",
+    "ultratech:ceramic_extreme_seal",
+    "ultratech:diamond_extreme_seal",
+    "ultratech:boron_nitride_extreme_seal",
+    "ultratech:silicon_carbide_extreme_seal",
+    "ultratech:alumina_extreme_seal"
+  ]
+}

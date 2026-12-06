@@ -1,0 +1,41 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.strange_matter_compressor.complete",
+    "research.ultratech.strange_matter_compressor.archive"
+  ],
+  "completion_key": "research.ultratech.strange_matter_compressor.complete",
+  "compute_cost": 1536000000000000000000,
+  "intro_key": "research.ultratech.strange_matter_compressor.intro",
+  "introduction": [
+    "research.ultratech.strange_matter_compressor.intro",
+    "research.ultratech.strange_matter_compressor.intro_detail"
+  ],
+  "kind": "mainline",
+  "minimum_compute_per_tick": 128000000000000000,
+  "prerequisites": [
+    "stage:25",
+    "theory_qcd_49",
+    "theory_qcd_50"
+  ],
+  "preview_item": "ultratech:strange_matter_compressor",
+  "quote_key": "research.ultratech.strange_matter_compressor.quote",
+  "required_mods": [],
+  "research_id": "strange_matter_compressor",
+  "research_points": {
+    "base": 1000,
+    "factor": 81,
+    "total": 1073741825
+  },
+  "research_points_formula": "1000 * 81",
+  "researchable": true,
+  "stage": 26,
+  "stage_machine": true,
+  "technology_level": "14.1",
+  "theory": false,
+  "tier": "tier_4-0",
+  "title_key": "research.ultratech.strange_matter_compressor.title",
+  "unlock_recipes": [
+    "ultratech:strange_matter_compressor"
+  ]
+}

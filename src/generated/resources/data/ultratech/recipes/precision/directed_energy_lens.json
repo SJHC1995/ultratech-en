@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ultratech:conductive_glass"
+    },
+    {
+      "item": "minecraft:diamond"
+    },
+    {
+      "item": "ultratech:laser_tube"
+    }
+  ],
+  "result": {
+    "item": "ultratech:directed_energy_lens"
+  }
+}

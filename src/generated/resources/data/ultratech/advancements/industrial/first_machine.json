@@ -1,0 +1,467 @@
+{
+  "parent": "ultratech:industrial/root",
+  "criteria": {
+    "ac_substation_tower": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:ac_substation_tower"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "animal_power_millstone": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:animal_power_millstone"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "antimatter_collector": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:antimatter_collector"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "breeder_reactor": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:breeder_reactor"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "casimir_extractor": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:casimir_extractor"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "cosmic_gate": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:cosmic_gate"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "dc_converter_station": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:dc_converter_station"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "degenerate_matter_generator": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:degenerate_matter_generator"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "deuterium_fusion_reactor": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:deuterium_fusion_reactor"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "fission_reactor": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:fission_reactor"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "gas_turbine": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:gas_turbine"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "genesis_core": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:genesis_core"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "helium_fusion_reactor": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:helium_fusion_reactor"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "high_pressure_boiler": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:high_pressure_boiler"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "laser_fusion_chamber": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:laser_fusion_chamber"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "low_pressure_boiler": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:low_pressure_boiler"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "mechanical_gearbox": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:mechanical_gearbox"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "molten_salt_reactor": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:molten_salt_reactor"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "muon_generator": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:muon_generator"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "nihility_engine": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:nihility_engine"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "photovoltaic_matrix": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:photovoltaic_matrix"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "piston_combustion_engine": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:piston_combustion_engine"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "proton_accelerator": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:proton_accelerator"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "singularity_generator": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:singularity_generator"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "solar_thermal_collector": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:solar_thermal_collector"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "steam_turbine": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:steam_turbine"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "stirling_engine": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:stirling_engine"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "strange_matter_compressor": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:strange_matter_compressor"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "thermoelectric_generator": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:thermoelectric_generator"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "tokamak_ring": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:tokamak_ring"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "turbo_combustion_engine": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:turbo_combustion_engine"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "void_energy_siphon": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:void_energy_siphon"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "water_wheel": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:water_wheel"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "windmill_tower": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:windmill_tower"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.industrial.first_machine.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:animal_power_millstone"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.industrial.first_machine.title"
+    }
+  },
+  "requirements": [
+    [
+      "animal_power_millstone",
+      "water_wheel",
+      "windmill_tower",
+      "mechanical_gearbox",
+      "low_pressure_boiler",
+      "high_pressure_boiler",
+      "steam_turbine",
+      "stirling_engine",
+      "piston_combustion_engine",
+      "turbo_combustion_engine",
+      "gas_turbine",
+      "thermoelectric_generator",
+      "dc_converter_station",
+      "ac_substation_tower",
+      "photovoltaic_matrix",
+      "solar_thermal_collector",
+      "fission_reactor",
+      "breeder_reactor",
+      "molten_salt_reactor",
+      "deuterium_fusion_reactor",
+      "helium_fusion_reactor",
+      "proton_accelerator",
+      "tokamak_ring",
+      "laser_fusion_chamber",
+      "muon_generator",
+      "strange_matter_compressor",
+      "degenerate_matter_generator",
+      "antimatter_collector",
+      "casimir_extractor",
+      "singularity_generator",
+      "void_energy_siphon",
+      "cosmic_gate",
+      "nihility_engine",
+      "genesis_core"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

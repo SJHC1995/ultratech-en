@@ -1,0 +1,18 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 150,
+  "fluid_inputs": [
+    {
+      "amount": 400,
+      "fluid": "ultratech:degummed_palm_oil"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 350,
+      "fluid": "ultratech:refined_palm_oil"
+    }
+  ],
+  "machine": "palm_refining_tower",
+  "processing_time": 300
+}

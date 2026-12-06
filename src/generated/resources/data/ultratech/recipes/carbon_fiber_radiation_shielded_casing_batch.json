@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "tag": "ultratech:future/plates/carbon_fiber"
+    },
+    "R": {
+      "tag": "ultratech:future/sealing_rings/carbon_fiber"
+    },
+    "S": {
+      "tag": "ultratech:future/screws/carbon_fiber"
+    }
+  },
+  "pattern": [
+    "PSP",
+    "SRS",
+    "PSP"
+  ],
+  "result": {
+    "count": 8,
+    "item": "ultratech:carbon_fiber_radiation_shielded_casing"
+  },
+  "show_notification": true
+}

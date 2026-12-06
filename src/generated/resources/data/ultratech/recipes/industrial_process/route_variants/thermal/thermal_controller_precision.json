@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 23,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "minecraft:comparator"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:basic_circuit"
+      }
+    }
+  ],
+  "integration_route": "thermal_logistics",
+  "machine": "thermal_controller",
+  "minimum_flops": 32,
+  "processing_time": 68,
+  "results": [
+    {
+      "item": "ultratech:heat_pump_module"
+    }
+  ],
+  "unlock_stage": 12
+}

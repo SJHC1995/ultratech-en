@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "minecraft:bucket"
+    },
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "P": {
+      "item": "ultratech:copper_plate"
+    }
+  },
+  "pattern": [
+    "GPG",
+    "PBP",
+    "GPG"
+  ],
+  "result": {
+    "item": "ultratech:basic_fluid_tank"
+  },
+  "show_notification": true
+}

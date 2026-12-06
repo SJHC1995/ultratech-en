@@ -1,0 +1,33 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_diamond_seal_material": {
+      "conditions": {
+        "items": [
+          {
+            "tag": "ultratech:future/seal_materials/diamond"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:diamond_high_pressure_seal_batch"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_diamond_seal_material",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:diamond_high_pressure_seal_batch"
+    ]
+  },
+  "sends_telemetry_event": false
+}

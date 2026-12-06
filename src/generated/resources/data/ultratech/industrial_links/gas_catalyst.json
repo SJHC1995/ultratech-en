@@ -1,0 +1,53 @@
+{
+  "byproduct_percent": 0,
+  "destination_stage": 17,
+  "destination_system": "Industrial catalysts",
+  "energy_per_tick": 160,
+  "id": "gas_catalyst",
+  "inputs": [
+    {
+      "amount": 150,
+      "fluid": "ultratech:high_purity_nitrogen"
+    },
+    {
+      "amount": 450,
+      "fluid": "ultratech:high_purity_hydrogen"
+    }
+  ],
+  "machines": [
+    "industrial_gas_purifier",
+    "carrier_calcination_furnace",
+    "active_component_impregnation_machine",
+    "catalyst_regeneration_furnace"
+  ],
+  "manual_fallback": "stored_process_gas",
+  "missing_endpoints": [],
+  "outputs": [
+    {
+      "amount": 300,
+      "fluid": "ultratech:ammonia"
+    },
+    {
+      "amount": 1,
+      "item": "ultratech:impregnated_catalyst"
+    }
+  ],
+  "processing_time": 260,
+  "recovery_route": "catalyst_regeneration",
+  "research_cost": 1700,
+  "source_stage": 15,
+  "source_system": "Industrial gases",
+  "spiral_progression": {
+    "auxiliary_module": "grid_regulator_module",
+    "bottleneck": "grid_instability",
+    "breakthrough": "regulated_power_grid",
+    "crossing_reward": "grid_legacy_upgrade",
+    "legacy_components": [
+      "copper_wire",
+      "basic_circuit"
+    ],
+    "output_multiplier_bps": 12000,
+    "terminal_feedback": false
+  },
+  "unlock_stage": 17
+}

@@ -1,0 +1,45 @@
+{
+  "type": "ultratech:industrial_process",
+  "compatibility_mode": "full_only",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "bloodmagic"
+    }
+  ],
+  "energy_per_tick": 10000,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "bloodmagic:weakbloodorb"
+      }
+    },
+    {
+      "count": 8,
+      "ingredient": {
+        "item": "ultratech:infusion_substrate"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:monster_essence_catalyst"
+      }
+    }
+  ],
+  "integration_route": "three_domain_infusion",
+  "machine": "hematic_polymer_infuser",
+  "minimum_flops": 8192,
+  "processing_time": 360,
+  "required_mods": [
+    "bloodmagic"
+  ],
+  "results": [
+    {
+      "count": 4,
+      "item": "ultratech:hematic_polymer_substrate"
+    }
+  ],
+  "unlock_stage": 17
+}

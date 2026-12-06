@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 120,
+  "ingredients": [
+    {
+      "count": 4,
+      "ingredient": {
+        "item": "ultratech:uranium_fuel_rod"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:steel_plate"
+      }
+    }
+  ],
+  "machine": "fuel_assembly_machine",
+  "processing_time": 200,
+  "results": [
+    {
+      "item": "ultratech:uranium_fuel_assembly"
+    }
+  ]
+}

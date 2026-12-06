@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/pyrolysis_reactor",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/pyrolysis_reactor"
+    },
+    "facing=south": {
+      "model": "ultratech:block/pyrolysis_reactor",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/pyrolysis_reactor",
+      "y": 270
+    }
+  }
+}

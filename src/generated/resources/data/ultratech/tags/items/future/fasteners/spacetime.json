@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "ultratech:spacetime_bolt",
+    "ultratech:spacetime_nut",
+    "ultratech:spacetime_rivet",
+    "ultratech:spacetime_screw",
+    "ultratech:spacetime_washer",
+    "ultratech:spacetime_pin",
+    "ultratech:spacetime_key",
+    "ultratech:spacetime_circlip",
+    "ultratech:spacetime_expansion_bolt",
+    "ultratech:spacetime_self_tapping_screw"
+  ]
+}

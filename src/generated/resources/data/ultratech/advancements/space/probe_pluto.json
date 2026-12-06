@@ -1,0 +1,32 @@
+{
+  "parent": "ultratech:space/first_probe",
+  "criteria": {
+    "arrive": {
+      "conditions": {
+        "to": "ultratech:plutonian"
+      },
+      "trigger": "minecraft:changed_dimension"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.space.probe_pluto.description"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:planetary_probe"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.space.probe_pluto.title"
+    }
+  },
+  "requirements": [
+    [
+      "arrive"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

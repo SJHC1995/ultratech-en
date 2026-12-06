@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 320,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:epitaxy_substrate"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:mbe_source_material"
+      }
+    }
+  ],
+  "machine": "mbe_growth_system",
+  "processing_time": 400,
+  "results": [
+    {
+      "item": "ultratech:superlattice_material"
+    }
+  ]
+}

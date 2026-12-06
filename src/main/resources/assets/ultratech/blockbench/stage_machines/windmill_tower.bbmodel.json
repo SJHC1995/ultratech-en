@@ -1,0 +1,33 @@
+{
+  "name": "Windmill Tower",
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "free"
+  },
+  "model_identifier": "ultratech:windmill_tower",
+  "industrial_design_brief": {
+    "scale": "single block footprint, oversized industrial silhouette",
+    "dimensions_px": {
+      "width": 20,
+      "height": 34,
+      "depth": 20
+    },
+    "rotational_symmetry": "C4",
+    "realism_notes": "vertical tower, canvas vanes, oak frame",
+    "mandatory_details": [
+      "service skid/base rails",
+      "maintenance hatch",
+      "bolted panel seams",
+      "pipes or busbars",
+      "stage-appropriate core mechanism",
+      "wear/grime on metal texture"
+    ],
+    "family": "primitive",
+    "stage": 3
+  },
+  "colors": [
+    "#D8D0B8",
+    "#6E8DB2"
+  ],
+  "elements_count": 14
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": {
+      "item": "ultratech:quantum_alloy_gear"
+    },
+    "R": {
+      "item": "ultratech:quantum_alloy_rod"
+    }
+  },
+  "pattern": [
+    " G ",
+    "GRG",
+    " G "
+  ],
+  "result": {
+    "item": "ultratech:quantum_gear_group"
+  },
+  "show_notification": true
+}

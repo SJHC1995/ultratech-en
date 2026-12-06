@@ -1,0 +1,26 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 200,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:chlor_alkali_brine"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 300,
+      "fluid": "ultratech:chlor_alkali_chlorine"
+    },
+    {
+      "amount": 150,
+      "fluid": "ultratech:chlor_alkali_hydrogen"
+    },
+    {
+      "amount": 300,
+      "fluid": "ultratech:chlor_alkali_sodium_hydroxide"
+    }
+  ],
+  "machine": "chlor_alkali_electrolytic_cell",
+  "processing_time": 220
+}

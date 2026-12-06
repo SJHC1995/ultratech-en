@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/biochemical_crystallizer",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/biochemical_crystallizer"
+    },
+    "facing=south": {
+      "model": "ultratech:block/biochemical_crystallizer",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/biochemical_crystallizer",
+      "y": 270
+    }
+  }
+}

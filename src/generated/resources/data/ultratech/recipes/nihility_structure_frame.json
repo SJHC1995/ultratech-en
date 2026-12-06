@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:nihility_self_repairing_casing"
+    },
+    "G": {
+      "tag": "ultratech:future/gears/nihility"
+    },
+    "R": {
+      "tag": "ultratech:future/rods/nihility"
+    }
+  },
+  "pattern": [
+    "CGC",
+    "R R",
+    "CGC"
+  ],
+  "result": {
+    "item": "ultratech:nihility_structure_frame"
+  },
+  "show_notification": true
+}

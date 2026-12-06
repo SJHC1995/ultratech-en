@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:slime_ball"
+    },
+    {
+      "item": "minecraft:glowstone_dust"
+    },
+    {
+      "item": "ultratech:coal_dust"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "item": "ultratech:photoresist"
+  }
+}

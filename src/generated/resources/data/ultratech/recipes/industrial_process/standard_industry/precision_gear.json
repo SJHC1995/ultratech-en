@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 200,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:machined_gear_blank"
+      }
+    }
+  ],
+  "machine": "gear_grinding_machine",
+  "processing_time": 260,
+  "results": [
+    {
+      "item": "ultratech:precision_gear"
+    }
+  ]
+}

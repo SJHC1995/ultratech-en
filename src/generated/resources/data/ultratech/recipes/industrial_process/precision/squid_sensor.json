@@ -1,0 +1,31 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 1100,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:superconducting_film"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:packaged_chip"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:ultra_precision_rotor"
+      }
+    }
+  ],
+  "machine": "squid_fabrication_line",
+  "processing_time": 540,
+  "results": [
+    {
+      "item": "ultratech:squid_sensor"
+    }
+  ]
+}

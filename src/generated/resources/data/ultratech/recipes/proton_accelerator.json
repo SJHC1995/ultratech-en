@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "ultratech:iron_bolt"
+    },
+    "C": {
+      "item": "ultratech:titanium_alloy_casing"
+    },
+    "D": {
+      "item": "ultratech:advanced_circuit"
+    },
+    "G": {
+      "item": "ultratech:titanium_alloy_gear"
+    },
+    "H": {
+      "item": "ultratech:controlled_energy_transformer"
+    },
+    "M": {
+      "item": "ultratech:helium_fusion_reactor"
+    },
+    "P": {
+      "item": "ultratech:high_pressure_pipe"
+    },
+    "R": {
+      "item": "ultratech:research_data_stage_22"
+    }
+  },
+  "pattern": [
+    "CGC",
+    "PMH",
+    "RDB"
+  ],
+  "result": {
+    "item": "ultratech:proton_accelerator"
+  },
+  "show_notification": true
+}

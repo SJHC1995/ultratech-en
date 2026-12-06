@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 350,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:superalloy_forging"
+      }
+    }
+  ],
+  "machine": "superalloy_heat_treatment_furnace",
+  "processing_time": 280,
+  "results": [
+    {
+      "item": "ultratech:heat_treated_superalloy_part"
+    }
+  ]
+}

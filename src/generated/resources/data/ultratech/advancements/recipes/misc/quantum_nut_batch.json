@@ -1,0 +1,33 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_quantum_plate_tag": {
+      "conditions": {
+        "items": [
+          {
+            "tag": "ultratech:future/plates/quantum"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:quantum_nut_batch"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_quantum_plate_tag",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:quantum_nut_batch"
+    ]
+  },
+  "sends_telemetry_event": false
+}

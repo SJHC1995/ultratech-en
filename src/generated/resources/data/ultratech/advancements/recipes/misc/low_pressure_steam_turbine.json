@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_low_pressure_boiler": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:low_pressure_boiler"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:low_pressure_steam_turbine"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_low_pressure_boiler",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:low_pressure_steam_turbine"
+    ]
+  },
+  "sends_telemetry_event": false
+}

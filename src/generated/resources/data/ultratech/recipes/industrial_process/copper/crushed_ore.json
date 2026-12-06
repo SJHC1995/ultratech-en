@@ -1,0 +1,20 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 12,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:raw_copper"
+      }
+    }
+  ],
+  "machine": "copper_ore_crusher",
+  "processing_time": 120,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:crushed_copper_ore"
+    }
+  ]
+}

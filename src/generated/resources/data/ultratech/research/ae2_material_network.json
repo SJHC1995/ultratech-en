@@ -1,0 +1,39 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.ae2_material_network.complete",
+    "research.ultratech.ae2_material_network.archive"
+  ],
+  "completion_key": "research.ultratech.ae2_material_network.complete",
+  "compute_cost": 96000000000000000,
+  "intro_key": "research.ultratech.ae2_material_network.intro",
+  "introduction": [
+    "research.ultratech.ae2_material_network.intro",
+    "research.ultratech.ae2_material_network.intro_detail"
+  ],
+  "kind": "archive",
+  "minimum_compute_per_tick": 4000000000000,
+  "prerequisites": [
+    "ac_substation_tower"
+  ],
+  "preview_item": "ultratech:industrial_network_core",
+  "quote_key": "research.ultratech.ae2_material_network.quote",
+  "required_mods": [],
+  "research_id": "ae2_material_network",
+  "research_points": {
+    "base": 1000,
+    "factor": 48,
+    "total": 48000
+  },
+  "research_points_formula": "1000 * 48",
+  "researchable": false,
+  "stage": 15,
+  "stage_machine": false,
+  "technology_level": "9.0",
+  "theory": true,
+  "tier": "tier_2-2",
+  "title_key": "research.ultratech.ae2_material_network.title",
+  "unlock_recipes": [
+    "ultratech:industrial_network_core"
+  ]
+}

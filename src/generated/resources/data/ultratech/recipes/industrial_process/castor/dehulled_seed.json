@@ -1,0 +1,23 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 18,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:castor_bean"
+      }
+    }
+  ],
+  "machine": "castor_dehuller",
+  "processing_time": 150,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:hulled_castor_seed"
+    },
+    {
+      "item": "ultratech:castor_husk"
+    }
+  ]
+}

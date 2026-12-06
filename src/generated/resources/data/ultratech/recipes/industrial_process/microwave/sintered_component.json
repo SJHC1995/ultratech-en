@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 500,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:nano_pellet_target"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:machine_housing"
+      }
+    }
+  ],
+  "machine": "microwave_sintering_furnace",
+  "processing_time": 360,
+  "results": [
+    {
+      "item": "ultratech:microwave_sintered_component"
+    }
+  ]
+}

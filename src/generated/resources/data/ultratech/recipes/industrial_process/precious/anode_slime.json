@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 22,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:copper_anode_slime"
+      }
+    }
+  ],
+  "machine": "precious_anode_slime_collector",
+  "processing_time": 160,
+  "results": [
+    {
+      "item": "ultratech:acid_leached_anode_slime"
+    }
+  ]
+}

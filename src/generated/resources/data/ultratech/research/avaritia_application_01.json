@@ -1,0 +1,41 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.avaritia_application_01.complete",
+    "research.ultratech.avaritia_application_01.archive"
+  ],
+  "completion_key": "research.ultratech.avaritia_application_01.complete",
+  "compute_cost": 3072000000000000000000,
+  "intro_key": "research.ultratech.avaritia_application_01.intro",
+  "introduction": [
+    "research.ultratech.avaritia_application_01.intro",
+    "research.ultratech.avaritia_application_01.intro_detail"
+  ],
+  "kind": "archive",
+  "minimum_compute_per_tick": 128000000000000000,
+  "prerequisites": [
+    "terminal_material_compression"
+  ],
+  "preview_item": "ultratech:infinity_feedback_matrix",
+  "quote_key": "research.ultratech.avaritia_application_01.quote",
+  "required_mods": [
+    "avaritia"
+  ],
+  "research_id": "avaritia_application_01",
+  "research_points": {
+    "base": 1000,
+    "factor": 81,
+    "total": 81000
+  },
+  "research_points_formula": "1000 * 81",
+  "researchable": false,
+  "stage": 26,
+  "stage_machine": false,
+  "technology_level": "14.1",
+  "theory": true,
+  "tier": "tier_4-0",
+  "title_key": "research.ultratech.avaritia_application_01.title",
+  "unlock_recipes": [
+    "ultratech:avaritia_preform_foundry"
+  ]
+}

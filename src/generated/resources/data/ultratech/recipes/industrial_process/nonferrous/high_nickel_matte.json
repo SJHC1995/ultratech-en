@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 40,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:compressed_air"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:low_grade_nickel_matte"
+      }
+    }
+  ],
+  "machine": "mineral_converter",
+  "processing_time": 210,
+  "results": [
+    {
+      "item": "ultratech:high_grade_nickel_matte"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ultratech:aluminum_ingot"
+    },
+    {
+      "item": "ultratech:sulfur_powder"
+    }
+  ],
+  "result": {
+    "item": "ultratech:ald_precursor"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 48,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:silicon_wafer_blank"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:copper_wire_rod"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:industrial_glass"
+      }
+    }
+  ],
+  "machine": "silicon_photovoltaic_assembly_line",
+  "processing_time": 240,
+  "results": [
+    {
+      "item": "ultratech:photovoltaic_cell"
+    }
+  ]
+}

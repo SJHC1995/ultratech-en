@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/lunar_mining_platform",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/lunar_mining_platform"
+    },
+    "facing=south": {
+      "model": "ultratech:block/lunar_mining_platform",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/lunar_mining_platform",
+      "y": 270
+    }
+  }
+}

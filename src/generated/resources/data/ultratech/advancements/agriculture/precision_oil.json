@@ -1,0 +1,38 @@
+{
+  "parent": "ultratech:agriculture/jojoba",
+  "criteria": {
+    "precision_lubricant": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:precision_lubricant"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.agriculture.precision_oil.description"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:precision_lubricant"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.agriculture.precision_oil.title"
+    }
+  },
+  "requirements": [
+    [
+      "precision_lubricant"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,26 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 58,
+  "fluid_inputs": [
+    {
+      "amount": 400,
+      "fluid": "ultratech:petroleum_aromatics"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 300,
+      "fluid": "ultratech:petroleum_styrene"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:petrochemical_catalyst"
+      }
+    }
+  ],
+  "machine": "petroleum_styrene_reactor",
+  "processing_time": 240
+}

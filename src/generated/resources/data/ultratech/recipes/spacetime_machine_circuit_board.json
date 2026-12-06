@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:basic_circuit"
+    },
+    "F": {
+      "item": "ultratech:spacetime_mechanical_frame"
+    },
+    "M": {
+      "item": "ultratech:shadow_alloy_ingot"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "pattern": [
+    "RMR",
+    "FCF",
+    "RMR"
+  ],
+  "result": {
+    "item": "ultratech:spacetime_machine_circuit_board"
+  },
+  "show_notification": true
+}

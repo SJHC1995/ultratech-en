@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "ultratech:item/titanium_crude_eucommia_rubber_liquor_fluid_container"
+  }
+}

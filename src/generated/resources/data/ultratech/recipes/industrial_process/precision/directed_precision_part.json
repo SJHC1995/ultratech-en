@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 700,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:directed_energy_lens"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:five_axis_surface_component"
+      }
+    }
+  ],
+  "machine": "directed_energy_workbench",
+  "processing_time": 440,
+  "results": [
+    {
+      "item": "ultratech:directed_precision_part"
+    }
+  ]
+}

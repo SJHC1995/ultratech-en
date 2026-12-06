@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "item": "ultratech:titanium_alloy_plate"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "pattern": [
+    "RPR",
+    "PPP",
+    "RPR"
+  ],
+  "result": {
+    "count": 4,
+    "item": "ultratech:titanium_alloy_cable"
+  },
+  "show_notification": true
+}

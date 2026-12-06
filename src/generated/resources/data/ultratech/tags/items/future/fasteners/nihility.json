@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "ultratech:nihility_bolt",
+    "ultratech:nihility_nut",
+    "ultratech:nihility_rivet",
+    "ultratech:nihility_screw",
+    "ultratech:nihility_washer",
+    "ultratech:nihility_pin",
+    "ultratech:nihility_key",
+    "ultratech:nihility_circlip",
+    "ultratech:nihility_expansion_bolt",
+    "ultratech:nihility_self_tapping_screw"
+  ]
+}

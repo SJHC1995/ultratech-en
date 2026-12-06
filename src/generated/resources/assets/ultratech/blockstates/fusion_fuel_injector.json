@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/fusion_fuel_injector",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/fusion_fuel_injector"
+    },
+    "facing=south": {
+      "model": "ultratech:block/fusion_fuel_injector",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/fusion_fuel_injector",
+      "y": 270
+    }
+  }
+}

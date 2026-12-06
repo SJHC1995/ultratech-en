@@ -1,0 +1,39 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.fluoride_extraction_column.complete",
+    "research.ultratech.fluoride_extraction_column.archive"
+  ],
+  "completion_key": "research.ultratech.fluoride_extraction_column.complete",
+  "compute_cost": 3072000000000000000,
+  "intro_key": "research.ultratech.fluoride_extraction_column.intro",
+  "introduction": [
+    "research.ultratech.fluoride_extraction_column.intro",
+    "research.ultratech.fluoride_extraction_column.intro_detail"
+  ],
+  "kind": "archive",
+  "minimum_compute_per_tick": 128000000000000,
+  "prerequisites": [
+    "stage:20"
+  ],
+  "preview_item": "ultratech:fluoride_extraction_column",
+  "quote_key": "research.ultratech.fluoride_extraction_column.quote",
+  "required_mods": [],
+  "research_id": "fluoride_extraction_column",
+  "research_points": {
+    "base": 1000,
+    "factor": 63,
+    "total": 63000
+  },
+  "research_points_formula": "1000 * 63",
+  "researchable": false,
+  "stage": 20,
+  "stage_machine": false,
+  "technology_level": "11.1",
+  "theory": true,
+  "tier": "tier_3-1",
+  "title_key": "research.ultratech.fluoride_extraction_column.title",
+  "unlock_recipes": [
+    "ultratech:fluoride_extraction_column"
+  ]
+}

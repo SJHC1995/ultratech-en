@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/wafer_grinding_machine",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/wafer_grinding_machine"
+    },
+    "facing=south": {
+      "model": "ultratech:block/wafer_grinding_machine",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/wafer_grinding_machine",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 300,
+  "fluid_inputs": [
+    {
+      "amount": 100,
+      "fluid": "ultratech:high_purity_argon"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:dried_catalyst_carrier"
+      }
+    }
+  ],
+  "integration_link": "gas_catalyst",
+  "machine": "carrier_calcination_furnace",
+  "processing_time": 300,
+  "research_cost": 1700,
+  "results": [
+    {
+      "item": "ultratech:finished_catalyst_carrier"
+    }
+  ],
+  "unlock_stage": 17
+}

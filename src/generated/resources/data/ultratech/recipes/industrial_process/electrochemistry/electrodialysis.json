@@ -1,0 +1,22 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 120,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:mixed_salt_solution"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 300,
+      "fluid": "ultratech:purified_water"
+    },
+    {
+      "amount": 200,
+      "fluid": "ultratech:concentrated_brine"
+    }
+  ],
+  "machine": "electrodialyzer",
+  "processing_time": 220
+}

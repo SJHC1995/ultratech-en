@@ -1,0 +1,32 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 150,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:liquid_nitrogen"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:nano_crystal_feedstock"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:grinding_media"
+      }
+    }
+  ],
+  "machine": "high_energy_ball_mill",
+  "processing_time": 240,
+  "results": [
+    {
+      "count": 3,
+      "item": "ultratech:nano_oxide_mixture"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 390,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:tested_wafer"
+      }
+    }
+  ],
+  "machine": "wafer_dicing_saw",
+  "processing_time": 300,
+  "results": [
+    {
+      "count": 8,
+      "item": "ultratech:chip_die"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 60,
+  "fluid_inputs": [
+    {
+      "amount": 150,
+      "fluid": "ultratech:refined_turpentine"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:refined_rosin"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "minecraft:red_dye"
+      }
+    }
+  ],
+  "machine": "pine_paint_mixing_kettle",
+  "processing_time": 200,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:pine_paint"
+    }
+  ]
+}

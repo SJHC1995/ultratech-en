@@ -1,0 +1,34 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 300,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:helium_rich_natural_gas"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 300,
+      "fluid": "ultratech:crude_helium"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:helium_feedstock_cartridge"
+      }
+    }
+  ],
+  "machine": "helium_extraction_tower",
+  "processing_time": 320,
+  "results": [
+    {
+      "item": "ultratech:crude_helium_cartridge"
+    },
+    {
+      "item": "ultratech:helium_tail_gas_cartridge"
+    }
+  ]
+}

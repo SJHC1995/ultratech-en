@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ultratech:silica_carrier_powder"
+    },
+    {
+      "item": "ultratech:water_coagulant"
+    }
+  ],
+  "result": {
+    "count": 2,
+    "item": "ultratech:molecular_sieve_carrier_powder"
+  }
+}

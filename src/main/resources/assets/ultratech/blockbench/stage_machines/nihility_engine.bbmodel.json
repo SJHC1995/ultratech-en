@@ -1,0 +1,33 @@
+{
+  "name": "Nihility Engine",
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "free"
+  },
+  "model_identifier": "ultratech:nihility_engine",
+  "industrial_design_brief": {
+    "scale": "single block footprint, oversized industrial silhouette",
+    "dimensions_px": {
+      "width": 30,
+      "height": 30,
+      "depth": 30
+    },
+    "rotational_symmetry": "C8",
+    "realism_notes": "void turbine consuming light around white singular core",
+    "mandatory_details": [
+      "service skid/base rails",
+      "maintenance hatch",
+      "bolted panel seams",
+      "pipes or busbars",
+      "stage-appropriate core mechanism",
+      "wear/grime on metal texture"
+    ],
+    "family": "endgame",
+    "stage": 30
+  },
+  "colors": [
+    "#020203",
+    "#FFFFFF"
+  ],
+  "elements_count": 24
+}

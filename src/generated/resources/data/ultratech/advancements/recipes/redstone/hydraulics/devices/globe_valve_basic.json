@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_hydraulic_circuit_globe_valve_basic": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:advanced_circuit"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:hydraulics/devices/globe_valve_basic"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_hydraulic_circuit_globe_valve_basic",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:hydraulics/devices/globe_valve_basic"
+    ]
+  },
+  "sends_telemetry_event": false
+}

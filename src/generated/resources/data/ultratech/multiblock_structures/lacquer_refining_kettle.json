@@ -1,0 +1,294 @@
+{
+  "blocks": [
+    {
+      "type": "port",
+      "port": "fluid_input",
+      "tier": "reinforced",
+      "x": 0,
+      "y": 0,
+      "z": -1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "reinforced",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "reinforced",
+      "x": 0,
+      "y": 0,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "reinforced",
+      "x": 0,
+      "y": 1,
+      "z": -1
+    },
+    {
+      "type": "component",
+      "component": "firebox_casing",
+      "tier": "reinforced",
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "reinforced",
+      "x": 0,
+      "y": 1,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "reinforced",
+      "x": 1,
+      "y": 0,
+      "z": -1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "reinforced",
+      "x": 1,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "type": "port",
+      "port": "energy_input",
+      "tier": "reinforced",
+      "x": 1,
+      "y": 0,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "reinforced",
+      "x": 1,
+      "y": 1,
+      "z": -1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "reinforced",
+      "x": 1,
+      "y": 1,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "reinforced",
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "reinforced",
+      "x": 2,
+      "y": 2,
+      "z": -1
+    },
+    {
+      "type": "controller",
+      "x": 2,
+      "y": 2,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "reinforced",
+      "x": 2,
+      "y": 2,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "reinforced",
+      "x": 2,
+      "y": 3,
+      "z": -1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "reinforced",
+      "x": 2,
+      "y": 3,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "reinforced",
+      "x": 2,
+      "y": 3,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "reinforced",
+      "x": 3,
+      "y": 2,
+      "z": -1
+    },
+    {
+      "type": "component",
+      "component": "gearbox_casing",
+      "tier": "reinforced",
+      "x": 3,
+      "y": 2,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "reinforced",
+      "x": 3,
+      "y": 2,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "reinforced",
+      "x": 3,
+      "y": 3,
+      "z": -1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "reinforced",
+      "x": 3,
+      "y": 3,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "reinforced",
+      "x": 3,
+      "y": 3,
+      "z": 1
+    },
+    {
+      "type": "component",
+      "component": "machine_vent",
+      "tier": "reinforced",
+      "x": 4,
+      "y": 4,
+      "z": -1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "reinforced",
+      "x": 4,
+      "y": 4,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "reinforced",
+      "x": 4,
+      "y": 4,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "reinforced",
+      "x": 4,
+      "y": 5,
+      "z": -1
+    },
+    {
+      "type": "component",
+      "component": "machine_circuitry",
+      "tier": "reinforced",
+      "x": 4,
+      "y": 5,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "reinforced",
+      "x": 4,
+      "y": 5,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "reinforced",
+      "x": 5,
+      "y": 4,
+      "z": -1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "reinforced",
+      "x": 5,
+      "y": 4,
+      "z": 0
+    },
+    {
+      "type": "component",
+      "component": "machine_vent",
+      "tier": "reinforced",
+      "x": 5,
+      "y": 4,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "reinforced",
+      "x": 5,
+      "y": 5,
+      "z": -1
+    },
+    {
+      "type": "port",
+      "port": "item_output",
+      "tier": "reinforced",
+      "x": 5,
+      "y": 5,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "reinforced",
+      "x": 5,
+      "y": 5,
+      "z": 1
+    }
+  ],
+  "id": "ultratech:lacquer_refining_kettle",
+  "name": "Lacquer Refinery",
+  "name_zh": "Lacquer Refinery",
+  "tier": "reinforced"
+}

@@ -1,0 +1,38 @@
+{
+  "parent": "ultratech:materials/first_ingot",
+  "criteria": {
+    "titanium_alloy": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:titanium_alloy_ingot"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.materials.alloy_titanium.description"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:titanium_alloy_ingot"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.materials.alloy_titanium.title"
+    }
+  },
+  "requirements": [
+    [
+      "titanium_alloy"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

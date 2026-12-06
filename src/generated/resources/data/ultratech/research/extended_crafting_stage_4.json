@@ -1,0 +1,39 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.extended_crafting_stage_4.complete",
+    "research.ultratech.extended_crafting_stage_4.archive"
+  ],
+  "completion_key": "research.ultratech.extended_crafting_stage_4.complete",
+  "compute_cost": 15000,
+  "intro_key": "research.ultratech.extended_crafting_stage_4.intro",
+  "introduction": [
+    "research.ultratech.extended_crafting_stage_4.intro",
+    "research.ultratech.extended_crafting_stage_4.intro_detail"
+  ],
+  "kind": "archive",
+  "minimum_compute_per_tick": 0,
+  "prerequisites": [
+    "stage:4"
+  ],
+  "preview_item": "ultratech:mechanical_gearbox",
+  "quote_key": "research.ultratech.extended_crafting_stage_4.quote",
+  "required_mods": [
+    "extendedcrafting"
+  ],
+  "research_id": "extended_crafting_stage_4",
+  "research_points": {
+    "base": 1000,
+    "factor": 15,
+    "total": 15000
+  },
+  "research_points_formula": "1000 * 15",
+  "researchable": false,
+  "stage": 4,
+  "stage_machine": false,
+  "technology_level": "3.0",
+  "theory": true,
+  "tier": "tier_1-1",
+  "title_key": "research.ultratech.extended_crafting_stage_4.title",
+  "unlock_recipes": []
+}

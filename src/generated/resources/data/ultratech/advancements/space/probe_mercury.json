@@ -1,0 +1,32 @@
+{
+  "parent": "ultratech:space/first_probe",
+  "criteria": {
+    "arrive": {
+      "conditions": {
+        "to": "ultratech:mercurian"
+      },
+      "trigger": "minecraft:changed_dimension"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.space.probe_mercury.description"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:planetary_probe"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.space.probe_mercury.title"
+    }
+  },
+  "requirements": [
+    [
+      "arrive"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

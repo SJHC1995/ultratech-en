@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:aluminum_sealed_casing"
+    },
+    "G": {
+      "tag": "ultratech:future/gears/aluminum"
+    },
+    "R": {
+      "tag": "ultratech:future/rods/aluminum"
+    }
+  },
+  "pattern": [
+    "CGC",
+    "R R",
+    "CGC"
+  ],
+  "result": {
+    "item": "ultratech:integrated_structure_frame"
+  },
+  "show_notification": true
+}

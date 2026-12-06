@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": {
+      "tag": "ultratech:future/forming_dies/pin"
+    },
+    "M": {
+      "tag": "ultratech:future/plates/steel"
+    },
+    "R": {
+      "tag": "ultratech:future/rods/steel"
+    }
+  },
+  "pattern": [
+    " M ",
+    "RFR",
+    " M "
+  ],
+  "result": {
+    "count": 8,
+    "item": "ultratech:steel_pin"
+  },
+  "show_notification": true
+}

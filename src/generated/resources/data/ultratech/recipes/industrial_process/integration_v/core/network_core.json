@@ -1,0 +1,34 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 4000,
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "ultratech:advanced_circuit"
+      }
+    },
+    {
+      "count": 4,
+      "ingredient": {
+        "item": "ultratech:steel_plate"
+      }
+    },
+    {
+      "count": 4,
+      "ingredient": {
+        "item": "ultratech:copper_wire"
+      }
+    }
+  ],
+  "integration_route": "ae2_factory_fabric",
+  "machine": "industrial_contract_interface",
+  "minimum_flops": 512,
+  "processing_time": 240,
+  "results": [
+    {
+      "item": "ultratech:industrial_network_core"
+    }
+  ],
+  "unlock_stage": 15
+}

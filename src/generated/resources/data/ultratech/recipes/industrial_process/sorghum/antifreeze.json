@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 38,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:ethylene"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:oxidizer"
+      }
+    }
+  ],
+  "machine": "ethylene_glycol_line",
+  "processing_time": 220,
+  "results": [
+    {
+      "item": "ultratech:antifreeze"
+    }
+  ]
+}

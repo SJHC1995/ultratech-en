@@ -1,0 +1,38 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 272,
+  "fluid_inputs": [
+    {
+      "amount": 100,
+      "fluid": "ultratech:high_purity_nitrogen"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:dry_plastic_pellet"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:foaming_agent"
+      }
+    }
+  ],
+  "integration_route": "electrochemical_polymer",
+  "machine": "plastic_foaming_machine",
+  "minimum_flops": 32,
+  "processing_time": 140,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:foam_plastic_part"
+    },
+    {
+      "item": "ultratech:foam_plastic_board"
+    }
+  ],
+  "unlock_stage": 12
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/vacuum_decay_trigger_array",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/vacuum_decay_trigger_array"
+    },
+    "facing=south": {
+      "model": "ultratech:block/vacuum_decay_trigger_array",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/vacuum_decay_trigger_array",
+      "y": 270
+    }
+  }
+}

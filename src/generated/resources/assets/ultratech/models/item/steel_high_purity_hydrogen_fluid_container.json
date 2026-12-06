@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "ultratech:item/steel_high_purity_hydrogen_fluid_container"
+  }
+}

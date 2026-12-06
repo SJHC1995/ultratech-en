@@ -1,0 +1,22 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 10,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:pneumatic_cooled_air"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 220,
+      "fluid": "ultratech:pneumatic_dewatered_air"
+    },
+    {
+      "amount": 30,
+      "fluid": "ultratech:pneumatic_condensate"
+    }
+  ],
+  "machine": "compressed_air_water_separator",
+  "processing_time": 120
+}

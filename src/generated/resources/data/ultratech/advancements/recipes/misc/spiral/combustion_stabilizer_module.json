@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_pressure_gauge": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:pressure_gauge"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:spiral/combustion_stabilizer_module"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_pressure_gauge",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:spiral/combustion_stabilizer_module"
+    ]
+  },
+  "sends_telemetry_event": false
+}

@@ -1,0 +1,34 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 500,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:nano_carbon_feedstock"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:silver_dust"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:gold_dust"
+      }
+    }
+  ],
+  "machine": "nano_plasma_reactor",
+  "processing_time": 320,
+  "results": [
+    {
+      "item": "ultratech:nano_silver_powder"
+    },
+    {
+      "item": "ultratech:nano_gold_powder"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/fuel_rod_assembly_station",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/fuel_rod_assembly_station"
+    },
+    "facing=south": {
+      "model": "ultratech:block/fuel_rod_assembly_station",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/fuel_rod_assembly_station",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 30,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:clarified_water"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 240,
+      "fluid": "ultratech:filtered_water"
+    }
+  ],
+  "machine": "multimedia_water_filter",
+  "processing_time": 160
+}

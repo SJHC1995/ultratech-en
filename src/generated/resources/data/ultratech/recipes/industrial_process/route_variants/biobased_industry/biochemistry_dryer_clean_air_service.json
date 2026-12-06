@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 140,
+  "fluid_inputs": [
+    {
+      "amount": 100,
+      "fluid": "ultratech:pneumatic_clean_air"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:biochemical_crystal"
+      }
+    }
+  ],
+  "integration_route": "biobased_industry",
+  "machine": "biochemical_dryer",
+  "minimum_flops": 32,
+  "processing_time": 106,
+  "results": [
+    {
+      "item": "ultratech:biochemical_powder"
+    }
+  ],
+  "unlock_stage": 12
+}

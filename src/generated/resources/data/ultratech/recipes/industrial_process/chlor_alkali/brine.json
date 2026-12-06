@@ -1,0 +1,26 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 10,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "minecraft:water"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:chlor_alkali_brine"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:crushed_salt"
+      }
+    }
+  ],
+  "machine": "chlor_alkali_dissolution_tank",
+  "processing_time": 160
+}

@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 42,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:precious_metal_solution"
+      }
+    }
+  ],
+  "machine": "precious_solvent_extraction_tower",
+  "processing_time": 240,
+  "results": [
+    {
+      "item": "ultratech:palladium_salt"
+    }
+  ]
+}

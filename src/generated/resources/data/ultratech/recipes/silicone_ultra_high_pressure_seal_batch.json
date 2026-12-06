@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "M": {
+      "tag": "ultratech:future/seal_materials/silicone"
+    },
+    "P": {
+      "tag": "ultratech:future/pressure_frames/ultra_high_pressure"
+    }
+  },
+  "pattern": [
+    "MPM",
+    "P P",
+    "MPM"
+  ],
+  "result": {
+    "count": 4,
+    "item": "ultratech:silicone_ultra_high_pressure_seal"
+  },
+  "show_notification": true
+}

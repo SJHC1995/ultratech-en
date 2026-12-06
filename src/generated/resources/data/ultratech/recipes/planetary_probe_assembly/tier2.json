@@ -1,0 +1,88 @@
+{
+  "type": "ultratech:planetary_probe_assembly",
+  "compute_cost": 90000,
+  "energy_cost": 640000,
+  "materials": [
+    {
+      "count": 3,
+      "group": "structure",
+      "ingredient": {
+        "item": "ultratech:aluminum_casing"
+      }
+    },
+    {
+      "count": 3,
+      "group": "electronics",
+      "ingredient": {
+        "item": "ultratech:advanced_blank_wafer"
+      }
+    },
+    {
+      "count": 2,
+      "group": "communication",
+      "ingredient": {
+        "item": "ultratech:omnidirectional_antenna"
+      }
+    },
+    {
+      "count": 1,
+      "group": "communication",
+      "ingredient": {
+        "item": "ultratech:transceiver_module"
+      }
+    },
+    {
+      "count": 3,
+      "group": "energy",
+      "ingredient": {
+        "item": "ultratech:solar_wing"
+      }
+    },
+    {
+      "count": 2,
+      "group": "energy",
+      "ingredient": {
+        "item": "ultratech:battery_bank"
+      }
+    },
+    {
+      "count": 4,
+      "group": "propulsion",
+      "ingredient": {
+        "item": "ultratech:attitude_thruster"
+      }
+    },
+    {
+      "count": 2,
+      "group": "propulsion",
+      "ingredient": {
+        "item": "ultratech:propellant_tank"
+      }
+    },
+    {
+      "count": 12,
+      "group": "wiring",
+      "ingredient": {
+        "item": "ultratech:copper_cable_harness"
+      }
+    },
+    {
+      "count": 48,
+      "group": "fastener",
+      "ingredient": {
+        "item": "ultratech:steel_bolt"
+      }
+    },
+    {
+      "count": 16,
+      "group": "seal",
+      "ingredient": {
+        "item": "ultratech:ptfe_medium_pressure_seal"
+      }
+    }
+  ],
+  "result": {
+    "item": "ultratech:tier2_planetary_probe"
+  },
+  "tier": 2
+}

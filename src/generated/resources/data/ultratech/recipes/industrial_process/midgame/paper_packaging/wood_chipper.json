@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 80,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:pine_log"
+      }
+    }
+  ],
+  "machine": "wood_chipper",
+  "processing_time": 140,
+  "results": [
+    {
+      "item": "ultratech:industrial_wood_chip"
+    }
+  ]
+}

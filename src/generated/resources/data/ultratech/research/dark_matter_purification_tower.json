@@ -1,0 +1,39 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.dark_matter_purification_tower.complete",
+    "research.ultratech.dark_matter_purification_tower.archive"
+  ],
+  "completion_key": "research.ultratech.dark_matter_purification_tower.complete",
+  "compute_cost": 96000000000000000,
+  "intro_key": "research.ultratech.dark_matter_purification_tower.intro",
+  "introduction": [
+    "research.ultratech.dark_matter_purification_tower.intro",
+    "research.ultratech.dark_matter_purification_tower.intro_detail"
+  ],
+  "kind": "archive",
+  "minimum_compute_per_tick": 4000000000000,
+  "prerequisites": [
+    "stage:16"
+  ],
+  "preview_item": "ultratech:dark_matter_purification_tower",
+  "quote_key": "research.ultratech.dark_matter_purification_tower.quote",
+  "required_mods": [],
+  "research_id": "dark_matter_purification_tower",
+  "research_points": {
+    "base": 1000,
+    "factor": 51,
+    "total": 51000
+  },
+  "research_points_formula": "1000 * 51",
+  "researchable": false,
+  "stage": 16,
+  "stage_machine": false,
+  "technology_level": "9.1",
+  "theory": true,
+  "tier": "tier_2-2",
+  "title_key": "research.ultratech.dark_matter_purification_tower.title",
+  "unlock_recipes": [
+    "ultratech:dark_matter_purification_tower"
+  ]
+}

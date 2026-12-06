@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_hydraulic_material_steel_large_pipe": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:steel_plate"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:hydraulics/pipes/steel_large_pipe"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_hydraulic_material_steel_large_pipe",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:hydraulics/pipes/steel_large_pipe"
+    ]
+  },
+  "sends_telemetry_event": false
+}

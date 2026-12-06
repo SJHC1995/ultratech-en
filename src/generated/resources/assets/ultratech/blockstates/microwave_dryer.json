@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/microwave_dryer",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/microwave_dryer"
+    },
+    "facing=south": {
+      "model": "ultratech:block/microwave_dryer",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/microwave_dryer",
+      "y": 270
+    }
+  }
+}

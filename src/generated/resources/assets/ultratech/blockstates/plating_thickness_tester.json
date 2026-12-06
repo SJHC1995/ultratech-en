@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/plating_thickness_tester",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/plating_thickness_tester"
+    },
+    "facing=south": {
+      "model": "ultratech:block/plating_thickness_tester",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/plating_thickness_tester",
+      "y": 270
+    }
+  }
+}

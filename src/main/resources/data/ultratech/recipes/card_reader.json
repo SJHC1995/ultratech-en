@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RCR",
+    "SIS",
+    "RCR"
+  ],
+  "key": {
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "C": {
+      "item": "ultratech:copper_wire"
+    },
+    "S": {
+      "item": "ultratech:steel_plate"
+    },
+    "I": {
+      "item": "ultratech:identity_card"
+    }
+  },
+  "result": {
+    "item": "ultratech:card_reader"
+  }
+}

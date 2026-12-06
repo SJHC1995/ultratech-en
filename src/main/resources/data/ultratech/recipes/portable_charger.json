@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CSC",
+    "RBR",
+    "CSC"
+  ],
+  "key": {
+    "C": {
+      "item": "ultratech:copper_wire"
+    },
+    "S": {
+      "item": "ultratech:steel_plate"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "B": {
+      "item": "ultratech:basic_cpu"
+    }
+  },
+  "result": {
+    "item": "ultratech:portable_charger"
+  }
+}

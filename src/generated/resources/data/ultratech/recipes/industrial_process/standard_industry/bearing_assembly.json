@@ -1,0 +1,31 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 80,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:precision_bearing_ring"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:rolling_element_set"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:bearing_cage"
+      }
+    }
+  ],
+  "machine": "bearing_assembler",
+  "processing_time": 160,
+  "results": [
+    {
+      "item": "ultratech:bearing_assembly"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "ultratech:spacetime_blank_wafer"
+    },
+    "E": {
+      "item": "ultratech:spacetime_etched_wafer"
+    },
+    "P": {
+      "item": "ultratech:singularity_compute_processor"
+    },
+    "W": {
+      "item": "ultratech:spacetime_alloy_wire"
+    }
+  },
+  "pattern": [
+    "EEE",
+    "EWP",
+    "EBE"
+  ],
+  "result": {
+    "item": "ultratech:spacetime_compute_processor"
+  },
+  "show_notification": true
+}

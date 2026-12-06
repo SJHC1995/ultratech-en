@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ultratech:cosmic_string_fragment"
+    },
+    {
+      "item": "ultratech:cosmic_string_fragment"
+    },
+    {
+      "item": "ultratech:magnetic_monopole"
+    }
+  ],
+  "result": {
+    "item": "ultratech:ultimate_topological_composite"
+  }
+}

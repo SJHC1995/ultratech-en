@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "M": {
+      "tag": "ultratech:future/magnetic_core_materials/nickel_iron"
+    }
+  },
+  "pattern": [
+    "MMM",
+    "M M",
+    "MMM"
+  ],
+  "result": {
+    "item": "ultratech:nickel_iron_magnetic_core"
+  },
+  "show_notification": true
+}

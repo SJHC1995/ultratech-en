@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:nihility_machine_circuit_board"
+    },
+    "F": {
+      "item": "ultratech:nihility_mechanical_frame"
+    },
+    "S": {
+      "item": "ultratech:superconducting_solenoid_coil"
+    },
+    "X": {
+      "item": "ultratech:casimir_crystal"
+    }
+  },
+  "pattern": [
+    "FCF",
+    "XSX",
+    "FCF"
+  ],
+  "result": {
+    "item": "ultratech:axion_converter"
+  },
+  "show_notification": true
+}

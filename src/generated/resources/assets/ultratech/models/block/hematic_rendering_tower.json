@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "ultratech:block/hematic_rendering_tower_bottom",
+    "side": "ultratech:block/hematic_rendering_tower",
+    "top": "ultratech:block/hematic_rendering_tower_top"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "M": {
+      "tag": "ultratech:future/magnetic_core_materials/cobalt_iron"
+    }
+  },
+  "pattern": [
+    "MMM",
+    "M M",
+    "MMM"
+  ],
+  "result": {
+    "item": "ultratech:cobalt_iron_magnetic_core"
+  },
+  "show_notification": true
+}

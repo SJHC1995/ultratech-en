@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 70,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:parts_cleaning_solution"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:machine_housing"
+      }
+    }
+  ],
+  "machine": "parts_washer",
+  "processing_time": 160,
+  "results": [
+    {
+      "item": "ultratech:clean_standard_part"
+    }
+  ]
+}

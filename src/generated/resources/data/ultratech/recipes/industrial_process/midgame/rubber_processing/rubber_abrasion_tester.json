@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 40,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:rubber_test_coupon"
+      }
+    }
+  ],
+  "machine": "rubber_abrasion_tester",
+  "processing_time": 120,
+  "results": [
+    {
+      "item": "ultratech:rubber_wear_report"
+    }
+  ]
+}

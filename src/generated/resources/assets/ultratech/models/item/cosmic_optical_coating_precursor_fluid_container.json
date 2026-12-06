@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "ultratech:item/cosmic_optical_coating_precursor_fluid_container"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ultratech:copper_wire_rod"
+    },
+    {
+      "item": "ultratech:gold_plate"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "item": "ultratech:lead_frame"
+  }
+}

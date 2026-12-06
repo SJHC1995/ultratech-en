@@ -1,0 +1,26 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 300,
+  "fluid_inputs": [
+    {
+      "amount": 100,
+      "fluid": "ultratech:hydrogen_chloride"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:silicon_trichlorosilane"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:silicon_process_powder"
+      }
+    }
+  ],
+  "machine": "silicon_fluidized_bed_reactor",
+  "processing_time": 260
+}

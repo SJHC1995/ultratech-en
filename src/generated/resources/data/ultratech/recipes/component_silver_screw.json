@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ultratech:silver_rod"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "item": "ultratech:silver_screw"
+  }
+}

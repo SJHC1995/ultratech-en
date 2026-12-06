@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/parts_washer",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/parts_washer"
+    },
+    "facing=south": {
+      "model": "ultratech:block/parts_washer",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/parts_washer",
+      "y": 270
+    }
+  }
+}

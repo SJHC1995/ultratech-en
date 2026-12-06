@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 240,
+  "fluid_inputs": [
+    {
+      "amount": 50,
+      "fluid": "ultratech:precision_hydraulic_oil"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:mixed_metal_powder"
+      }
+    }
+  ],
+  "integration_route": "precision_campus",
+  "machine": "powder_compaction_press",
+  "minimum_flops": 512,
+  "processing_time": 120,
+  "results": [
+    {
+      "item": "ultratech:powder_compact"
+    }
+  ],
+  "unlock_stage": 16
+}

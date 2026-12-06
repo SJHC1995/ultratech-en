@@ -1,0 +1,20 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 18,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:raw_tin"
+      }
+    }
+  ],
+  "machine": "mineral_jaw_crusher",
+  "processing_time": 120,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:crushed_tin_ore"
+    }
+  ]
+}

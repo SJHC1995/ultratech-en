@@ -1,0 +1,39 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.mystical_agriculture_stage_10.complete",
+    "research.ultratech.mystical_agriculture_stage_10.archive"
+  ],
+  "completion_key": "research.ultratech.mystical_agriculture_stage_10.complete",
+  "compute_cost": 3072000000000000,
+  "intro_key": "research.ultratech.mystical_agriculture_stage_10.intro",
+  "introduction": [
+    "research.ultratech.mystical_agriculture_stage_10.intro",
+    "research.ultratech.mystical_agriculture_stage_10.intro_detail"
+  ],
+  "kind": "archive",
+  "minimum_compute_per_tick": 128000000000,
+  "prerequisites": [
+    "stage:10"
+  ],
+  "preview_item": "ultratech:turbo_combustion_engine",
+  "quote_key": "research.ultratech.mystical_agriculture_stage_10.quote",
+  "required_mods": [
+    "mysticalagriculture"
+  ],
+  "research_id": "mystical_agriculture_stage_10",
+  "research_points": {
+    "base": 1000,
+    "factor": 33,
+    "total": 33000
+  },
+  "research_points_formula": "1000 * 33",
+  "researchable": false,
+  "stage": 10,
+  "stage_machine": false,
+  "technology_level": "6.1",
+  "theory": true,
+  "tier": "tier_2-0",
+  "title_key": "research.ultratech.mystical_agriculture_stage_10.title",
+  "unlock_recipes": []
+}

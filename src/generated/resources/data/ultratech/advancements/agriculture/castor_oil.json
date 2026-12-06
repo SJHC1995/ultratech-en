@@ -1,0 +1,38 @@
+{
+  "parent": "ultratech:agriculture/plant_crop",
+  "criteria": {
+    "castor_bean": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:castor_bean"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.agriculture.castor_oil.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:castor_bean"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.agriculture.castor_oil.title"
+    }
+  },
+  "requirements": [
+    [
+      "castor_bean"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

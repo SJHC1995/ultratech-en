@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 600,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:josephson_junction"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:superconducting_resonator"
+      }
+    }
+  ],
+  "machine": "superconducting_qubit_fabrication_station",
+  "processing_time": 420,
+  "results": [
+    {
+      "item": "ultratech:superconducting_qubit_chip"
+    }
+  ]
+}

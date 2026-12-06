@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/quantum_communication_module_assembler",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/quantum_communication_module_assembler"
+    },
+    "facing=south": {
+      "model": "ultratech:block/quantum_communication_module_assembler",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/quantum_communication_module_assembler",
+      "y": 270
+    }
+  }
+}

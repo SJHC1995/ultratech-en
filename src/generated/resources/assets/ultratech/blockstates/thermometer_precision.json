@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/thermometer_precision",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/thermometer_precision"
+    },
+    "facing=south": {
+      "model": "ultratech:block/thermometer_precision",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/thermometer_precision",
+      "y": 270
+    }
+  }
+}

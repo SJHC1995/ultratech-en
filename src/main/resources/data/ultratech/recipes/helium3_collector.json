@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SCS",
+    "RGR",
+    "SCS"
+  ],
+  "key": {
+    "S": {
+      "item": "ultratech:steel_plate"
+    },
+    "C": {
+      "item": "ultratech:copper_wire"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "G": {
+      "item": "ultratech:spacecraft_navigation_core"
+    }
+  },
+  "result": {
+    "item": "ultratech:helium3_collector"
+  }
+}

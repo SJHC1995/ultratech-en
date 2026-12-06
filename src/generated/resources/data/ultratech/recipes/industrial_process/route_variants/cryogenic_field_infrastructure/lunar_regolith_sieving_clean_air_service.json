@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 160,
+  "fluid_inputs": [
+    {
+      "amount": 100,
+      "fluid": "ultratech:pneumatic_clean_air"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:crushed_lunar_regolith"
+      }
+    }
+  ],
+  "integration_route": "cryogenic_field_infrastructure",
+  "machine": "lunar_regolith_sieve",
+  "minimum_flops": 131072,
+  "processing_time": 106,
+  "results": [
+    {
+      "item": "ultratech:screened_lunar_regolith"
+    }
+  ],
+  "unlock_stage": 22
+}

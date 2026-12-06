@@ -1,0 +1,38 @@
+{
+  "parent": "ultratech:materials/endgame_cosmic",
+  "criteria": {
+    "nihility_alloy": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:nihility_alloy_ingot"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.materials.endgame_nihility.description"
+    },
+    "frame": "challenge",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:nihility_alloy_ingot"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.materials.endgame_nihility.title"
+    }
+  },
+  "requirements": [
+    [
+      "nihility_alloy"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

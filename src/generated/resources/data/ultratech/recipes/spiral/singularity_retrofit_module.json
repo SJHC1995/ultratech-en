@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:copper_pipe"
+    },
+    "F": {
+      "item": "ultratech:wooden_frame"
+    },
+    "G": {
+      "item": "ultratech:cosmic_string_fragment"
+    },
+    "M": {
+      "item": "ultratech:micro_singularity_core"
+    },
+    "W": {
+      "item": "ultratech:wooden_gear"
+    }
+  },
+  "pattern": [
+    "WCW",
+    "GMG",
+    "WFW"
+  ],
+  "result": {
+    "item": "ultratech:singularity_retrofit_module"
+  },
+  "show_notification": true
+}

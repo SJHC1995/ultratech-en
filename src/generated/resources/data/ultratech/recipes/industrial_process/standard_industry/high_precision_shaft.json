@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 180,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:precision_shaft"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:nano_alumina_powder"
+      }
+    }
+  ],
+  "machine": "precision_grinder",
+  "processing_time": 280,
+  "results": [
+    {
+      "item": "ultratech:high_precision_shaft"
+    }
+  ]
+}

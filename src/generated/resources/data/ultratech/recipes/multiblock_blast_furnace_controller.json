@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "ultratech:iron_bolt"
+    },
+    "C": {
+      "item": "ultratech:basic_circuit"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "P": {
+      "item": "ultratech:steel_plate"
+    },
+    "S": {
+      "item": "ultratech:industrial_steel_block"
+    }
+  },
+  "pattern": [
+    "SPS",
+    "ICI",
+    "SBS"
+  ],
+  "result": {
+    "item": "ultratech:multiblock_blast_furnace_controller"
+  },
+  "show_notification": true
+}

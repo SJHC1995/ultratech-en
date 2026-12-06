@@ -1,0 +1,38 @@
+{
+  "parent": "ultratech:industrial/root",
+  "criteria": {
+    "route_complete": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:magnetic_confinement_bottle"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "integration.ultratech.superconducting_containment.recommendation"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:magnetic_confinement_bottle"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "integration.ultratech.superconducting_containment.title"
+    }
+  },
+  "requirements": [
+    [
+      "route_complete"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

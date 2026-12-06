@@ -1,0 +1,41 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 12000,
+  "ingredients": [
+    {
+      "count": 4,
+      "ingredient": {
+        "item": "ultratech:infusion_substrate"
+      }
+    },
+    {
+      "count": 4,
+      "ingredient": {
+        "item": "ultratech:infusion_failure_fragment"
+      }
+    },
+    {
+      "count": 8,
+      "ingredient": {
+        "item": "minecraft:rotten_flesh"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:monster_essence_catalyst"
+      }
+    }
+  ],
+  "integration_route": "three_domain_infusion",
+  "machine": "hematic_polymer_infuser",
+  "minimum_flops": 8192,
+  "processing_time": 600,
+  "results": [
+    {
+      "count": 4,
+      "item": "ultratech:hematic_polymer_substrate"
+    }
+  ],
+  "unlock_stage": 18
+}

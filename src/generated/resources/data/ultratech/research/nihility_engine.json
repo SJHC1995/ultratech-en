@@ -1,0 +1,41 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.nihility_engine.complete",
+    "research.ultratech.nihility_engine.archive"
+  ],
+  "completion_key": "research.ultratech.nihility_engine.complete",
+  "compute_cost": 3072000000000000000000000,
+  "intro_key": "research.ultratech.nihility_engine.intro",
+  "introduction": [
+    "research.ultratech.nihility_engine.intro",
+    "research.ultratech.nihility_engine.intro_detail"
+  ],
+  "kind": "mainline",
+  "minimum_compute_per_tick": 256000000000000000000,
+  "prerequisites": [
+    "stage:29",
+    "theory_curvature_57",
+    "theory_void_58"
+  ],
+  "preview_item": "ultratech:nihility_engine",
+  "quote_key": "research.ultratech.nihility_engine.quote",
+  "required_mods": [],
+  "research_id": "nihility_engine",
+  "research_points": {
+    "base": 1000,
+    "factor": 93,
+    "total": 1073741825
+  },
+  "research_points_formula": "1000 * 93",
+  "researchable": true,
+  "stage": 30,
+  "stage_machine": true,
+  "technology_level": "14.1",
+  "theory": false,
+  "tier": "tier_5-0",
+  "title_key": "research.ultratech.nihility_engine.title",
+  "unlock_recipes": [
+    "ultratech:nihility_engine"
+  ]
+}

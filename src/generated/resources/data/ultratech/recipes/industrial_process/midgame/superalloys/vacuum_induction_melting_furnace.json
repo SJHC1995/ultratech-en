@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 800,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:superalloy_charge"
+      }
+    }
+  ],
+  "machine": "vacuum_induction_melting_furnace",
+  "processing_time": 420,
+  "results": [
+    {
+      "item": "ultratech:vim_superalloy_ingot"
+    }
+  ]
+}

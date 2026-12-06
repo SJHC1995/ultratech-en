@@ -1,0 +1,32 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 180,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:sulfuric_acid"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 1000,
+      "fluid": "ultratech:uranium_sulfate_solution"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "ultratech:uranium_ore_powder"
+      }
+    }
+  ],
+  "machine": "uranium_acid_leach_tank",
+  "processing_time": 150,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:uranium_tailings"
+    }
+  ]
+}

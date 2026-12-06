@@ -1,0 +1,33 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 88,
+  "fluid_inputs": [
+    {
+      "amount": 400,
+      "fluid": "ultratech:petroleum_ethylene"
+    },
+    {
+      "amount": 100,
+      "fluid": "ultratech:high_purity_oxygen"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 300,
+      "fluid": "ultratech:petroleum_ethylene_glycol"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:petrochemical_catalyst"
+      }
+    }
+  ],
+  "integration_route": "petrochemical_platform",
+  "machine": "petroleum_ethylene_glycol_reactor",
+  "minimum_flops": 32,
+  "processing_time": 150,
+  "unlock_stage": 12
+}

@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 80,
+  "fluid_inputs": [
+    {
+      "amount": 100,
+      "fluid": "ultratech:sulfuric_acid"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:spent_catalyst"
+      }
+    }
+  ],
+  "machine": "catalyst_acid_regeneration_tank",
+  "processing_time": 200,
+  "results": [
+    {
+      "item": "ultratech:acid_washed_catalyst"
+    }
+  ]
+}

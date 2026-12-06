@@ -1,0 +1,38 @@
+{
+  "parent": "ultratech:industrial/root",
+  "criteria": {
+    "route_complete": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:biomass_pulp"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "integration.ultratech.biomass_pulp.recommendation"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:biomass_pulp"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "integration.ultratech.biomass_pulp.title"
+    }
+  },
+  "requirements": [
+    [
+      "route_complete"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

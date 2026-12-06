@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/palm_thresher",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/palm_thresher"
+    },
+    "facing=south": {
+      "model": "ultratech:block/palm_thresher",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/palm_thresher",
+      "y": 270
+    }
+  }
+}

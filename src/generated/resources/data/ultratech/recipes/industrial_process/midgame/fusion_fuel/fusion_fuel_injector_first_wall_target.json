@@ -1,0 +1,29 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 100,
+  "fluid_inputs": [
+    {
+      "amount": 200,
+      "fluid": "ultratech:dt_fuel"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:fusion_first_wall_material"
+      }
+    }
+  ],
+  "integration_link": "fusion_first_wall",
+  "machine": "fusion_fuel_injector",
+  "processing_time": 180,
+  "research_cost": 2400,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:fusion_fuel_target"
+    }
+  ],
+  "unlock_stage": 24
+}

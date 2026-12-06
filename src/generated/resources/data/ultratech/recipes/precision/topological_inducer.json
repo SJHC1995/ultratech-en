@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ultratech:topological_insulator_film"
+    },
+    {
+      "item": "ultratech:superlattice_material"
+    }
+  ],
+  "result": {
+    "item": "ultratech:topological_inducer"
+  }
+}

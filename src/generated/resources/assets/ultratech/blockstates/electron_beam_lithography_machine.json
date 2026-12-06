@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/electron_beam_lithography_machine",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/electron_beam_lithography_machine"
+    },
+    "facing=south": {
+      "model": "ultratech:block/electron_beam_lithography_machine",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/electron_beam_lithography_machine",
+      "y": 270
+    }
+  }
+}

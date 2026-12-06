@@ -1,0 +1,22 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 60,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:injection_molded_part"
+      }
+    }
+  ],
+  "machine": "plastic_trimming_machine",
+  "processing_time": 140,
+  "results": [
+    {
+      "item": "ultratech:trimmed_plastic_part"
+    },
+    {
+      "item": "ultratech:plastic_scrap"
+    }
+  ]
+}

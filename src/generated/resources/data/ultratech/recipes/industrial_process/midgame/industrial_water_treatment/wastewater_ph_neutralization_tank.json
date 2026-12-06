@@ -1,0 +1,26 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 30,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:mixed_wastewater"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:neutralized_wastewater"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:ph_adjustment_agent"
+      }
+    }
+  ],
+  "machine": "wastewater_ph_neutralization_tank",
+  "processing_time": 160
+}

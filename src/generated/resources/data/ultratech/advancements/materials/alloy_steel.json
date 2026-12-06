@@ -1,0 +1,38 @@
+{
+  "parent": "ultratech:materials/first_ingot",
+  "criteria": {
+    "steel": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:steel_ingot"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.materials.alloy_steel.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:steel_ingot"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.materials.alloy_steel.title"
+    }
+  },
+  "requirements": [
+    [
+      "steel"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

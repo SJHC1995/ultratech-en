@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "minecraft:redstone"
+    },
+    "B": {
+      "item": "minecraft:amethyst_shard"
+    },
+    "C": {
+      "item": "ultratech:etching_solution"
+    },
+    "E": {
+      "item": "ultratech:nihility_etched_wafer"
+    }
+  },
+  "pattern": [
+    "ABA",
+    "CEC",
+    "ABA"
+  ],
+  "result": {
+    "item": "ultratech:nihility_gpu"
+  },
+  "show_notification": true
+}

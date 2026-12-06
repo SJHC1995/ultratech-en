@@ -1,0 +1,38 @@
+{
+  "branch_slot": 2,
+  "completion_archive": [
+    "research.ultratech.theory_power_26.complete",
+    "research.ultratech.theory_power_26.archive"
+  ],
+  "completion_key": "research.ultratech.theory_power_26.complete",
+  "compute_cost": 24000000000000000,
+  "intro_key": "research.ultratech.theory_power_26.intro",
+  "introduction": [
+    "research.ultratech.theory_power_26.intro",
+    "research.ultratech.theory_power_26.intro_detail"
+  ],
+  "kind": "key_branch",
+  "minimum_compute_per_tick": 4000000000000,
+  "prerequisites": [
+    "dc_converter_station",
+    "theory_power_25"
+  ],
+  "preview_item": "ultratech:dc_converter_station",
+  "quote_key": "research.ultratech.theory_power_26.quote",
+  "required_mods": [],
+  "research_id": "theory_power_26",
+  "research_points": {
+    "base": 1000,
+    "factor": 42,
+    "total": 4608000
+  },
+  "research_points_formula": "1000 * 42",
+  "researchable": true,
+  "stage": 13,
+  "stage_machine": false,
+  "technology_level": "8.0",
+  "theory": true,
+  "tier": "tier_2-1",
+  "title_key": "research.ultratech.theory_power_26.title",
+  "unlock_recipes": []
+}

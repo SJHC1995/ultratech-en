@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 960,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:semiconductor_cvd_gas"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:two_dimensional_precursor"
+      }
+    }
+  ],
+  "machine": "two_dimensional_material_cvd_furnace",
+  "processing_time": 500,
+  "results": [
+    {
+      "item": "ultratech:graphene_mos2_film"
+    }
+  ]
+}

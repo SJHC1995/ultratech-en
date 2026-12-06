@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/proton_accelerator",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/proton_accelerator"
+    },
+    "facing=south": {
+      "model": "ultratech:block/proton_accelerator",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/proton_accelerator",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "A": {
+      "item": "ultratech:basic_circuit"
+    },
+    "B": {
+      "item": "ultratech:iron_bolt"
+    },
+    "C": {
+      "item": "minecraft:ender_eye"
+    },
+    "I": {
+      "item": "ultratech:archaeological_scanner_tier_1"
+    },
+    "P": {
+      "item": "ultratech:iron_plate"
+    },
+    "S": {
+      "item": "ultratech:steel_ingot"
+    }
+  },
+  "pattern": [
+    "ACA",
+    "IPI",
+    "SBS"
+  ],
+  "result": {
+    "item": "ultratech:archaeological_scanner_tier_2"
+  },
+  "show_notification": true
+}

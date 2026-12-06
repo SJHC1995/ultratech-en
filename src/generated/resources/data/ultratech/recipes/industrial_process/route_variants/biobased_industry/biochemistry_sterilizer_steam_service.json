@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 160,
+  "fluid_inputs": [
+    {
+      "amount": 100,
+      "fluid": "ultratech:high_pressure_steam"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:saccharified_liquor"
+      }
+    }
+  ],
+  "integration_route": "biobased_industry",
+  "machine": "culture_medium_sterilizer",
+  "minimum_flops": 32,
+  "processing_time": 120,
+  "results": [
+    {
+      "item": "ultratech:sterile_culture_medium"
+    }
+  ],
+  "unlock_stage": 12
+}

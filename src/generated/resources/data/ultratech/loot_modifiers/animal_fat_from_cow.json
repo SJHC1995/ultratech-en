@@ -1,0 +1,12 @@
+{
+  "type": "ultratech:animal_fat",
+  "chance": 0.85,
+  "conditions": [
+    {
+      "condition": "forge:loot_table_id",
+      "loot_table_id": "minecraft:entities/cow"
+    }
+  ],
+  "max_count": 3,
+  "min_count": 1
+}

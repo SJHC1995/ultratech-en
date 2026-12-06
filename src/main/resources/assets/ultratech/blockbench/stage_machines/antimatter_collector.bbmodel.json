@@ -1,0 +1,33 @@
+{
+  "name": "Antimatter Collector",
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "free"
+  },
+  "model_identifier": "ultratech:antimatter_collector",
+  "industrial_design_brief": {
+    "scale": "single block footprint, oversized industrial silhouette",
+    "dimensions_px": {
+      "width": 28,
+      "height": 28,
+      "depth": 28
+    },
+    "rotational_symmetry": "C8",
+    "realism_notes": "magnetic bottle with pink annihilation halo",
+    "mandatory_details": [
+      "service skid/base rails",
+      "maintenance hatch",
+      "bolted panel seams",
+      "pipes or busbars",
+      "stage-appropriate core mechanism",
+      "wear/grime on metal texture"
+    ],
+    "family": "endgame",
+    "stage": 28
+  },
+  "colors": [
+    "#281627",
+    "#FF68D2"
+  ],
+  "elements_count": 20
+}

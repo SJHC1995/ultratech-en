@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_tantalum_alloy_plate": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:tantalum_alloy_plate"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:component_tantalum_alloy_cable"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_tantalum_alloy_plate",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:component_tantalum_alloy_cable"
+    ]
+  },
+  "sends_telemetry_event": false
+}

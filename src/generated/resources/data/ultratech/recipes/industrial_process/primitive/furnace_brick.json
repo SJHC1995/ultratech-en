@@ -1,0 +1,26 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 0,
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "ultratech:condensed_brick"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:mixed_mortar_ball"
+      }
+    }
+  ],
+  "machine": "primitive_mortar_workbench",
+  "processing_time": 120,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:furnace_brick"
+    }
+  ]
+}

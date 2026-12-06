@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:spacetime_cpu"
+    },
+    "H": {
+      "tag": "ultratech:future/casings/spacetime"
+    },
+    "M": {
+      "tag": "ultratech:future/magnetic_cores/spacetime"
+    },
+    "W": {
+      "tag": "ultratech:future/coils/spacetime"
+    }
+  },
+  "pattern": [
+    "HCH",
+    "WMW",
+    "HCH"
+  ],
+  "result": {
+    "item": "ultratech:micro_quantum_pulse_core"
+  },
+  "show_notification": true
+}

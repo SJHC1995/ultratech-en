@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "item": "ultratech:inconel_plate"
+    },
+    "R": {
+      "item": "ultratech:inconel_ring"
+    },
+    "S": {
+      "item": "ultratech:inconel_screw"
+    }
+  },
+  "pattern": [
+    "PSP",
+    "R R",
+    "PSP"
+  ],
+  "result": {
+    "count": 4,
+    "item": "ultratech:inconel_casing"
+  },
+  "show_notification": true
+}

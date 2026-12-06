@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 90,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:beaten_pulp"
+      }
+    }
+  ],
+  "machine": "paper_headbox",
+  "processing_time": 180,
+  "results": [
+    {
+      "item": "ultratech:wet_paper_web"
+    }
+  ]
+}

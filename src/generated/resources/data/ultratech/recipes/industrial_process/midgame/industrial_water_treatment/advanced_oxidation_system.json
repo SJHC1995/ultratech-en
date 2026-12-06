@@ -1,0 +1,18 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 150,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:advanced_treated_water"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 240,
+      "fluid": "ultratech:advanced_treated_water"
+    }
+  ],
+  "machine": "advanced_oxidation_system",
+  "processing_time": 280
+}

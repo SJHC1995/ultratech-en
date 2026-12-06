@@ -1,0 +1,20 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 44,
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "ultratech:raw_uranium"
+      }
+    }
+  ],
+  "machine": "uranium_ore_crusher",
+  "processing_time": 150,
+  "results": [
+    {
+      "count": 4,
+      "item": "ultratech:crushed_uranium_ore"
+    }
+  ]
+}

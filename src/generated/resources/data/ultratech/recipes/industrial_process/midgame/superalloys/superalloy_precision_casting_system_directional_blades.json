@@ -1,0 +1,22 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 600,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:esr_superalloy_ingot"
+      }
+    }
+  ],
+  "machine": "superalloy_precision_casting_system",
+  "processing_time": 360,
+  "results": [
+    {
+      "item": "ultratech:single_crystal_blade"
+    },
+    {
+      "item": "ultratech:directionally_solidified_blade"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "item": "ultratech:bronze_ingot"
+    },
+    "P": {
+      "item": "ultratech:bronze_plate"
+    }
+  },
+  "pattern": [
+    " P ",
+    "PIP",
+    " P "
+  ],
+  "result": {
+    "item": "ultratech:bronze_gear"
+  },
+  "show_notification": true
+}

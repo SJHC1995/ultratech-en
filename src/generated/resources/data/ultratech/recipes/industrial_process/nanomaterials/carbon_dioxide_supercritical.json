@@ -1,0 +1,18 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 300,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:liquid_carbon_dioxide"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:supercritical_carbon_dioxide"
+    }
+  ],
+  "machine": "supercritical_dryer",
+  "processing_time": 300
+}

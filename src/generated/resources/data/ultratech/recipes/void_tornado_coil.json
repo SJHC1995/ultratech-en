@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:iron_nitrogen_magnetic_core"
+    },
+    "M": {
+      "tag": "ultratech:future/alloys/void"
+    },
+    "R": {
+      "tag": "ultratech:future/crystals/spacetime"
+    },
+    "W": {
+      "item": "ultratech:layer_13_pai_winding"
+    }
+  },
+  "pattern": [
+    "WRW",
+    "CMC",
+    "WRW"
+  ],
+  "result": {
+    "item": "ultratech:void_tornado_coil"
+  },
+  "show_notification": true
+}

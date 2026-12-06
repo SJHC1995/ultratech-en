@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "P": {
+      "item": "ultratech:nihility_alloy_plate"
+    },
+    "T": {
+      "item": "ultratech:cosmic_fluid_tank"
+    }
+  },
+  "pattern": [
+    "PGP",
+    "GTG",
+    "PGP"
+  ],
+  "result": {
+    "item": "ultratech:nihility_fluid_tank"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:ultimate_cpu"
+    },
+    "P": {
+      "tag": "ultratech:future/plates/titanium_alloy"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "S": {
+      "tag": "ultratech:future/sensors/protection"
+    },
+    "W": {
+      "tag": "ultratech:future/cables/titanium_alloy"
+    }
+  },
+  "pattern": [
+    "PCP",
+    "SRS",
+    "PWP"
+  ],
+  "result": {
+    "item": "ultratech:super_high_voltage_breaker"
+  },
+  "show_notification": true
+}

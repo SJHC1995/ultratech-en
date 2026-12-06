@@ -1,0 +1,39 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.eucalyptus_board_press.complete",
+    "research.ultratech.eucalyptus_board_press.archive"
+  ],
+  "completion_key": "research.ultratech.eucalyptus_board_press.complete",
+  "compute_cost": 192000000000000,
+  "intro_key": "research.ultratech.eucalyptus_board_press.intro",
+  "introduction": [
+    "research.ultratech.eucalyptus_board_press.intro",
+    "research.ultratech.eucalyptus_board_press.intro_detail"
+  ],
+  "kind": "archive",
+  "minimum_compute_per_tick": 8000000000,
+  "prerequisites": [
+    "stage:8"
+  ],
+  "preview_item": "ultratech:eucalyptus_board_press",
+  "quote_key": "research.ultratech.eucalyptus_board_press.quote",
+  "required_mods": [],
+  "research_id": "eucalyptus_board_press",
+  "research_points": {
+    "base": 1000,
+    "factor": 27,
+    "total": 27000
+  },
+  "research_points_formula": "1000 * 27",
+  "researchable": false,
+  "stage": 8,
+  "stage_machine": false,
+  "technology_level": "5.1",
+  "theory": true,
+  "tier": "tier_1-2",
+  "title_key": "research.ultratech.eucalyptus_board_press.title",
+  "unlock_recipes": [
+    "ultratech:eucalyptus_board_press"
+  ]
+}

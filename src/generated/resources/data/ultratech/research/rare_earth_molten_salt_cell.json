@@ -1,0 +1,39 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.rare_earth_molten_salt_cell.complete",
+    "research.ultratech.rare_earth_molten_salt_cell.archive"
+  ],
+  "completion_key": "research.ultratech.rare_earth_molten_salt_cell.complete",
+  "compute_cost": 3072000000000000000,
+  "intro_key": "research.ultratech.rare_earth_molten_salt_cell.intro",
+  "introduction": [
+    "research.ultratech.rare_earth_molten_salt_cell.intro",
+    "research.ultratech.rare_earth_molten_salt_cell.intro_detail"
+  ],
+  "kind": "archive",
+  "minimum_compute_per_tick": 128000000000000,
+  "prerequisites": [
+    "stage:20"
+  ],
+  "preview_item": "ultratech:rare_earth_molten_salt_cell",
+  "quote_key": "research.ultratech.rare_earth_molten_salt_cell.quote",
+  "required_mods": [],
+  "research_id": "rare_earth_molten_salt_cell",
+  "research_points": {
+    "base": 1000,
+    "factor": 63,
+    "total": 63000
+  },
+  "research_points_formula": "1000 * 63",
+  "researchable": false,
+  "stage": 20,
+  "stage_machine": false,
+  "technology_level": "11.1",
+  "theory": true,
+  "tier": "tier_3-1",
+  "title_key": "research.ultratech.rare_earth_molten_salt_cell.title",
+  "unlock_recipes": [
+    "ultratech:rare_earth_molten_salt_cell"
+  ]
+}

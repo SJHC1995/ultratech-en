@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/plastic_recycling_pelletizer",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/plastic_recycling_pelletizer"
+    },
+    "facing=south": {
+      "model": "ultratech:block/plastic_recycling_pelletizer",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/plastic_recycling_pelletizer",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 100,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:petroleum_cracked_gas"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 200,
+      "fluid": "ultratech:high_purity_carbon_dioxide"
+    }
+  ],
+  "machine": "carbon_dioxide_reclaimer",
+  "processing_time": 180,
+  "results": [
+    {
+      "item": "ultratech:carbon_dioxide_cylinder"
+    }
+  ]
+}

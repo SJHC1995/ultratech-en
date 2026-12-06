@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "ultratech:iron_bolt"
+    },
+    "C": {
+      "item": "ultratech:steel_casing"
+    },
+    "D": {
+      "item": "ultratech:research_data_stage_9"
+    },
+    "G": {
+      "item": "ultratech:pressure_gauge"
+    },
+    "M": {
+      "item": "ultratech:stirling_engine"
+    },
+    "P": {
+      "item": "ultratech:reinforced_piston"
+    },
+    "R": {
+      "item": "ultratech:steel_rod"
+    },
+    "S": {
+      "item": "ultratech:steel_gear"
+    }
+  },
+  "pattern": [
+    "RCR",
+    "PMB",
+    "SGD"
+  ],
+  "result": {
+    "item": "ultratech:piston_combustion_engine"
+  },
+  "show_notification": true
+}

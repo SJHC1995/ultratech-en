@@ -1,0 +1,26 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 280,
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "ultratech:modified_plastic_pellet"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:flame_retardant_additive"
+      }
+    }
+  ],
+  "machine": "twin_screw_extruder",
+  "processing_time": 260,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:plastic_profile"
+    }
+  ]
+}

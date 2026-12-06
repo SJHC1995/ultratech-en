@@ -1,0 +1,34 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 24,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "minecraft:water"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:kaolin_slurry"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "minecraft:clay_ball"
+      }
+    }
+  ],
+  "machine": "kaolin_pulping_tank",
+  "processing_time": 170,
+  "results": [
+    {
+      "item": "ultratech:raw_kaolin"
+    },
+    {
+      "item": "ultratech:kaolin_slurry_item"
+    }
+  ]
+}

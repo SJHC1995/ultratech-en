@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "item": "ultratech:silver_plate"
+    },
+    "R": {
+      "item": "ultratech:silver_ring"
+    },
+    "S": {
+      "item": "ultratech:silver_screw"
+    }
+  },
+  "pattern": [
+    "PSP",
+    "R R",
+    "PSP"
+  ],
+  "result": {
+    "count": 4,
+    "item": "ultratech:silver_casing"
+  },
+  "show_notification": true
+}

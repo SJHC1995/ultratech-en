@@ -1,0 +1,26 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 40,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:advanced_treated_water"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 240,
+      "fluid": "ultratech:reclaimed_water"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:scale_inhibitor"
+      }
+    }
+  ],
+  "machine": "water_reclamation_system",
+  "processing_time": 180
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/mineral_converter",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/mineral_converter"
+    },
+    "facing=south": {
+      "model": "ultratech:block/mineral_converter",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/mineral_converter",
+      "y": 270
+    }
+  }
+}

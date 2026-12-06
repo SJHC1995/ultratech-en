@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "ultratech:belt_drive_wheel"
+    },
+    "F": {
+      "item": "ultratech:wooden_frame"
+    },
+    "G": {
+      "item": "ultratech:wet_gear"
+    }
+  },
+  "pattern": [
+    " F ",
+    "BGB",
+    " F "
+  ],
+  "result": {
+    "count": 2,
+    "item": "ultratech:water_powered_conveyor"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 30,
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "ultratech:vulcanized_seal"
+      }
+    }
+  ],
+  "machine": "parts_packaging_machine",
+  "processing_time": 100,
+  "results": [
+    {
+      "item": "ultratech:sealing_kit"
+    }
+  ]
+}

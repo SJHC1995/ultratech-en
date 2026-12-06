@@ -1,0 +1,39 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.helium_liquefier.complete",
+    "research.ultratech.helium_liquefier.archive"
+  ],
+  "completion_key": "research.ultratech.helium_liquefier.complete",
+  "compute_cost": 96000000000000000000,
+  "intro_key": "research.ultratech.helium_liquefier.intro",
+  "introduction": [
+    "research.ultratech.helium_liquefier.intro",
+    "research.ultratech.helium_liquefier.intro_detail"
+  ],
+  "kind": "archive",
+  "minimum_compute_per_tick": 4000000000000000,
+  "prerequisites": [
+    "stage:22"
+  ],
+  "preview_item": "ultratech:helium_liquefier",
+  "quote_key": "research.ultratech.helium_liquefier.quote",
+  "required_mods": [],
+  "research_id": "helium_liquefier",
+  "research_points": {
+    "base": 1000,
+    "factor": 69,
+    "total": 69000
+  },
+  "research_points_formula": "1000 * 69",
+  "researchable": false,
+  "stage": 22,
+  "stage_machine": false,
+  "technology_level": "12.1",
+  "theory": true,
+  "tier": "tier_3-1",
+  "title_key": "research.ultratech.helium_liquefier.title",
+  "unlock_recipes": [
+    "ultratech:helium_liquefier"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "ultratech:block/scanner_terminal_bottom",
+    "up": "ultratech:block/scanner_terminal_top",
+    "north": "ultratech:block/scanner_terminal_side",
+    "south": "ultratech:block/scanner_terminal_side",
+    "east": "ultratech:block/scanner_terminal_side",
+    "west": "ultratech:block/scanner_terminal_side",
+    "particle": "ultratech:block/scanner_terminal_side"
+  }
+}

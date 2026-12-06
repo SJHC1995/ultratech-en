@@ -1,0 +1,38 @@
+{
+  "parent": "ultratech:industrial/root",
+  "criteria": {
+    "route_complete": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:helium3_deuterium_fuel_bucket"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "integration.ultratech.helium3_fusion.recommendation"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:helium3_deuterium_fuel_bucket"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "integration.ultratech.helium3_fusion.title"
+    }
+  },
+  "requirements": [
+    [
+      "route_complete"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

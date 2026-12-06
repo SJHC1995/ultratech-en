@@ -1,0 +1,29 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 80,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "minecraft:water"
+    },
+    {
+      "amount": 250,
+      "fluid": "ultratech:low_pressure_steam"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:oil_palm_fresh_fruit_bunch"
+      }
+    }
+  ],
+  "machine": "palm_steaming_tank",
+  "processing_time": 200,
+  "results": [
+    {
+      "item": "ultratech:sterilized_palm_fruit_bunch"
+    }
+  ]
+}

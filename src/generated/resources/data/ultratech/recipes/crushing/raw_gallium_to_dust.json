@@ -1,0 +1,11 @@
+{
+  "type": "ultratech:crushing",
+  "ingredient": {
+    "item": "ultratech:raw_gallium"
+  },
+  "processing_time": 120,
+  "result": {
+    "count": 2,
+    "item": "ultratech:gallium_dust"
+  }
+}

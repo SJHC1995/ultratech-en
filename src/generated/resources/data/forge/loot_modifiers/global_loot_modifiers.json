@@ -1,0 +1,14 @@
+{
+  "entries": [
+    "ultratech:animal_fat_from_goat",
+    "ultratech:animal_fat_from_cow",
+    "ultratech:animal_fat_from_sheep",
+    "ultratech:animal_fat_from_hoglin",
+    "ultratech:animal_fat_from_chicken",
+    "ultratech:animal_fat_from_rabbit",
+    "ultratech:animal_fat_from_pig",
+    "ultratech:knowledge_book_fragments_from_ruins",
+    "ultratech:stellar_research_data_from_ruins"
+  ],
+  "replace": false
+}

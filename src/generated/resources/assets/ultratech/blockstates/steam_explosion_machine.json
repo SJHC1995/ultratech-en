@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/steam_explosion_machine",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/steam_explosion_machine"
+    },
+    "facing=south": {
+      "model": "ultratech:block/steam_explosion_machine",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/steam_explosion_machine",
+      "y": 270
+    }
+  }
+}

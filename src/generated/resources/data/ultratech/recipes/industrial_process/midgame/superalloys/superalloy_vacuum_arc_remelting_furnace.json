@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 1000,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:vim_superalloy_ingot"
+      }
+    }
+  ],
+  "machine": "superalloy_vacuum_arc_remelting_furnace",
+  "processing_time": 460,
+  "results": [
+    {
+      "item": "ultratech:var_superalloy_ingot"
+    }
+  ]
+}

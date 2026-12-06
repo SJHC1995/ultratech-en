@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 80,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:corrugated_board"
+      }
+    }
+  ],
+  "machine": "pulp_molding_machine",
+  "processing_time": 180,
+  "results": [
+    {
+      "item": "ultratech:paper_pulp_molding"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 36,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:sulfuric_acid"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:graphite_concentrate"
+      }
+    }
+  ],
+  "machine": "graphite_purification_reactor",
+  "processing_time": 220,
+  "results": [
+    {
+      "item": "ultratech:high_purity_graphite"
+    }
+  ]
+}

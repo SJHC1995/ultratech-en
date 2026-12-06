@@ -1,0 +1,33 @@
+{
+  "name": "Stirling Engine",
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "free"
+  },
+  "model_identifier": "ultratech:stirling_engine",
+  "industrial_design_brief": {
+    "scale": "single block footprint, oversized industrial silhouette",
+    "dimensions_px": {
+      "width": 20,
+      "height": 20,
+      "depth": 18
+    },
+    "rotational_symmetry": "C2",
+    "realism_notes": "hot cap piston, flywheel, cold fin stack",
+    "mandatory_details": [
+      "service skid/base rails",
+      "maintenance hatch",
+      "bolted panel seams",
+      "pipes or busbars",
+      "stage-appropriate core mechanism",
+      "wear/grime on metal texture"
+    ],
+    "family": "steam",
+    "stage": 8
+  },
+  "colors": [
+    "#A23D32",
+    "#C8D6DF"
+  ],
+  "elements_count": 24
+}

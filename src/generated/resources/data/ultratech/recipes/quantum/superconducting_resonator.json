@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:millikelvin_environment_module"
+    },
+    "F": {
+      "item": "ultratech:carbon_nanotube_film"
+    },
+    "S": {
+      "item": "ultratech:superconducting_film"
+    }
+  },
+  "pattern": [
+    "SCS",
+    "CFC",
+    "SCS"
+  ],
+  "result": {
+    "item": "ultratech:superconducting_resonator"
+  },
+  "show_notification": true
+}

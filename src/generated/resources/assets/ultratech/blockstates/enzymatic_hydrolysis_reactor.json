@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/enzymatic_hydrolysis_reactor",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/enzymatic_hydrolysis_reactor"
+    },
+    "facing=south": {
+      "model": "ultratech:block/enzymatic_hydrolysis_reactor",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/enzymatic_hydrolysis_reactor",
+      "y": 270
+    }
+  }
+}

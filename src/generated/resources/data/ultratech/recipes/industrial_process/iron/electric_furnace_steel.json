@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 44,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:pig_iron"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "minecraft:iron_ingot"
+      }
+    }
+  ],
+  "machine": "iron_electric_arc_furnace",
+  "processing_time": 220,
+  "results": [
+    {
+      "item": "ultratech:electric_furnace_steel"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "ultratech:item/shadow_quantum_dot_colloid_fluid_container"
+  }
+}

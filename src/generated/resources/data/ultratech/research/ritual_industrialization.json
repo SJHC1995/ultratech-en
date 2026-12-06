@@ -1,0 +1,40 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.ritual_industrialization.complete",
+    "research.ultratech.ritual_industrialization.archive"
+  ],
+  "completion_key": "research.ultratech.ritual_industrialization.complete",
+  "compute_cost": 3072000000000000000000,
+  "intro_key": "research.ultratech.ritual_industrialization.intro",
+  "introduction": [
+    "research.ultratech.ritual_industrialization.intro",
+    "research.ultratech.ritual_industrialization.intro_detail"
+  ],
+  "kind": "archive",
+  "minimum_compute_per_tick": 128000000000000000,
+  "prerequisites": [
+    "controlled_energy_transformation",
+    "remote_logistics_leases"
+  ],
+  "preview_item": "ultratech:terminal_preform",
+  "quote_key": "research.ultratech.ritual_industrialization.quote",
+  "required_mods": [],
+  "research_id": "ritual_industrialization",
+  "research_points": {
+    "base": 1000,
+    "factor": 81,
+    "total": 81000
+  },
+  "research_points_formula": "1000 * 81",
+  "researchable": false,
+  "stage": 26,
+  "stage_machine": false,
+  "technology_level": "14.1",
+  "theory": true,
+  "tier": "tier_4-0",
+  "title_key": "research.ultratech.ritual_industrialization.title",
+  "unlock_recipes": [
+    "ultratech:terminal_preform"
+  ]
+}

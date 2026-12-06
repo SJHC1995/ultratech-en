@@ -1,0 +1,33 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_ptfe_seal_material": {
+      "conditions": {
+        "items": [
+          {
+            "tag": "ultratech:future/seal_materials/ptfe"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:ptfe_low_pressure_seal_batch"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_ptfe_seal_material",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:ptfe_low_pressure_seal_batch"
+    ]
+  },
+  "sends_telemetry_event": false
+}

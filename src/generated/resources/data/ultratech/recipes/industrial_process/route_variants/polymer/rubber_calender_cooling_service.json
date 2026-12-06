@@ -1,0 +1,32 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 288,
+  "fluid_inputs": [
+    {
+      "amount": 100,
+      "fluid": "ultratech:industrial_cooling_water"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "ultratech:final_mix_rubber"
+      }
+    }
+  ],
+  "integration_route": "electrochemical_polymer",
+  "machine": "rubber_calender",
+  "minimum_flops": 32,
+  "processing_time": 140,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:rubber_sheet"
+    },
+    {
+      "item": "ultratech:rubberized_cord_fabric"
+    }
+  ],
+  "unlock_stage": 12
+}

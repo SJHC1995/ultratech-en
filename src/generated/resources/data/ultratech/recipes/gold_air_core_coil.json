@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:ferrite_magnetic_core"
+    },
+    "M": {
+      "tag": "ultratech:future/wire_bundles/gold"
+    },
+    "R": {
+      "tag": "ultratech:future/insulations/rubber"
+    },
+    "W": {
+      "item": "ultratech:layer_1_polyimide_winding"
+    }
+  },
+  "pattern": [
+    "WRW",
+    "CMC",
+    "WRW"
+  ],
+  "result": {
+    "item": "ultratech:gold_air_core_coil"
+  },
+  "show_notification": true
+}

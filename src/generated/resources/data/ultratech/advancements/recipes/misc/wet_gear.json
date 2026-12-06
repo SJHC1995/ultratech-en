@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:wet_gear"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_wooden_gear": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:wooden_gear"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_wooden_gear",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:wet_gear"
+    ]
+  },
+  "sends_telemetry_event": false
+}

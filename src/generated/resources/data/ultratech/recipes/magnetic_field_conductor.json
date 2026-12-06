@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "C": {
+      "item": "ultratech:superconducting_solenoid_coil"
+    },
+    "F": {
+      "item": "ultratech:singularity_mechanical_frame"
+    },
+    "S": {
+      "item": "ultratech:neodymium_nitrogen_magnetic_core"
+    }
+  },
+  "pattern": [
+    "CSC",
+    "SFS",
+    "CSC"
+  ],
+  "result": {
+    "count": 2,
+    "item": "ultratech:magnetic_field_conductor"
+  },
+  "show_notification": true
+}

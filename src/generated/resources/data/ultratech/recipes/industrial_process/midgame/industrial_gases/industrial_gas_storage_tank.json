@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 0,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:oxygen_cylinder"
+      }
+    }
+  ],
+  "machine": "industrial_gas_storage_tank",
+  "processing_time": 80,
+  "results": [
+    {
+      "item": "ultratech:high_purity_gas_cylinder"
+    }
+  ]
+}

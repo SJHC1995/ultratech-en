@@ -1,0 +1,38 @@
+{
+  "parent": "ultratech:industrial/root",
+  "criteria": {
+    "route_complete": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:vulcanized_seal"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "integration.ultratech.rubber_pressure_seal.recommendation"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:vulcanized_seal"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "integration.ultratech.rubber_pressure_seal.title"
+    }
+  },
+  "requirements": [
+    [
+      "route_complete"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

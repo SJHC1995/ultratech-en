@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/parallel_universe_bridgehead",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/parallel_universe_bridgehead"
+    },
+    "facing=south": {
+      "model": "ultratech:block/parallel_universe_bridgehead",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/parallel_universe_bridgehead",
+      "y": 270
+    }
+  }
+}

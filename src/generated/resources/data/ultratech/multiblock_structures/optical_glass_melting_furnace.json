@@ -1,0 +1,266 @@
+{
+  "blocks": [
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": -1,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": -1,
+      "y": 0,
+      "z": 1
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": -1,
+      "y": 0,
+      "z": 2
+    },
+    {
+      "type": "controller",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 0,
+      "y": 0,
+      "z": 1
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 0,
+      "y": 0,
+      "z": 2
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 1,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 1,
+      "y": 0,
+      "z": 1
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 1,
+      "y": 0,
+      "z": 2
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": -1,
+      "y": 1,
+      "z": 0
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": -1,
+      "y": 1,
+      "z": 1
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": -1,
+      "y": 1,
+      "z": 2
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 0,
+      "y": 1,
+      "z": 1
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 0,
+      "y": 1,
+      "z": 2
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 1,
+      "y": 1,
+      "z": 0
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 1,
+      "y": 1,
+      "z": 2
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": -1,
+      "y": 2,
+      "z": 0
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": -1,
+      "y": 2,
+      "z": 1
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": -1,
+      "y": 2,
+      "z": 2
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 0,
+      "y": 2,
+      "z": 0
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 0,
+      "y": 2,
+      "z": 1
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 0,
+      "y": 2,
+      "z": 2
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 1,
+      "y": 2,
+      "z": 0
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 1,
+      "y": 2,
+      "z": 1
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 1,
+      "y": 2,
+      "z": 2
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": -1,
+      "y": 3,
+      "z": 0
+    },
+    {
+      "type": "component",
+      "component": "machine_vent",
+      "x": -1,
+      "y": 3,
+      "z": 1
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": -1,
+      "y": 3,
+      "z": 2
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 0,
+      "y": 3,
+      "z": 0
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 0,
+      "y": 3,
+      "z": 1
+    },
+    {
+      "type": "component",
+      "component": "machine_circuitry",
+      "x": 0,
+      "y": 3,
+      "z": 2
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 1,
+      "y": 3,
+      "z": 0
+    },
+    {
+      "type": "component",
+      "component": "machine_vent",
+      "x": 1,
+      "y": 3,
+      "z": 1
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 1,
+      "y": 3,
+      "z": 2
+    }
+  ],
+  "dimensions": {
+    "depth": 3,
+    "height": 4,
+    "width": 3
+  },
+  "id": "ultratech:optical_glass_melting_furnace",
+  "name": "Optical Glass Melting Furnace",
+  "name_zh": "Optical Glass Melting Furnace",
+  "required_vents": 2,
+  "temperature_requirement_c": 1500,
+  "tier": "elite"
+}

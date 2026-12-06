@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 180,
+  "fluid_inputs": [
+    {
+      "amount": 100,
+      "fluid": "ultratech:pneumatic_service_air"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:plastic_parison"
+      }
+    }
+  ],
+  "machine": "blow_molding_machine",
+  "processing_time": 220,
+  "results": [
+    {
+      "item": "ultratech:blow_molded_part"
+    }
+  ]
+}

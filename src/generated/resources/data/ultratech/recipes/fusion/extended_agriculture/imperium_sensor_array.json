@@ -1,0 +1,33 @@
+{
+  "type": "ultratech:fusion_assembly",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mysticalagriculture"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "thermal"
+    }
+  ],
+  "facility": "l5_7x7",
+  "ingredients": [
+    {
+      "count": 1,
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "count": 1,
+      "item": "thermal:machine_pulverizer"
+    }
+  ],
+  "required_mods": [
+    "mysticalagriculture",
+    "thermal"
+  ],
+  "research": "mystical_agriculture_stage_18",
+  "result": {
+    "item": "ultratech:imperium_sensor_array"
+  },
+  "unlock_stage": 18
+}

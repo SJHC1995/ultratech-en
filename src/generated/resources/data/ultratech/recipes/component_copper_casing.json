@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "item": "ultratech:copper_plate"
+    },
+    "R": {
+      "item": "ultratech:copper_ring"
+    },
+    "S": {
+      "item": "ultratech:copper_screw"
+    }
+  },
+  "pattern": [
+    "PSP",
+    "R R",
+    "PSP"
+  ],
+  "result": {
+    "count": 4,
+    "item": "ultratech:copper_casing"
+  },
+  "show_notification": true
+}

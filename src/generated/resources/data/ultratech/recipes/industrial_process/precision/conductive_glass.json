@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 520,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:ito_target"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:industrial_glass"
+      }
+    }
+  ],
+  "machine": "transparent_conductive_film_deposition_system",
+  "processing_time": 380,
+  "results": [
+    {
+      "item": "ultratech:conductive_glass"
+    }
+  ]
+}

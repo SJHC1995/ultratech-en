@@ -1,0 +1,20 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 120,
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "ultratech:crude_eucommia_rubber"
+      }
+    }
+  ],
+  "machine": "eucommia_refiner",
+  "processing_time": 300,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:refined_eucommia_rubber"
+    }
+  ]
+}

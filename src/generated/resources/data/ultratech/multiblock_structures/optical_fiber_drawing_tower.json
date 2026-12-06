@@ -1,0 +1,392 @@
+{
+  "blocks": [
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": -1,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": -1,
+      "y": 0,
+      "z": 1
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": -1,
+      "y": 0,
+      "z": 2
+    },
+    {
+      "type": "controller",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 0,
+      "y": 0,
+      "z": 1
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 0,
+      "y": 0,
+      "z": 2
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 1,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 1,
+      "y": 0,
+      "z": 1
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 1,
+      "y": 0,
+      "z": 2
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": -1,
+      "y": 1,
+      "z": 0
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": -1,
+      "y": 1,
+      "z": 1
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": -1,
+      "y": 1,
+      "z": 2
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 0,
+      "y": 1,
+      "z": 1
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 0,
+      "y": 1,
+      "z": 2
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 1,
+      "y": 1,
+      "z": 0
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 1,
+      "y": 1,
+      "z": 2
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": -1,
+      "y": 2,
+      "z": 0
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": -1,
+      "y": 2,
+      "z": 1
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": -1,
+      "y": 2,
+      "z": 2
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 0,
+      "y": 2,
+      "z": 0
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 0,
+      "y": 2,
+      "z": 1
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 0,
+      "y": 2,
+      "z": 2
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 1,
+      "y": 2,
+      "z": 0
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 1,
+      "y": 2,
+      "z": 1
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 1,
+      "y": 2,
+      "z": 2
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": -1,
+      "y": 3,
+      "z": 0
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": -1,
+      "y": 3,
+      "z": 1
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": -1,
+      "y": 3,
+      "z": 2
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 0,
+      "y": 3,
+      "z": 0
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 0,
+      "y": 3,
+      "z": 1
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 0,
+      "y": 3,
+      "z": 2
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 1,
+      "y": 3,
+      "z": 0
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 1,
+      "y": 3,
+      "z": 1
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 1,
+      "y": 3,
+      "z": 2
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": -1,
+      "y": 4,
+      "z": 0
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": -1,
+      "y": 4,
+      "z": 1
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": -1,
+      "y": 4,
+      "z": 2
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 0,
+      "y": 4,
+      "z": 0
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 0,
+      "y": 4,
+      "z": 1
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 0,
+      "y": 4,
+      "z": 2
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 1,
+      "y": 4,
+      "z": 0
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 1,
+      "y": 4,
+      "z": 1
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 1,
+      "y": 4,
+      "z": 2
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": -1,
+      "y": 5,
+      "z": 0
+    },
+    {
+      "type": "component",
+      "component": "machine_vent",
+      "x": -1,
+      "y": 5,
+      "z": 1
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": -1,
+      "y": 5,
+      "z": 2
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 0,
+      "y": 5,
+      "z": 0
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 0,
+      "y": 5,
+      "z": 1
+    },
+    {
+      "type": "component",
+      "component": "machine_circuitry",
+      "x": 0,
+      "y": 5,
+      "z": 2
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 1,
+      "y": 5,
+      "z": 0
+    },
+    {
+      "type": "component",
+      "component": "machine_vent",
+      "x": 1,
+      "y": 5,
+      "z": 1
+    },
+    {
+      "type": "refractory_casing",
+      "allow_reinforced_casing": true,
+      "x": 1,
+      "y": 5,
+      "z": 2
+    }
+  ],
+  "dimensions": {
+    "depth": 3,
+    "height": 6,
+    "width": 3
+  },
+  "id": "ultratech:optical_fiber_drawing_tower",
+  "name": "Optical Fiber Drawing Tower",
+  "name_zh": "Optical Fiber Drawing Tower",
+  "required_vents": 2,
+  "temperature_requirement_c": 2000,
+  "tier": "ultimate"
+}

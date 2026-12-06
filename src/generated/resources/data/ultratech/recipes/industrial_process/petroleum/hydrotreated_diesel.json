@@ -1,0 +1,26 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 50,
+  "fluid_inputs": [
+    {
+      "amount": 700,
+      "fluid": "ultratech:petroleum_diesel"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 650,
+      "fluid": "ultratech:petroleum_diesel"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:petrochemical_catalyst"
+      }
+    }
+  ],
+  "machine": "petroleum_hydrotreating_reactor",
+  "processing_time": 220
+}

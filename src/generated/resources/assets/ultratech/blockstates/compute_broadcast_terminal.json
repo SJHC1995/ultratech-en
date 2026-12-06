@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "ultratech:block/compute_broadcast_terminal"
+    }
+  }
+}

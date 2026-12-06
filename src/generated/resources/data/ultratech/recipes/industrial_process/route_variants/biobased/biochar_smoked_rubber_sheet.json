@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 12,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:pressed_latex_sheet"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:biochar"
+      }
+    }
+  ],
+  "integration_route": "biobased_industry",
+  "machine": "rubber_smokehouse",
+  "minimum_flops": 4,
+  "processing_time": 150,
+  "results": [
+    {
+      "item": "ultratech:smoked_rubber_sheet"
+    }
+  ],
+  "unlock_stage": 8
+}

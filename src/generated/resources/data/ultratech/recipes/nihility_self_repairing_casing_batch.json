@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "tag": "ultratech:future/plates/nihility"
+    },
+    "R": {
+      "tag": "ultratech:future/sealing_rings/nihility"
+    },
+    "S": {
+      "tag": "ultratech:future/screws/nihility"
+    }
+  },
+  "pattern": [
+    "PSP",
+    "SRS",
+    "PSP"
+  ],
+  "result": {
+    "count": 8,
+    "item": "ultratech:nihility_self_repairing_casing"
+  },
+  "show_notification": true
+}

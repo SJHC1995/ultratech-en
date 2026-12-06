@@ -1,0 +1,12 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 30,
+  "machine": "eucommia_leaf_collector",
+  "processing_time": 160,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:eucommia_leaf"
+    }
+  ]
+}

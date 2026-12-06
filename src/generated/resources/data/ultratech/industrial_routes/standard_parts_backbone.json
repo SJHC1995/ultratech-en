@@ -1,0 +1,36 @@
+{
+  "alternative_route": "powder_metallurgy_parts",
+  "archetype": "standard_components",
+  "automation_exit": "standardized_component_assembly",
+  "batch_boundary": "shared_component_lot",
+  "batch_guideline": "2 plates + 1 rod + fasteners -> 1-4 components",
+  "capability": "shared_machine_components",
+  "core_facility": "precision_assembly_campus",
+  "core_facility_bottleneck_removed": "manual_component_bundles_and_unbuffered_generation",
+  "core_facility_operating_constraint": "daylight_sky_exposure_cooling_and_output_storage",
+  "core_facility_primary_role": "assembly",
+  "core_facility_recovery_outlet": "scrap_remelt",
+  "core_facility_secondary_benefit": "photovoltaics_supply_distributed_auxiliary_power",
+  "core_facility_startup_contract": "water_cooling_material_buffer_and_grid_bus",
+  "energy_logistics_constraint": "component_bus_and_fe_distribution",
+  "evidence_tags": [
+    "automation_exit",
+    "first_consumer",
+    "parallelization"
+  ],
+  "failure_recovery_state": "component_shortage_or_output_backpressure",
+  "failure_state": "waiting_for_standard_parts",
+  "first_consumer": "precision_campus",
+  "first_stage": 4,
+  "id": "standard_parts_backbone",
+  "integration_links": [
+    "powder_precision_parts"
+  ],
+  "jei_category": "industrial_process",
+  "last_stage": 15,
+  "next_objective": "regulated_electrical_assembly",
+  "recovery_action": "scrap_remelt",
+  "recovery_route": "scrap_remelt",
+  "route_variants": [],
+  "status_icon": "components"
+}

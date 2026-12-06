@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/spent_fuel_dissolver",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/spent_fuel_dissolver"
+    },
+    "facing=south": {
+      "model": "ultratech:block/spent_fuel_dissolver",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/spent_fuel_dissolver",
+      "y": 270
+    }
+  }
+}

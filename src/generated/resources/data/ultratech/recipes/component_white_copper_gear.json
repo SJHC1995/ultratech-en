@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "item": "ultratech:white_copper_ingot"
+    },
+    "P": {
+      "item": "ultratech:white_copper_plate"
+    }
+  },
+  "pattern": [
+    " P ",
+    "PIP",
+    " P "
+  ],
+  "result": {
+    "item": "ultratech:white_copper_gear"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,34 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 800,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:liquid_helium"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 8,
+      "ingredient": {
+        "item": "ultratech:superconducting_solenoid_coil"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:neodymium_nitrogen_magnetic_core"
+      }
+    }
+  ],
+  "integration_link": "superconducting_containment",
+  "machine": "superconductivity_test_platform",
+  "processing_time": 360,
+  "research_cost": 2900,
+  "results": [
+    {
+      "item": "ultratech:superconducting_magnet"
+    }
+  ],
+  "unlock_stage": 29
+}

@@ -1,0 +1,31 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 44,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:winterized_jojoba_wax_ester"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:antioxidant_additive"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:extreme_pressure_additive"
+      }
+    }
+  ],
+  "machine": "jojoba_blending_kettle",
+  "processing_time": 220,
+  "results": [
+    {
+      "item": "ultratech:precision_lubricant"
+    }
+  ]
+}

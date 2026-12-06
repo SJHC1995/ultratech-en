@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 350,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:composite_structural_part"
+      }
+    }
+  ],
+  "machine": "carbonization_furnace",
+  "processing_time": 360,
+  "results": [
+    {
+      "item": "ultratech:carbon_fiber_tow"
+    }
+  ]
+}

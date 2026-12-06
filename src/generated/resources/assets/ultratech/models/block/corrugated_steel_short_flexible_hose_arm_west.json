@@ -1,0 +1,42 @@
+{
+  "parent": "minecraft:block/block",
+  "elements": [
+    {
+      "faces": {
+        "down": {
+          "texture": "#side"
+        },
+        "east": {
+          "texture": "#side"
+        },
+        "north": {
+          "texture": "#end"
+        },
+        "south": {
+          "texture": "#end"
+        },
+        "up": {
+          "texture": "#side"
+        },
+        "west": {
+          "texture": "#side"
+        }
+      },
+      "from": [
+        0,
+        6,
+        6
+      ],
+      "to": [
+        6,
+        10,
+        10
+      ]
+    }
+  ],
+  "textures": {
+    "end": "ultratech:block/corrugated_steel_short_flexible_hose_end",
+    "particle": "ultratech:block/corrugated_steel_short_flexible_hose_side",
+    "side": "ultratech:block/corrugated_steel_short_flexible_hose_side"
+  }
+}

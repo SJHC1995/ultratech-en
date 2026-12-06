@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "QEQ",
+    "CUC",
+    "QEQ"
+  ],
+  "key": {
+    "Q": {
+      "item": "ultratech:quantum_toroidal_coil"
+    },
+    "E": {
+      "item": "minecraft:ender_pearl"
+    },
+    "C": {
+      "item": "ultratech:ultimate_cpu"
+    },
+    "U": {
+      "item": "ultratech:titanium_reinforced_casing"
+    }
+  },
+  "result": {
+    "item": "ultratech:power_relay_station"
+  }
+}

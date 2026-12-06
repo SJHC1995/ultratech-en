@@ -1,0 +1,31 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 150,
+  "fluid_inputs": [
+    {
+      "amount": 100,
+      "fluid": "ultratech:fusion_deuterium_gas"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 100,
+      "fluid": "ultratech:fusion_tritium_gas"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:lithium_target"
+      }
+    }
+  ],
+  "machine": "lithium_neutron_irradiation_reactor",
+  "processing_time": 240,
+  "results": [
+    {
+      "item": "ultratech:tritium_breeding_blanket_module"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "A": {
+      "item": "ultratech:endgame_nihility_alloy"
+    },
+    "C": {
+      "item": "ultratech:endgame_nihility_circuit_board"
+    },
+    "R": {
+      "item": "ultratech:endgame_nihility_ring"
+    }
+  },
+  "pattern": [
+    "ACA",
+    "R R"
+  ],
+  "result": {
+    "item": "ultratech:nihility_helmet"
+  },
+  "show_notification": true
+}

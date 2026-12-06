@@ -1,0 +1,35 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 96000,
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "ultratech:draconic_mineral_substrate"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:triple_domain_circuit"
+      }
+    },
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "ultratech:infusion_failure_fragment"
+      }
+    }
+  ],
+  "integration_route": "three_domain_infusion",
+  "machine": "draconic_replication_furnace",
+  "minimum_flops": 8192,
+  "processing_time": 800,
+  "results": [
+    {
+      "count": 3,
+      "item": "ultratech:draconic_mineral_substrate"
+    }
+  ],
+  "unlock_stage": 19
+}

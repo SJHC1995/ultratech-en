@@ -1,0 +1,23 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 20,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:coagulated_water"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 220,
+      "fluid": "ultratech:clarified_water"
+    }
+  ],
+  "machine": "water_sedimentation_basin",
+  "processing_time": 140,
+  "results": [
+    {
+      "item": "ultratech:water_treatment_sludge"
+    }
+  ]
+}

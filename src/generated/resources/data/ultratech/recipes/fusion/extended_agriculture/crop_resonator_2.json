@@ -1,0 +1,42 @@
+{
+  "type": "ultratech:fusion_assembly",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "extendedcrafting"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mysticalagriculture"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "avaritia"
+    }
+  ],
+  "facility": "l6_8x8",
+  "ingredients": [
+    {
+      "count": 1,
+      "item": "extendedcrafting:crafting_core"
+    },
+    {
+      "count": 1,
+      "item": "mysticalagriculture:prudentium_essence"
+    },
+    {
+      "count": 1,
+      "item": "avaritia:neutron_ingot"
+    }
+  ],
+  "required_mods": [
+    "extendedcrafting",
+    "mysticalagriculture",
+    "avaritia"
+  ],
+  "research": "mystical_agriculture_stage_22",
+  "result": {
+    "item": "ultratech:crop_resonator_2"
+  },
+  "unlock_stage": 22
+}

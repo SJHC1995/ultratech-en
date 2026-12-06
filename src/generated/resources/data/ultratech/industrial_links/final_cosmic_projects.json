@@ -1,0 +1,54 @@
+{
+  "byproduct_percent": 0,
+  "destination_stage": 30,
+  "destination_system": "Final cosmic projects",
+  "energy_per_tick": 1000000000,
+  "id": "final_cosmic_projects",
+  "inputs": [
+    {
+      "amount": 4,
+      "item": "ultratech:closed_loop_space_node"
+    },
+    {
+      "amount": 8,
+      "item": "ultratech:space_topology_crystal"
+    }
+  ],
+  "machines": [
+    "cosmic_gate"
+  ],
+  "manual_fallback": "quantum_acceleration",
+  "missing_endpoints": [],
+  "outputs": [
+    {
+      "amount": 1000,
+      "fluid": "ultratech:negative_energy_beam"
+    },
+    {
+      "amount": 1,
+      "item": "ultratech:stable_wormhole"
+    },
+    {
+      "amount": 1,
+      "item": "ultratech:warp_drive_core"
+    }
+  ],
+  "processing_time": 1800,
+  "recovery_route": "exotic_waste_reclaim",
+  "research_cost": 3000,
+  "source_stage": 30,
+  "source_system": "Topology and negative energy",
+  "spiral_progression": {
+    "auxiliary_module": "singularity_retrofit_module",
+    "bottleneck": "terminal_energy_density",
+    "breakthrough": "singularity_retrofit",
+    "crossing_reward": "singularity_legacy_upgrade",
+    "legacy_components": [
+      "wooden_gear",
+      "copper_pipe"
+    ],
+    "output_multiplier_bps": 1000000,
+    "terminal_feedback": true
+  },
+  "unlock_stage": 30
+}

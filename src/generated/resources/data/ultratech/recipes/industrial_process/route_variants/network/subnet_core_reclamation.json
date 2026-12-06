@@ -1,0 +1,22 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 3000,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:factory_subnet_controller"
+      }
+    }
+  ],
+  "integration_route": "ae2_factory_fabric",
+  "machine": "industrial_contract_interface",
+  "minimum_flops": 512,
+  "processing_time": 520,
+  "results": [
+    {
+      "item": "ultratech:industrial_network_core"
+    }
+  ],
+  "unlock_stage": 16
+}

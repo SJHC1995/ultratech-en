@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 500,
+  "fluid_inputs": [
+    {
+      "amount": 150,
+      "fluid": "ultratech:high_pressure_steam"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:fiber_prepreg"
+      }
+    }
+  ],
+  "integration_route": "precision_campus",
+  "machine": "composite_autoclave",
+  "minimum_flops": 512,
+  "processing_time": 200,
+  "results": [
+    {
+      "item": "ultratech:composite_laminate"
+    }
+  ],
+  "unlock_stage": 16
+}

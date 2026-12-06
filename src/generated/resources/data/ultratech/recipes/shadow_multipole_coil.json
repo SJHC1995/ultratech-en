@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:neodymium_magnet_magnetic_core"
+    },
+    "M": {
+      "tag": "ultratech:future/ingots/shadow"
+    },
+    "R": {
+      "tag": "ultratech:future/crystals/void"
+    },
+    "W": {
+      "item": "ultratech:layer_6_pai_winding"
+    }
+  },
+  "pattern": [
+    "WRW",
+    "CMC",
+    "WRW"
+  ],
+  "result": {
+    "item": "ultratech:shadow_multipole_coil"
+  },
+  "show_notification": true
+}

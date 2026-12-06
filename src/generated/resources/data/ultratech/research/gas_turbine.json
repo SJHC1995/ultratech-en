@@ -1,0 +1,41 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.gas_turbine.complete",
+    "research.ultratech.gas_turbine.archive"
+  ],
+  "completion_key": "research.ultratech.gas_turbine.complete",
+  "compute_cost": 1536000000000000,
+  "intro_key": "research.ultratech.gas_turbine.intro",
+  "introduction": [
+    "research.ultratech.gas_turbine.intro",
+    "research.ultratech.gas_turbine.intro_detail"
+  ],
+  "kind": "mainline",
+  "minimum_compute_per_tick": 128000000000,
+  "prerequisites": [
+    "stage:10",
+    "theory_chem_19",
+    "theory_aero_20"
+  ],
+  "preview_item": "ultratech:gas_turbine",
+  "quote_key": "research.ultratech.gas_turbine.quote",
+  "required_mods": [],
+  "research_id": "gas_turbine",
+  "research_points": {
+    "base": 1000,
+    "factor": 36,
+    "total": 6912000
+  },
+  "research_points_formula": "1000 * 36",
+  "researchable": true,
+  "stage": 11,
+  "stage_machine": true,
+  "technology_level": "7.0",
+  "theory": false,
+  "tier": "tier_2-0",
+  "title_key": "research.ultratech.gas_turbine.title",
+  "unlock_recipes": [
+    "ultratech:gas_turbine"
+  ]
+}

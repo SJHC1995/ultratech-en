@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "ultratech:iron_bolt"
+    },
+    "C": {
+      "item": "ultratech:quantum_alloy_casing"
+    },
+    "D": {
+      "item": "ultratech:advanced_circuit"
+    },
+    "G": {
+      "item": "ultratech:quantum_alloy_gear"
+    },
+    "H": {
+      "item": "ultratech:casimir_crystal"
+    },
+    "M": {
+      "item": "ultratech:antimatter_collector"
+    },
+    "P": {
+      "item": "ultratech:spacetime_anchor"
+    },
+    "R": {
+      "item": "ultratech:research_data_stage_28"
+    }
+  },
+  "pattern": [
+    "CGC",
+    "PMH",
+    "RDB"
+  ],
+  "result": {
+    "item": "ultratech:casimir_extractor"
+  },
+  "show_notification": true
+}

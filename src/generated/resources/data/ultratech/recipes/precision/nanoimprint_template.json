@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ultratech:nano_patterned_wafer"
+    },
+    {
+      "item": "ultratech:industrial_glass"
+    }
+  ],
+  "result": {
+    "item": "ultratech:nanoimprint_template"
+  }
+}

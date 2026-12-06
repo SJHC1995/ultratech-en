@@ -1,0 +1,32 @@
+{
+  "type": "ultratech:research_shaped",
+  "ingredient_counts": {
+    "F": 1,
+    "M": 8
+  },
+  "key": {
+    "F": {
+      "item": "ultratech:basic_mechanical_frame"
+    },
+    "M": {
+      "item": "ultratech:steel_ingot"
+    }
+  },
+  "pattern": [
+    "MMM",
+    "MFM",
+    "MMM"
+  ],
+  "prerequisite": {
+    "item": "ultratech:basic_mechanical_frame"
+  },
+  "research_cost": 28,
+  "research_data": {
+    "item": "ultratech:research_data_stage_7"
+  },
+  "result": {
+    "count": 2,
+    "item": "ultratech:reinforced_mechanical_frame"
+  },
+  "stage": 7
+}

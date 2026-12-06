@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "item": "ultratech:zirconium_alloy_plate"
+    },
+    "R": {
+      "item": "ultratech:zirconium_alloy_ring"
+    },
+    "S": {
+      "item": "ultratech:zirconium_alloy_screw"
+    }
+  },
+  "pattern": [
+    "PSP",
+    "R R",
+    "PSP"
+  ],
+  "result": {
+    "count": 4,
+    "item": "ultratech:zirconium_alloy_casing"
+  },
+  "show_notification": true
+}

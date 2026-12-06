@@ -1,0 +1,22 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 120,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:pine_resin"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 300,
+      "fluid": "ultratech:crude_rosin"
+    },
+    {
+      "amount": 200,
+      "fluid": "ultratech:crude_turpentine"
+    }
+  ],
+  "machine": "pine_resin_distiller",
+  "processing_time": 400
+}

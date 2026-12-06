@@ -1,0 +1,11 @@
+{
+  "type": "ultratech:ionian",
+  "generator": {
+    "type": "ultratech:ionian",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "ultratech:ionian_sulfur_plains"
+    },
+    "salt": 20260711
+  }
+}

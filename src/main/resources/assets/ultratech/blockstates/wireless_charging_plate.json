@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "ultratech:block/wireless_charging_plate"
+    },
+    "facing=east": {
+      "model": "ultratech:block/wireless_charging_plate",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "ultratech:block/wireless_charging_plate",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/wireless_charging_plate",
+      "y": 270
+    }
+  }
+}

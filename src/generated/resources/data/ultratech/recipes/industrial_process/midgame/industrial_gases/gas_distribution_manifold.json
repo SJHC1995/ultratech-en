@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 10,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:high_purity_gas_cylinder"
+      }
+    }
+  ],
+  "machine": "gas_distribution_manifold",
+  "processing_time": 80,
+  "results": [
+    {
+      "item": "ultratech:industrial_gas_manifold"
+    }
+  ]
+}

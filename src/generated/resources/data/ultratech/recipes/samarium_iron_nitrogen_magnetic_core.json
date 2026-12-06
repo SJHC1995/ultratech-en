@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "M": {
+      "tag": "ultratech:future/magnetic_core_materials/samarium_iron_nitrogen"
+    }
+  },
+  "pattern": [
+    "MMM",
+    "M M",
+    "MMM"
+  ],
+  "result": {
+    "item": "ultratech:samarium_iron_nitrogen_magnetic_core"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:cosmic_radiation_shielded_casing"
+    },
+    "G": {
+      "tag": "ultratech:future/gears/cosmic"
+    },
+    "R": {
+      "tag": "ultratech:future/rods/cosmic"
+    }
+  },
+  "pattern": [
+    "CGC",
+    "R R",
+    "CGC"
+  ],
+  "result": {
+    "item": "ultratech:cosmic_structure_frame"
+  },
+  "show_notification": true
+}

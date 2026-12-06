@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 24,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:crushed_magnesite_dolomite"
+      }
+    }
+  ],
+  "machine": "mineral_drying_kiln",
+  "processing_time": 180,
+  "results": [
+    {
+      "item": "ultratech:calcined_magnesia"
+    }
+  ]
+}

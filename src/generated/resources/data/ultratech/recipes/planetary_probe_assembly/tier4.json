@@ -1,0 +1,102 @@
+{
+  "type": "ultratech:planetary_probe_assembly",
+  "compute_cost": 2250000,
+  "energy_cost": 10240000,
+  "materials": [
+    {
+      "count": 4,
+      "group": "structure",
+      "ingredient": {
+        "item": "ultratech:tungsten_steel_casing"
+      }
+    },
+    {
+      "count": 5,
+      "group": "electronics",
+      "ingredient": {
+        "item": "ultratech:ultimate_blank_wafer"
+      }
+    },
+    {
+      "count": 4,
+      "group": "communication",
+      "ingredient": {
+        "item": "ultratech:omnidirectional_antenna"
+      }
+    },
+    {
+      "count": 2,
+      "group": "communication",
+      "ingredient": {
+        "item": "ultratech:directional_antenna"
+      }
+    },
+    {
+      "count": 3,
+      "group": "communication",
+      "ingredient": {
+        "item": "ultratech:transceiver_module"
+      }
+    },
+    {
+      "count": 4,
+      "group": "energy",
+      "ingredient": {
+        "item": "ultratech:radiation_hardened_solar_wing"
+      }
+    },
+    {
+      "count": 4,
+      "group": "energy",
+      "ingredient": {
+        "item": "ultratech:battery_bank"
+      }
+    },
+    {
+      "count": 8,
+      "group": "propulsion",
+      "ingredient": {
+        "item": "ultratech:attitude_thruster"
+      }
+    },
+    {
+      "count": 4,
+      "group": "propulsion",
+      "ingredient": {
+        "item": "ultratech:propellant_tank"
+      }
+    },
+    {
+      "count": 24,
+      "group": "wiring",
+      "ingredient": {
+        "item": "ultratech:radiation_hardened_cable_harness"
+      }
+    },
+    {
+      "count": 96,
+      "group": "fastener",
+      "ingredient": {
+        "item": "ultratech:tungsten_bolt"
+      }
+    },
+    {
+      "count": 16,
+      "group": "seal",
+      "ingredient": {
+        "item": "ultratech:metal_seal_ring"
+      }
+    },
+    {
+      "count": 1,
+      "group": "special",
+      "ingredient": {
+        "item": "ultratech:radiation_shield_layer"
+      }
+    }
+  ],
+  "result": {
+    "item": "ultratech:tier4_planetary_probe"
+  },
+  "tier": 4
+}

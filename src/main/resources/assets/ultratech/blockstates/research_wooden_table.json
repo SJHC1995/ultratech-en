@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "ultratech:block/research_wooden_table",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "ultratech:block/research_wooden_table",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "ultratech:block/research_wooden_table",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/research_wooden_table",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 400,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:optical_coating_precursor"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:polished_optical_blank"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:optical_coating_target"
+      }
+    }
+  ],
+  "machine": "ion_beam_assisted_coater",
+  "processing_time": 340,
+  "results": [
+    {
+      "item": "ultratech:optical_mirror"
+    }
+  ]
+}

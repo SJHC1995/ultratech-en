@@ -1,0 +1,41 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 320,
+  "fluid_inputs": [
+    {
+      "amount": 100,
+      "fluid": "ultratech:pneumatic_service_air"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:masticated_rubber"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:carbon_black_n330"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:rubber_process_oil"
+      }
+    }
+  ],
+  "integration_route": "electrochemical_polymer",
+  "machine": "rubber_internal_mixer",
+  "minimum_flops": 32,
+  "processing_time": 155,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:compounded_rubber"
+    }
+  ],
+  "unlock_stage": 12
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Void Energy Siphon",
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "free"
+  },
+  "model_identifier": "ultratech:void_energy_siphon",
+  "industrial_design_brief": {
+    "scale": "single block footprint, oversized industrial silhouette",
+    "dimensions_px": {
+      "width": 28,
+      "height": 34,
+      "depth": 28
+    },
+    "rotational_symmetry": "C4",
+    "realism_notes": "obsidian siphon tower pulling blue-black filaments",
+    "mandatory_details": [
+      "service skid/base rails",
+      "maintenance hatch",
+      "bolted panel seams",
+      "pipes or busbars",
+      "stage-appropriate core mechanism",
+      "wear/grime on metal texture"
+    ],
+    "family": "endgame",
+    "stage": 29
+  },
+  "colors": [
+    "#020411",
+    "#45B7FF"
+  ],
+  "elements_count": 20
+}

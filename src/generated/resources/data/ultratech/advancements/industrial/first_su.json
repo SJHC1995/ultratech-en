@@ -1,0 +1,64 @@
+{
+  "parent": "ultratech:industrial/root",
+  "criteria": {
+    "animal_mill": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:animal_power_millstone"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "water_wheel": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:water_wheel"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "windmill": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:windmill_tower"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.industrial.first_su.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:water_wheel"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.industrial.first_su.title"
+    }
+  },
+  "requirements": [
+    [
+      "animal_mill",
+      "water_wheel",
+      "windmill"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

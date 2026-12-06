@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_solar_thermal_collector": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:solar_thermal_collector"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:solar_thermal_power_field"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_solar_thermal_collector",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:solar_thermal_power_field"
+    ]
+  },
+  "sends_telemetry_event": false
+}

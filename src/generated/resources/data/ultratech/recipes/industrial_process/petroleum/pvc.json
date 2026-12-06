@@ -1,0 +1,18 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 54,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:chlor_alkali_vinyl_chloride"
+    }
+  ],
+  "machine": "petroleum_pvc_polymerization_kettle",
+  "processing_time": 240,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:pvc_pellet_petro"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "tag": "ultratech:future/casings/titanium_alloy"
+    },
+    "P": {
+      "item": "ultratech:elite_compute_processor"
+    },
+    "R": {
+      "item": "ultratech:research_data_stage_9"
+    },
+    "S": {
+      "item": "ultratech:elite_compute_storage"
+    },
+    "T": {
+      "item": "ultratech:advanced_research_terminal"
+    }
+  },
+  "pattern": [
+    "CPC",
+    "RTR",
+    "CSC"
+  ],
+  "result": {
+    "item": "ultratech:elite_research_terminal_upgrade_module"
+  },
+  "show_notification": true
+}

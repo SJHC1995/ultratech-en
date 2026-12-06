@@ -1,0 +1,26 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 100,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:process_pure_water"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 240,
+      "fluid": "ultratech:high_purity_water"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:edi_membrane_stack"
+      }
+    }
+  ],
+  "machine": "electrodeionization_system",
+  "processing_time": 240
+}

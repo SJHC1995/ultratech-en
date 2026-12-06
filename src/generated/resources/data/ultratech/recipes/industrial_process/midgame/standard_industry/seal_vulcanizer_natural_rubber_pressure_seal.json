@@ -1,0 +1,23 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 100,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:compounded_rubber"
+      }
+    }
+  ],
+  "integration_link": "rubber_pressure_seal",
+  "machine": "seal_vulcanizer",
+  "processing_time": 200,
+  "research_cost": 1200,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:vulcanized_seal"
+    }
+  ],
+  "unlock_stage": 12
+}

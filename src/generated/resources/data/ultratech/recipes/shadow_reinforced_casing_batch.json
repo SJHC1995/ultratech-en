@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "tag": "ultratech:future/plates/shadow"
+    },
+    "R": {
+      "tag": "ultratech:future/sealing_rings/shadow"
+    },
+    "S": {
+      "tag": "ultratech:future/screws/shadow"
+    }
+  },
+  "pattern": [
+    "PSP",
+    "SRS",
+    "PSP"
+  ],
+  "result": {
+    "count": 8,
+    "item": "ultratech:shadow_reinforced_casing"
+  },
+  "show_notification": true
+}

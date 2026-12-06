@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 4,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:coagulated_latex_sheet"
+      }
+    }
+  ],
+  "machine": "rubber_sheet_roller",
+  "processing_time": 120,
+  "results": [
+    {
+      "item": "ultratech:pressed_latex_sheet"
+    }
+  ]
+}

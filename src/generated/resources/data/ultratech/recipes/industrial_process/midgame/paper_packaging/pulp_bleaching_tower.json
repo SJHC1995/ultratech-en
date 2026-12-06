@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 100,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:washed_pulp"
+      }
+    }
+  ],
+  "machine": "pulp_bleaching_tower",
+  "processing_time": 200,
+  "results": [
+    {
+      "item": "ultratech:bleached_pulp"
+    }
+  ]
+}

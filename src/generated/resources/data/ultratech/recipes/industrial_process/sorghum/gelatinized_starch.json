@@ -1,0 +1,17 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 22,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:starch_slurry"
+    }
+  ],
+  "machine": "liquefaction_reactor",
+  "processing_time": 180,
+  "results": [
+    {
+      "item": "ultratech:gelatinized_starch"
+    }
+  ]
+}

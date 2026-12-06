@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "item": "ultratech:invar_ingot"
+    }
+  },
+  "pattern": [
+    "II"
+  ],
+  "result": {
+    "count": 2,
+    "item": "ultratech:invar_plate"
+  },
+  "show_notification": true
+}

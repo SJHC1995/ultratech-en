@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 80,
+  "ingredients": [
+    {
+      "count": 4,
+      "ingredient": {
+        "item": "ultratech:sintered_fuel_pellet"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:zirconium_alloy_cladding_tube"
+      }
+    }
+  ],
+  "machine": "fuel_rod_assembly_station",
+  "processing_time": 160,
+  "results": [
+    {
+      "item": "ultratech:uranium_fuel_rod"
+    }
+  ]
+}

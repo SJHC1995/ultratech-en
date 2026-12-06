@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 23,
+  "fluid_inputs": [
+    {
+      "amount": 50,
+      "fluid": "ultratech:cooling_water"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:expanded_refrigerant"
+      }
+    }
+  ],
+  "integration_route": "thermal_logistics",
+  "machine": "refrigerant_evaporator",
+  "minimum_flops": 32,
+  "processing_time": 85,
+  "results": [
+    {
+      "item": "ultratech:refrigerant_cartridge"
+    }
+  ],
+  "unlock_stage": 12
+}

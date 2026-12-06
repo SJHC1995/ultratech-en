@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/gravity_well_anchor",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/gravity_well_anchor"
+    },
+    "facing=south": {
+      "model": "ultratech:block/gravity_well_anchor",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/gravity_well_anchor",
+      "y": 270
+    }
+  }
+}

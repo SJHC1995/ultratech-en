@@ -1,0 +1,38 @@
+{
+  "parent": "ultratech:energy/first_fe",
+  "criteria": {
+    "deuterium_fusion_reactor": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:deuterium_fusion_reactor"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.energy.fusion_deuterium.description"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:deuterium_fusion_reactor"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.energy.fusion_deuterium.title"
+    }
+  },
+  "requirements": [
+    [
+      "deuterium_fusion_reactor"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

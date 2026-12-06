@@ -1,0 +1,29 @@
+{
+  "findings": [],
+  "hard_failure": false,
+  "industrial_link_count": 20,
+  "milestone_count": 6,
+  "research_count": 194,
+  "risk_counts": {
+    "dead_byproduct": 0,
+    "energy_balance_gap": 0,
+    "exploit_loop": 0,
+    "facility_contract_gap": 0,
+    "jei_coverage_gap": 0,
+    "jei_hidden": 0,
+    "manual_route_blocker": 0,
+    "migration_risk": 0,
+    "milestone_acceptance_gap": 0,
+    "missing_source": 0,
+    "quest_text_mismatch": 0,
+    "ratio_outlier": 0,
+    "recipe_archetype_gap": 0,
+    "restart_state_risk": 0,
+    "route_contract_gap": 0,
+    "route_variant_gap": 0,
+    "runtime_recipe_missing": 0,
+    "stage_budget_outlier": 0
+  },
+  "schema_version": 1,
+  "target_hours": 700
+}

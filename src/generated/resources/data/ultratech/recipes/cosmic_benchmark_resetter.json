@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:nihility_machine_circuit_board"
+    },
+    "F": {
+      "item": "ultratech:nihility_mechanical_frame"
+    },
+    "S": {
+      "item": "ultratech:superconducting_solenoid_coil"
+    },
+    "X": {
+      "item": "ultratech:magnetic_monopole"
+    }
+  },
+  "pattern": [
+    "FCF",
+    "XSX",
+    "FCF"
+  ],
+  "result": {
+    "item": "ultratech:cosmic_benchmark_resetter"
+  },
+  "show_notification": true
+}

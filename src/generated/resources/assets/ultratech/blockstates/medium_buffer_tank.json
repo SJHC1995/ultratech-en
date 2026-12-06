@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/medium_buffer_tank",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/medium_buffer_tank"
+    },
+    "facing=south": {
+      "model": "ultratech:block/medium_buffer_tank",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/medium_buffer_tank",
+      "y": 270
+    }
+  }
+}

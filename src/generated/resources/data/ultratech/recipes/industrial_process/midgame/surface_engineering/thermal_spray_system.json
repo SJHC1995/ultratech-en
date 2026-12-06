@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 200,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:abrasive_cleaned_component"
+      }
+    }
+  ],
+  "machine": "thermal_spray_system",
+  "processing_time": 240,
+  "results": [
+    {
+      "item": "ultratech:thermal_sprayed_component"
+    }
+  ]
+}

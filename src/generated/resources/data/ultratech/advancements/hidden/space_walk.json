@@ -1,0 +1,32 @@
+{
+  "parent": "ultratech:hidden/root",
+  "criteria": {
+    "arrive": {
+      "conditions": {
+        "to": "ultratech:space"
+      },
+      "trigger": "minecraft:changed_dimension"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.hidden.space_walk.description"
+    },
+    "frame": "goal",
+    "hidden": true,
+    "icon": {
+      "item": "ultratech:orbital_ascent_device"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.hidden.space_walk.title"
+    }
+  },
+  "requirements": [
+    [
+      "arrive"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

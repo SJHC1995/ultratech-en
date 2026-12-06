@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ultratech:industrial_hemp_fiber"
+    }
+  ],
+  "result": {
+    "item": "ultratech:industrial_hemp_seeds"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 20,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:low_pressure_steam"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "minecraft:charcoal"
+      }
+    }
+  ],
+  "integration_route": "biobased_industry",
+  "machine": "activation_furnace",
+  "minimum_flops": 4,
+  "processing_time": 320,
+  "results": [
+    {
+      "item": "ultratech:activated_carbon"
+    }
+  ],
+  "unlock_stage": 8
+}

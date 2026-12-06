@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "P": {
+      "item": "ultratech:shadow_alloy_plate"
+    },
+    "R": {
+      "item": "ultratech:shadow_alloy_rod"
+    },
+    "S": {
+      "item": "ultratech:shadow_alloy_screw"
+    }
+  },
+  "pattern": [
+    "S S",
+    " R ",
+    " P "
+  ],
+  "result": {
+    "item": "ultratech:shadow_alloy_wrench"
+  },
+  "show_notification": true
+}

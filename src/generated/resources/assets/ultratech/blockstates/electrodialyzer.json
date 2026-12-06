@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/electrodialyzer",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/electrodialyzer"
+    },
+    "facing=south": {
+      "model": "ultratech:block/electrodialyzer",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/electrodialyzer",
+      "y": 270
+    }
+  }
+}

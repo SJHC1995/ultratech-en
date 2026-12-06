@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/ultra_precision_lathe",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/ultra_precision_lathe"
+    },
+    "facing=south": {
+      "model": "ultratech:block/ultra_precision_lathe",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/ultra_precision_lathe",
+      "y": 270
+    }
+  }
+}

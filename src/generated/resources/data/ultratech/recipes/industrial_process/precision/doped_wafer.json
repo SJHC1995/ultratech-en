@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 420,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:metallized_wafer"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:dopant_source"
+      }
+    }
+  ],
+  "machine": "ion_implanter",
+  "processing_time": 380,
+  "results": [
+    {
+      "item": "ultratech:doped_wafer"
+    }
+  ]
+}

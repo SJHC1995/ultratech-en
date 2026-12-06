@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_quantum_alloy_plate": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:quantum_alloy_plate"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:component_quantum_alloy_cable"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_quantum_alloy_plate",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:component_quantum_alloy_cable"
+    ]
+  },
+  "sends_telemetry_event": false
+}

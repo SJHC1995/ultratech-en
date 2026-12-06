@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "P": {
+      "item": "ultratech:titanium_plate"
+    },
+    "T": {
+      "item": "ultratech:elite_fluid_tank"
+    }
+  },
+  "pattern": [
+    "PGP",
+    "GTG",
+    "PGP"
+  ],
+  "result": {
+    "item": "ultratech:ultimate_fluid_tank"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ultratech:artificial_graphite"
+    },
+    {
+      "item": "ultratech:molybdenum_stock"
+    },
+    {
+      "item": "ultratech:sulfur_powder"
+    }
+  ],
+  "result": {
+    "item": "ultratech:two_dimensional_precursor"
+  }
+}

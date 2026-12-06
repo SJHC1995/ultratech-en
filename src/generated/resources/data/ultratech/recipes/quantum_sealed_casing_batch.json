@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "tag": "ultratech:future/plates/quantum"
+    },
+    "R": {
+      "tag": "ultratech:future/sealing_rings/quantum"
+    },
+    "S": {
+      "tag": "ultratech:future/screws/quantum"
+    }
+  },
+  "pattern": [
+    "PSP",
+    "SRS",
+    "PSP"
+  ],
+  "result": {
+    "count": 8,
+    "item": "ultratech:quantum_sealed_casing"
+  },
+  "show_notification": true
+}

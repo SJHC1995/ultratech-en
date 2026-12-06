@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 500,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:high_density_ceramic_part"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:nano_alumina_powder"
+      }
+    }
+  ],
+  "integration_link": "ceramic_electronics",
+  "machine": "ceramic_high_temperature_sintering_furnace",
+  "processing_time": 360,
+  "research_cost": 1700,
+  "results": [
+    {
+      "item": "ultratech:electronic_ceramic_substrate"
+    }
+  ],
+  "unlock_stage": 17
+}

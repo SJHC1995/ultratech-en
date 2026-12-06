@@ -1,0 +1,39 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.laser_cladding_machine.complete",
+    "research.ultratech.laser_cladding_machine.archive"
+  ],
+  "completion_key": "research.ultratech.laser_cladding_machine.complete",
+  "compute_cost": 96000000000000000,
+  "intro_key": "research.ultratech.laser_cladding_machine.intro",
+  "introduction": [
+    "research.ultratech.laser_cladding_machine.intro",
+    "research.ultratech.laser_cladding_machine.intro_detail"
+  ],
+  "kind": "archive",
+  "minimum_compute_per_tick": 4000000000000,
+  "prerequisites": [
+    "stage:16"
+  ],
+  "preview_item": "ultratech:laser_cladding_machine",
+  "quote_key": "research.ultratech.laser_cladding_machine.quote",
+  "required_mods": [],
+  "research_id": "laser_cladding_machine",
+  "research_points": {
+    "base": 1000,
+    "factor": 51,
+    "total": 51000
+  },
+  "research_points_formula": "1000 * 51",
+  "researchable": false,
+  "stage": 16,
+  "stage_machine": false,
+  "technology_level": "9.1",
+  "theory": true,
+  "tier": "tier_2-2",
+  "title_key": "research.ultratech.laser_cladding_machine.title",
+  "unlock_recipes": [
+    "ultratech:laser_cladding_machine"
+  ]
+}

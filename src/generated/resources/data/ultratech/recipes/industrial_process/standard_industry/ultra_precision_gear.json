@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 200,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:precision_gear"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:nano_alumina_powder"
+      }
+    }
+  ],
+  "machine": "gear_grinding_machine",
+  "processing_time": 300,
+  "results": [
+    {
+      "item": "ultratech:ultra_precision_gear"
+    }
+  ]
+}

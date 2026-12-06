@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ultratech:jojoba_bean"
+    }
+  ],
+  "result": {
+    "item": "ultratech:jojoba_seeds"
+  }
+}

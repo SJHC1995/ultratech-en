@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/globe_valve_basic",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/globe_valve_basic"
+    },
+    "facing=south": {
+      "model": "ultratech:block/globe_valve_basic",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/globe_valve_basic",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Low-Pressure Boiler",
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "free"
+  },
+  "model_identifier": "ultratech:low_pressure_boiler",
+  "industrial_design_brief": {
+    "scale": "single block footprint, oversized industrial silhouette",
+    "dimensions_px": {
+      "width": 18,
+      "height": 22,
+      "depth": 18
+    },
+    "rotational_symmetry": "C1",
+    "realism_notes": "copper barrel, pressure seam, small chimney",
+    "mandatory_details": [
+      "service skid/base rails",
+      "maintenance hatch",
+      "bolted panel seams",
+      "pipes or busbars",
+      "stage-appropriate core mechanism",
+      "wear/grime on metal texture"
+    ],
+    "family": "steam",
+    "stage": 5
+  },
+  "colors": [
+    "#B66A35",
+    "#3A3F44"
+  ],
+  "elements_count": 21
+}

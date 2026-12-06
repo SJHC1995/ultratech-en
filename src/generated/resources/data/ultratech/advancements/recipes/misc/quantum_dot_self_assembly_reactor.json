@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_research_stage_28": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:research_data_stage_28"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:quantum_dot_self_assembly_reactor"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_research_stage_28",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:quantum_dot_self_assembly_reactor"
+    ]
+  },
+  "sends_telemetry_event": false
+}

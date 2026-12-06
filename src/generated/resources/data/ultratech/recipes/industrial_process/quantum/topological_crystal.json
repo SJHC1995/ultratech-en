@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 500,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:topological_target"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:topological_quantum_material"
+      }
+    }
+  ],
+  "machine": "topological_quantum_material_synthesis_furnace",
+  "processing_time": 380,
+  "results": [
+    {
+      "item": "ultratech:topological_quantum_crystal"
+    }
+  ]
+}

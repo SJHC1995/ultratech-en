@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 350,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:etched_silicon_wafer"
+      }
+    }
+  ],
+  "machine": "silicon_ion_implanter",
+  "processing_time": 260,
+  "results": [
+    {
+      "item": "ultratech:doped_silicon_wafer"
+    }
+  ]
+}

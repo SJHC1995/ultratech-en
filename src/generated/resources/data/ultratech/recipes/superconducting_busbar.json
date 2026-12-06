@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "C": {
+      "item": "ultratech:superconducting_solenoid_coil"
+    },
+    "F": {
+      "item": "ultratech:spacetime_mechanical_frame"
+    },
+    "T": {
+      "item": "ultratech:titanium_ingot"
+    }
+  },
+  "pattern": [
+    "CCC",
+    "FTF",
+    "CCC"
+  ],
+  "result": {
+    "count": 4,
+    "item": "ultratech:superconducting_busbar"
+  },
+  "show_notification": true
+}

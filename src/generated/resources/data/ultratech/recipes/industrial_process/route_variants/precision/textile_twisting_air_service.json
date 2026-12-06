@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 140,
+  "fluid_inputs": [
+    {
+      "amount": 100,
+      "fluid": "ultratech:pneumatic_service_air"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:fine_yarn"
+      }
+    }
+  ],
+  "integration_route": "precision_campus",
+  "machine": "twisting_machine",
+  "minimum_flops": 512,
+  "processing_time": 100,
+  "results": [
+    {
+      "item": "ultratech:ply_yarn"
+    }
+  ],
+  "unlock_stage": 16
+}

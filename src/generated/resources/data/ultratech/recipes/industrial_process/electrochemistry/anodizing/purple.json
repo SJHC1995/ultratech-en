@@ -1,0 +1,31 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 80,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:anodizing_electrolyte"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:aluminum_profile"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "minecraft:purple_dye"
+      }
+    }
+  ],
+  "machine": "anodizing_tank",
+  "processing_time": 160,
+  "results": [
+    {
+      "item": "ultratech:anodized_aluminum_purple"
+    }
+  ]
+}

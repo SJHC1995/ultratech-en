@@ -1,0 +1,46 @@
+{
+  "byproduct_percent": 0,
+  "destination_stage": 12,
+  "destination_system": "Plastic processing",
+  "energy_per_tick": 36,
+  "id": "chlorine_pvc",
+  "inputs": [
+    {
+      "amount": 300,
+      "fluid": "ultratech:ethylene"
+    },
+    {
+      "amount": 300,
+      "fluid": "ultratech:chlor_alkali_chlorine"
+    }
+  ],
+  "machines": [
+    "chlor_alkali_chlorination_reactor"
+  ],
+  "manual_fallback": "bio_based_chemical_feed",
+  "missing_endpoints": [],
+  "outputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:chlor_alkali_vinyl_chloride"
+    }
+  ],
+  "processing_time": 220,
+  "recovery_route": "off_gas_scrubbing",
+  "research_cost": 1200,
+  "source_stage": 12,
+  "source_system": "Chlor-alkali",
+  "spiral_progression": {
+    "auxiliary_module": "combustion_stabilizer_module",
+    "bottleneck": "fuel_throughput",
+    "breakthrough": "combustion_stability",
+    "crossing_reward": "combustion_legacy_upgrade",
+    "legacy_components": [
+      "steel_pressure_vessel",
+      "pressure_gauge"
+    ],
+    "output_multiplier_bps": 12000,
+    "terminal_feedback": false
+  },
+  "unlock_stage": 12
+}

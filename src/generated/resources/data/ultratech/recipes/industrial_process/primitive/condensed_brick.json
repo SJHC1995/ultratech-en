@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 0,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:simple_brick_embryo"
+      }
+    }
+  ],
+  "machine": "primitive_kiln",
+  "processing_time": 200,
+  "results": [
+    {
+      "item": "ultratech:condensed_brick"
+    }
+  ]
+}

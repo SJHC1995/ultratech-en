@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "ultratech:iron_bolt"
+    },
+    "C": {
+      "item": "ultratech:steel_casing"
+    },
+    "D": {
+      "item": "ultratech:research_data_stage_4"
+    },
+    "G": {
+      "item": "ultratech:bronze_gear"
+    },
+    "M": {
+      "item": "ultratech:windmill_tower"
+    },
+    "R": {
+      "item": "ultratech:steel_rod"
+    }
+  },
+  "pattern": [
+    "BGB",
+    "RMR",
+    "DCB"
+  ],
+  "result": {
+    "item": "ultratech:mechanical_gearbox"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/palm_saponification_kettle",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/palm_saponification_kettle"
+    },
+    "facing=south": {
+      "model": "ultratech:block/palm_saponification_kettle",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/palm_saponification_kettle",
+      "y": 270
+    }
+  }
+}

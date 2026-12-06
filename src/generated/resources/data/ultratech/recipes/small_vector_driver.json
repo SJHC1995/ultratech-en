@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:elite_cpu"
+    },
+    "H": {
+      "tag": "ultratech:future/casings/elite"
+    },
+    "M": {
+      "tag": "ultratech:future/magnetic_cores/elite"
+    },
+    "W": {
+      "tag": "ultratech:future/coils/elite"
+    }
+  },
+  "pattern": [
+    "HCH",
+    "WMW",
+    "HCH"
+  ],
+  "result": {
+    "item": "ultratech:small_vector_driver"
+  },
+  "show_notification": true
+}

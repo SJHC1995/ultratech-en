@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": {
+      "item": "ultratech:shadow_alloy_gear"
+    },
+    "R": {
+      "item": "ultratech:shadow_alloy_rod"
+    }
+  },
+  "pattern": [
+    " G ",
+    "GRG",
+    " G "
+  ],
+  "result": {
+    "item": "ultratech:shadow_gear_group"
+  },
+  "show_notification": true
+}

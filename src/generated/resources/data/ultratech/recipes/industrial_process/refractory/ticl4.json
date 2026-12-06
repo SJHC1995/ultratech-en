@@ -1,0 +1,32 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 54,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:chlor_alkali_chlorine"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:titanium_tetrachloride"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:titanium_concentrate"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:coke"
+      }
+    }
+  ],
+  "machine": "titanium_chlorination_furnace",
+  "processing_time": 260
+}

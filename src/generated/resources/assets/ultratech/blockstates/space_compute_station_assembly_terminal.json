@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/space_compute_station_assembly_terminal",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/space_compute_station_assembly_terminal"
+    },
+    "facing=south": {
+      "model": "ultratech:block/space_compute_station_assembly_terminal",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/space_compute_station_assembly_terminal",
+      "y": 270
+    }
+  }
+}

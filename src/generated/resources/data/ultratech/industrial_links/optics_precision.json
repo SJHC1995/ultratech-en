@@ -1,0 +1,51 @@
+{
+  "byproduct_percent": 0,
+  "destination_stage": 22,
+  "destination_system": "Laser processing, radar and quantum communications",
+  "energy_per_tick": 360,
+  "id": "optics_precision",
+  "inputs": [
+    {
+      "amount": 1,
+      "item": "ultratech:laser_crystal"
+    },
+    {
+      "amount": 1,
+      "item": "ultratech:ar_coated_optics"
+    }
+  ],
+  "machines": [
+    "laser_cladding_machine",
+    "microwave_radar_station"
+  ],
+  "manual_fallback": "powder_precision_parts",
+  "missing_endpoints": [],
+  "outputs": [
+    {
+      "amount": 1,
+      "item": "ultratech:laser_clad_component"
+    },
+    {
+      "amount": 1,
+      "item": "ultratech:microwave_radar_data"
+    }
+  ],
+  "processing_time": 300,
+  "recovery_route": "reject_material_recovery",
+  "research_cost": 2200,
+  "source_stage": 15,
+  "source_system": "Optics",
+  "spiral_progression": {
+    "auxiliary_module": "cryogenic_recirculation_module",
+    "bottleneck": "cryogenic_heat_leak",
+    "breakthrough": "coolant_recirculation",
+    "crossing_reward": "cryogenic_legacy_upgrade",
+    "legacy_components": [
+      "steel_pressure_vessel",
+      "copper_pipe"
+    ],
+    "output_multiplier_bps": 12000,
+    "terminal_feedback": false
+  },
+  "unlock_stage": 22
+}

@@ -1,0 +1,49 @@
+{
+  "byproduct_percent": 10,
+  "byproduct_recovery_route": "industrial_loops/biomass/pyrolysis",
+  "destination_stage": 12,
+  "destination_system": "Resin, adhesive and coating chemistry",
+  "energy_per_tick": 120,
+  "id": "tree_extract_chemicals",
+  "inputs": [
+    {
+      "amount": 300,
+      "fluid": "ultratech:crude_rosin"
+    },
+    {
+      "amount": 100,
+      "fluid": "ultratech:refined_turpentine"
+    }
+  ],
+  "machines": [
+    "rosin_refining_kettle",
+    "turpentine_rectifier",
+    "pine_adhesive_reactor"
+  ],
+  "manual_fallback": "palm_biodiesel",
+  "missing_endpoints": [],
+  "outputs": [
+    {
+      "amount": 2,
+      "item": "ultratech:pine_adhesive"
+    }
+  ],
+  "processing_time": 220,
+  "recovery_route": "biomass_and_black_liquor_recovery",
+  "research_cost": 1200,
+  "source_stage": 5,
+  "source_system": "Tree extraction",
+  "spiral_progression": {
+    "auxiliary_module": "combustion_stabilizer_module",
+    "bottleneck": "fuel_throughput",
+    "breakthrough": "combustion_stability",
+    "crossing_reward": "combustion_legacy_upgrade",
+    "legacy_components": [
+      "steel_pressure_vessel",
+      "pressure_gauge"
+    ],
+    "output_multiplier_bps": 12000,
+    "terminal_feedback": false
+  },
+  "unlock_stage": 12
+}

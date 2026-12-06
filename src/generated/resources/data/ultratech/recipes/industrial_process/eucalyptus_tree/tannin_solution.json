@@ -1,0 +1,26 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 70,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "minecraft:water"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 350,
+      "fluid": "ultratech:tannin_solution"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "ultratech:eucalyptus_bark"
+      }
+    }
+  ],
+  "machine": "eucalyptus_tannin_extraction_tank",
+  "processing_time": 250
+}

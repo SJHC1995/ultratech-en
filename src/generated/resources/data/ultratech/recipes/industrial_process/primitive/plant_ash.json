@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 0,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "tag": "minecraft:logs"
+      }
+    }
+  ],
+  "machine": "primitive_kiln",
+  "processing_time": 200,
+  "results": [
+    {
+      "item": "ultratech:plant_ash"
+    }
+  ]
+}

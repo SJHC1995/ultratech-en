@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/artificial_singularity_fabricator",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/artificial_singularity_fabricator"
+    },
+    "facing=south": {
+      "model": "ultratech:block/artificial_singularity_fabricator",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/artificial_singularity_fabricator",
+      "y": 270
+    }
+  }
+}

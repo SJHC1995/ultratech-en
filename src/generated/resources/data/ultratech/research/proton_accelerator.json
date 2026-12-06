@@ -1,0 +1,41 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.proton_accelerator.complete",
+    "research.ultratech.proton_accelerator.archive"
+  ],
+  "completion_key": "research.ultratech.proton_accelerator.complete",
+  "compute_cost": 48000000000000000000,
+  "intro_key": "research.ultratech.proton_accelerator.intro",
+  "introduction": [
+    "research.ultratech.proton_accelerator.intro",
+    "research.ultratech.proton_accelerator.intro_detail"
+  ],
+  "kind": "mainline",
+  "minimum_compute_per_tick": 4000000000000000,
+  "prerequisites": [
+    "stage:21",
+    "theory_fusion_41",
+    "theory_magnet_42"
+  ],
+  "preview_item": "ultratech:proton_accelerator",
+  "quote_key": "research.ultratech.proton_accelerator.quote",
+  "required_mods": [],
+  "research_id": "proton_accelerator",
+  "research_points": {
+    "base": 1000,
+    "factor": 69,
+    "total": 1073741825
+  },
+  "research_points_formula": "1000 * 69",
+  "researchable": true,
+  "stage": 22,
+  "stage_machine": true,
+  "technology_level": "12.1",
+  "theory": false,
+  "tier": "tier_3-1",
+  "title_key": "research.ultratech.proton_accelerator.title",
+  "unlock_recipes": [
+    "ultratech:proton_accelerator"
+  ]
+}

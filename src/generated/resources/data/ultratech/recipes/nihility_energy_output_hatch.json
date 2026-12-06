@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:nihility_machine_casing"
+    },
+    "F": {
+      "item": "ultratech:nihility_mechanical_frame"
+    },
+    "H": {
+      "item": "ultratech:nihility_machine_circuit_board"
+    }
+  },
+  "pattern": [
+    "CCC",
+    "CHC",
+    "CFC"
+  ],
+  "result": {
+    "item": "ultratech:nihility_energy_output_hatch"
+  },
+  "show_notification": true
+}

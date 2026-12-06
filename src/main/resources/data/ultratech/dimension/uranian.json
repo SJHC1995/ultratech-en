@@ -1,0 +1,11 @@
+{
+  "type": "ultratech:uranian",
+  "generator": {
+    "type": "ultratech:uranian",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "ultratech:uranian_ice_fields"
+    },
+    "salt": 20260711
+  }
+}

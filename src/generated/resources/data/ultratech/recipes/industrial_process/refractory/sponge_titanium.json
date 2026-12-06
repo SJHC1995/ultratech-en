@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 58,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:refined_titanium_tetrachloride"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:magnesium_ingot_cast"
+      }
+    }
+  ],
+  "machine": "kroll_reduction_vessel",
+  "processing_time": 280,
+  "results": [
+    {
+      "item": "ultratech:sponge_titanium"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_raw_chromium": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:raw_chromium"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:chromium_ingot_from_smelting_raw_chromium"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_raw_chromium",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:chromium_ingot_from_smelting_raw_chromium"
+    ]
+  },
+  "sends_telemetry_event": false
+}

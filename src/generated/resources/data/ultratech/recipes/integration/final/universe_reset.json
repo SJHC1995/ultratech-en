@@ -1,0 +1,45 @@
+{
+  "type": "ultratech:industrial_loop",
+  "energy_cost": 2000000000,
+  "inputs": {
+    "fluids": [
+      {
+        "amount": 64000,
+        "fluid": "ultratech:negative_energy_beam"
+      }
+    ],
+    "items": [
+      {
+        "count": 64,
+        "ingredient": {
+          "item": "ultratech:causal_loop"
+        }
+      },
+      {
+        "count": 64,
+        "ingredient": {
+          "item": "ultratech:space_topology_crystal"
+        }
+      },
+      {
+        "count": 64,
+        "ingredient": {
+          "item": "ultratech:cosmic_string_wire"
+        }
+      },
+      {
+        "count": 64,
+        "ingredient": {
+          "item": "ultratech:research_data_stage_30"
+        }
+      }
+    ]
+  },
+  "integration_link": "final_cosmic_projects",
+  "output": {
+    "item": "ultratech:universe_reset_device"
+  },
+  "processing_time": 3600,
+  "research_cost": 3000,
+  "unlock_stage": 30
+}

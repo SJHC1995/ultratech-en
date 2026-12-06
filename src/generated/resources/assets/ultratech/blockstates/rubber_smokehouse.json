@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/rubber_smokehouse",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/rubber_smokehouse"
+    },
+    "facing=south": {
+      "model": "ultratech:block/rubber_smokehouse",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/rubber_smokehouse",
+      "y": 270
+    }
+  }
+}

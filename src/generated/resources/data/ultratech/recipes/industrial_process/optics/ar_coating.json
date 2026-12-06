@@ -1,0 +1,31 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 350,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:optical_coating_precursor"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:optical_lens"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:optical_coating_target"
+      }
+    }
+  ],
+  "machine": "vacuum_coating_machine",
+  "processing_time": 320,
+  "results": [
+    {
+      "item": "ultratech:ar_coated_optics"
+    }
+  ]
+}

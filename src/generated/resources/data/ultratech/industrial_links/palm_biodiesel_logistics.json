@@ -1,0 +1,43 @@
+{
+  "byproduct_percent": 0,
+  "destination_stage": 10,
+  "destination_system": "Combustion logistics",
+  "energy_per_tick": 80,
+  "id": "palm_biodiesel_logistics",
+  "inputs": [
+    {
+      "amount": 100,
+      "fluid": "ultratech:palm_biodiesel"
+    }
+  ],
+  "machines": [
+    "piston_combustion_engine",
+    "turbo_combustion_engine"
+  ],
+  "manual_fallback": "palm_biodiesel",
+  "missing_endpoints": [],
+  "outputs": [
+    {
+      "amount": 1,
+      "item": "ultratech:piston_combustion_engine"
+    }
+  ],
+  "processing_time": 160,
+  "recovery_route": "biomass_and_black_liquor_recovery",
+  "research_cost": 1000,
+  "source_stage": 5,
+  "source_system": "Oil palm",
+  "spiral_progression": {
+    "auxiliary_module": "combustion_stabilizer_module",
+    "bottleneck": "fuel_throughput",
+    "breakthrough": "combustion_stability",
+    "crossing_reward": "combustion_legacy_upgrade",
+    "legacy_components": [
+      "steel_pressure_vessel",
+      "pressure_gauge"
+    ],
+    "output_multiplier_bps": 12000,
+    "terminal_feedback": false
+  },
+  "unlock_stage": 10
+}

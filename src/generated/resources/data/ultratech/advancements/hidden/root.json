@@ -1,0 +1,30 @@
+{
+  "criteria": {
+    "tick": {
+      "conditions": {},
+      "trigger": "minecraft:tick"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "background": "minecraft:textures/gui/advancements/backgrounds/stone.png",
+    "description": {
+      "translate": "advancements.ultratech.hidden.root.description"
+    },
+    "frame": "task",
+    "hidden": true,
+    "icon": {
+      "item": "ultratech:kilo_vision5"
+    },
+    "show_toast": false,
+    "title": {
+      "translate": "advancements.ultratech.hidden.root.title"
+    }
+  },
+  "requirements": [
+    [
+      "tick"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

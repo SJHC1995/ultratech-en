@@ -1,0 +1,23 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 250,
+  "fluid_inputs": [
+    {
+      "amount": 100,
+      "fluid": "ultratech:enriched_helium3_gas"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 100,
+      "fluid": "ultratech:liquid_helium3"
+    }
+  ],
+  "machine": "helium3_liquefier",
+  "processing_time": 240,
+  "results": [
+    {
+      "item": "ultratech:liquid_helium3_canister"
+    }
+  ]
+}

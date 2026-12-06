@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/cosmic_string_forge",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/cosmic_string_forge"
+    },
+    "facing=south": {
+      "model": "ultratech:block/cosmic_string_forge",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/cosmic_string_forge",
+      "y": 270
+    }
+  }
+}

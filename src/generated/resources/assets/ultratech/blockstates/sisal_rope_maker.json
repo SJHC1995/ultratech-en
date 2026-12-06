@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/sisal_rope_maker",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/sisal_rope_maker"
+    },
+    "facing=south": {
+      "model": "ultratech:block/sisal_rope_maker",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/sisal_rope_maker",
+      "y": 270
+    }
+  }
+}

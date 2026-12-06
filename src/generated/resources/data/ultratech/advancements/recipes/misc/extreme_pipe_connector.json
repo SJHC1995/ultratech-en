@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_silicon_carbide_seal": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:silicon_carbide_extreme_seal"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:extreme_pipe_connector"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_silicon_carbide_seal",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:extreme_pipe_connector"
+    ]
+  },
+  "sends_telemetry_event": false
+}

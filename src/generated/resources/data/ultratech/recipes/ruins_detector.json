@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "B": {
+      "item": "ultratech:iron_bolt"
+    },
+    "C": {
+      "item": "ultratech:basic_circuit"
+    },
+    "I": {
+      "item": "ultratech:iron_plate"
+    },
+    "P": {
+      "item": "minecraft:compass"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "S": {
+      "item": "ultratech:steel_ingot"
+    }
+  },
+  "pattern": [
+    "RCR",
+    "IPI",
+    "SBS"
+  ],
+  "result": {
+    "item": "ultratech:ruins_detector"
+  },
+  "show_notification": true
+}

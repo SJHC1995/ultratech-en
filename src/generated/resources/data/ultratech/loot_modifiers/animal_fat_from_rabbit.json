@@ -1,0 +1,12 @@
+{
+  "type": "ultratech:animal_fat",
+  "chance": 0.3,
+  "conditions": [
+    {
+      "condition": "forge:loot_table_id",
+      "loot_table_id": "minecraft:entities/rabbit"
+    }
+  ],
+  "max_count": 1,
+  "min_count": 1
+}

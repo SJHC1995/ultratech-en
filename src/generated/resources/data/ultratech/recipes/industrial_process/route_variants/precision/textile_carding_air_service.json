@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 160,
+  "fluid_inputs": [
+    {
+      "amount": 100,
+      "fluid": "ultratech:pneumatic_clean_air"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:opened_fiber"
+      }
+    }
+  ],
+  "integration_route": "precision_campus",
+  "machine": "fiber_carding_machine",
+  "minimum_flops": 512,
+  "processing_time": 106,
+  "results": [
+    {
+      "item": "ultratech:fiber_sliver"
+    }
+  ],
+  "unlock_stage": 16
+}

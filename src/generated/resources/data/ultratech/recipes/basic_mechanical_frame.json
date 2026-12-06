@@ -1,0 +1,32 @@
+{
+  "type": "ultratech:research_shaped",
+  "ingredient_counts": {
+    "C": 4,
+    "I": 4
+  },
+  "key": {
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "pattern": [
+    "ICI",
+    "C C",
+    "ICI"
+  ],
+  "prerequisite": {
+    "item": "minecraft:iron_ingot"
+  },
+  "research_cost": 16,
+  "research_data": {
+    "item": "ultratech:research_data_stage_4"
+  },
+  "result": {
+    "count": 2,
+    "item": "ultratech:basic_mechanical_frame"
+  },
+  "stage": 4
+}

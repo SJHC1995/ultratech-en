@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/ruins_detector",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/ruins_detector"
+    },
+    "facing=south": {
+      "model": "ultratech:block/ruins_detector",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/ruins_detector",
+      "y": 270
+    }
+  }
+}

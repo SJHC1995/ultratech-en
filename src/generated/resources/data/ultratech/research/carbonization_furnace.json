@@ -1,0 +1,39 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.carbonization_furnace.complete",
+    "research.ultratech.carbonization_furnace.archive"
+  ],
+  "completion_key": "research.ultratech.carbonization_furnace.complete",
+  "compute_cost": 96000000000000000,
+  "intro_key": "research.ultratech.carbonization_furnace.intro",
+  "introduction": [
+    "research.ultratech.carbonization_furnace.intro",
+    "research.ultratech.carbonization_furnace.intro_detail"
+  ],
+  "kind": "archive",
+  "minimum_compute_per_tick": 4000000000000,
+  "prerequisites": [
+    "stage:16"
+  ],
+  "preview_item": "ultratech:carbonization_furnace",
+  "quote_key": "research.ultratech.carbonization_furnace.quote",
+  "required_mods": [],
+  "research_id": "carbonization_furnace",
+  "research_points": {
+    "base": 1000,
+    "factor": 51,
+    "total": 51000
+  },
+  "research_points_formula": "1000 * 51",
+  "researchable": false,
+  "stage": 16,
+  "stage_machine": false,
+  "technology_level": "9.1",
+  "theory": true,
+  "tier": "tier_2-2",
+  "title_key": "research.ultratech.carbonization_furnace.title",
+  "unlock_recipes": [
+    "ultratech:carbonization_furnace"
+  ]
+}

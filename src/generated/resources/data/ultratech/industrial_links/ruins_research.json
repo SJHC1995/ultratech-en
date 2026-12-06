@@ -1,0 +1,42 @@
+{
+  "byproduct_percent": 0,
+  "destination_stage": 29,
+  "destination_system": "Research progression",
+  "energy_per_tick": 50000,
+  "id": "ruins_research",
+  "inputs": [
+    {
+      "amount": 1,
+      "item": "ultratech:lunar_tech_fragment"
+    }
+  ],
+  "machines": [
+    "artifact_analysis_terminal"
+  ],
+  "manual_fallback": "distributed_machine_cluster",
+  "missing_endpoints": [],
+  "outputs": [
+    {
+      "amount": 1,
+      "item": "ultratech:research_data_stage_25"
+    }
+  ],
+  "processing_time": 600,
+  "recovery_route": "maintenance_recovery",
+  "research_cost": 2900,
+  "source_stage": 21,
+  "source_system": "Space ruins and artifact analysis",
+  "spiral_progression": {
+    "auxiliary_module": "cryogenic_recirculation_module",
+    "bottleneck": "cryogenic_heat_leak",
+    "breakthrough": "coolant_recirculation",
+    "crossing_reward": "cryogenic_legacy_upgrade",
+    "legacy_components": [
+      "steel_pressure_vessel",
+      "copper_pipe"
+    ],
+    "output_multiplier_bps": 12000,
+    "terminal_feedback": false
+  },
+  "unlock_stage": 29
+}

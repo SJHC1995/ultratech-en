@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/turbo_combustion_engine",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/turbo_combustion_engine"
+    },
+    "facing=south": {
+      "model": "ultratech:block/turbo_combustion_engine",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/turbo_combustion_engine",
+      "y": 270
+    }
+  }
+}

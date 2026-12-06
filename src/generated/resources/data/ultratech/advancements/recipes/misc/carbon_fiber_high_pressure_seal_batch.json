@@ -1,0 +1,33 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_carbon_fiber_seal_material": {
+      "conditions": {
+        "items": [
+          {
+            "tag": "ultratech:future/seal_materials/carbon_fiber"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:carbon_fiber_high_pressure_seal_batch"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_carbon_fiber_seal_material",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:carbon_fiber_high_pressure_seal_batch"
+    ]
+  },
+  "sends_telemetry_event": false
+}

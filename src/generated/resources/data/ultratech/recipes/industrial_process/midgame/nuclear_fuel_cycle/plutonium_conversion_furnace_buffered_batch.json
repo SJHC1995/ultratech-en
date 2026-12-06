@@ -1,0 +1,22 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 750,
+  "fluid_inputs": [
+    {
+      "amount": 400,
+      "fluid": "ultratech:plutonium_solution"
+    }
+  ],
+  "machine": "plutonium_conversion_furnace",
+  "processing_time": 180,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:plutonium_dioxide"
+    },
+    {
+      "count": 2,
+      "item": "ultratech:vitrified_radioactive_waste"
+    }
+  ]
+}

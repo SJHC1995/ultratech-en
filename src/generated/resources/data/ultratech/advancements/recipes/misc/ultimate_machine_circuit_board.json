@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:ultimate_machine_circuit_board"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_ultimate_mechanical_frame": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:ultimate_mechanical_frame"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_ultimate_mechanical_frame",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:ultimate_machine_circuit_board"
+    ]
+  },
+  "sends_telemetry_event": false
+}

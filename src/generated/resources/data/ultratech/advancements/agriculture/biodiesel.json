@@ -1,0 +1,38 @@
+{
+  "parent": "ultratech:agriculture/palm_oil",
+  "criteria": {
+    "palm_biodiesel": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:palm_biodiesel"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.agriculture.biodiesel.description"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:palm_biodiesel"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.agriculture.biodiesel.title"
+    }
+  },
+  "requirements": [
+    [
+      "palm_biodiesel"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

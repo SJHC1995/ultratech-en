@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "ultratech:block/botanic_metallurgical_infuser_bottom",
+    "side": "ultratech:block/botanic_metallurgical_infuser",
+    "top": "ultratech:block/botanic_metallurgical_infuser_top"
+  }
+}

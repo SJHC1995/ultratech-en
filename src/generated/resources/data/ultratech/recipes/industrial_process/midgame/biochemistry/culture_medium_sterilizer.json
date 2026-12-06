@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 80,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:saccharified_liquor"
+      }
+    }
+  ],
+  "machine": "culture_medium_sterilizer",
+  "processing_time": 180,
+  "results": [
+    {
+      "item": "ultratech:sterile_culture_medium"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 300,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:quantum_dot_solvent"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 400,
+      "fluid": "ultratech:quantum_dot_colloid"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:quantum_dot_precursor"
+      }
+    }
+  ],
+  "machine": "quantum_dot_self_assembly_reactor",
+  "processing_time": 300,
+  "results": [
+    {
+      "item": "ultratech:quantum_dot_colloid_capsule"
+    }
+  ]
+}

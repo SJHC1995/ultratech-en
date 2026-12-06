@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "ultratech:nihility_blank_wafer"
+    },
+    "E": {
+      "item": "ultratech:nihility_etched_wafer"
+    },
+    "P": {
+      "item": "ultratech:cosmic_compute_processor"
+    },
+    "W": {
+      "item": "ultratech:nihility_alloy_wire"
+    }
+  },
+  "pattern": [
+    "EEE",
+    "EWP",
+    "EBE"
+  ],
+  "result": {
+    "item": "ultratech:nihility_compute_processor"
+  },
+  "show_notification": true
+}

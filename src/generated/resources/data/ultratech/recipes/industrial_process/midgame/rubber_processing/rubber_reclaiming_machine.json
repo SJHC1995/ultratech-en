@@ -1,0 +1,20 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 160,
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "ultratech:waste_rubber"
+      }
+    }
+  ],
+  "machine": "rubber_reclaiming_machine",
+  "processing_time": 240,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:reclaimed_rubber"
+    }
+  ]
+}

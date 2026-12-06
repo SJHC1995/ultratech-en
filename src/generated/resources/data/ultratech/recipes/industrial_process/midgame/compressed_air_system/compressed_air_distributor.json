@@ -1,0 +1,18 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 5,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:pneumatic_clean_air"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:pneumatic_clean_air"
+    }
+  ],
+  "machine": "compressed_air_distributor",
+  "processing_time": 60
+}

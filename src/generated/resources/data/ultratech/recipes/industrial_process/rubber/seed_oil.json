@@ -1,0 +1,20 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 14,
+  "fluid_results": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:rubber_seed_oil"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "ultratech:rubber_seed"
+      }
+    }
+  ],
+  "machine": "rubber_seed_oil_press",
+  "processing_time": 160
+}

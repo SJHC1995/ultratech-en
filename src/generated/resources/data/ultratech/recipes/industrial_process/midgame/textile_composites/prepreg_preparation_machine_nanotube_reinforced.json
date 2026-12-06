@@ -1,0 +1,34 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 80,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:composite_resin_matrix"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:heat_set_fabric"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:carbon_nanotube_film"
+      }
+    }
+  ],
+  "integration_link": "nano_specialty_materials",
+  "machine": "prepreg_preparation_machine",
+  "processing_time": 180,
+  "research_cost": 2200,
+  "results": [
+    {
+      "item": "ultratech:carbon_fiber_composite"
+    }
+  ],
+  "unlock_stage": 22
+}

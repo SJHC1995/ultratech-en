@@ -1,0 +1,22 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 28,
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "ultratech:cellulose_acetate"
+      }
+    }
+  ],
+  "integration_route": "biobased_industry",
+  "machine": "bioplastic_molder",
+  "minimum_flops": 4,
+  "processing_time": 360,
+  "results": [
+    {
+      "item": "ultratech:bioplastic_part"
+    }
+  ],
+  "unlock_stage": 8
+}

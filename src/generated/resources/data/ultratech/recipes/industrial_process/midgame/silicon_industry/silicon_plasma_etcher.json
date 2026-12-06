@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 280,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:photolithographic_wafer"
+      }
+    }
+  ],
+  "machine": "silicon_plasma_etcher",
+  "processing_time": 220,
+  "results": [
+    {
+      "item": "ultratech:etched_silicon_wafer"
+    }
+  ]
+}

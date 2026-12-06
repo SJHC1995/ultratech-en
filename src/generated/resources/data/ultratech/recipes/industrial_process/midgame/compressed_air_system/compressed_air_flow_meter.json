@@ -1,0 +1,18 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 20,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:pneumatic_service_air"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:pneumatic_service_air"
+    }
+  ],
+  "machine": "compressed_air_flow_meter",
+  "processing_time": 40
+}

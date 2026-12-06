@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "ultratech:silica_aerogel"
+    },
+    "C": {
+      "item": "ultratech:advanced_circuit"
+    },
+    "S": {
+      "item": "ultratech:steel_plate"
+    },
+    "T": {
+      "item": "ultratech:titanium_ingot"
+    }
+  },
+  "pattern": [
+    "ATA",
+    "SCS",
+    "ATA"
+  ],
+  "result": {
+    "count": 2,
+    "item": "ultratech:cryogenic_insulation_panel"
+  },
+  "show_notification": true
+}

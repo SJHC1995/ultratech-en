@@ -1,0 +1,202 @@
+{
+  "blocks": [
+    {
+      "type": "insulated_casing",
+      "allow_reinforced_casing": true,
+      "x": -1,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "type": "insulated_casing",
+      "allow_reinforced_casing": true,
+      "x": -1,
+      "y": 0,
+      "z": 1
+    },
+    {
+      "type": "insulated_casing",
+      "allow_reinforced_casing": true,
+      "x": -1,
+      "y": 0,
+      "z": 2
+    },
+    {
+      "type": "controller",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "type": "insulated_casing",
+      "allow_reinforced_casing": true,
+      "x": 0,
+      "y": 0,
+      "z": 1
+    },
+    {
+      "type": "insulated_casing",
+      "allow_reinforced_casing": true,
+      "x": 0,
+      "y": 0,
+      "z": 2
+    },
+    {
+      "type": "insulated_casing",
+      "allow_reinforced_casing": true,
+      "x": 1,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "type": "insulated_casing",
+      "allow_reinforced_casing": true,
+      "x": 1,
+      "y": 0,
+      "z": 1
+    },
+    {
+      "type": "insulated_casing",
+      "allow_reinforced_casing": true,
+      "x": 1,
+      "y": 0,
+      "z": 2
+    },
+    {
+      "type": "insulated_casing",
+      "allow_reinforced_casing": true,
+      "x": -1,
+      "y": 1,
+      "z": 0
+    },
+    {
+      "type": "insulated_casing",
+      "allow_reinforced_casing": true,
+      "x": -1,
+      "y": 1,
+      "z": 1
+    },
+    {
+      "type": "insulated_casing",
+      "allow_reinforced_casing": true,
+      "x": -1,
+      "y": 1,
+      "z": 2
+    },
+    {
+      "type": "insulated_casing",
+      "allow_reinforced_casing": true,
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    {
+      "type": "insulated_casing",
+      "allow_reinforced_casing": true,
+      "x": 0,
+      "y": 1,
+      "z": 1
+    },
+    {
+      "type": "insulated_casing",
+      "allow_reinforced_casing": true,
+      "x": 0,
+      "y": 1,
+      "z": 2
+    },
+    {
+      "type": "insulated_casing",
+      "allow_reinforced_casing": true,
+      "x": 1,
+      "y": 1,
+      "z": 0
+    },
+    {
+      "type": "insulated_casing",
+      "allow_reinforced_casing": true,
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    {
+      "type": "insulated_casing",
+      "allow_reinforced_casing": true,
+      "x": 1,
+      "y": 1,
+      "z": 2
+    },
+    {
+      "type": "insulated_casing",
+      "allow_reinforced_casing": true,
+      "x": -1,
+      "y": 2,
+      "z": 0
+    },
+    {
+      "type": "component",
+      "component": "machine_vent",
+      "x": -1,
+      "y": 2,
+      "z": 1
+    },
+    {
+      "type": "insulated_casing",
+      "allow_reinforced_casing": true,
+      "x": -1,
+      "y": 2,
+      "z": 2
+    },
+    {
+      "type": "insulated_casing",
+      "allow_reinforced_casing": true,
+      "x": 0,
+      "y": 2,
+      "z": 0
+    },
+    {
+      "type": "insulated_casing",
+      "allow_reinforced_casing": true,
+      "x": 0,
+      "y": 2,
+      "z": 1
+    },
+    {
+      "type": "insulated_casing",
+      "allow_reinforced_casing": true,
+      "x": 0,
+      "y": 2,
+      "z": 2
+    },
+    {
+      "type": "insulated_casing",
+      "allow_reinforced_casing": true,
+      "x": 1,
+      "y": 2,
+      "z": 0
+    },
+    {
+      "type": "component",
+      "component": "machine_circuitry",
+      "x": 1,
+      "y": 2,
+      "z": 1
+    },
+    {
+      "type": "insulated_casing",
+      "allow_reinforced_casing": true,
+      "x": 1,
+      "y": 2,
+      "z": 2
+    }
+  ],
+  "dimensions": {
+    "depth": 3,
+    "height": 3,
+    "width": 3
+  },
+  "id": "ultratech:molten_salt_electrolytic_cell",
+  "name": "Molten Salt Electrolytic Furnace",
+  "name_zh": "Melting salt electric furnaces",
+  "temperature_requirement_c": 800,
+  "tier": "elite"
+}

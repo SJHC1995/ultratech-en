@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "J": {
+      "item": "ultratech:compressed_air_joint"
+    },
+    "M": {
+      "item": "ultratech:polyethylene_pellet_petro"
+    }
+  },
+  "pattern": [
+    "M M",
+    "MJM",
+    "M M"
+  ],
+  "result": {
+    "count": 6,
+    "item": "ultratech:plastic_compressed_air_pipe"
+  },
+  "show_notification": true
+}

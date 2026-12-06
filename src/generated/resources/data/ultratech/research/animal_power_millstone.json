@@ -1,0 +1,37 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.animal_power_millstone.complete",
+    "research.ultratech.animal_power_millstone.archive"
+  ],
+  "completion_key": "research.ultratech.animal_power_millstone.complete",
+  "compute_cost": 9000,
+  "intro_key": "research.ultratech.animal_power_millstone.intro",
+  "introduction": [
+    "research.ultratech.animal_power_millstone.intro",
+    "research.ultratech.animal_power_millstone.intro_detail"
+  ],
+  "kind": "mainline",
+  "minimum_compute_per_tick": 0,
+  "prerequisites": [],
+  "preview_item": "ultratech:animal_power_millstone",
+  "quote_key": "research.ultratech.animal_power_millstone.quote",
+  "required_mods": [],
+  "research_id": "animal_power_millstone",
+  "research_points": {
+    "base": 0,
+    "factor": 1,
+    "total": 9000
+  },
+  "research_points_formula": "0 * 1",
+  "researchable": true,
+  "stage": 1,
+  "stage_machine": true,
+  "technology_level": "1.0",
+  "theory": false,
+  "tier": "tier_1-0",
+  "title_key": "research.ultratech.animal_power_millstone.title",
+  "unlock_recipes": [
+    "ultratech:animal_power_millstone"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "item": "ultratech:nihility_alloy_ingot"
+    },
+    "P": {
+      "item": "ultratech:nihility_alloy_plate"
+    }
+  },
+  "pattern": [
+    " P ",
+    "PIP",
+    " P "
+  ],
+  "result": {
+    "item": "ultratech:nihility_alloy_gear"
+  },
+  "show_notification": true
+}

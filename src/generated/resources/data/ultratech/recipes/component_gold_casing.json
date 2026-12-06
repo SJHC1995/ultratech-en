@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "item": "ultratech:gold_plate"
+    },
+    "R": {
+      "item": "ultratech:gold_ring"
+    },
+    "S": {
+      "item": "ultratech:gold_screw"
+    }
+  },
+  "pattern": [
+    "PSP",
+    "R R",
+    "PSP"
+  ],
+  "result": {
+    "count": 4,
+    "item": "ultratech:gold_casing"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "ultratech:block/magnetic_field_conductor"
+    }
+  }
+}

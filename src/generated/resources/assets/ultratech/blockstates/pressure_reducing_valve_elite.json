@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/pressure_reducing_valve_elite",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/pressure_reducing_valve_elite"
+    },
+    "facing=south": {
+      "model": "ultratech:block/pressure_reducing_valve_elite",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/pressure_reducing_valve_elite",
+      "y": 270
+    }
+  }
+}

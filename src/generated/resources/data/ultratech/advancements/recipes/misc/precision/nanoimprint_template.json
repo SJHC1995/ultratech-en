@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_nano_patterned_wafer": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:nano_patterned_wafer"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:precision/nanoimprint_template"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_nano_patterned_wafer",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:precision/nanoimprint_template"
+    ]
+  },
+  "sends_telemetry_event": false
+}

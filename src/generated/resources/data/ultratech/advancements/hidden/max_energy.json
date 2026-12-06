@@ -1,0 +1,68 @@
+{
+  "parent": "ultratech:hidden/root",
+  "criteria": {
+    "fe": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:dc_converter_station"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "su": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:kinetic_output_shaft"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "wireless": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:quantum_energy_link"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.hidden.max_energy.description"
+    },
+    "frame": "challenge",
+    "hidden": true,
+    "icon": {
+      "item": "ultratech:quantum_energy_link"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.hidden.max_energy.title"
+    }
+  },
+  "requirements": [
+    [
+      "su"
+    ],
+    [
+      "fe"
+    ],
+    [
+      "wireless"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

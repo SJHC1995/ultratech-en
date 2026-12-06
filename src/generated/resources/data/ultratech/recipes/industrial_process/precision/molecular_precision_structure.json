@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 520,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:molecular_feedstock"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:atomic_flat_wafer"
+      }
+    }
+  ],
+  "machine": "molecular_assembler",
+  "processing_time": 420,
+  "results": [
+    {
+      "item": "ultratech:molecular_precision_structure"
+    }
+  ]
+}

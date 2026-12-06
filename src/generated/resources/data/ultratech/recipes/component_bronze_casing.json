@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "item": "ultratech:bronze_plate"
+    },
+    "R": {
+      "item": "ultratech:bronze_ring"
+    },
+    "S": {
+      "item": "ultratech:bronze_screw"
+    }
+  },
+  "pattern": [
+    "PSP",
+    "R R",
+    "PSP"
+  ],
+  "result": {
+    "count": 4,
+    "item": "ultratech:bronze_casing"
+  },
+  "show_notification": true
+}

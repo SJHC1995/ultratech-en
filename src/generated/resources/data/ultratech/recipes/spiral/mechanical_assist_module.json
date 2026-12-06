@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": {
+      "item": "ultratech:iron_plate"
+    },
+    "G": {
+      "item": "ultratech:wooden_frame"
+    },
+    "I": {
+      "item": "ultratech:steel_ingot"
+    },
+    "W": {
+      "item": "ultratech:wooden_gear"
+    }
+  },
+  "pattern": [
+    "WGW",
+    "FIF",
+    "WGW"
+  ],
+  "result": {
+    "item": "ultratech:mechanical_assist_module"
+  },
+  "show_notification": true
+}

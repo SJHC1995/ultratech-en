@@ -1,0 +1,22 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 150,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "minecraft:water"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 330,
+      "fluid": "ultratech:chlor_alkali_hydrogen"
+    },
+    {
+      "amount": 165,
+      "fluid": "ultratech:electrochemical_oxygen"
+    }
+  ],
+  "machine": "water_electrolyzer",
+  "processing_time": 200
+}

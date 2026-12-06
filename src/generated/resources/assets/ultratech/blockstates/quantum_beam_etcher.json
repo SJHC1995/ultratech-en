@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/quantum_beam_etcher",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/quantum_beam_etcher"
+    },
+    "facing=south": {
+      "model": "ultratech:block/quantum_beam_etcher",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/quantum_beam_etcher",
+      "y": 270
+    }
+  }
+}

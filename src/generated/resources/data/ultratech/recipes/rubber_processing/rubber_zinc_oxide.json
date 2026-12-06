@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:white_dye"
+    },
+    {
+      "item": "ultratech:zinc_oxide"
+    }
+  ],
+  "result": {
+    "count": 2,
+    "item": "ultratech:rubber_zinc_oxide"
+  }
+}

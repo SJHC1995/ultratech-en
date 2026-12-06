@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 720,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:photoresist_solution"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:multiphoton_resin"
+      }
+    }
+  ],
+  "machine": "multiphoton_polymerization_3d_printer",
+  "processing_time": 460,
+  "results": [
+    {
+      "item": "ultratech:micro_3d_structure"
+    }
+  ]
+}

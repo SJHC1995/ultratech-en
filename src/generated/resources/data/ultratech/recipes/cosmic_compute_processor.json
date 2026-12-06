@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "ultratech:cosmic_blank_wafer"
+    },
+    "E": {
+      "item": "ultratech:cosmic_etched_wafer"
+    },
+    "P": {
+      "item": "ultratech:spacetime_compute_processor"
+    },
+    "W": {
+      "item": "ultratech:cosmic_alloy_wire"
+    }
+  },
+  "pattern": [
+    "EEE",
+    "EWP",
+    "EBE"
+  ],
+  "result": {
+    "item": "ultratech:cosmic_compute_processor"
+  },
+  "show_notification": true
+}

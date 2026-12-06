@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/ion_beam_assisted_coater",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/ion_beam_assisted_coater"
+    },
+    "facing=south": {
+      "model": "ultratech:block/ion_beam_assisted_coater",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/ion_beam_assisted_coater",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 352,
+  "fluid_inputs": [
+    {
+      "amount": 150,
+      "fluid": "ultratech:high_pressure_steam"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:rubber_precured_blank"
+      }
+    }
+  ],
+  "integration_route": "electrochemical_polymer",
+  "machine": "plate_vulcanizer",
+  "minimum_flops": 32,
+  "processing_time": 160,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:vulcanized_rubber_seal"
+    },
+    {
+      "item": "ultratech:vulcanized_rubber_sheet"
+    }
+  ],
+  "unlock_stage": 12
+}

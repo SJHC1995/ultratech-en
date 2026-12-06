@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "ultratech:hall_magnetic_field_sensor"
+    },
+    "C": {
+      "item": "ultratech:advanced_circuit"
+    },
+    "R": {
+      "item": "ultratech:relay_logic_controller"
+    },
+    "S": {
+      "item": "ultratech:steel_plate"
+    },
+    "W": {
+      "item": "ultratech:silver_wire"
+    }
+  },
+  "pattern": [
+    "SAS",
+    "CRC",
+    "SWS"
+  ],
+  "result": {
+    "item": "ultratech:probe_transceiver_terminal"
+  },
+  "show_notification": true
+}

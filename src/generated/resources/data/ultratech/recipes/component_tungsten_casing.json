@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "item": "ultratech:tungsten_plate"
+    },
+    "R": {
+      "item": "ultratech:tungsten_ring"
+    },
+    "S": {
+      "item": "ultratech:tungsten_screw"
+    }
+  },
+  "pattern": [
+    "PSP",
+    "R R",
+    "PSP"
+  ],
+  "result": {
+    "count": 4,
+    "item": "ultratech:tungsten_casing"
+  },
+  "show_notification": true
+}

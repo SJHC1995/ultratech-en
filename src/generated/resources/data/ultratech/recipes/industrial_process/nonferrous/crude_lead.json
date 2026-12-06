@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 42,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:lead_sinter"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:coke"
+      }
+    }
+  ],
+  "machine": "mineral_blast_furnace",
+  "processing_time": 240,
+  "results": [
+    {
+      "item": "ultratech:crude_lead"
+    },
+    {
+      "item": "ultratech:lead_anode_slime"
+    }
+  ]
+}

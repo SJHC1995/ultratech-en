@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "ultratech:iron_bolt"
+    },
+    "D": {
+      "item": "ultratech:research_data_stage_3"
+    },
+    "F": {
+      "item": "ultratech:wooden_frame"
+    },
+    "G": {
+      "item": "ultratech:wooden_gear"
+    },
+    "M": {
+      "item": "ultratech:water_wheel"
+    },
+    "R": {
+      "item": "ultratech:wooden_rotor"
+    },
+    "W": {
+      "item": "ultratech:belt_drive_wheel"
+    }
+  },
+  "pattern": [
+    "FRF",
+    "GMW",
+    "RDB"
+  ],
+  "result": {
+    "item": "ultratech:windmill_tower"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Strange Matter Compressor",
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "free"
+  },
+  "model_identifier": "ultratech:strange_matter_compressor",
+  "industrial_design_brief": {
+    "scale": "single block footprint, oversized industrial silhouette",
+    "dimensions_px": {
+      "width": 26,
+      "height": 24,
+      "depth": 26
+    },
+    "rotational_symmetry": "C4",
+    "realism_notes": "diamond anvil cage squeezing iridescent core",
+    "mandatory_details": [
+      "service skid/base rails",
+      "maintenance hatch",
+      "bolted panel seams",
+      "pipes or busbars",
+      "stage-appropriate core mechanism",
+      "wear/grime on metal texture"
+    ],
+    "family": "exotic",
+    "stage": 26
+  },
+  "colors": [
+    "#15484B",
+    "#80FFE8"
+  ],
+  "elements_count": 20
+}

@@ -1,0 +1,193 @@
+{
+  "type": "ultratech:space_compute_station_assembly",
+  "compute_cost": 120000,
+  "energy_cost": 800000,
+  "materials": [
+    {
+      "count": 2,
+      "group": "compute",
+      "ingredient": {
+        "item": "ultratech:basic_compute_processor"
+      }
+    },
+    {
+      "count": 6,
+      "group": "structure",
+      "ingredient": {
+        "item": "ultratech:aluminum_casing"
+      }
+    },
+    {
+      "count": 4,
+      "group": "structure",
+      "ingredient": {
+        "item": "ultratech:aluminum_plate"
+      }
+    },
+    {
+      "count": 4,
+      "group": "structure",
+      "ingredient": {
+        "item": "ultratech:integrated_structure_frame"
+      }
+    },
+    {
+      "count": 2,
+      "group": "structure",
+      "ingredient": {
+        "item": "ultratech:installation_base"
+      }
+    },
+    {
+      "count": 4,
+      "group": "electronics",
+      "ingredient": {
+        "item": "ultratech:basic_blank_wafer"
+      }
+    },
+    {
+      "count": 2,
+      "group": "electronics",
+      "ingredient": {
+        "item": "ultratech:basic_cpu"
+      }
+    },
+    {
+      "count": 1,
+      "group": "electronics",
+      "ingredient": {
+        "item": "ultratech:basic_nic"
+      }
+    },
+    {
+      "count": 1,
+      "group": "electronics",
+      "ingredient": {
+        "item": "ultratech:relay_logic_controller"
+      }
+    },
+    {
+      "count": 4,
+      "group": "energy",
+      "ingredient": {
+        "item": "ultratech:solar_wing"
+      }
+    },
+    {
+      "count": 2,
+      "group": "energy",
+      "ingredient": {
+        "item": "ultratech:battery_bank"
+      }
+    },
+    {
+      "count": 1,
+      "group": "energy",
+      "ingredient": {
+        "item": "ultratech:power_management_unit"
+      }
+    },
+    {
+      "count": 2,
+      "group": "communication",
+      "ingredient": {
+        "item": "ultratech:omnidirectional_antenna"
+      }
+    },
+    {
+      "count": 1,
+      "group": "communication",
+      "ingredient": {
+        "item": "ultratech:transceiver_module"
+      }
+    },
+    {
+      "count": 4,
+      "group": "thermal",
+      "ingredient": {
+        "item": "ultratech:insulation_layer"
+      }
+    },
+    {
+      "count": 2,
+      "group": "thermal",
+      "ingredient": {
+        "item": "ultratech:basic_heat_pipe"
+      }
+    },
+    {
+      "count": 4,
+      "group": "thermal",
+      "ingredient": {
+        "item": "ultratech:insulation_layer"
+      }
+    },
+    {
+      "count": 64,
+      "group": "fastener",
+      "ingredient": {
+        "item": "ultratech:stainless_steel_bolt"
+      }
+    },
+    {
+      "count": 64,
+      "group": "fastener",
+      "ingredient": {
+        "item": "ultratech:stainless_steel_nut"
+      }
+    },
+    {
+      "count": 128,
+      "group": "fastener",
+      "ingredient": {
+        "item": "ultratech:stainless_steel_washer"
+      }
+    },
+    {
+      "count": 48,
+      "group": "seal",
+      "ingredient": {
+        "item": "ultratech:silicone_low_pressure_seal"
+      }
+    },
+    {
+      "count": 32,
+      "group": "wiring",
+      "ingredient": {
+        "item": "ultratech:power_harness"
+      }
+    },
+    {
+      "count": 16,
+      "group": "wiring",
+      "ingredient": {
+        "item": "ultratech:signal_harness"
+      }
+    },
+    {
+      "count": 4,
+      "group": "wiring",
+      "ingredient": {
+        "item": "ultratech:waveguide"
+      }
+    },
+    {
+      "count": 2,
+      "group": "propulsion",
+      "ingredient": {
+        "item": "ultratech:attitude_thruster"
+      }
+    },
+    {
+      "count": 1,
+      "group": "propulsion",
+      "ingredient": {
+        "item": "ultratech:propellant_tank"
+      }
+    }
+  ],
+  "result": {
+    "item": "ultratech:tier1_space_compute_station_assembly_package"
+  },
+  "tier": 1
+}

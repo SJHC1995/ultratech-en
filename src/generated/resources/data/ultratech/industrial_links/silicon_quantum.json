@@ -1,0 +1,52 @@
+{
+  "byproduct_percent": 0,
+  "destination_stage": 22,
+  "destination_system": "Quantum industry",
+  "energy_per_tick": 520,
+  "id": "silicon_quantum",
+  "inputs": [
+    {
+      "amount": 1,
+      "item": "ultratech:deposited_silicon_wafer"
+    },
+    {
+      "amount": 1,
+      "item": "ultratech:independent_packaged_chip"
+    }
+  ],
+  "machines": [
+    "quantum_electron_beam_lithography_system",
+    "quantum_sensor_packager",
+    "quantum_communication_module_assembler"
+  ],
+  "manual_fallback": "powder_precision_parts",
+  "missing_endpoints": [],
+  "outputs": [
+    {
+      "amount": 1,
+      "item": "ultratech:quantum_sensor"
+    },
+    {
+      "amount": 1,
+      "item": "ultratech:quantum_communication_module"
+    }
+  ],
+  "processing_time": 360,
+  "recovery_route": "reject_material_recovery",
+  "research_cost": 2200,
+  "source_stage": 16,
+  "source_system": "Silicon semiconductor",
+  "spiral_progression": {
+    "auxiliary_module": "cryogenic_recirculation_module",
+    "bottleneck": "cryogenic_heat_leak",
+    "breakthrough": "coolant_recirculation",
+    "crossing_reward": "cryogenic_legacy_upgrade",
+    "legacy_components": [
+      "steel_pressure_vessel",
+      "copper_pipe"
+    ],
+    "output_multiplier_bps": 12000,
+    "terminal_feedback": false
+  },
+  "unlock_stage": 22
+}

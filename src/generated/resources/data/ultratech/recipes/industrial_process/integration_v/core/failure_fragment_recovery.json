@@ -1,0 +1,23 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 24000,
+  "ingredients": [
+    {
+      "count": 5,
+      "ingredient": {
+        "item": "ultratech:infusion_failure_fragment"
+      }
+    }
+  ],
+  "integration_route": "three_domain_infusion",
+  "machine": "hematic_rendering_tower",
+  "minimum_flops": 8192,
+  "processing_time": 360,
+  "results": [
+    {
+      "count": 4,
+      "item": "ultratech:infusion_substrate"
+    }
+  ],
+  "unlock_stage": 18
+}

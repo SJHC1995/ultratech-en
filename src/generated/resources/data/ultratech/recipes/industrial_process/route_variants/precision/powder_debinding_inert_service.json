@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 360,
+  "fluid_inputs": [
+    {
+      "amount": 100,
+      "fluid": "ultratech:high_purity_nitrogen"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:powder_injection_molded_part"
+      }
+    }
+  ],
+  "integration_route": "precision_campus",
+  "machine": "pim_debinding_furnace",
+  "minimum_flops": 512,
+  "processing_time": 160,
+  "results": [
+    {
+      "item": "ultratech:debound_powder_part"
+    }
+  ],
+  "unlock_stage": 16
+}

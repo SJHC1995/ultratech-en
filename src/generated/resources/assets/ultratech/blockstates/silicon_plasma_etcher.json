@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/silicon_plasma_etcher",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/silicon_plasma_etcher"
+    },
+    "facing=south": {
+      "model": "ultratech:block/silicon_plasma_etcher",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/silicon_plasma_etcher",
+      "y": 270
+    }
+  }
+}

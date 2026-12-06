@@ -1,0 +1,26 @@
+{
+  "type": "ultratech:industrial_loop",
+  "byproducts": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:pyrolysis_gas"
+    }
+  ],
+  "energy_cost": 7920,
+  "inputs": {
+    "items": [
+      {
+        "count": 2,
+        "ingredient": {
+          "item": "ultratech:lignin"
+        }
+      }
+    ]
+  },
+  "loop_condition": "recipe.ultratech.industrial_loop.biomass.pyrolysis.condition",
+  "output": {
+    "count": 2,
+    "item": "ultratech:biochar"
+  },
+  "processing_time": 220
+}

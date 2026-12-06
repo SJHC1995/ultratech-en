@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_loop",
+  "energy_cost": 80000000,
+  "inputs": {
+    "items": [
+      {
+        "count": 4,
+        "ingredient": {
+          "item": "ultratech:waste_particle"
+        }
+      },
+      {
+        "count": 2,
+        "ingredient": {
+          "item": "ultratech:dimensional_fragment"
+        }
+      }
+    ]
+  },
+  "loop_condition": "recipe.ultratech.industrial_loop.recovery.endgame_matter_reclaim.condition",
+  "output": {
+    "item": "ultratech:high_purity_single_crystal"
+  },
+  "processing_time": 1200
+}

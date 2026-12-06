@@ -1,0 +1,37 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 130,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:high_purity_water"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 50,
+      "fluid": "ultratech:enzyme_solution"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:titanium_dioxide_precursor"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:catalyst_dopant"
+      }
+    }
+  ],
+  "machine": "photocatalyst_preparation_system",
+  "processing_time": 240,
+  "results": [
+    {
+      "item": "ultratech:photocatalyst"
+    }
+  ]
+}

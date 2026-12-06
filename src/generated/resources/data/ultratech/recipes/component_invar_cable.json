@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "item": "ultratech:invar_plate"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "pattern": [
+    "RPR",
+    "PPP",
+    "RPR"
+  ],
+  "result": {
+    "count": 4,
+    "item": "ultratech:invar_cable"
+  },
+  "show_notification": true
+}

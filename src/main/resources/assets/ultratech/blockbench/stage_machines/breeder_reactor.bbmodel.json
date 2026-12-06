@@ -1,0 +1,33 @@
+{
+  "name": "Breeder Reactor",
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "free"
+  },
+  "model_identifier": "ultratech:breeder_reactor",
+  "industrial_design_brief": {
+    "scale": "single block footprint, oversized industrial silhouette",
+    "dimensions_px": {
+      "width": 24,
+      "height": 28,
+      "depth": 24
+    },
+    "rotational_symmetry": "C4",
+    "realism_notes": "dual core breeder shell with neutron reflector bands",
+    "mandatory_details": [
+      "service skid/base rails",
+      "maintenance hatch",
+      "bolted panel seams",
+      "pipes or busbars",
+      "stage-appropriate core mechanism",
+      "wear/grime on metal texture"
+    ],
+    "family": "nuclear",
+    "stage": 18
+  },
+  "colors": [
+    "#596151",
+    "#C6FF58"
+  ],
+  "elements_count": 20
+}

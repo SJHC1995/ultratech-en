@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:nihility_machine_circuit_board"
+    },
+    "F": {
+      "item": "ultratech:nihility_mechanical_frame"
+    },
+    "X": {
+      "item": "ultratech:graviton_beam"
+    },
+    "Y": {
+      "item": "ultratech:compressed_alloy_block"
+    }
+  },
+  "pattern": [
+    "FCF",
+    "XYX",
+    "FCF"
+  ],
+  "result": {
+    "item": "ultratech:casimir_industrial_array"
+  },
+  "show_notification": true
+}

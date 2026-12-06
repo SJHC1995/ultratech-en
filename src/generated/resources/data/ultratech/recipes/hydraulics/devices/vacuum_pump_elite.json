@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "C": {
+      "item": "ultratech:elite_cpu"
+    },
+    "G": {
+      "item": "ultratech:titanium_gear"
+    },
+    "P": {
+      "item": "ultratech:titanium_plate"
+    },
+    "V": {
+      "item": "ultratech:titanium_standard_pipe"
+    },
+    "W": {
+      "item": "ultratech:copper_wire"
+    }
+  },
+  "pattern": [
+    "PWP",
+    "GCG",
+    "PVP"
+  ],
+  "result": {
+    "item": "ultratech:vacuum_pump_elite"
+  },
+  "show_notification": true
+}

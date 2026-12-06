@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "M": {
+      "tag": "ultratech:future/seal_materials/metal_graphite"
+    },
+    "P": {
+      "tag": "ultratech:future/pressure_frames/extreme"
+    }
+  },
+  "pattern": [
+    "MPM",
+    "P P",
+    "MPM"
+  ],
+  "result": {
+    "count": 4,
+    "item": "ultratech:metal_graphite_extreme_seal"
+  },
+  "show_notification": true
+}

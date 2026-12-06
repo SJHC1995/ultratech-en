@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_superconducting_film": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:superconducting_film"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:quantum/superconducting_resonator"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_superconducting_film",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:quantum/superconducting_resonator"
+    ]
+  },
+  "sends_telemetry_event": false
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "A": {
+      "item": "ultratech:endgame_nihility_alloy"
+    },
+    "C": {
+      "item": "ultratech:endgame_nihility_cable"
+    },
+    "X": {
+      "item": "ultratech:endgame_spacetime_crystal"
+    }
+  },
+  "pattern": [
+    "A",
+    "X",
+    "C"
+  ],
+  "result": {
+    "item": "ultratech:nihility_shovel"
+  },
+  "show_notification": true
+}

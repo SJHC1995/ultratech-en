@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/sisal_loom",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/sisal_loom"
+    },
+    "facing=south": {
+      "model": "ultratech:block/sisal_loom",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/sisal_loom",
+      "y": 270
+    }
+  }
+}

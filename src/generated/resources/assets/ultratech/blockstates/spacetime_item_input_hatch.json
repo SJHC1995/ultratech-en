@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/spacetime_item_input_hatch",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/spacetime_item_input_hatch"
+    },
+    "facing=south": {
+      "model": "ultratech:block/spacetime_item_input_hatch",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/spacetime_item_input_hatch",
+      "y": 270
+    }
+  }
+}

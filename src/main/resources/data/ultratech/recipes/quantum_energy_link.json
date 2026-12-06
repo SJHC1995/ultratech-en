@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "QEQ",
+    "ESE",
+    "QEQ"
+  ],
+  "key": {
+    "Q": {
+      "item": "ultratech:quantum_toroidal_coil"
+    },
+    "E": {
+      "item": "minecraft:ender_eye"
+    },
+    "S": {
+      "item": "ultratech:endgame_spacetime_crystal"
+    }
+  },
+  "result": {
+    "item": "ultratech:quantum_energy_link"
+  }
+}

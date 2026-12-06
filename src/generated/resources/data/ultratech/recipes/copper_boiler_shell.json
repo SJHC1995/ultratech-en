@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "ultratech:copper_bolt"
+    },
+    "P": {
+      "item": "ultratech:copper_plate"
+    }
+  },
+  "pattern": [
+    "PPP",
+    "B B",
+    "PPP"
+  ],
+  "result": {
+    "item": "ultratech:copper_boiler_shell"
+  },
+  "show_notification": true
+}

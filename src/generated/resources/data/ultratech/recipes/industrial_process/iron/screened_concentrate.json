@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 12,
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "ultratech:crushed_iron_ore"
+      }
+    }
+  ],
+  "machine": "iron_screening_machine",
+  "processing_time": 120,
+  "results": [
+    {
+      "item": "ultratech:screened_iron_concentrate"
+    }
+  ]
+}

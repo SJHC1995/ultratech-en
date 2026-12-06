@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "tag": "ultratech:future/pipes/ultra_high_pressure"
+    },
+    "F": {
+      "item": "ultratech:tungsten_bolt"
+    },
+    "M": {
+      "tag": "ultratech:future/connector_housings/pipe_connector"
+    },
+    "S": {
+      "item": "ultratech:diamond_ultra_high_pressure_seal"
+    }
+  },
+  "pattern": [
+    "FSF",
+    "CMC",
+    "FSF"
+  ],
+  "result": {
+    "item": "ultratech:ultra_high_pressure_pipe_connector"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,31 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 58,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:fluoride_tantalum_solution"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:raw_niobium"
+      }
+    }
+  ],
+  "machine": "fluoride_extraction_column",
+  "processing_time": 260,
+  "results": [
+    {
+      "item": "ultratech:niobium_hydroxide"
+    },
+    {
+      "item": "ultratech:niobium_pentoxide"
+    },
+    {
+      "item": "ultratech:niobium_metal"
+    }
+  ]
+}

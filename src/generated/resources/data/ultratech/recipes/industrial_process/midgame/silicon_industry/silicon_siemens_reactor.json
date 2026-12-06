@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 600,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:silicon_process_powder"
+      }
+    }
+  ],
+  "machine": "silicon_siemens_reactor",
+  "processing_time": 360,
+  "results": [
+    {
+      "item": "ultratech:polysilicon_rod"
+    }
+  ]
+}

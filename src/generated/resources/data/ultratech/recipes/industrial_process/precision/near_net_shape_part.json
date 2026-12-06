@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 760,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:stress_forming_powder"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:high_precision_cavity"
+      }
+    }
+  ],
+  "machine": "stress_field_forming_machine",
+  "processing_time": 440,
+  "results": [
+    {
+      "item": "ultratech:near_net_shape_part"
+    }
+  ]
+}

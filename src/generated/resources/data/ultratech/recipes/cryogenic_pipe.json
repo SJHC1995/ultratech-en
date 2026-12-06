@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "C": {
+      "item": "ultratech:superconducting_solenoid_coil"
+    },
+    "P": {
+      "item": "ultratech:titanium_ingot"
+    },
+    "T": {
+      "item": "minecraft:copper_ingot"
+    }
+  },
+  "pattern": [
+    "PCP",
+    "PTP",
+    "PCP"
+  ],
+  "result": {
+    "count": 4,
+    "item": "ultratech:cryogenic_pipe"
+  },
+  "show_notification": true
+}

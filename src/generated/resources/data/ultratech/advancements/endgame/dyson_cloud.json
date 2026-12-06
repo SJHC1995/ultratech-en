@@ -1,0 +1,38 @@
+{
+  "parent": "ultratech:endgame/endgame_material",
+  "criteria": {
+    "cosmic_alloy": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:cosmic_alloy_ingot"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.endgame.dyson_cloud.description"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:cosmic_alloy_ingot"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.endgame.dyson_cloud.title"
+    }
+  },
+  "requirements": [
+    [
+      "cosmic_alloy"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

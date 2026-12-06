@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "ultratech:iron_bolt"
+    },
+    "C": {
+      "item": "ultratech:copper_wire"
+    },
+    "D": {
+      "item": "ultratech:advanced_circuit"
+    },
+    "H": {
+      "item": "ultratech:steel_pressure_vessel"
+    },
+    "M": {
+      "item": "ultratech:photovoltaic_matrix"
+    },
+    "P": {
+      "item": "ultratech:copper_pipe"
+    },
+    "R": {
+      "item": "ultratech:research_data_stage_16"
+    },
+    "W": {
+      "item": "ultratech:silicon_wafer"
+    }
+  },
+  "pattern": [
+    "PCP",
+    "HMW",
+    "RDB"
+  ],
+  "result": {
+    "item": "ultratech:solar_thermal_collector"
+  },
+  "show_notification": true
+}

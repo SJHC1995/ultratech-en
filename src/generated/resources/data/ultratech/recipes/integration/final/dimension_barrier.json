@@ -1,0 +1,33 @@
+{
+  "type": "ultratech:industrial_loop",
+  "energy_cost": 1500000000,
+  "inputs": {
+    "fluids": [
+      {
+        "amount": 16000,
+        "fluid": "ultratech:negative_energy_beam"
+      }
+    ],
+    "items": [
+      {
+        "count": 8,
+        "ingredient": {
+          "item": "ultratech:closed_loop_space_node"
+        }
+      },
+      {
+        "count": 64,
+        "ingredient": {
+          "item": "ultratech:pure_state_matter"
+        }
+      }
+    ]
+  },
+  "integration_link": "final_cosmic_projects",
+  "output": {
+    "item": "ultratech:dimension_barrier_projector"
+  },
+  "processing_time": 2400,
+  "research_cost": 3000,
+  "unlock_stage": 30
+}

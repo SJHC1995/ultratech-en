@@ -1,0 +1,18 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 40,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:pine_wood_pulp"
+    }
+  ],
+  "machine": "pine_paper_former",
+  "processing_time": 150,
+  "results": [
+    {
+      "count": 4,
+      "item": "ultratech:pine_paper"
+    }
+  ]
+}

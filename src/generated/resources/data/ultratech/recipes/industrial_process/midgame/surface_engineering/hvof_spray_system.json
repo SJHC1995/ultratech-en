@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 300,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:thermal_sprayed_component"
+      }
+    }
+  ],
+  "machine": "hvof_spray_system",
+  "processing_time": 280,
+  "results": [
+    {
+      "item": "ultratech:hvof_coated_component"
+    }
+  ]
+}

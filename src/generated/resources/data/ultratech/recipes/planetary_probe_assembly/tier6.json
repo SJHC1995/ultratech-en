@@ -1,0 +1,109 @@
+{
+  "type": "ultratech:planetary_probe_assembly",
+  "compute_cost": 56250000,
+  "energy_cost": 163840000,
+  "materials": [
+    {
+      "count": 6,
+      "group": "structure",
+      "ingredient": {
+        "item": "ultratech:zirconium_alloy_casing"
+      }
+    },
+    {
+      "count": 8,
+      "group": "electronics",
+      "ingredient": {
+        "item": "ultratech:spacetime_blank_wafer"
+      }
+    },
+    {
+      "count": 6,
+      "group": "communication",
+      "ingredient": {
+        "item": "ultratech:omnidirectional_antenna"
+      }
+    },
+    {
+      "count": 4,
+      "group": "communication",
+      "ingredient": {
+        "item": "ultratech:directional_antenna"
+      }
+    },
+    {
+      "count": 5,
+      "group": "communication",
+      "ingredient": {
+        "item": "ultratech:transceiver_module"
+      }
+    },
+    {
+      "count": 6,
+      "group": "energy",
+      "ingredient": {
+        "item": "ultratech:quantum_solar_wing"
+      }
+    },
+    {
+      "count": 6,
+      "group": "energy",
+      "ingredient": {
+        "item": "ultratech:battery_bank"
+      }
+    },
+    {
+      "count": 12,
+      "group": "propulsion",
+      "ingredient": {
+        "item": "ultratech:attitude_thruster"
+      }
+    },
+    {
+      "count": 6,
+      "group": "propulsion",
+      "ingredient": {
+        "item": "ultratech:propellant_tank"
+      }
+    },
+    {
+      "count": 48,
+      "group": "wiring",
+      "ingredient": {
+        "item": "ultratech:quantum_cable_harness"
+      }
+    },
+    {
+      "count": 192,
+      "group": "fastener",
+      "ingredient": {
+        "item": "ultratech:quantum_bolt"
+      }
+    },
+    {
+      "count": 16,
+      "group": "seal",
+      "ingredient": {
+        "item": "ultratech:cryogenic_seal"
+      }
+    },
+    {
+      "count": 3,
+      "group": "special",
+      "ingredient": {
+        "item": "ultratech:radiation_shield_layer"
+      }
+    },
+    {
+      "count": 1,
+      "group": "thermal",
+      "ingredient": {
+        "item": "ultratech:active_cooling_system"
+      }
+    }
+  ],
+  "result": {
+    "item": "ultratech:tier6_planetary_probe"
+  },
+  "tier": 6
+}

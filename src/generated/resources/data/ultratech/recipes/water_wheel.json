@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "ultratech:iron_bolt"
+    },
+    "D": {
+      "item": "ultratech:research_data_stage_2"
+    },
+    "F": {
+      "item": "ultratech:wooden_frame"
+    },
+    "L": {
+      "item": "ultratech:wooden_water_wheel_blade"
+    },
+    "M": {
+      "item": "ultratech:animal_power_millstone"
+    },
+    "R": {
+      "item": "ultratech:wooden_rotor"
+    }
+  },
+  "pattern": [
+    "BFB",
+    "LMR",
+    "BDB"
+  ],
+  "result": {
+    "item": "ultratech:water_wheel"
+  },
+  "show_notification": true
+}

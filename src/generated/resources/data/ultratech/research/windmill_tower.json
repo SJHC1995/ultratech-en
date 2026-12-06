@@ -1,0 +1,41 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.windmill_tower.complete",
+    "research.ultratech.windmill_tower.archive"
+  ],
+  "completion_key": "research.ultratech.windmill_tower.complete",
+  "compute_cost": 36000,
+  "intro_key": "research.ultratech.windmill_tower.intro",
+  "introduction": [
+    "research.ultratech.windmill_tower.intro",
+    "research.ultratech.windmill_tower.intro_detail"
+  ],
+  "kind": "mainline",
+  "minimum_compute_per_tick": 0,
+  "prerequisites": [
+    "stage:2",
+    "theory_fluid_03",
+    "theory_fluid_04"
+  ],
+  "preview_item": "ultratech:windmill_tower",
+  "quote_key": "research.ultratech.windmill_tower.quote",
+  "required_mods": [],
+  "research_id": "windmill_tower",
+  "research_points": {
+    "base": 1000,
+    "factor": 12,
+    "total": 36000
+  },
+  "research_points_formula": "1000 * 12",
+  "researchable": true,
+  "stage": 3,
+  "stage_machine": true,
+  "technology_level": "2.0",
+  "theory": false,
+  "tier": "tier_1-0",
+  "title_key": "research.ultratech.windmill_tower.title",
+  "unlock_recipes": [
+    "ultratech:windmill_tower"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 58,
+  "fluid_inputs": [
+    {
+      "amount": 300,
+      "fluid": "ultratech:petroleum_ethylene_glycol"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:polyethylene_pellet_petro"
+      }
+    }
+  ],
+  "machine": "petroleum_polyester_polycondensation_kettle",
+  "processing_time": 260,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:pet_pellet"
+    }
+  ]
+}

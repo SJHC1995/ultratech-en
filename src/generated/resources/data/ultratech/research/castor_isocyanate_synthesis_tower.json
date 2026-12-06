@@ -1,0 +1,39 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.castor_isocyanate_synthesis_tower.complete",
+    "research.ultratech.castor_isocyanate_synthesis_tower.archive"
+  ],
+  "completion_key": "research.ultratech.castor_isocyanate_synthesis_tower.complete",
+  "compute_cost": 192000000000000,
+  "intro_key": "research.ultratech.castor_isocyanate_synthesis_tower.intro",
+  "introduction": [
+    "research.ultratech.castor_isocyanate_synthesis_tower.intro",
+    "research.ultratech.castor_isocyanate_synthesis_tower.intro_detail"
+  ],
+  "kind": "archive",
+  "minimum_compute_per_tick": 8000000000,
+  "prerequisites": [
+    "stage:8"
+  ],
+  "preview_item": "ultratech:castor_isocyanate_synthesis_tower",
+  "quote_key": "research.ultratech.castor_isocyanate_synthesis_tower.quote",
+  "required_mods": [],
+  "research_id": "castor_isocyanate_synthesis_tower",
+  "research_points": {
+    "base": 1000,
+    "factor": 27,
+    "total": 27000
+  },
+  "research_points_formula": "1000 * 27",
+  "researchable": false,
+  "stage": 8,
+  "stage_machine": false,
+  "technology_level": "5.1",
+  "theory": true,
+  "tier": "tier_1-2",
+  "title_key": "research.ultratech.castor_isocyanate_synthesis_tower.title",
+  "unlock_recipes": [
+    "ultratech:castor_isocyanate_synthesis_tower"
+  ]
+}

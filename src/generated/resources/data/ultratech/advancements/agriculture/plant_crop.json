@@ -1,0 +1,102 @@
+{
+  "criteria": {
+    "castor_seed": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:castor_seeds"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "jojoba_seed": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:jojoba_seeds"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "oil_palm_seed": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:oil_palm_seeds"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "rubber_seed": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:rubber_tree_seeds"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "sisal_seed": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:sisal_seeds"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "sorghum_seed": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:sorghum_seeds"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.agriculture.plant_crop.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:sorghum_seeds"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.agriculture.plant_crop.title"
+    }
+  },
+  "requirements": [
+    [
+      "sorghum_seed",
+      "rubber_seed",
+      "oil_palm_seed",
+      "castor_seed",
+      "sisal_seed",
+      "jojoba_seed"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

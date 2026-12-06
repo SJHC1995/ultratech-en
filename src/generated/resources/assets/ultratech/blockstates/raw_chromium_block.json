@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "ultratech:block/raw_chromium_block"
+    }
+  }
+}

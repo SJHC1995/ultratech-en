@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 250,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:hardfaced_component"
+      }
+    }
+  ],
+  "machine": "vacuum_carburizing_furnace",
+  "processing_time": 280,
+  "results": [
+    {
+      "item": "ultratech:carburized_component"
+    }
+  ]
+}

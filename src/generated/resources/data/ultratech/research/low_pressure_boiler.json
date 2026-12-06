@@ -1,0 +1,39 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.low_pressure_boiler.complete",
+    "research.ultratech.low_pressure_boiler.archive"
+  ],
+  "completion_key": "research.ultratech.low_pressure_boiler.complete",
+  "compute_cost": 96000000000000,
+  "intro_key": "research.ultratech.low_pressure_boiler.intro",
+  "introduction": [
+    "research.ultratech.low_pressure_boiler.intro",
+    "research.ultratech.low_pressure_boiler.intro_detail"
+  ],
+  "kind": "mainline",
+  "minimum_compute_per_tick": 8000000000,
+  "prerequisites": [
+    "stage:4"
+  ],
+  "preview_item": "ultratech:low_pressure_boiler",
+  "quote_key": "research.ultratech.low_pressure_boiler.quote",
+  "required_mods": [],
+  "research_id": "low_pressure_boiler",
+  "research_points": {
+    "base": 1000,
+    "factor": 18,
+    "total": 72000
+  },
+  "research_points_formula": "1000 * 18",
+  "researchable": true,
+  "stage": 5,
+  "stage_machine": true,
+  "technology_level": "3.1",
+  "theory": false,
+  "tier": "tier_1-1",
+  "title_key": "research.ultratech.low_pressure_boiler.title",
+  "unlock_recipes": [
+    "ultratech:low_pressure_boiler"
+  ]
+}

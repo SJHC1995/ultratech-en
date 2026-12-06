@@ -1,0 +1,39 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.pulp_digester.complete",
+    "research.ultratech.pulp_digester.archive"
+  ],
+  "completion_key": "research.ultratech.pulp_digester.complete",
+  "compute_cost": 3072000000000000,
+  "intro_key": "research.ultratech.pulp_digester.intro",
+  "introduction": [
+    "research.ultratech.pulp_digester.intro",
+    "research.ultratech.pulp_digester.intro_detail"
+  ],
+  "kind": "archive",
+  "minimum_compute_per_tick": 128000000000,
+  "prerequisites": [
+    "stage:12"
+  ],
+  "preview_item": "ultratech:pulp_digester",
+  "quote_key": "research.ultratech.pulp_digester.quote",
+  "required_mods": [],
+  "research_id": "pulp_digester",
+  "research_points": {
+    "base": 1000,
+    "factor": 39,
+    "total": 39000
+  },
+  "research_points_formula": "1000 * 39",
+  "researchable": false,
+  "stage": 12,
+  "stage_machine": false,
+  "technology_level": "7.1",
+  "theory": true,
+  "tier": "tier_2-1",
+  "title_key": "research.ultratech.pulp_digester.title",
+  "unlock_recipes": [
+    "ultratech:pulp_digester"
+  ]
+}

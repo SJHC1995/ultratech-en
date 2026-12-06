@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:wood_casing"
+    },
+    "G": {
+      "tag": "ultratech:future/gears/wood"
+    },
+    "R": {
+      "tag": "ultratech:future/rods/wood"
+    }
+  },
+  "pattern": [
+    "CGC",
+    "R R",
+    "CGC"
+  ],
+  "result": {
+    "item": "ultratech:basic_structure_frame"
+  },
+  "show_notification": true
+}

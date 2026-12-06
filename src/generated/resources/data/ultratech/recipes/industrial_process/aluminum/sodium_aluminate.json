@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 40,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:aluminum_caustic_soda"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:milled_bauxite"
+      }
+    }
+  ],
+  "machine": "aluminum_digestion_reactor",
+  "processing_time": 240,
+  "results": [
+    {
+      "item": "ultratech:sodium_aluminate_liquor"
+    },
+    {
+      "item": "ultratech:red_mud"
+    }
+  ]
+}

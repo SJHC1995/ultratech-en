@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "tag": "ultratech:future/cables/ultra_high_voltage"
+    },
+    "F": {
+      "item": "ultratech:shadow_bolt"
+    },
+    "M": {
+      "tag": "ultratech:future/connector_housings/cable_connector"
+    },
+    "S": {
+      "item": "ultratech:boron_nitride_extra_high_pressure_seal"
+    }
+  },
+  "pattern": [
+    "FSF",
+    "CMC",
+    "FSF"
+  ],
+  "result": {
+    "item": "ultratech:ultra_high_voltage_cable_connector"
+  },
+  "show_notification": true
+}

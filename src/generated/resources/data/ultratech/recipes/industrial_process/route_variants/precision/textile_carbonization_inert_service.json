@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 700,
+  "fluid_inputs": [
+    {
+      "amount": 150,
+      "fluid": "ultratech:high_purity_nitrogen"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:composite_structural_part"
+      }
+    }
+  ],
+  "integration_route": "precision_campus",
+  "machine": "carbonization_furnace",
+  "minimum_flops": 512,
+  "processing_time": 240,
+  "results": [
+    {
+      "item": "ultratech:carbon_fiber_tow"
+    }
+  ],
+  "unlock_stage": 16
+}

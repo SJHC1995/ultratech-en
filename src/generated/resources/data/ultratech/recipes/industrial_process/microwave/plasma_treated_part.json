@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 300,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:microwave_plasma"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:certified_standard_part"
+      }
+    }
+  ],
+  "machine": "microwave_plasma_generator",
+  "processing_time": 280,
+  "results": [
+    {
+      "item": "ultratech:microwave_plasma_treated_part"
+    }
+  ]
+}

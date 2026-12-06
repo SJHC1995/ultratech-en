@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "ultratech:block/thermal_preheater_module"
+    }
+  }
+}

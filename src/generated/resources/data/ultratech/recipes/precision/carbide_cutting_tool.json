@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ultratech:tungsten_stock"
+    },
+    {
+      "item": "ultratech:carbon_powder"
+    }
+  ],
+  "result": {
+    "item": "ultratech:carbide_cutting_tool"
+  }
+}

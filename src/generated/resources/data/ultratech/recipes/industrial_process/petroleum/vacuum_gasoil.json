@@ -1,0 +1,18 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 46,
+  "fluid_inputs": [
+    {
+      "amount": 1000,
+      "fluid": "ultratech:petroleum_heavy_oil"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 550,
+      "fluid": "ultratech:petroleum_vacuum_gasoil"
+    }
+  ],
+  "machine": "petroleum_vacuum_distillation_tower",
+  "processing_time": 240
+}

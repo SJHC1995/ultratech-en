@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "ultratech:block/card_reader"
+    },
+    "facing=east": {
+      "model": "ultratech:block/card_reader",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "ultratech:block/card_reader",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/card_reader",
+      "y": 270
+    }
+  }
+}

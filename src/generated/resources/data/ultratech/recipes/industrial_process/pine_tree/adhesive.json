@@ -1,0 +1,29 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 50,
+  "fluid_inputs": [
+    {
+      "amount": 100,
+      "fluid": "ultratech:refined_turpentine"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:refined_rosin"
+      }
+    }
+  ],
+  "integration_link": "tree_extract_chemicals",
+  "machine": "pine_adhesive_reactor",
+  "processing_time": 180,
+  "research_cost": 1200,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:pine_adhesive"
+    }
+  ],
+  "unlock_stage": 12
+}

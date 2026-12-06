@@ -1,0 +1,38 @@
+{
+  "parent": "ultratech:materials/endgame_spacetime",
+  "criteria": {
+    "cosmic_alloy": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:cosmic_alloy_ingot"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.materials.endgame_cosmic.description"
+    },
+    "frame": "challenge",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:cosmic_alloy_ingot"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.materials.endgame_cosmic.title"
+    }
+  },
+  "requirements": [
+    [
+      "cosmic_alloy"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

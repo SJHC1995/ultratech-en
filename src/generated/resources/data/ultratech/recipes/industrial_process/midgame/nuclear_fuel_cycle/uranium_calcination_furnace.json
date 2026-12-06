@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 200,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:ammonium_diuranate"
+      }
+    }
+  ],
+  "machine": "uranium_calcination_furnace",
+  "processing_time": 220,
+  "results": [
+    {
+      "item": "ultratech:uranium_trioxide"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 140,
+  "fluid_inputs": [
+    {
+      "amount": 300,
+      "fluid": "ultratech:refined_turpentine"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 450,
+      "fluid": "ultratech:crude_eucommia_rubber_liquor"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "ultratech:eucommia_bark"
+      }
+    },
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "ultratech:eucommia_leaf"
+      }
+    }
+  ],
+  "machine": "eucommia_extract_tank",
+  "processing_time": 500
+}

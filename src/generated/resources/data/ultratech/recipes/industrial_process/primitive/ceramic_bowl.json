@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 0,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:unfired_clay_bowl"
+      }
+    }
+  ],
+  "machine": "primitive_kiln",
+  "processing_time": 180,
+  "results": [
+    {
+      "item": "ultratech:ceramic_bowl"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_rock_salt": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:rock_salt_chunk"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:industrial_water_treatment/regeneration_brine"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_rock_salt",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:industrial_water_treatment/regeneration_brine"
+    ]
+  },
+  "sends_telemetry_event": false
+}

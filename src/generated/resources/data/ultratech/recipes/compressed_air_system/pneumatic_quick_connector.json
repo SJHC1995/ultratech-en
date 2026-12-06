@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ultratech:compressed_air_joint"
+    },
+    {
+      "item": "ultratech:rubber_seal"
+    }
+  ],
+  "result": {
+    "count": 2,
+    "item": "ultratech:pneumatic_quick_connector"
+  }
+}

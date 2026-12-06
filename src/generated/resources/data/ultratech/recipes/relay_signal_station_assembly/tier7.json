@@ -1,0 +1,123 @@
+{
+  "type": "ultratech:relay_signal_station_assembly",
+  "compute_cost": 375000000,
+  "energy_cost": 983040000,
+  "materials": [
+    {
+      "count": 16,
+      "group": "structure",
+      "ingredient": {
+        "item": "ultratech:cosmic_alloy_casing"
+      }
+    },
+    {
+      "count": 12,
+      "group": "structure",
+      "ingredient": {
+        "item": "ultratech:cosmic_structure_frame"
+      }
+    },
+    {
+      "count": 20,
+      "group": "electronics",
+      "ingredient": {
+        "item": "ultratech:nihility_blank_wafer"
+      }
+    },
+    {
+      "count": 10,
+      "group": "communication",
+      "ingredient": {
+        "item": "ultratech:omnidirectional_antenna"
+      }
+    },
+    {
+      "count": 8,
+      "group": "communication",
+      "ingredient": {
+        "item": "ultratech:directional_antenna"
+      }
+    },
+    {
+      "count": 8,
+      "group": "communication",
+      "ingredient": {
+        "item": "ultratech:transceiver_module"
+      }
+    },
+    {
+      "count": 96,
+      "group": "wiring",
+      "ingredient": {
+        "item": "ultratech:void_cable_harness"
+      }
+    },
+    {
+      "count": 10,
+      "group": "energy",
+      "ingredient": {
+        "item": "ultratech:battery_bank"
+      }
+    },
+    {
+      "count": 12,
+      "group": "energy",
+      "ingredient": {
+        "item": "ultratech:void_solar_wing"
+      }
+    },
+    {
+      "count": 8,
+      "group": "thermal",
+      "ingredient": {
+        "item": "ultratech:deep_space_radiator"
+      }
+    },
+    {
+      "count": 16,
+      "group": "thermal",
+      "ingredient": {
+        "item": "ultratech:cosmic_heat_pipe"
+      }
+    },
+    {
+      "count": 384,
+      "group": "fastener",
+      "ingredient": {
+        "item": "ultratech:cosmic_bolt"
+      }
+    },
+    {
+      "count": 32,
+      "group": "seal",
+      "ingredient": {
+        "item": "ultratech:cosmic_seal"
+      }
+    },
+    {
+      "count": 5,
+      "group": "special",
+      "ingredient": {
+        "item": "ultratech:radiation_shield_layer"
+      }
+    },
+    {
+      "count": 4,
+      "group": "thermal",
+      "ingredient": {
+        "item": "ultratech:active_cooling_system"
+      }
+    },
+    {
+      "count": 2,
+      "group": "special",
+      "ingredient": {
+        "item": "ultratech:self_diagnostic_module"
+      }
+    }
+  ],
+  "result": {
+    "item": "ultratech:tier7_relay_signal_station"
+  },
+  "tier": 7
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "tag": "ultratech:future/insulations/pps"
+    },
+    "W": {
+      "tag": "ultratech:future/wire_bundles/copper"
+    }
+  },
+  "pattern": [
+    "IWI",
+    "WWW",
+    "IWI"
+  ],
+  "result": {
+    "item": "ultratech:layer_15_pps_winding"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 60,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:precision_metal_blank"
+      }
+    }
+  ],
+  "machine": "abrasive_blasting_machine",
+  "processing_time": 140,
+  "results": [
+    {
+      "item": "ultratech:abrasive_cleaned_component"
+    }
+  ]
+}

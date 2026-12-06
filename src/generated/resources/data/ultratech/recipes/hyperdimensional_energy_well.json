@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:nihility_machine_circuit_board"
+    },
+    "F": {
+      "item": "ultratech:nihility_mechanical_frame"
+    },
+    "X": {
+      "item": "ultratech:rift_stabilization_crystal"
+    },
+    "Y": {
+      "item": "ultratech:spacetime_anchor"
+    }
+  },
+  "pattern": [
+    "FCF",
+    "XYX",
+    "FCF"
+  ],
+  "result": {
+    "item": "ultratech:hyperdimensional_energy_well"
+  },
+  "show_notification": true
+}

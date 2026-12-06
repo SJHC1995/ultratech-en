@@ -1,0 +1,26 @@
+{
+  "type": "ultratech:industrial_loop",
+  "byproducts": [
+    {
+      "amount": 180,
+      "fluid": "ultratech:iron_blast_furnace_gas"
+    }
+  ],
+  "energy_cost": 5400,
+  "inputs": {
+    "items": [
+      {
+        "count": 2,
+        "ingredient": {
+          "item": "ultratech:blast_furnace_slag"
+        }
+      }
+    ]
+  },
+  "loop_condition": "recipe.ultratech.industrial_loop.metal_recovery.slag_recovery.condition",
+  "output": {
+    "count": 3,
+    "item": "ultratech:iron_dust"
+  },
+  "processing_time": 180
+}

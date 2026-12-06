@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 36,
+  "fluid_results": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:pyrolysis_gas"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:lignin"
+      }
+    }
+  ],
+  "machine": "pyrolysis_reactor",
+  "processing_time": 220,
+  "results": [
+    {
+      "item": "ultratech:biochar"
+    }
+  ]
+}

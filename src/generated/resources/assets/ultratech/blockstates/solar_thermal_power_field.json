@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/solar_thermal_power_field",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/solar_thermal_power_field"
+    },
+    "facing=south": {
+      "model": "ultratech:block/solar_thermal_power_field",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/solar_thermal_power_field",
+      "y": 270
+    }
+  }
+}

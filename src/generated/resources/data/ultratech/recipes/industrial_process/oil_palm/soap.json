@@ -1,0 +1,31 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 60,
+  "fluid_inputs": [
+    {
+      "amount": 300,
+      "fluid": "ultratech:refined_palm_oil"
+    },
+    {
+      "amount": 250,
+      "fluid": "ultratech:chlor_alkali_sodium_hydroxide"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 100,
+      "fluid": "ultratech:palm_glycerol"
+    }
+  ],
+  "machine": "palm_saponification_kettle",
+  "processing_time": 200,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:soap_bar"
+    },
+    {
+      "item": "ultratech:palm_fatty_acid_salt"
+    }
+  ]
+}

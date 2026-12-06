@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 30,
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "ultratech:threaded_fastener"
+      }
+    }
+  ],
+  "machine": "parts_packaging_machine",
+  "processing_time": 100,
+  "results": [
+    {
+      "item": "ultratech:fastener_kit"
+    }
+  ]
+}

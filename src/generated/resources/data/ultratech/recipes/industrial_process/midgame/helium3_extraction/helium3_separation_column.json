@@ -1,0 +1,26 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 350,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:crude_lunar_helium"
+    },
+    {
+      "amount": 50,
+      "fluid": "ultratech:liquid_helium"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 100,
+      "fluid": "ultratech:enriched_helium3_gas"
+    },
+    {
+      "amount": 150,
+      "fluid": "ultratech:helium4_offgas"
+    }
+  ],
+  "machine": "helium3_separation_column",
+  "processing_time": 300
+}

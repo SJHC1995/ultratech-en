@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:basic_cpu"
+    },
+    "P": {
+      "tag": "ultratech:future/plates/copper"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "S": {
+      "tag": "ultratech:future/sensors/sensor"
+    },
+    "W": {
+      "tag": "ultratech:future/cables/copper"
+    }
+  },
+  "pattern": [
+    "PCP",
+    "SRS",
+    "PWP"
+  ],
+  "result": {
+    "item": "ultratech:basic_temperature_sensor"
+  },
+  "show_notification": true
+}

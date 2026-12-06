@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CQC",
+    "WBW",
+    "CSC"
+  ],
+  "key": {
+    "C": {
+      "item": "ultratech:copper_wire"
+    },
+    "Q": {
+      "item": "ultratech:advanced_cpu"
+    },
+    "W": {
+      "item": "ultratech:steel_plate"
+    },
+    "B": {
+      "item": "ultratech:steel_casing"
+    },
+    "S": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "result": {
+    "item": "ultratech:wireless_power_hub"
+  }
+}

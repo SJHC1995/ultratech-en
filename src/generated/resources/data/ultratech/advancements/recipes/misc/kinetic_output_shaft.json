@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:kinetic_output_shaft"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_water_wheel": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:water_wheel"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_water_wheel",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:kinetic_output_shaft"
+    ]
+  },
+  "sends_telemetry_event": false
+}

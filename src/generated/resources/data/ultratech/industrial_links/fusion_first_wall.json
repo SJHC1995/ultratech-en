@@ -1,0 +1,46 @@
+{
+  "byproduct_percent": 0,
+  "destination_stage": 24,
+  "destination_system": "Fusion fuel handling",
+  "energy_per_tick": 520,
+  "id": "fusion_first_wall",
+  "inputs": [
+    {
+      "amount": 1,
+      "item": "ultratech:fusion_first_wall_material"
+    },
+    {
+      "amount": 200,
+      "fluid": "ultratech:dt_fuel"
+    }
+  ],
+  "machines": [
+    "fusion_fuel_injector"
+  ],
+  "manual_fallback": "helium3_fusion",
+  "missing_endpoints": [],
+  "outputs": [
+    {
+      "amount": 2,
+      "item": "ultratech:fusion_fuel_target"
+    }
+  ],
+  "processing_time": 320,
+  "recovery_route": "cryogen_and_coil_recovery",
+  "research_cost": 2400,
+  "source_stage": 18,
+  "source_system": "Surface engineering and superalloys",
+  "spiral_progression": {
+    "auxiliary_module": "cryogenic_recirculation_module",
+    "bottleneck": "cryogenic_heat_leak",
+    "breakthrough": "coolant_recirculation",
+    "crossing_reward": "cryogenic_legacy_upgrade",
+    "legacy_components": [
+      "steel_pressure_vessel",
+      "copper_pipe"
+    ],
+    "output_multiplier_bps": 12000,
+    "terminal_feedback": false
+  },
+  "unlock_stage": 24
+}

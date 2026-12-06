@@ -1,0 +1,41 @@
+{
+  "branch_slot": 1,
+  "completion_archive": [
+    "research.ultratech.hematic_essence_containment.complete",
+    "research.ultratech.hematic_essence_containment.archive"
+  ],
+  "completion_key": "research.ultratech.hematic_essence_containment.complete",
+  "compute_cost": 768000000000000000,
+  "intro_key": "research.ultratech.hematic_essence_containment.intro",
+  "introduction": [
+    "research.ultratech.hematic_essence_containment.intro",
+    "research.ultratech.hematic_essence_containment.intro_detail"
+  ],
+  "kind": "magic_integration",
+  "minimum_compute_per_tick": 128000000000000,
+  "prerequisites": [
+    "stage:17"
+  ],
+  "preview_item": "ultratech:hematic_polymer_substrate",
+  "quote_key": "research.ultratech.hematic_essence_containment.quote",
+  "required_mods": [
+    "bloodmagic"
+  ],
+  "research_id": "hematic_essence_containment",
+  "research_points": {
+    "base": 1000,
+    "factor": 54,
+    "total": 138240000
+  },
+  "research_points_formula": "1000 * 54",
+  "researchable": true,
+  "stage": 17,
+  "stage_machine": false,
+  "technology_level": "10.0",
+  "theory": false,
+  "tier": "tier_3-0",
+  "title_key": "research.ultratech.hematic_essence_containment.title",
+  "unlock_recipes": [
+    "ultratech:hematic_polymer_infuser"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 600,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:ultra_flat_wafer"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:electron_resist"
+      }
+    }
+  ],
+  "machine": "quantum_electron_beam_lithography_system",
+  "processing_time": 420,
+  "results": [
+    {
+      "item": "ultratech:quantum_nanopatterned_substrate"
+    }
+  ]
+}

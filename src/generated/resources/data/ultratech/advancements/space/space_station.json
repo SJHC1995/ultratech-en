@@ -1,0 +1,38 @@
+{
+  "parent": "ultratech:space/first_probe",
+  "criteria": {
+    "station_package": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:tier1_space_compute_station_assembly_package"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.space.space_station.description"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:tier1_space_compute_station_assembly_package"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.space.space_station.title"
+    }
+  },
+  "requirements": [
+    [
+      "station_package"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

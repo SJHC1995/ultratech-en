@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": {
+      "item": "ultratech:advanced_mechanical_frame"
+    },
+    "M": {
+      "item": "ultratech:stainless_steel_ingot"
+    }
+  },
+  "pattern": [
+    " M ",
+    "MFM",
+    " M "
+  ],
+  "result": {
+    "item": "ultratech:advanced_mechanical_gear"
+  },
+  "show_notification": true
+}

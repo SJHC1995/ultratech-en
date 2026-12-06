@@ -1,0 +1,20 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 500,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:fiber_preform"
+      }
+    }
+  ],
+  "machine": "optical_fiber_drawing_tower",
+  "processing_time": 360,
+  "results": [
+    {
+      "count": 4,
+      "item": "ultratech:bare_optical_fiber"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:advanced_circuit"
+    },
+    "F": {
+      "item": "ultratech:copper_pipe"
+    },
+    "G": {
+      "item": "ultratech:advanced_gear"
+    },
+    "P": {
+      "item": "ultratech:steel_plate"
+    },
+    "W": {
+      "item": "ultratech:copper_wire"
+    }
+  },
+  "pattern": [
+    "PFP",
+    "GCG",
+    "PWP"
+  ],
+  "result": {
+    "item": "ultratech:liquefaction_reactor"
+  },
+  "show_notification": true
+}

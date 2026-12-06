@@ -1,0 +1,32 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 100,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "minecraft:water"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 650,
+      "fluid": "ultratech:nano_precipitate_slurry"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:metal_salt_precursor"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:precipitation_agent"
+      }
+    }
+  ],
+  "machine": "coprecipitation_reactor",
+  "processing_time": 200
+}

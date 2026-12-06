@@ -1,0 +1,124 @@
+{
+  "variants": {
+    "active=false,facing=east,overpressure=false,preheating=false": {
+      "model": "ultratech:block/high_pressure_boiler",
+      "y": 90
+    },
+    "active=false,facing=east,overpressure=false,preheating=true": {
+      "model": "ultratech:block/high_pressure_boiler",
+      "y": 90
+    },
+    "active=false,facing=east,overpressure=true,preheating=false": {
+      "model": "ultratech:block/high_pressure_boiler",
+      "y": 90
+    },
+    "active=false,facing=east,overpressure=true,preheating=true": {
+      "model": "ultratech:block/high_pressure_boiler",
+      "y": 90
+    },
+    "active=false,facing=north,overpressure=false,preheating=false": {
+      "model": "ultratech:block/high_pressure_boiler"
+    },
+    "active=false,facing=north,overpressure=false,preheating=true": {
+      "model": "ultratech:block/high_pressure_boiler"
+    },
+    "active=false,facing=north,overpressure=true,preheating=false": {
+      "model": "ultratech:block/high_pressure_boiler"
+    },
+    "active=false,facing=north,overpressure=true,preheating=true": {
+      "model": "ultratech:block/high_pressure_boiler"
+    },
+    "active=false,facing=south,overpressure=false,preheating=false": {
+      "model": "ultratech:block/high_pressure_boiler",
+      "y": 180
+    },
+    "active=false,facing=south,overpressure=false,preheating=true": {
+      "model": "ultratech:block/high_pressure_boiler",
+      "y": 180
+    },
+    "active=false,facing=south,overpressure=true,preheating=false": {
+      "model": "ultratech:block/high_pressure_boiler",
+      "y": 180
+    },
+    "active=false,facing=south,overpressure=true,preheating=true": {
+      "model": "ultratech:block/high_pressure_boiler",
+      "y": 180
+    },
+    "active=false,facing=west,overpressure=false,preheating=false": {
+      "model": "ultratech:block/high_pressure_boiler",
+      "y": 270
+    },
+    "active=false,facing=west,overpressure=false,preheating=true": {
+      "model": "ultratech:block/high_pressure_boiler",
+      "y": 270
+    },
+    "active=false,facing=west,overpressure=true,preheating=false": {
+      "model": "ultratech:block/high_pressure_boiler",
+      "y": 270
+    },
+    "active=false,facing=west,overpressure=true,preheating=true": {
+      "model": "ultratech:block/high_pressure_boiler",
+      "y": 270
+    },
+    "active=true,facing=east,overpressure=false,preheating=false": {
+      "model": "ultratech:block/high_pressure_boiler",
+      "y": 90
+    },
+    "active=true,facing=east,overpressure=false,preheating=true": {
+      "model": "ultratech:block/high_pressure_boiler",
+      "y": 90
+    },
+    "active=true,facing=east,overpressure=true,preheating=false": {
+      "model": "ultratech:block/high_pressure_boiler",
+      "y": 90
+    },
+    "active=true,facing=east,overpressure=true,preheating=true": {
+      "model": "ultratech:block/high_pressure_boiler",
+      "y": 90
+    },
+    "active=true,facing=north,overpressure=false,preheating=false": {
+      "model": "ultratech:block/high_pressure_boiler"
+    },
+    "active=true,facing=north,overpressure=false,preheating=true": {
+      "model": "ultratech:block/high_pressure_boiler"
+    },
+    "active=true,facing=north,overpressure=true,preheating=false": {
+      "model": "ultratech:block/high_pressure_boiler"
+    },
+    "active=true,facing=north,overpressure=true,preheating=true": {
+      "model": "ultratech:block/high_pressure_boiler"
+    },
+    "active=true,facing=south,overpressure=false,preheating=false": {
+      "model": "ultratech:block/high_pressure_boiler",
+      "y": 180
+    },
+    "active=true,facing=south,overpressure=false,preheating=true": {
+      "model": "ultratech:block/high_pressure_boiler",
+      "y": 180
+    },
+    "active=true,facing=south,overpressure=true,preheating=false": {
+      "model": "ultratech:block/high_pressure_boiler",
+      "y": 180
+    },
+    "active=true,facing=south,overpressure=true,preheating=true": {
+      "model": "ultratech:block/high_pressure_boiler",
+      "y": 180
+    },
+    "active=true,facing=west,overpressure=false,preheating=false": {
+      "model": "ultratech:block/high_pressure_boiler",
+      "y": 270
+    },
+    "active=true,facing=west,overpressure=false,preheating=true": {
+      "model": "ultratech:block/high_pressure_boiler",
+      "y": 270
+    },
+    "active=true,facing=west,overpressure=true,preheating=false": {
+      "model": "ultratech:block/high_pressure_boiler",
+      "y": 270
+    },
+    "active=true,facing=west,overpressure=true,preheating=true": {
+      "model": "ultratech:block/high_pressure_boiler",
+      "y": 270
+    }
+  }
+}

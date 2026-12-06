@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "item": "ultratech:molybdenum_ingot"
+    },
+    "P": {
+      "item": "ultratech:molybdenum_plate"
+    }
+  },
+  "pattern": [
+    " P ",
+    "PIP",
+    " P "
+  ],
+  "result": {
+    "item": "ultratech:molybdenum_gear"
+  },
+  "show_notification": true
+}

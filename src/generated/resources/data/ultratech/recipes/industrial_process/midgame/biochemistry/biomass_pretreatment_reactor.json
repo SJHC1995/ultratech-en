@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 120,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:cellulose_slurry"
+      }
+    }
+  ],
+  "machine": "biomass_pretreatment_reactor",
+  "processing_time": 220,
+  "results": [
+    {
+      "item": "ultratech:pretreated_biomass"
+    }
+  ]
+}

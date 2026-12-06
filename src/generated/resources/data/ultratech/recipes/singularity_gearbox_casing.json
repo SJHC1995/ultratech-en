@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:singularity_mechanical_gear"
+    },
+    "F": {
+      "item": "ultratech:singularity_mechanical_frame"
+    },
+    "M": {
+      "item": "ultratech:niobium_titanium_ingot"
+    }
+  },
+  "pattern": [
+    "MCM",
+    "CFC",
+    "MCM"
+  ],
+  "result": {
+    "item": "ultratech:singularity_gearbox_casing"
+  },
+  "show_notification": true
+}

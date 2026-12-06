@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "ultratech:block/basic_crusher_side",
+    "north": "ultratech:block/basic_crusher_front",
+    "south": "ultratech:block/basic_crusher_side",
+    "east": "ultratech:block/basic_crusher_side",
+    "west": "ultratech:block/basic_crusher_side",
+    "up": "ultratech:block/basic_crusher_top",
+    "down": "ultratech:block/basic_crusher_bottom"
+  }
+}

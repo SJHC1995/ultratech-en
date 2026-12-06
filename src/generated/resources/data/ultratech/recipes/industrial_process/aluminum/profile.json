@@ -1,0 +1,20 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 46,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:aluminum_ingot_cast"
+      }
+    }
+  ],
+  "machine": "aluminum_extrusion_press",
+  "processing_time": 200,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:aluminum_profile"
+    }
+  ]
+}

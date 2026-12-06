@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_badlands",
+  "features": "ultratech:oil_shale_ore_badlands",
+  "step": "underground_ores"
+}

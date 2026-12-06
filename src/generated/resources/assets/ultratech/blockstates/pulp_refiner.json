@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/pulp_refiner",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/pulp_refiner"
+    },
+    "facing=south": {
+      "model": "ultratech:block/pulp_refiner",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/pulp_refiner",
+      "y": 270
+    }
+  }
+}

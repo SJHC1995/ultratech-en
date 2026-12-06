@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/silicon_photovoltaic_assembly_line",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/silicon_photovoltaic_assembly_line"
+    },
+    "facing=south": {
+      "model": "ultratech:block/silicon_photovoltaic_assembly_line",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/silicon_photovoltaic_assembly_line",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "capability": "Stable rotational power and basic processing",
+  "first_stage": 1,
+  "id": "mechanical_foundation",
+  "infrastructure": "Shafts, gear ratios and safe low-pressure steam",
+  "last_stage": 5,
+  "pain_point_removed": "Manual repeat processing",
+  "recovery": "Wood residue and worn parts return through basic crushing",
+  "required_research": [
+    "animal_power_millstone",
+    "mechanical_gearbox",
+    "low_pressure_boiler"
+  ],
+  "target_hours": 35,
+  "throughput": "From hand work to sustained 10-100 SU/t lines"
+}

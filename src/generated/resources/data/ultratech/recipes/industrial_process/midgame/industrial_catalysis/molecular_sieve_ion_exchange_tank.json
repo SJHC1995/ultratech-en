@@ -1,0 +1,37 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 70,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:catalyst_impregnation_liquor"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:catalyst_coating_slurry_fluid"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:zeolite_raw_powder"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:water_coagulant"
+      }
+    }
+  ],
+  "machine": "molecular_sieve_ion_exchange_tank",
+  "processing_time": 200,
+  "results": [
+    {
+      "item": "ultratech:modified_zeolite"
+    }
+  ]
+}

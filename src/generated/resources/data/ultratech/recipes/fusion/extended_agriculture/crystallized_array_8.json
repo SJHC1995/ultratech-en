@@ -1,0 +1,42 @@
+{
+  "type": "ultratech:fusion_assembly",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "extendedcrafting"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mysticalagriculture"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ],
+  "facility": "l7_9x9",
+  "ingredients": [
+    {
+      "count": 1,
+      "item": "extendedcrafting:crafting_core"
+    },
+    {
+      "count": 1,
+      "item": "mysticalagriculture:tertium_essence"
+    },
+    {
+      "count": 1,
+      "item": "mekanism:alloy_infused"
+    }
+  ],
+  "required_mods": [
+    "extendedcrafting",
+    "mysticalagriculture",
+    "mekanism"
+  ],
+  "research": "mystical_agriculture_stage_26",
+  "result": {
+    "item": "ultratech:crystallized_array_8"
+  },
+  "unlock_stage": 26
+}

@@ -1,0 +1,47 @@
+{
+  "byproduct_percent": 0,
+  "destination_stage": 24,
+  "destination_system": "Helium fusion",
+  "energy_per_tick": 600,
+  "id": "helium3_fusion",
+  "inputs": [
+    {
+      "amount": 100,
+      "fluid": "ultratech:liquid_helium3"
+    },
+    {
+      "amount": 100,
+      "fluid": "ultratech:fusion_deuterium_gas"
+    }
+  ],
+  "machines": [
+    "helium3_liquefier",
+    "helium_fusion_reactor"
+  ],
+  "manual_fallback": "helium3_fusion",
+  "missing_endpoints": [],
+  "outputs": [
+    {
+      "amount": 200,
+      "fluid": "ultratech:helium3_deuterium_fuel"
+    }
+  ],
+  "processing_time": 260,
+  "recovery_route": "cryogen_and_coil_recovery",
+  "research_cost": 2400,
+  "source_stage": 22,
+  "source_system": "Helium-3 extraction",
+  "spiral_progression": {
+    "auxiliary_module": "cryogenic_recirculation_module",
+    "bottleneck": "cryogenic_heat_leak",
+    "breakthrough": "coolant_recirculation",
+    "crossing_reward": "cryogenic_legacy_upgrade",
+    "legacy_components": [
+      "steel_pressure_vessel",
+      "copper_pipe"
+    ],
+    "output_multiplier_bps": 12000,
+    "terminal_feedback": false
+  },
+  "unlock_stage": 24
+}

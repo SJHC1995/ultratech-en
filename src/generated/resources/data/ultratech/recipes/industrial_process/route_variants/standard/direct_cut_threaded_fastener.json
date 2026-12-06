@@ -1,0 +1,23 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 180,
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "ultratech:steel_rod"
+      }
+    }
+  ],
+  "integration_route": "standard_parts_backbone",
+  "machine": "threading_machine",
+  "minimum_flops": 4,
+  "processing_time": 440,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:threaded_fastener"
+    }
+  ],
+  "unlock_stage": 8
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "P": {
+      "item": "ultratech:steel_plate"
+    },
+    "R": {
+      "item": "ultratech:steel_rod"
+    },
+    "S": {
+      "item": "ultratech:steel_screw"
+    }
+  },
+  "pattern": [
+    "S S",
+    " R ",
+    " P "
+  ],
+  "result": {
+    "item": "ultratech:steel_wrench"
+  },
+  "show_notification": true
+}

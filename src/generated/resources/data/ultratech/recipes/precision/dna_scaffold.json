@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ultratech:high_purity_cellulose"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "ultratech:distilled_water_bucket"
+    }
+  ],
+  "result": {
+    "item": "ultratech:dna_scaffold"
+  }
+}

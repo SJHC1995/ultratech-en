@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 150,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:magnetron_module"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:packaged_chip"
+      }
+    }
+  ],
+  "machine": "traveling_wave_tube",
+  "processing_time": 220,
+  "results": [
+    {
+      "item": "ultratech:traveling_wave_tube_module"
+    }
+  ]
+}

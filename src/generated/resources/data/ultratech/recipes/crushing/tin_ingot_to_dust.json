@@ -1,0 +1,10 @@
+{
+  "type": "ultratech:crushing",
+  "ingredient": {
+    "item": "ultratech:tin_ingot"
+  },
+  "processing_time": 100,
+  "result": {
+    "item": "ultratech:tin_dust"
+  }
+}

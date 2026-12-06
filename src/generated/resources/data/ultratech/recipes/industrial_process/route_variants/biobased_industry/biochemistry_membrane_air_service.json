@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 240,
+  "fluid_inputs": [
+    {
+      "amount": 100,
+      "fluid": "ultratech:pneumatic_service_air"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:biochemical_fermentation_broth"
+      }
+    }
+  ],
+  "integration_route": "biobased_industry",
+  "machine": "biochemical_membrane_separator",
+  "minimum_flops": 32,
+  "processing_time": 146,
+  "results": [
+    {
+      "item": "ultratech:clarified_fermentation_liquor"
+    }
+  ],
+  "unlock_stage": 12
+}

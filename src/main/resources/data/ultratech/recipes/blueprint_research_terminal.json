@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CRC",
+    "ATA",
+    "IFI"
+  ],
+  "key": {
+    "C": { "item": "minecraft:copper_block" },
+    "R": { "item": "minecraft:comparator" },
+    "A": { "item": "ultratech:ac_substation_tower" },
+    "T": { "item": "ultratech:research_terminal" },
+    "I": { "item": "minecraft:iron_block" },
+    "F": { "item": "minecraft:flint_and_steel" }
+  },
+  "result": { "item": "ultratech:blueprint_research_terminal" },
+  "show_notification": true
+}

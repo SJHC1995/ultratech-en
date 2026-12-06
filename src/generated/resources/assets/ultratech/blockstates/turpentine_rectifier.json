@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/turpentine_rectifier",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/turpentine_rectifier"
+    },
+    "facing=south": {
+      "model": "ultratech:block/turpentine_rectifier",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/turpentine_rectifier",
+      "y": 270
+    }
+  }
+}

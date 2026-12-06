@@ -1,0 +1,41 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.water_wheel.complete",
+    "research.ultratech.water_wheel.archive"
+  ],
+  "completion_key": "research.ultratech.water_wheel.complete",
+  "compute_cost": 18000,
+  "intro_key": "research.ultratech.water_wheel.intro",
+  "introduction": [
+    "research.ultratech.water_wheel.intro",
+    "research.ultratech.water_wheel.intro_detail"
+  ],
+  "kind": "mainline",
+  "minimum_compute_per_tick": 0,
+  "prerequisites": [
+    "stage:1",
+    "theory_mech_01",
+    "theory_mech_02"
+  ],
+  "preview_item": "ultratech:water_wheel",
+  "quote_key": "research.ultratech.water_wheel.quote",
+  "required_mods": [],
+  "research_id": "water_wheel",
+  "research_points": {
+    "base": 1000,
+    "factor": 9,
+    "total": 18000
+  },
+  "research_points_formula": "1000 * 9",
+  "researchable": true,
+  "stage": 2,
+  "stage_machine": true,
+  "technology_level": "1.1",
+  "theory": false,
+  "tier": "tier_1-0",
+  "title_key": "research.ultratech.water_wheel.title",
+  "unlock_recipes": [
+    "ultratech:water_wheel"
+  ]
+}

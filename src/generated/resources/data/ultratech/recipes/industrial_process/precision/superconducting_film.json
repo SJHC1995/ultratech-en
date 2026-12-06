@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 760,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:superconducting_target"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:nano_film_substrate"
+      }
+    }
+  ],
+  "machine": "superconducting_film_deposition_system",
+  "processing_time": 420,
+  "results": [
+    {
+      "item": "ultratech:superconducting_film"
+    }
+  ]
+}

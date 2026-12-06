@@ -1,0 +1,23 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 60,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:nano_particle_suspension"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 400,
+      "fluid": "ultratech:nano_dispersion"
+    }
+  ],
+  "machine": "dialysis_purification_system",
+  "processing_time": 200,
+  "results": [
+    {
+      "item": "ultratech:nano_particle_concentrate"
+    }
+  ]
+}

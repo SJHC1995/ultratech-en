@@ -1,0 +1,38 @@
+{
+  "parent": "ultratech:agriculture/plant_crop",
+  "criteria": {
+    "palm_fruit": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:oil_palm_fruit"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.agriculture.palm_oil.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:oil_palm_fruit"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.agriculture.palm_oil.title"
+    }
+  },
+  "requirements": [
+    [
+      "palm_fruit"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

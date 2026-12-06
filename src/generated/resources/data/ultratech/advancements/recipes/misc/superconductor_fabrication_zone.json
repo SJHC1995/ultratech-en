@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_superconducting_coil": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:superconducting_solenoid_coil"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:superconductor_fabrication_zone"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_superconducting_coil",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:superconductor_fabrication_zone"
+    ]
+  },
+  "sends_telemetry_event": false
+}

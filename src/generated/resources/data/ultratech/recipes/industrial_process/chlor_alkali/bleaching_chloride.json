@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 36,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:chlor_alkali_chlorine"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:crushed_salt"
+      }
+    }
+  ],
+  "machine": "chlor_alkali_chlorination_reactor",
+  "processing_time": 200,
+  "results": [
+    {
+      "item": "ultratech:bleaching_chloride"
+    }
+  ]
+}

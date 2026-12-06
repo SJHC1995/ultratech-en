@@ -1,0 +1,33 @@
+{
+  "type": "ultratech:fusion_assembly",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "extendedcrafting"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "thermal"
+    }
+  ],
+  "facility": "l5_7x7",
+  "ingredients": [
+    {
+      "count": 1,
+      "item": "extendedcrafting:crafting_core"
+    },
+    {
+      "count": 1,
+      "item": "thermal:machine_pulverizer"
+    }
+  ],
+  "required_mods": [
+    "extendedcrafting",
+    "thermal"
+  ],
+  "research": "extended_crafting_stage_12",
+  "result": {
+    "item": "ultratech:assembly_l5_lattice_5"
+  },
+  "unlock_stage": 12
+}

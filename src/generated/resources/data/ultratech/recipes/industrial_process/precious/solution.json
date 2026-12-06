@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 34,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:precious_acid_leachate"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:acid_leached_anode_slime"
+      }
+    }
+  ],
+  "machine": "precious_acid_leach_reactor",
+  "processing_time": 220,
+  "results": [
+    {
+      "item": "ultratech:precious_metal_solution"
+    }
+  ]
+}

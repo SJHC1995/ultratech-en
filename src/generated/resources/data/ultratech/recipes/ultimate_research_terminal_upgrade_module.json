@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "tag": "ultratech:future/casings/nickel_superalloy"
+    },
+    "P": {
+      "item": "ultratech:ultimate_compute_processor"
+    },
+    "R": {
+      "item": "ultratech:research_data_stage_13"
+    },
+    "S": {
+      "item": "ultratech:ultimate_compute_storage"
+    },
+    "T": {
+      "item": "ultratech:elite_research_terminal"
+    }
+  },
+  "pattern": [
+    "CPC",
+    "RTR",
+    "CSC"
+  ],
+  "result": {
+    "item": "ultratech:ultimate_research_terminal_upgrade_module"
+  },
+  "show_notification": true
+}

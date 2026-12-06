@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": {
+      "item": "ultratech:wet_gear"
+    },
+    "R": {
+      "item": "ultratech:wooden_rotor"
+    },
+    "W": {
+      "item": "ultratech:copper_wire"
+    }
+  },
+  "pattern": [
+    "GWG",
+    "WRW",
+    "GWG"
+  ],
+  "result": {
+    "item": "ultratech:wet_gear_group"
+  },
+  "show_notification": true
+}

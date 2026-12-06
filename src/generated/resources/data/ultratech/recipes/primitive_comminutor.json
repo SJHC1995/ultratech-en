@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "minecraft:cobblestone"
+    },
+    "F": {
+      "item": "ultratech:stone_millstone"
+    },
+    "P": {
+      "tag": "minecraft:planks"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    "CSF",
+    "P P",
+    "CCC"
+  ],
+  "result": {
+    "item": "ultratech:primitive_comminutor"
+  },
+  "show_notification": true
+}

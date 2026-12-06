@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/uranium_gas_centrifuge",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/uranium_gas_centrifuge"
+    },
+    "facing=south": {
+      "model": "ultratech:block/uranium_gas_centrifuge",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/uranium_gas_centrifuge",
+      "y": 270
+    }
+  }
+}

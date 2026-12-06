@@ -1,0 +1,263 @@
+{
+  "type": "ultratech:space_compute_station_assembly",
+  "compute_cost": 3932160000,
+  "energy_cost": 6220800000,
+  "materials": [
+    {
+      "count": 2048,
+      "group": "compute",
+      "ingredient": {
+        "item": "ultratech:spacetime_compute_processor"
+      }
+    },
+    {
+      "count": 24,
+      "group": "structure",
+      "ingredient": {
+        "item": "ultratech:zirconium_alloy_casing"
+      }
+    },
+    {
+      "count": 12,
+      "group": "structure",
+      "ingredient": {
+        "item": "ultratech:zirconium_alloy_plate"
+      }
+    },
+    {
+      "count": 20,
+      "group": "structure",
+      "ingredient": {
+        "item": "ultratech:spacetime_structure_frame"
+      }
+    },
+    {
+      "count": 10,
+      "group": "structure",
+      "ingredient": {
+        "item": "ultratech:installation_base"
+      }
+    },
+    {
+      "count": 12,
+      "group": "structure",
+      "ingredient": {
+        "item": "ultratech:deploying_mechanism"
+      }
+    },
+    {
+      "count": 8,
+      "group": "structure",
+      "ingredient": {
+        "item": "ultratech:sun_shield"
+      }
+    },
+    {
+      "count": 8,
+      "group": "structure",
+      "ingredient": {
+        "item": "ultratech:micrometeorite_shield"
+      }
+    },
+    {
+      "count": 64,
+      "group": "electronics",
+      "ingredient": {
+        "item": "ultratech:spacetime_blank_wafer"
+      }
+    },
+    {
+      "count": 12,
+      "group": "electronics",
+      "ingredient": {
+        "item": "ultratech:spacetime_cpu"
+      }
+    },
+    {
+      "count": 6,
+      "group": "electronics",
+      "ingredient": {
+        "item": "ultratech:spacetime_nic"
+      }
+    },
+    {
+      "count": 9,
+      "group": "electronics",
+      "ingredient": {
+        "item": "ultratech:quantum_logic_controller"
+      }
+    },
+    {
+      "count": 12,
+      "group": "energy",
+      "ingredient": {
+        "item": "ultratech:quantum_solar_wing"
+      }
+    },
+    {
+      "count": 12,
+      "group": "energy",
+      "ingredient": {
+        "item": "ultratech:battery_bank"
+      }
+    },
+    {
+      "count": 7,
+      "group": "energy",
+      "ingredient": {
+        "item": "ultratech:power_management_unit"
+      }
+    },
+    {
+      "count": 4,
+      "group": "energy",
+      "ingredient": {
+        "item": "ultratech:radioisotope_auxiliary_power"
+      }
+    },
+    {
+      "count": 12,
+      "group": "communication",
+      "ingredient": {
+        "item": "ultratech:omnidirectional_antenna"
+      }
+    },
+    {
+      "count": 7,
+      "group": "communication",
+      "ingredient": {
+        "item": "ultratech:directional_antenna"
+      }
+    },
+    {
+      "count": 9,
+      "group": "communication",
+      "ingredient": {
+        "item": "ultratech:transceiver_module"
+      }
+    },
+    {
+      "count": 4,
+      "group": "communication",
+      "ingredient": {
+        "item": "ultratech:interstellar_comm_array"
+      }
+    },
+    {
+      "count": 12,
+      "group": "thermal",
+      "ingredient": {
+        "item": "ultratech:thermal_radiator"
+      }
+    },
+    {
+      "count": 12,
+      "group": "thermal",
+      "ingredient": {
+        "item": "ultratech:quantum_heat_pipe"
+      }
+    },
+    {
+      "count": 24,
+      "group": "thermal",
+      "ingredient": {
+        "item": "ultratech:insulation_layer"
+      }
+    },
+    {
+      "count": 4,
+      "group": "thermal",
+      "ingredient": {
+        "item": "ultratech:active_cooling_system"
+      }
+    },
+    {
+      "count": 4,
+      "group": "thermal",
+      "ingredient": {
+        "item": "ultratech:low_temperature_maintenance_module"
+      }
+    },
+    {
+      "count": 1024,
+      "group": "fastener",
+      "ingredient": {
+        "item": "ultratech:spacetime_bolt"
+      }
+    },
+    {
+      "count": 1024,
+      "group": "fastener",
+      "ingredient": {
+        "item": "ultratech:spacetime_nut"
+      }
+    },
+    {
+      "count": 2048,
+      "group": "fastener",
+      "ingredient": {
+        "item": "ultratech:spacetime_washer"
+      }
+    },
+    {
+      "count": 144,
+      "group": "seal",
+      "ingredient": {
+        "item": "ultratech:silicon_carbide_extra_high_pressure_seal"
+      }
+    },
+    {
+      "count": 192,
+      "group": "wiring",
+      "ingredient": {
+        "item": "ultratech:power_harness"
+      }
+    },
+    {
+      "count": 96,
+      "group": "wiring",
+      "ingredient": {
+        "item": "ultratech:signal_harness"
+      }
+    },
+    {
+      "count": 24,
+      "group": "wiring",
+      "ingredient": {
+        "item": "ultratech:waveguide"
+      }
+    },
+    {
+      "count": 12,
+      "group": "propulsion",
+      "ingredient": {
+        "item": "ultratech:attitude_thruster"
+      }
+    },
+    {
+      "count": 6,
+      "group": "propulsion",
+      "ingredient": {
+        "item": "ultratech:propellant_tank"
+      }
+    },
+    {
+      "count": 8,
+      "group": "special",
+      "ingredient": {
+        "item": "ultratech:radiation_shield_layer"
+      }
+    },
+    {
+      "count": 2,
+      "group": "special",
+      "ingredient": {
+        "item": "ultratech:deep_space_navigation_array"
+      }
+    }
+  ],
+  "result": {
+    "item": "ultratech:tier6_space_compute_station_assembly_package"
+  },
+  "tier": 6
+}

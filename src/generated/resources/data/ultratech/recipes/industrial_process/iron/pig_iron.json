@@ -1,0 +1,40 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 30,
+  "fluid_inputs": [
+    {
+      "amount": 520,
+      "fluid": "ultratech:compressed_air"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 520,
+      "fluid": "ultratech:iron_blast_furnace_gas"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:iron_sinter"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:coke"
+      }
+    }
+  ],
+  "machine": "iron_blast_furnace",
+  "processing_time": 260,
+  "results": [
+    {
+      "item": "ultratech:pig_iron"
+    },
+    {
+      "item": "ultratech:blast_furnace_slag"
+    }
+  ]
+}

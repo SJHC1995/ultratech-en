@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="page.title">UltraTexture Studio | UltraTech Pages</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #070a0f; --panel: #101820; --panel2: #16212d; --line: #314253;
+      --text: #f4f8fc; --muted: #afbdca; --lime: #cfff00; --blue: #58d8ff; --green: #7ee2a0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: "Microsoft YaHei", "Segoe UI", Arial, sans-serif; color: var(--text);
+      background:
+        radial-gradient(circle at 8% 0%, rgba(207,255,0,.14), transparent 28rem),
+        radial-gradient(circle at 90% 8%, rgba(88,216,255,.16), transparent 30rem),
+        linear-gradient(180deg, #101820 0%, var(--bg) 56%, #040609 100%);
+      line-height: 1.7;
+    }
+    main, header { width: min(1180px, calc(100% - 32px)); margin: 0 auto; }
+    header { padding: 84px 0 46px; }
+    .back { color: var(--blue); font-size: 14px; }
+    .eyebrow { margin-top: 36px; color: var(--lime); font-size: 13px; font-weight: 800; letter-spacing: .12em; }
+    h1 { margin: 10px 0 16px; max-width: 960px; font-size: clamp(42px, 7vw, 76px); line-height: 1; }
+    .lead { max-width: 780px; color: #e2ebf4; font-size: 19px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+    .button {
+      display: inline-block; border: 1px solid #4b6422; border-radius: 9px; padding: 11px 16px;
+      background: var(--lime); color: #081004; font-weight: 800;
+    }
+    .button.alt { border-color: var(--line); background: rgba(8,12,18,.58); color: var(--blue); }
+    h2 { margin: 54px 0 18px; padding-bottom: 10px; border-bottom: 1px solid var(--line); font-size: 28px; }
+    p { margin: 0 0 14px; color: var(--muted); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(245px, 1fr)); gap: 14px; }
+    .card, .console {
+      border: 1px solid var(--line); border-radius: 12px; background: linear-gradient(180deg, var(--panel), #0b1118);
+      padding: 20px;
+    }
+    .card strong { display: block; margin-bottom: 9px; color: var(--text); font-size: 18px; }
+    .console {
+      display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(260px, .75fr); gap: 18px;
+      padding: 18px; background: #080c11;
+    }
+    .screen { min-height: 290px; border: 1px solid #394653; border-radius: 9px; overflow: hidden; background: #080a0d; }
+    .window-bar { display: flex; justify-content: space-between; padding: 10px 13px; border-bottom: 1px solid #303946; background: #121820; color: #dce8f4; font-size: 13px; }
+    .app-body { display: grid; grid-template-columns: 46% 1fr; min-height: 247px; }
+    .form { padding: 14px; border-right: 1px solid #27313d; }
+    .tabs { display: flex; margin-bottom: 12px; border-radius: 6px; overflow: hidden; }
+    .tabs span { flex: 1; padding: 7px; text-align: center; background: #192210; font-size: 12px; }
+    .tabs span:first-child { background: #263414; color: var(--lime); }
+    .input, .preview { border: 1px solid #35404c; border-radius: 6px; background: #050709; }
+    .input { height: 78px; padding: 9px; color: #aab7c4; font-size: 12px; }
+    .field { height: 26px; margin-top: 9px; border: 1px solid #303b47; border-radius: 5px; background: #0b0e13; }
+    .generate { margin-top: 12px; padding: 9px; border-radius: 6px; background: var(--lime); color: #080d04; text-align: center; font-size: 12px; font-weight: 800; }
+    .preview-wrap { padding: 14px; }
+    .preview { height: 172px; background: linear-gradient(135deg, #172635, #0b0f16 43%, #293510); }
+    .preview::after { content: "MC TEXTURE / PREVIEW"; display: grid; height: 100%; place-items: center; color: rgba(240,248,255,.72); font-size: 13px; letter-spacing: .12em; }
+    .progress-card { display: flex; flex-direction: column; justify-content: center; }
+    .progress-label { color: var(--green); font-weight: 800; }
+    .progress { height: 12px; margin: 10px 0 8px; overflow: hidden; border: 1px solid #43512a; border-radius: 99px; background: #080b0a; }
+    .progress span { display: block; width: 72%; height: 100%; background: var(--lime); }
+    code { padding: 2px 6px; border: 1px solid var(--line); border-radius: 5px; background: #070b10; color: #e8f5ff; }
+    .step { display: grid; grid-template-columns: 34px 1fr; gap: 12px; margin: 10px 0; }
+    .number { display: grid; place-items: center; width: 30px; height: 30px; border: 1px solid #526326; border-radius: 50%; color: var(--lime); font-weight: 800; }
+    .notice { margin-top: 18px; padding: 14px 16px; border-left: 4px solid var(--blue); border-radius: 6px; background: rgba(88,216,255,.07); color: #d8ecfa; }
+    footer { width: min(1180px, calc(100% - 32px)); margin: 62px auto 0; padding: 28px 0; border-top: 1px solid var(--line); color: var(--muted); text-align: center; }
+    @media (max-width: 760px) { header { padding-top: 64px; } .console { grid-template-columns: 1fr; } .app-body { grid-template-columns: 1fr; } .form { border-right: 0; border-bottom: 1px solid #27313d; } }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="back" href="./index.html" data-i18n="back"><- Back UltraTech Development Log</a>
+    <div class="eyebrow" data-i18n="eyebrow">ULTRATECH LOCAL TOOLING</div>
+    <h1 data-i18n="hero.title">Make the inspiration work Minecraft Texture. </h1>
+    <p class="lead" data-i18n="hero.lead">UltraTexture Studio Its a face-to-face UltraTech Local Image Workstation for Resource Production Process: Manage Images Unifiedly API, Paste Output, Batch puzzle, MC GUI sketches and local MCP Call. </p>
+    <div class="actions">
+      <a class="button" href="#install" data-i18n="action.readme">View local usage instructions</a>
+      <a class="button alt" href="#workflow" data-i18n="action.workflow">Understanding the workflow</a>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <div class="console">
+        <div class="screen">
+          <div class="window-bar"><span>UltraTexture Studio</span><span>[gear] Settings</span></div>
+          <div class="app-body">
+            <div class="form">
+              <div class="tabs"><span data-i18n="mock.text">Text to Image</span><span data-i18n="mock.texture">MC Texture</span><span data-i18n="mock.grid">Batch</span></div>
+              <div class="input" data-i18n="mock.prompt">Industrial wind Minecraft Machine shell paste, Dark metal, Yellow green safety marker, Clear Pixels. </div>
+              <div class="field"></div><div class="field"></div>
+              <div class="generate" data-i18n="mock.generate">Generate MC Paste</div>
+            </div>
+            <div class="preview-wrap"><div class="preview"></div></div>
+          </div>
+        </div>
+        <div class="progress-card">
+          <div class="progress-label" data-i18n="progress.title">72%  /  Image service returned, Parsing Results</div>
+          <div class="progress"><span></span></div>
+          <p data-i18n="progress.body">Verify from Parameters, Service Connection, Generate Waiting, Download Parsing to Writing PNG, Show percentage and current status of the whole process. </p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2 data-i18n="features.title">Designed for resource creation</h2>
+      <div class="grid">
+        <div class="card"><strong data-i18n="feature.text.title">Vincent and Tsimma</strong><p data-i18n="feature.text.body">Generate concept maps from zero with hints, Or upload reference maps for redrawing, Retrofitting and style migration. </p></div>
+        <div class="card"><strong data-i18n="feature.texture.title">MC Pixels</strong><p data-i18n="feature.texture.body">Special 16x16, 32x32, 64x64 Mode; The result is the actual size of the latest QUIT PNG. </p></div>
+        <div class="card"><strong data-i18n="feature.batch.title">Batch and puzzle</strong><p data-i18n="feature.batch.body">Most processed at a time 25 Article description; Support CSV/JSON Import, Grid spacing, Background Colour &amp; Borders. </p></div>
+        <div class="card"><strong data-i18n="feature.mcp.title">Local MCP Bridge</strong><p data-i18n-html="feature.mcp.body">Service Delivery <code>/generate</code>, <code>/generate_texture</code>, <code>/generate_grid</code> with <code>/docs</code>, Easy to link to tools. </p></div>
+      </div>
+    </section>
+
+    <section id="workflow">
+      <h2 data-i18n="workflow.title">Three-step workflows</h2>
+      <div class="grid">
+        <div class="card step"><div class="number">1</div><div><strong data-i18n="step.one.title">Configure Interface</strong><p data-i18n="step.one.body">Fill in Settings API Key, Base URL, Model, User-Agent, Agent and request compatibility mode. </p></div></div>
+        <div class="card step"><div class="number">2</div><div><strong data-i18n="step.two.title">Generate and observe state</strong><p data-i18n="step.two.body">Submit task after selecting working mode; Status bar shows the percentage of progress and current processing phase. </p></div></div>
+        <div class="card step"><div class="number">3</div><div><strong data-i18n="step.three.title">Directly invested in resource production</strong><p data-i18n-html="step.three.body">Generate file default to write to the application directory <code>.cache</code>, Direct Preview, Save, Export or continue puzzles. </p></div></div>
+      </div>
+      <p class="notice" data-i18n-html="notice">Tools save configuration only locally, History and Log. The actual image generation request is upstream with your configuration API Implementation; Use authorized models and service providers API Address. </p>
+    </section>
+
+    <section id="install">
+      <h2 data-i18n="install.title">Get and start</h2>
+      <div class="card">
+        <p data-i18n-html="install.body">Tool Source in repository <code>tools/image_studio</code>. Windows User can run the directory <code>build.bat</code> Packing the single file program, The product is <code>dist/UltraTextureStudio.exe</code>; Start with first"Settings"Configure your own image API. </p>
+      </div>
+    </section>
+  </main>
+  <footer data-i18n="footer">UltraTech Tools  /  UltraTexture Studio  /  Windows 10/11</footer>
+
+  <script id="ultratech-i18n" type="application/json">
+    {
+      "sourceLocale": "en",
+      "translations": {
+        "en": {
+          "page.title": "UltraTexture Studio | UltraTech Tools",
+          "back": "<- Back to the UltraTech development journal",
+          "eyebrow": "ULTRATECH LOCAL TOOLING",
+          "hero.title": "Turn ideas into usable Minecraft textures.",
+          "hero.lead": "UltraTexture Studio is a local image workbench for the UltraTech asset pipeline: it centralizes image APIs, texture output, batch grids, MC GUI studies, and local MCP calls.",
+          "action.readme": "Read the local setup guide",
+          "action.workflow": "Explore the workflow",
+          "mock.text": "Text to image",
+          "mock.texture": "MC texture",
+          "mock.grid": "Batch",
+          "mock.prompt": "Industrial Minecraft machine casing texture: dark metal, yellow-green safety markings, and clear pixel blocks.",
+          "mock.generate": "Generate MC texture",
+          "progress.title": "72%  /  Image service returned; parsing results",
+          "progress.body": "A percentage and current phase are displayed from parameter validation and service connection through generation, download, parsing, and PNG output.",
+          "features.title": "Designed for asset creation",
+          "feature.text.title": "Text to image and image to image",
+          "feature.text.body": "Generate concepts from prompts, or upload a reference to redraw, transform, and transfer style.",
+          "feature.texture.title": "MC pixel textures",
+          "feature.texture.body": "Dedicated 16x16, 32x32, and 64x64 modes; the result is nearest-neighbor scaled to a PNG at the actual target size.",
+          "feature.batch.title": "Batch and grids",
+          "feature.batch.body": "Process up to 25 prompts at once, with CSV/JSON import, grid spacing, background color, and borders.",
+          "feature.mcp.title": "Local MCP Bridge",
+          "feature.mcp.body": "The local service provides <code>/generate</code>, <code>/generate_texture</code>, <code>/generate_grid</code>, and <code>/docs</code> for toolchain integration.",
+          "workflow.title": "Three-step workflow",
+          "step.one.title": "Configure the API",
+          "step.one.body": "Set the API key, base URL, model, User-Agent, proxy, and request compatibility mode in Settings.",
+          "step.two.title": "Generate with status",
+          "step.two.body": "Choose a mode and submit the task. The status bar shows the percentage and active processing phase.",
+          "step.three.title": "Move straight into asset production",
+          "step.three.body": "Generated files go to the application <code>.cache</code> directory by default, ready for preview, saving, exporting, or grids.",
+          "notice": "The tool stores configuration, history, and logs locally. Actual image requests are sent through the upstream API you configure; use a model and endpoint your account is authorized to access.",
+          "install.title": "Get and launch",
+          "install.body": "The tool source is in <code>tools/image_studio</code> in the repository. On Windows, run <code>build.bat</code> in that directory to package the single-file program at <code>dist/UltraTextureStudio.exe</code>; configure your own image API in Settings after launch.",
+          "footer": "UltraTech Tools  /  UltraTexture Studio  /  Windows 10/11"
+        }
+      }
+    }
+  </script>
+  <script src="./i18n.js"></script>
+</body>
+</html>

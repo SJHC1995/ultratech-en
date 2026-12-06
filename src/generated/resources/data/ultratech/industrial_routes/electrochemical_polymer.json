@@ -1,0 +1,60 @@
+{
+  "alternative_route": "natural_rubber_line",
+  "archetype": "chlor_alkali_polymer",
+  "automation_exit": "electrochemical_polymer_automation",
+  "batch_boundary": "polymer_feed_batch",
+  "batch_guideline": "300 mB reactant + 300 mB reactant -> 500 mB monomer",
+  "capability": "corrosion_resistant_polymers",
+  "core_facility": "high_purity_materials_plant",
+  "core_facility_bottleneck_removed": "mixed_grade_feed_and_contaminated_catalysts",
+  "core_facility_operating_constraint": "stable_power_clean_feed_and_recovery_capacity",
+  "core_facility_primary_role": "purity",
+  "core_facility_recovery_outlet": "reject_material_recovery",
+  "core_facility_secondary_benefit": "prior_chemical_lines_supply_bulk_precursors",
+  "core_facility_startup_contract": "classified_feed_clean_water_and_reject_buffer",
+  "energy_logistics_constraint": "regulated_fe_brine_and_corrosion_service",
+  "evidence_tags": [
+    "automation_exit",
+    "energy_constraint",
+    "recovery_outlet"
+  ],
+  "failure_recovery_state": "corrosion_service_or_polymer_output_full",
+  "failure_state": "waiting_for_chlor_alkali_feed",
+  "first_consumer": "precision_campus",
+  "first_stage": 12,
+  "id": "electrochemical_polymer",
+  "integration_links": [
+    "chlorine_pvc",
+    "caustic_pulp_alumina"
+  ],
+  "jei_category": "industrial_process",
+  "last_stage": 18,
+  "next_objective": "clean_precision_components",
+  "recovery_action": "polymer_regrind",
+  "recovery_route": "polymer_regrind",
+  "route_variants": [
+    {
+      "complement_bonus_percent": 20,
+      "disposal_outlet": "polymer_disposal",
+      "energy_multiplier_permille": 1150,
+      "id": "polymer_capital",
+      "kind": "capital_purity",
+      "primary_output_tag": "ultratech:route_materials/polymer_feed",
+      "processing_time_multiplier_permille": 850,
+      "recovery_outlet": "polymer_regrind",
+      "signature_byproduct": "reclaim_pellet"
+    },
+    {
+      "complement_bonus_percent": 20,
+      "disposal_outlet": "polymer_disposal",
+      "energy_multiplier_permille": 850,
+      "id": "polymer_resource",
+      "kind": "resource_circular",
+      "primary_output_tag": "ultratech:route_materials/polymer_feed",
+      "processing_time_multiplier_permille": 1150,
+      "recovery_outlet": "polymer_regrind",
+      "signature_byproduct": "reclaim_pellet"
+    }
+  ],
+  "status_icon": "electrochemical"
+}

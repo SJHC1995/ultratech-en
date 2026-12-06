@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": {
+      "item": "ultratech:spacetime_mechanical_frame"
+    },
+    "M": {
+      "item": "ultratech:shadow_alloy_ingot"
+    }
+  },
+  "pattern": [
+    " M ",
+    "MFM",
+    " M "
+  ],
+  "result": {
+    "item": "ultratech:spacetime_mechanical_gear"
+  },
+  "show_notification": true
+}

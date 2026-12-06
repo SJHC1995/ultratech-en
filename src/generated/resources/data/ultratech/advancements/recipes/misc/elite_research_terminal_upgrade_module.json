@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_advanced_research_terminal": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:advanced_research_terminal"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:elite_research_terminal_upgrade_module"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_advanced_research_terminal",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:elite_research_terminal_upgrade_module"
+    ]
+  },
+  "sends_telemetry_event": false
+}

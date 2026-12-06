@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "C": {
+      "item": "ultratech:advanced_circuit"
+    },
+    "G": {
+      "item": "ultratech:basic_gear"
+    },
+    "P": {
+      "item": "ultratech:iron_plate"
+    },
+    "V": {
+      "item": "ultratech:copper_standard_pipe"
+    },
+    "W": {
+      "item": "ultratech:copper_wire"
+    }
+  },
+  "pattern": [
+    "PWP",
+    "GCG",
+    "PVP"
+  ],
+  "result": {
+    "item": "ultratech:pressure_reducing_valve_basic"
+  },
+  "show_notification": true
+}

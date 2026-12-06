@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 28,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "minecraft:water"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:raw_molybdenum"
+      }
+    }
+  ],
+  "machine": "mineral_flotation_cell",
+  "processing_time": 180,
+  "results": [
+    {
+      "item": "ultratech:molybdenum_concentrate"
+    }
+  ]
+}

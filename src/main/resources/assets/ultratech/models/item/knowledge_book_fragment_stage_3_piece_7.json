@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "ultratech:item/knowledge_book_fragment_stage_3_piece_7"
+  }
+}

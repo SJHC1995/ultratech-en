@@ -1,0 +1,31 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 46,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:selenium_tellurium_leachate"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:copper_anode_slime"
+      }
+    }
+  ],
+  "machine": "dispersed_metal_leaching_tank",
+  "processing_time": 230,
+  "results": [
+    {
+      "item": "ultratech:selenium_tellurium_bearing_material"
+    },
+    {
+      "item": "ultratech:crude_selenium"
+    },
+    {
+      "item": "ultratech:crude_tellurium"
+    }
+  ]
+}

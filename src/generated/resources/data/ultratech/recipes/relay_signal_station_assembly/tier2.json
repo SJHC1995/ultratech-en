@@ -1,0 +1,102 @@
+{
+  "type": "ultratech:relay_signal_station_assembly",
+  "compute_cost": 120000,
+  "energy_cost": 960000,
+  "materials": [
+    {
+      "count": 6,
+      "group": "structure",
+      "ingredient": {
+        "item": "ultratech:aluminum_casing"
+      }
+    },
+    {
+      "count": 4,
+      "group": "structure",
+      "ingredient": {
+        "item": "ultratech:integrated_structure_frame"
+      }
+    },
+    {
+      "count": 4,
+      "group": "electronics",
+      "ingredient": {
+        "item": "ultratech:advanced_blank_wafer"
+      }
+    },
+    {
+      "count": 3,
+      "group": "communication",
+      "ingredient": {
+        "item": "ultratech:omnidirectional_antenna"
+      }
+    },
+    {
+      "count": 1,
+      "group": "communication",
+      "ingredient": {
+        "item": "ultratech:directional_antenna"
+      }
+    },
+    {
+      "count": 2,
+      "group": "communication",
+      "ingredient": {
+        "item": "ultratech:transceiver_module"
+      }
+    },
+    {
+      "count": 16,
+      "group": "wiring",
+      "ingredient": {
+        "item": "ultratech:copper_cable_harness"
+      }
+    },
+    {
+      "count": 2,
+      "group": "energy",
+      "ingredient": {
+        "item": "ultratech:battery_bank"
+      }
+    },
+    {
+      "count": 4,
+      "group": "energy",
+      "ingredient": {
+        "item": "ultratech:focused_solar_array"
+      }
+    },
+    {
+      "count": 4,
+      "group": "thermal",
+      "ingredient": {
+        "item": "ultratech:thermal_radiator"
+      }
+    },
+    {
+      "count": 2,
+      "group": "thermal",
+      "ingredient": {
+        "item": "ultratech:advanced_heat_pipe"
+      }
+    },
+    {
+      "count": 64,
+      "group": "fastener",
+      "ingredient": {
+        "item": "ultratech:steel_bolt"
+      }
+    },
+    {
+      "count": 24,
+      "group": "seal",
+      "ingredient": {
+        "item": "ultratech:ptfe_medium_pressure_seal"
+      }
+    }
+  ],
+  "result": {
+    "item": "ultratech:tier2_relay_signal_station"
+  },
+  "tier": 2
+}

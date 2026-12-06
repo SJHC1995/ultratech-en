@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/composite_autoclave",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/composite_autoclave"
+    },
+    "facing=south": {
+      "model": "ultratech:block/composite_autoclave",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/composite_autoclave",
+      "y": 270
+    }
+  }
+}

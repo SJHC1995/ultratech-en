@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_bioplastic_pellet": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:bioplastic_pellet"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:industrial_water_treatment/ion_exchange_resin"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_bioplastic_pellet",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:industrial_water_treatment/ion_exchange_resin"
+    ]
+  },
+  "sends_telemetry_event": false
+}

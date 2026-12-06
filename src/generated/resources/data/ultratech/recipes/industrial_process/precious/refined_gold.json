@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 38,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:gold_salt"
+      }
+    }
+  ],
+  "machine": "precious_reduction_furnace",
+  "processing_time": 200,
+  "results": [
+    {
+      "item": "ultratech:refined_gold"
+    }
+  ]
+}

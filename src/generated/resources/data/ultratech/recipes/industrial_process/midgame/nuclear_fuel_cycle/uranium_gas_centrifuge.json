@@ -1,0 +1,26 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 400,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:uranium_hexafluoride"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 75,
+      "fluid": "ultratech:uranium_hexafluoride"
+    }
+  ],
+  "machine": "uranium_gas_centrifuge",
+  "processing_time": 300,
+  "results": [
+    {
+      "item": "ultratech:uranium_dioxide_powder"
+    },
+    {
+      "item": "ultratech:depleted_uranium_hexafluoride"
+    }
+  ]
+}

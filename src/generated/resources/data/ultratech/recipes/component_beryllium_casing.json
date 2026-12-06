@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "item": "ultratech:beryllium_plate"
+    },
+    "R": {
+      "item": "ultratech:beryllium_ring"
+    },
+    "S": {
+      "item": "ultratech:beryllium_screw"
+    }
+  },
+  "pattern": [
+    "PSP",
+    "R R",
+    "PSP"
+  ],
+  "result": {
+    "count": 4,
+    "item": "ultratech:beryllium_casing"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,39 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.primitive_ceramic_tank.complete",
+    "research.ultratech.primitive_ceramic_tank.archive"
+  ],
+  "completion_key": "research.ultratech.primitive_ceramic_tank.complete",
+  "compute_cost": 9000,
+  "intro_key": "research.ultratech.primitive_ceramic_tank.intro",
+  "introduction": [
+    "research.ultratech.primitive_ceramic_tank.intro",
+    "research.ultratech.primitive_ceramic_tank.intro_detail"
+  ],
+  "kind": "archive",
+  "minimum_compute_per_tick": 0,
+  "prerequisites": [
+    "stage:2"
+  ],
+  "preview_item": "ultratech:primitive_ceramic_tank",
+  "quote_key": "research.ultratech.primitive_ceramic_tank.quote",
+  "required_mods": [],
+  "research_id": "primitive_ceramic_tank",
+  "research_points": {
+    "base": 1000,
+    "factor": 9,
+    "total": 9000
+  },
+  "research_points_formula": "1000 * 9",
+  "researchable": false,
+  "stage": 2,
+  "stage_machine": false,
+  "technology_level": "1.1",
+  "theory": true,
+  "tier": "tier_1-0",
+  "title_key": "research.ultratech.primitive_ceramic_tank.title",
+  "unlock_recipes": [
+    "ultratech:primitive_ceramic_tank"
+  ]
+}

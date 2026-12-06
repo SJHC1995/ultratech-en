@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 840,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:topological_target"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:nano_film_substrate"
+      }
+    }
+  ],
+  "machine": "topological_insulator_preparation_system",
+  "processing_time": 460,
+  "results": [
+    {
+      "item": "ultratech:topological_insulator_film"
+    }
+  ]
+}

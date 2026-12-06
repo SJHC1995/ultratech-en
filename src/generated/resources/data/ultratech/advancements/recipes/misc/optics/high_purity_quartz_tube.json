@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:optics/high_purity_quartz_tube"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_washed_quartz_sand": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:washed_quartz_sand"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_washed_quartz_sand",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:optics/high_purity_quartz_tube"
+    ]
+  },
+  "sends_telemetry_event": false
+}

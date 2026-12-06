@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:ultimate_cpu"
+    },
+    "F": {
+      "item": "ultratech:silicon_wafer"
+    },
+    "G": {
+      "item": "ultratech:quantum_alloy_gear"
+    },
+    "P": {
+      "item": "ultratech:quantum_alloy_plate"
+    },
+    "R": {
+      "item": "ultratech:research_data_stage_28"
+    },
+    "W": {
+      "item": "ultratech:standard_parts_kit"
+    }
+  },
+  "pattern": [
+    "PRP",
+    "GCG",
+    "PWF"
+  ],
+  "result": {
+    "item": "ultratech:josephson_junction_fabrication_system"
+  },
+  "show_notification": true
+}

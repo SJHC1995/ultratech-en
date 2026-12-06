@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:neodymium_nitrogen_magnetic_core"
+    },
+    "M": {
+      "tag": "ultratech:future/alloys/niobium_titanium"
+    },
+    "R": {
+      "tag": "ultratech:future/coolants/liquid_helium"
+    },
+    "W": {
+      "item": "ultratech:layer_12_pai_winding"
+    }
+  },
+  "pattern": [
+    "WRW",
+    "CMC",
+    "WRW"
+  ],
+  "result": {
+    "item": "ultratech:niobium_titanium_mobius_coil"
+  },
+  "show_notification": true
+}

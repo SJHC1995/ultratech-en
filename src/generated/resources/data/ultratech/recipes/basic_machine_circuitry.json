@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:basic_machine_circuit_board"
+    },
+    "F": {
+      "item": "ultratech:basic_mechanical_frame"
+    },
+    "M": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "pattern": [
+    "MCM",
+    "CFC",
+    "MCM"
+  ],
+  "result": {
+    "item": "ultratech:basic_machine_circuitry"
+  },
+  "show_notification": true
+}

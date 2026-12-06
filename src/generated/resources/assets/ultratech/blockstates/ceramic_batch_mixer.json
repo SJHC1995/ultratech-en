@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/ceramic_batch_mixer",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/ceramic_batch_mixer"
+    },
+    "facing=south": {
+      "model": "ultratech:block/ceramic_batch_mixer",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/ceramic_batch_mixer",
+      "y": 270
+    }
+  }
+}

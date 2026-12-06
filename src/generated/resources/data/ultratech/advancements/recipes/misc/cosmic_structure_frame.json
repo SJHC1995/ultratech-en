@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_cosmic_radiation_shielded_casing": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:cosmic_radiation_shielded_casing"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:cosmic_structure_frame"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_cosmic_radiation_shielded_casing",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:cosmic_structure_frame"
+    ]
+  },
+  "sends_telemetry_event": false
+}

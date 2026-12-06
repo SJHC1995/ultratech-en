@@ -1,0 +1,41 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 208,
+  "fluid_inputs": [
+    {
+      "amount": 100,
+      "fluid": "ultratech:pneumatic_service_air"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:compounded_rubber"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:vulcanizing_sulfur"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:rubber_accelerator_cz"
+      }
+    }
+  ],
+  "integration_route": "electrochemical_polymer",
+  "machine": "rubber_final_mill",
+  "minimum_flops": 32,
+  "processing_time": 130,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:final_mix_rubber"
+    }
+  ],
+  "unlock_stage": 12
+}

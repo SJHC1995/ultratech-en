@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:permalloy_magnetic_core"
+    },
+    "M": {
+      "tag": "ultratech:future/wire_bundles/silver"
+    },
+    "R": {
+      "tag": "ultratech:future/insulations/rubber"
+    },
+    "W": {
+      "item": "ultratech:layer_3_polyester_winding"
+    }
+  },
+  "pattern": [
+    "WRW",
+    "CMC",
+    "WRW"
+  ],
+  "result": {
+    "item": "ultratech:silver_toroidal_coil"
+  },
+  "show_notification": true
+}

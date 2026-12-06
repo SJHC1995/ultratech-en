@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 150,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:refrigerant_cartridge"
+      }
+    }
+  ],
+  "machine": "refrigerant_compressor",
+  "processing_time": 180,
+  "results": [
+    {
+      "item": "ultratech:high_pressure_refrigerant"
+    }
+  ]
+}

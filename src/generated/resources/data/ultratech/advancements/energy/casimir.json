@@ -1,0 +1,38 @@
+{
+  "parent": "ultratech:energy/antimatter",
+  "criteria": {
+    "casimir_extractor": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:casimir_extractor"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.energy.casimir.description"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:casimir_extractor"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.energy.casimir.title"
+    }
+  },
+  "requirements": [
+    [
+      "casimir_extractor"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

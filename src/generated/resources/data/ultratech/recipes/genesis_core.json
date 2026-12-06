@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "ultratech:ultimate_topological_composite"
+    },
+    "C": {
+      "item": "ultratech:nihility_alloy_casing"
+    },
+    "D": {
+      "item": "ultratech:micro_singularity_core"
+    },
+    "G": {
+      "item": "ultratech:nihility_alloy_gear"
+    },
+    "H": {
+      "item": "ultratech:cosmic_gate"
+    },
+    "M": {
+      "item": "ultratech:nihility_engine"
+    },
+    "P": {
+      "item": "ultratech:cosmic_string_fragment"
+    },
+    "R": {
+      "item": "ultratech:research_data_stage_30"
+    }
+  },
+  "pattern": [
+    "CGC",
+    "PMH",
+    "RDB"
+  ],
+  "result": {
+    "item": "ultratech:genesis_core"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,102 @@
+{
+  "type": "ultratech:planetary_probe_assembly",
+  "compute_cost": 450000,
+  "energy_cost": 2560000,
+  "materials": [
+    {
+      "count": 3,
+      "group": "structure",
+      "ingredient": {
+        "item": "ultratech:titanium_alloy_casing"
+      }
+    },
+    {
+      "count": 4,
+      "group": "electronics",
+      "ingredient": {
+        "item": "ultratech:elite_blank_wafer"
+      }
+    },
+    {
+      "count": 3,
+      "group": "communication",
+      "ingredient": {
+        "item": "ultratech:omnidirectional_antenna"
+      }
+    },
+    {
+      "count": 1,
+      "group": "communication",
+      "ingredient": {
+        "item": "ultratech:directional_antenna"
+      }
+    },
+    {
+      "count": 2,
+      "group": "communication",
+      "ingredient": {
+        "item": "ultratech:transceiver_module"
+      }
+    },
+    {
+      "count": 3,
+      "group": "energy",
+      "ingredient": {
+        "item": "ultratech:thermal_solar_wing"
+      }
+    },
+    {
+      "count": 3,
+      "group": "energy",
+      "ingredient": {
+        "item": "ultratech:battery_bank"
+      }
+    },
+    {
+      "count": 6,
+      "group": "propulsion",
+      "ingredient": {
+        "item": "ultratech:attitude_thruster"
+      }
+    },
+    {
+      "count": 3,
+      "group": "propulsion",
+      "ingredient": {
+        "item": "ultratech:propellant_tank"
+      }
+    },
+    {
+      "count": 16,
+      "group": "wiring",
+      "ingredient": {
+        "item": "ultratech:silver_plated_cable_harness"
+      }
+    },
+    {
+      "count": 64,
+      "group": "fastener",
+      "ingredient": {
+        "item": "ultratech:titanium_bolt"
+      }
+    },
+    {
+      "count": 20,
+      "group": "seal",
+      "ingredient": {
+        "item": "ultratech:ceramic_seal_ring"
+      }
+    },
+    {
+      "count": 1,
+      "group": "special",
+      "ingredient": {
+        "item": "ultratech:radiation_shield_layer"
+      }
+    }
+  ],
+  "result": {
+    "item": "ultratech:tier3_planetary_probe"
+  },
+  "tier": 3
+}

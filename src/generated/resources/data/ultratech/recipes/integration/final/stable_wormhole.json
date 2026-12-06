@@ -1,0 +1,39 @@
+{
+  "type": "ultratech:industrial_loop",
+  "energy_cost": 500000000,
+  "inputs": {
+    "fluids": [
+      {
+        "amount": 1000,
+        "fluid": "ultratech:negative_energy_beam"
+      }
+    ],
+    "items": [
+      {
+        "count": 4,
+        "ingredient": {
+          "item": "ultratech:closed_loop_space_node"
+        }
+      },
+      {
+        "count": 8,
+        "ingredient": {
+          "item": "ultratech:space_topology_crystal"
+        }
+      },
+      {
+        "count": 16,
+        "ingredient": {
+          "item": "ultratech:pure_state_matter"
+        }
+      }
+    ]
+  },
+  "integration_link": "final_cosmic_projects",
+  "output": {
+    "item": "ultratech:stable_wormhole"
+  },
+  "processing_time": 1200,
+  "research_cost": 3000,
+  "unlock_stage": 30
+}

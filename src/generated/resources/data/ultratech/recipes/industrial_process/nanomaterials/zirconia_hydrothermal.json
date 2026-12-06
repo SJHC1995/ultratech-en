@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 200,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:nano_precipitate_slurry"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:metal_salt_precursor"
+      }
+    }
+  ],
+  "machine": "hydrothermal_autoclave",
+  "processing_time": 260,
+  "results": [
+    {
+      "item": "ultratech:nano_zirconia_powder"
+    }
+  ]
+}

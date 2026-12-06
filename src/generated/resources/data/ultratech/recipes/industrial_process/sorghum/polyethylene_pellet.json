@@ -1,0 +1,26 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 38,
+  "fluid_inputs": [
+    {
+      "amount": 300,
+      "fluid": "ultratech:ethylene"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:catalyst"
+      }
+    }
+  ],
+  "machine": "polymerization_reactor",
+  "processing_time": 220,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:polyethylene_pellet"
+    }
+  ]
+}

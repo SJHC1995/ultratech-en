@@ -1,0 +1,22 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 280,
+  "fluid_inputs": [
+    {
+      "amount": 800,
+      "fluid": "ultratech:purified_uranium_solution"
+    },
+    {
+      "amount": 200,
+      "fluid": "ultratech:ammonia"
+    }
+  ],
+  "machine": "uranium_precipitation_tank",
+  "processing_time": 160,
+  "results": [
+    {
+      "count": 4,
+      "item": "ultratech:ammonium_diuranate"
+    }
+  ]
+}

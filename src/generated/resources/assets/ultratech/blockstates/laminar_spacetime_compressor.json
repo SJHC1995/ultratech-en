@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/laminar_spacetime_compressor",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/laminar_spacetime_compressor"
+    },
+    "facing=south": {
+      "model": "ultratech:block/laminar_spacetime_compressor",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/laminar_spacetime_compressor",
+      "y": 270
+    }
+  }
+}

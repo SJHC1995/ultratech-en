@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/molecular_sieve_synthesis_reactor",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/molecular_sieve_synthesis_reactor"
+    },
+    "facing=south": {
+      "model": "ultratech:block/molecular_sieve_synthesis_reactor",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/molecular_sieve_synthesis_reactor",
+      "y": 270
+    }
+  }
+}

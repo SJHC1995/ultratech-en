@@ -1,0 +1,29 @@
+# Build output
+build/
+out/
+.gradle/
+.gradle
+# Runtime
+run/
+run-*/
+logs/
+*.log
+# Caches / IDE
+.cache/
+.release-cache/
+.idea/
+*.iml
+*.ipr
+*.iws
+# Backups / exports / tooling
+tmp/
+dist/
+tools/
+AiImageAudit/
+# Local secrets
+.env
+*.env
+secrets/
+# OS
+Thumbs.db
+.DS_Store

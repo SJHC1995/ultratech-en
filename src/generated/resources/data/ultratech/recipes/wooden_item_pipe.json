@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": {
+      "item": "ultratech:wooden_frame"
+    },
+    "G": {
+      "item": "minecraft:glass"
+    }
+  },
+  "pattern": [
+    "GGG",
+    "F F",
+    " F "
+  ],
+  "result": {
+    "count": 4,
+    "item": "ultratech:wooden_item_pipe"
+  },
+  "show_notification": true
+}

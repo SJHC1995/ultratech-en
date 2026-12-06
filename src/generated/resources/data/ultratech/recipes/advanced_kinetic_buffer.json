@@ -1,0 +1,43 @@
+{
+  "type": "ultratech:research_shaped",
+  "ingredient_counts": {
+    "B": 8,
+    "C": 2,
+    "E": 1,
+    "F": 1,
+    "G": 4
+  },
+  "key": {
+    "B": {
+      "item": "ultratech:iron_bolt"
+    },
+    "C": {
+      "item": "ultratech:steel_casing"
+    },
+    "E": {
+      "item": "ultratech:basic_circuit"
+    },
+    "F": {
+      "item": "ultratech:basic_kinetic_buffer"
+    },
+    "G": {
+      "item": "ultratech:bronze_gear"
+    }
+  },
+  "pattern": [
+    "CEC",
+    "GFG",
+    "BGB"
+  ],
+  "prerequisite": {
+    "item": "ultratech:mechanical_gearbox"
+  },
+  "research_cost": 20,
+  "research_data": {
+    "item": "ultratech:research_data_stage_6"
+  },
+  "result": {
+    "item": "ultratech:advanced_kinetic_buffer"
+  },
+  "stage": 6
+}

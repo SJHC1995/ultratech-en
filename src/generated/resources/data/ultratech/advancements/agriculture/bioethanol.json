@@ -1,0 +1,38 @@
+{
+  "parent": "ultratech:agriculture/harvest_sorghum",
+  "criteria": {
+    "bioplastic_pellet": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:bioplastic_pellet"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.agriculture.bioethanol.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:bioplastic_pellet"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.agriculture.bioethanol.title"
+    }
+  },
+  "requirements": [
+    [
+      "bioplastic_pellet"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

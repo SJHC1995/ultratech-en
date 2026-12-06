@@ -1,0 +1,22 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 150,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:precision_ceramic_part"
+      }
+    }
+  ],
+  "machine": "ceramic_processing_center",
+  "processing_time": 220,
+  "results": [
+    {
+      "item": "ultratech:ceramic_bearing_component"
+    },
+    {
+      "item": "ultratech:ceramic_insulator"
+    }
+  ]
+}

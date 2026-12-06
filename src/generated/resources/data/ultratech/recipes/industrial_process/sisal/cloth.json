@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 26,
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "ultratech:sisal_yarn"
+      }
+    }
+  ],
+  "machine": "sisal_loom",
+  "processing_time": 190,
+  "results": [
+    {
+      "item": "ultratech:industrial_sisal_cloth"
+    }
+  ]
+}

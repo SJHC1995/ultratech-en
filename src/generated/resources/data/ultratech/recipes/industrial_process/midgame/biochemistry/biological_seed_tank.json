@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 100,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:sterile_culture_medium"
+      }
+    }
+  ],
+  "machine": "biological_seed_tank",
+  "processing_time": 200,
+  "results": [
+    {
+      "item": "ultratech:seed_culture"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 250,
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "ultratech:colored_plastic_pellet"
+      }
+    }
+  ],
+  "machine": "injection_molding_machine",
+  "processing_time": 240,
+  "results": [
+    {
+      "item": "ultratech:injection_molded_part"
+    },
+    {
+      "item": "ultratech:plastic_scrap"
+    }
+  ]
+}

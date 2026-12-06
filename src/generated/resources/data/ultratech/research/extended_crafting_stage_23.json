@@ -1,0 +1,41 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.extended_crafting_stage_23.complete",
+    "research.ultratech.extended_crafting_stage_23.archive"
+  ],
+  "completion_key": "research.ultratech.extended_crafting_stage_23.complete",
+  "compute_cost": 96000000000000000000,
+  "intro_key": "research.ultratech.extended_crafting_stage_23.intro",
+  "introduction": [
+    "research.ultratech.extended_crafting_stage_23.intro",
+    "research.ultratech.extended_crafting_stage_23.intro_detail"
+  ],
+  "kind": "archive",
+  "minimum_compute_per_tick": 4000000000000000,
+  "prerequisites": [
+    "stage:23"
+  ],
+  "preview_item": "ultratech:fusion_assembly_l7_9x9",
+  "quote_key": "research.ultratech.extended_crafting_stage_23.quote",
+  "required_mods": [
+    "extendedcrafting"
+  ],
+  "research_id": "extended_crafting_stage_23",
+  "research_points": {
+    "base": 1000,
+    "factor": 72,
+    "total": 72000
+  },
+  "research_points_formula": "1000 * 72",
+  "researchable": false,
+  "stage": 23,
+  "stage_machine": false,
+  "technology_level": "13.0",
+  "theory": true,
+  "tier": "tier_3-2",
+  "title_key": "research.ultratech.extended_crafting_stage_23.title",
+  "unlock_recipes": [
+    "ultratech:fusion_assembly_l7_9x9"
+  ]
+}

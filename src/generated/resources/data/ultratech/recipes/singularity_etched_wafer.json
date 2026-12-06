@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ultratech:singularity_blank_wafer"
+    },
+    {
+      "item": "ultratech:photoresist"
+    },
+    {
+      "item": "ultratech:etching_solution"
+    }
+  ],
+  "result": {
+    "item": "ultratech:singularity_etched_wafer"
+  }
+}

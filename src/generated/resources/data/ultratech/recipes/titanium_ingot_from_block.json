@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ultratech:titanium_block"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "item": "ultratech:titanium_ingot"
+  }
+}

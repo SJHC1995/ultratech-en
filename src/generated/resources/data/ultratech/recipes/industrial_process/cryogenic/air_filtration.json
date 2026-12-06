@@ -1,0 +1,26 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 200,
+  "fluid_inputs": [
+    {
+      "amount": 1000,
+      "fluid": "ultratech:compressed_air"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 900,
+      "fluid": "ultratech:filtered_compressed_air"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:air_filter_cartridge"
+      }
+    }
+  ],
+  "machine": "air_filtration_compression_unit",
+  "processing_time": 240
+}

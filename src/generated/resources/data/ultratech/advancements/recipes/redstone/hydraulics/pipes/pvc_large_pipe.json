@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_hydraulic_material_pvc_large_pipe": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:pvc_pellet_petro"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:hydraulics/pipes/pvc_large_pipe"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_hydraulic_material_pvc_large_pipe",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:hydraulics/pipes/pvc_large_pipe"
+    ]
+  },
+  "sends_telemetry_event": false
+}

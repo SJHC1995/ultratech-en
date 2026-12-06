@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 300,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:waveguide_section"
+      }
+    }
+  ],
+  "machine": "microwave_radar_station",
+  "processing_time": 300,
+  "results": [
+    {
+      "item": "ultratech:microwave_radar_data"
+    }
+  ]
+}

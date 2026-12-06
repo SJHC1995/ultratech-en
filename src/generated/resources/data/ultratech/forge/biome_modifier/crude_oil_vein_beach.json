@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_beach",
+  "features": "ultratech:crude_oil_vein_beach",
+  "step": "underground_ores"
+}

@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 34,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:cobalt_sulfate_solution"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:roasted_cobalt_ore"
+      }
+    }
+  ],
+  "machine": "zinc_leaching_tank",
+  "processing_time": 220,
+  "results": [
+    {
+      "item": "ultratech:cobalt_purified_liquor"
+    }
+  ]
+}

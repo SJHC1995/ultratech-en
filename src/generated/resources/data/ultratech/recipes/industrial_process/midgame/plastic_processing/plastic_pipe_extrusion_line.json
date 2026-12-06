@@ -1,0 +1,23 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 220,
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "ultratech:modified_plastic_pellet"
+      }
+    }
+  ],
+  "machine": "plastic_pipe_extrusion_line",
+  "processing_time": 260,
+  "results": [
+    {
+      "item": "ultratech:plastic_pipe_stock"
+    },
+    {
+      "count": 2,
+      "item": "ultratech:plastic_pipe"
+    }
+  ]
+}

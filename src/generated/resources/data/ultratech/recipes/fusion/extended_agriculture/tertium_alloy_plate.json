@@ -1,0 +1,33 @@
+{
+  "type": "ultratech:fusion_assembly",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mysticalagriculture"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "avaritia"
+    }
+  ],
+  "facility": "l4_6x6",
+  "ingredients": [
+    {
+      "count": 1,
+      "item": "mysticalagriculture:tertium_essence"
+    },
+    {
+      "count": 1,
+      "item": "avaritia:neutron_ingot"
+    }
+  ],
+  "required_mods": [
+    "mysticalagriculture",
+    "avaritia"
+  ],
+  "research": "mystical_agriculture_stage_14",
+  "result": {
+    "item": "ultratech:tertium_alloy_plate"
+  },
+  "unlock_stage": 15
+}

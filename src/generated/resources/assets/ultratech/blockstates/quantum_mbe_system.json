@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/quantum_mbe_system",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/quantum_mbe_system"
+    },
+    "facing=south": {
+      "model": "ultratech:block/quantum_mbe_system",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/quantum_mbe_system",
+      "y": 270
+    }
+  }
+}

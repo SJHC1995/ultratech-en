@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_hydraulic_material_polyethylene_standard_pipe": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:polyethylene_pellet_petro"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:hydraulics/pipes/polyethylene_standard_pipe"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_hydraulic_material_polyethylene_standard_pipe",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:hydraulics/pipes/polyethylene_standard_pipe"
+    ]
+  },
+  "sends_telemetry_event": false
+}

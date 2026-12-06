@@ -1,0 +1,76 @@
+{
+  "criteria": {
+    "lead": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:lead_ingot"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "nickel": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:nickel_ingot"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "silver": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:silver_ingot"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "tin": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:tin_ingot"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.materials.first_ingot.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:tin_ingot"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.materials.first_ingot.title"
+    }
+  },
+  "requirements": [
+    [
+      "tin",
+      "lead",
+      "silver",
+      "nickel"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

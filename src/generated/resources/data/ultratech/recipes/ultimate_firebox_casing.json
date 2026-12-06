@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:ultimate_firebox_component"
+    },
+    "F": {
+      "item": "ultratech:ultimate_mechanical_frame"
+    },
+    "M": {
+      "item": "ultratech:tungsten_steel_ingot"
+    }
+  },
+  "pattern": [
+    "MCM",
+    "CFC",
+    "MCM"
+  ],
+  "result": {
+    "item": "ultratech:ultimate_firebox_casing"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,23 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 30,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:ultrapure_water"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:ultrapure_water"
+    }
+  ],
+  "machine": "water_quality_monitoring_station",
+  "processing_time": 100,
+  "results": [
+    {
+      "item": "ultratech:water_quality_report"
+    }
+  ]
+}

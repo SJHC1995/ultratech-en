@@ -1,0 +1,52 @@
+{
+  "byproduct_percent": 30,
+  "byproduct_recovery_route": "industrial_loops/recovery/black_liquor_reclaim",
+  "destination_stage": 13,
+  "destination_system": "Paper and aluminum processing",
+  "energy_per_tick": 110,
+  "id": "caustic_pulp_alumina",
+  "inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:chlor_alkali_sodium_hydroxide"
+    },
+    {
+      "amount": 2,
+      "item": "ultratech:pine_wood_chip"
+    }
+  ],
+  "machines": [
+    "pulp_digester",
+    "aluminum_digestion_reactor"
+  ],
+  "manual_fallback": "bio_based_chemical_feed",
+  "missing_endpoints": [],
+  "outputs": [
+    {
+      "amount": 2,
+      "item": "ultratech:raw_pulp"
+    },
+    {
+      "amount": 150,
+      "fluid": "ultratech:black_liquor"
+    }
+  ],
+  "processing_time": 240,
+  "recovery_route": "off_gas_scrubbing",
+  "research_cost": 1300,
+  "source_stage": 12,
+  "source_system": "Chlor-alkali",
+  "spiral_progression": {
+    "auxiliary_module": "grid_regulator_module",
+    "bottleneck": "grid_instability",
+    "breakthrough": "regulated_power_grid",
+    "crossing_reward": "grid_legacy_upgrade",
+    "legacy_components": [
+      "copper_wire",
+      "basic_circuit"
+    ],
+    "output_multiplier_bps": 12000,
+    "terminal_feedback": false
+  },
+  "unlock_stage": 13
+}

@@ -1,0 +1,26 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 54,
+  "fluid_inputs": [
+    {
+      "amount": 700,
+      "fluid": "ultratech:petroleum_naphtha"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 600,
+      "fluid": "ultratech:petroleum_reformate"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:petrochemical_catalyst"
+      }
+    }
+  ],
+  "machine": "petroleum_catalytic_reformer",
+  "processing_time": 240
+}

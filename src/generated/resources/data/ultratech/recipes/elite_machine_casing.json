@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:elite_mechanical_frame"
+    },
+    "F": {
+      "item": "ultratech:elite_mechanical_frame"
+    },
+    "M": {
+      "item": "ultratech:titanium_alloy_ingot"
+    }
+  },
+  "pattern": [
+    "MCM",
+    "CFC",
+    "MCM"
+  ],
+  "result": {
+    "item": "ultratech:elite_machine_casing"
+  },
+  "show_notification": true
+}

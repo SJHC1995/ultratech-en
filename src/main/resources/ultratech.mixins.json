@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.halfsword.ultratech.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "WaterWheelFluidSpreadMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

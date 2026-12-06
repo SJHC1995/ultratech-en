@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 30,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:precision_gear"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:bearing_assembly"
+      }
+    }
+  ],
+  "machine": "parts_packaging_machine",
+  "processing_time": 100,
+  "results": [
+    {
+      "item": "ultratech:transmission_kit"
+    }
+  ]
+}

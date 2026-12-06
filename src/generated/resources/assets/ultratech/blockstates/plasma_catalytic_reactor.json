@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/plasma_catalytic_reactor",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/plasma_catalytic_reactor"
+    },
+    "facing=south": {
+      "model": "ultratech:block/plasma_catalytic_reactor",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/plasma_catalytic_reactor",
+      "y": 270
+    }
+  }
+}

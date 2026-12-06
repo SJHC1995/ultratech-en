@@ -1,0 +1,30 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 120,
+  "fluid_inputs": [
+    {
+      "amount": 750,
+      "fluid": "ultratech:digested_palm_pulp"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 550,
+      "fluid": "ultratech:crude_palm_oil"
+    }
+  ],
+  "machine": "palm_screw_press",
+  "processing_time": 240,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:palm_kernel"
+    },
+    {
+      "item": "ultratech:palm_fiber"
+    },
+    {
+      "item": "ultratech:palm_shell"
+    }
+  ]
+}

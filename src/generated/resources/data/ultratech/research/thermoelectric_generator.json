@@ -1,0 +1,41 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.thermoelectric_generator.complete",
+    "research.ultratech.thermoelectric_generator.archive"
+  ],
+  "completion_key": "research.ultratech.thermoelectric_generator.complete",
+  "compute_cost": 1536000000000000,
+  "intro_key": "research.ultratech.thermoelectric_generator.intro",
+  "introduction": [
+    "research.ultratech.thermoelectric_generator.intro",
+    "research.ultratech.thermoelectric_generator.intro_detail"
+  ],
+  "kind": "mainline",
+  "minimum_compute_per_tick": 128000000000,
+  "prerequisites": [
+    "stage:11",
+    "theory_chem_21",
+    "theory_fluid_22"
+  ],
+  "preview_item": "ultratech:thermoelectric_generator",
+  "quote_key": "research.ultratech.thermoelectric_generator.quote",
+  "required_mods": [],
+  "research_id": "thermoelectric_generator",
+  "research_points": {
+    "base": 1000,
+    "factor": 39,
+    "total": 8064000
+  },
+  "research_points_formula": "1000 * 39",
+  "researchable": true,
+  "stage": 12,
+  "stage_machine": true,
+  "technology_level": "7.1",
+  "theory": false,
+  "tier": "tier_2-1",
+  "title_key": "research.ultratech.thermoelectric_generator.title",
+  "unlock_recipes": [
+    "ultratech:thermoelectric_generator"
+  ]
+}

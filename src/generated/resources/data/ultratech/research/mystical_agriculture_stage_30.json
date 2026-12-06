@@ -1,0 +1,39 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.mystical_agriculture_stage_30.complete",
+    "research.ultratech.mystical_agriculture_stage_30.archive"
+  ],
+  "completion_key": "research.ultratech.mystical_agriculture_stage_30.complete",
+  "compute_cost": 6144000000000000000000000,
+  "intro_key": "research.ultratech.mystical_agriculture_stage_30.intro",
+  "introduction": [
+    "research.ultratech.mystical_agriculture_stage_30.intro",
+    "research.ultratech.mystical_agriculture_stage_30.intro_detail"
+  ],
+  "kind": "archive",
+  "minimum_compute_per_tick": 256000000000000000000,
+  "prerequisites": [
+    "stage:30"
+  ],
+  "preview_item": "ultratech:genesis_core",
+  "quote_key": "research.ultratech.mystical_agriculture_stage_30.quote",
+  "required_mods": [
+    "mysticalagriculture"
+  ],
+  "research_id": "mystical_agriculture_stage_30",
+  "research_points": {
+    "base": 1000,
+    "factor": 93,
+    "total": 93000
+  },
+  "research_points_formula": "1000 * 93",
+  "researchable": false,
+  "stage": 30,
+  "stage_machine": false,
+  "technology_level": "14.1",
+  "theory": true,
+  "tier": "tier_5-0",
+  "title_key": "research.ultratech.mystical_agriculture_stage_30.title",
+  "unlock_recipes": []
+}

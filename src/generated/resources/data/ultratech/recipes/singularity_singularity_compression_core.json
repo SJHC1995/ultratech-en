@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:nihility_cpu"
+    },
+    "H": {
+      "tag": "ultratech:future/casings/nihility"
+    },
+    "M": {
+      "tag": "ultratech:future/magnetic_cores/nihility"
+    },
+    "W": {
+      "tag": "ultratech:future/coils/nihility"
+    }
+  },
+  "pattern": [
+    "HCH",
+    "WMW",
+    "HCH"
+  ],
+  "result": {
+    "item": "ultratech:singularity_singularity_compression_core"
+  },
+  "show_notification": true
+}

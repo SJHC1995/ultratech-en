@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "item": "ultratech:titanium_alloy_ingot"
+    },
+    "P": {
+      "item": "ultratech:titanium_alloy_plate"
+    }
+  },
+  "pattern": [
+    " P ",
+    "PIP",
+    " P "
+  ],
+  "result": {
+    "item": "ultratech:titanium_alloy_gear"
+  },
+  "show_notification": true
+}

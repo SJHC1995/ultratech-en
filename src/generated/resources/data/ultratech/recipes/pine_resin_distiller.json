@@ -1,0 +1,39 @@
+{
+  "type": "ultratech:research_shaped",
+  "ingredient_counts": {
+    "C": 4,
+    "F": 2,
+    "G": 1,
+    "M": 2
+  },
+  "key": {
+    "C": {
+      "item": "ultratech:basic_machine_casing"
+    },
+    "F": {
+      "item": "ultratech:basic_mechanical_frame"
+    },
+    "G": {
+      "item": "ultratech:advanced_gear"
+    },
+    "M": {
+      "item": "ultratech:basic_machine_circuit_board"
+    }
+  },
+  "pattern": [
+    "CMC",
+    "FGF",
+    "CMC"
+  ],
+  "prerequisite": {
+    "item": "ultratech:mechanical_gearbox"
+  },
+  "research_cost": 20,
+  "research_data": {
+    "item": "ultratech:research_data_stage_4"
+  },
+  "result": {
+    "item": "ultratech:pine_resin_distiller"
+  },
+  "stage": 4
+}

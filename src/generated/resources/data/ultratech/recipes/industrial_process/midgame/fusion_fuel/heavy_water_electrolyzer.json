@@ -1,0 +1,23 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 300,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:heavy_water"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 200,
+      "fluid": "ultratech:fusion_deuterium_gas"
+    }
+  ],
+  "machine": "heavy_water_electrolyzer",
+  "processing_time": 260,
+  "results": [
+    {
+      "item": "ultratech:deuterium_gas_cylinder"
+    }
+  ]
+}

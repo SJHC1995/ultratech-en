@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "ultratech:shadow_bolt",
+    "ultratech:shadow_nut",
+    "ultratech:shadow_rivet",
+    "ultratech:shadow_screw",
+    "ultratech:shadow_washer",
+    "ultratech:shadow_pin",
+    "ultratech:shadow_key",
+    "ultratech:shadow_circlip",
+    "ultratech:shadow_expansion_bolt",
+    "ultratech:shadow_self_tapping_screw"
+  ]
+}

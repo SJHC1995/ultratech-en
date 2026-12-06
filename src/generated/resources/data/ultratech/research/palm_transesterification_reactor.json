@@ -1,0 +1,39 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.palm_transesterification_reactor.complete",
+    "research.ultratech.palm_transesterification_reactor.archive"
+  ],
+  "completion_key": "research.ultratech.palm_transesterification_reactor.complete",
+  "compute_cost": 192000000000000,
+  "intro_key": "research.ultratech.palm_transesterification_reactor.intro",
+  "introduction": [
+    "research.ultratech.palm_transesterification_reactor.intro",
+    "research.ultratech.palm_transesterification_reactor.intro_detail"
+  ],
+  "kind": "archive",
+  "minimum_compute_per_tick": 8000000000,
+  "prerequisites": [
+    "stage:8"
+  ],
+  "preview_item": "ultratech:palm_transesterification_reactor",
+  "quote_key": "research.ultratech.palm_transesterification_reactor.quote",
+  "required_mods": [],
+  "research_id": "palm_transesterification_reactor",
+  "research_points": {
+    "base": 1000,
+    "factor": 27,
+    "total": 27000
+  },
+  "research_points_formula": "1000 * 27",
+  "researchable": false,
+  "stage": 8,
+  "stage_machine": false,
+  "technology_level": "5.1",
+  "theory": true,
+  "tier": "tier_1-2",
+  "title_key": "research.ultratech.palm_transesterification_reactor.title",
+  "unlock_recipes": [
+    "ultratech:palm_transesterification_reactor"
+  ]
+}

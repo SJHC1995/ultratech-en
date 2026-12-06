@@ -1,0 +1,26 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 50,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:sodium_tungstate_solution"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:ammonium_tungstate_solution"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:tungsten_concentrate"
+      }
+    }
+  ],
+  "machine": "tungsten_alkali_digestion_reactor",
+  "processing_time": 260
+}

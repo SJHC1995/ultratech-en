@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "item": "ultratech:molybdenum_rhenium_plate"
+    },
+    "R": {
+      "item": "ultratech:molybdenum_rhenium_ring"
+    },
+    "S": {
+      "item": "ultratech:molybdenum_rhenium_screw"
+    }
+  },
+  "pattern": [
+    "PSP",
+    "R R",
+    "PSP"
+  ],
+  "result": {
+    "count": 4,
+    "item": "ultratech:molybdenum_rhenium_casing"
+  },
+  "show_notification": true
+}

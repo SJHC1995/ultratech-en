@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "minecraft:redstone"
+    },
+    "B": {
+      "item": "minecraft:copper_ingot"
+    },
+    "C": {
+      "item": "ultratech:etching_solution"
+    },
+    "E": {
+      "item": "ultratech:cosmic_etched_wafer"
+    }
+  },
+  "pattern": [
+    "ABA",
+    "CEC",
+    "ABA"
+  ],
+  "result": {
+    "item": "ultratech:cosmic_io"
+  },
+  "show_notification": true
+}

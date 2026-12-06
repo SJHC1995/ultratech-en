@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/time_crystal_growth_furnace",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/time_crystal_growth_furnace"
+    },
+    "facing=south": {
+      "model": "ultratech:block/time_crystal_growth_furnace",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/time_crystal_growth_furnace",
+      "y": 270
+    }
+  }
+}

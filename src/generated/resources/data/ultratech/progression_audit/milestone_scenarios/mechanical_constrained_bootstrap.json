@@ -1,0 +1,9 @@
+{
+  "failure_state": "missing_rotation_or_raw_feed",
+  "id": "mechanical_constrained_bootstrap",
+  "kind": "constrained_bootstrap",
+  "milestone": "mechanical_foundation",
+  "recovery_action": "restore_rotation_and_tailings_output",
+  "route": "mechanical_foundation",
+  "success_condition": "sustained_mechanical_preparation"
+}

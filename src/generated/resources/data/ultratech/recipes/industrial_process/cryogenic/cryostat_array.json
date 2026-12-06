@@ -1,0 +1,26 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 220,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:liquid_helium"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 450,
+      "fluid": "ultratech:cryogenic_coolant"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:cryogenic_insulation_panel"
+      }
+    }
+  ],
+  "machine": "cryostat_array",
+  "processing_time": 260
+}

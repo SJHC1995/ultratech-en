@@ -1,0 +1,31 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 90,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:catalyst_coating_slurry_fluid"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:honeycomb_ceramic_carrier"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:catalyst_coating_slurry"
+      }
+    }
+  ],
+  "machine": "catalyst_coating_machine",
+  "processing_time": 220,
+  "results": [
+    {
+      "item": "ultratech:coated_catalyst"
+    }
+  ]
+}

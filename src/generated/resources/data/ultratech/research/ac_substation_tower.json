@@ -1,0 +1,41 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.ac_substation_tower.complete",
+    "research.ultratech.ac_substation_tower.archive"
+  ],
+  "completion_key": "research.ultratech.ac_substation_tower.complete",
+  "compute_cost": 48000000000000000,
+  "intro_key": "research.ultratech.ac_substation_tower.intro",
+  "introduction": [
+    "research.ultratech.ac_substation_tower.intro",
+    "research.ultratech.ac_substation_tower.intro_detail"
+  ],
+  "kind": "mainline",
+  "minimum_compute_per_tick": 4000000000000,
+  "prerequisites": [
+    "stage:13",
+    "theory_power_25",
+    "theory_power_26"
+  ],
+  "preview_item": "ultratech:ac_substation_tower",
+  "quote_key": "research.ultratech.ac_substation_tower.quote",
+  "required_mods": [],
+  "research_id": "ac_substation_tower",
+  "research_points": {
+    "base": 1000,
+    "factor": 45,
+    "total": 10368000
+  },
+  "research_points_formula": "1000 * 45",
+  "researchable": true,
+  "stage": 14,
+  "stage_machine": true,
+  "technology_level": "8.1",
+  "theory": false,
+  "tier": "tier_2-1",
+  "title_key": "research.ultratech.ac_substation_tower.title",
+  "unlock_recipes": [
+    "ultratech:ac_substation_tower"
+  ]
+}

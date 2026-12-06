@@ -1,0 +1,41 @@
+{
+  "branch_slot": 1,
+  "completion_archive": [
+    "research.ultratech.draconic_field_stabilization.complete",
+    "research.ultratech.draconic_field_stabilization.archive"
+  ],
+  "completion_key": "research.ultratech.draconic_field_stabilization.complete",
+  "compute_cost": 768000000000000000,
+  "intro_key": "research.ultratech.draconic_field_stabilization.intro",
+  "introduction": [
+    "research.ultratech.draconic_field_stabilization.intro",
+    "research.ultratech.draconic_field_stabilization.intro_detail"
+  ],
+  "kind": "magic_integration",
+  "minimum_compute_per_tick": 128000000000000,
+  "prerequisites": [
+    "stage:19"
+  ],
+  "preview_item": "ultratech:draconic_mineral_substrate",
+  "quote_key": "research.ultratech.draconic_field_stabilization.quote",
+  "required_mods": [
+    "draconicevolution"
+  ],
+  "research_id": "draconic_field_stabilization",
+  "research_points": {
+    "base": 1000,
+    "factor": 60,
+    "total": 184320000
+  },
+  "research_points_formula": "1000 * 60",
+  "researchable": true,
+  "stage": 19,
+  "stage_machine": false,
+  "technology_level": "11.0",
+  "theory": false,
+  "tier": "tier_3-0",
+  "title_key": "research.ultratech.draconic_field_stabilization.title",
+  "unlock_recipes": [
+    "ultratech:draconic_mineralizer"
+  ]
+}

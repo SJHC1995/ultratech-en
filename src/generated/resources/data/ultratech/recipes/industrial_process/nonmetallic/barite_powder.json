@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 22,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:barite_concentrate"
+      }
+    }
+  ],
+  "machine": "nonmetallic_ball_mill",
+  "processing_time": 150,
+  "results": [
+    {
+      "item": "ultratech:barite_powder"
+    }
+  ]
+}

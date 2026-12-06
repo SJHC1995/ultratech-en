@@ -1,0 +1,38 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 0,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "minecraft:water"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:simple_calcium_hydroxide"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "minecraft:clay_ball"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "minecraft:sand"
+      }
+    }
+  ],
+  "machine": "primitive_mortar_workbench",
+  "processing_time": 100,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:mixed_mortar_ball"
+    }
+  ]
+}

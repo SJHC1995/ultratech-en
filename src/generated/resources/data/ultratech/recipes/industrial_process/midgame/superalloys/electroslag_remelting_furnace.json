@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 900,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:var_superalloy_ingot"
+      }
+    }
+  ],
+  "machine": "electroslag_remelting_furnace",
+  "processing_time": 440,
+  "results": [
+    {
+      "item": "ultratech:esr_superalloy_ingot"
+    }
+  ]
+}

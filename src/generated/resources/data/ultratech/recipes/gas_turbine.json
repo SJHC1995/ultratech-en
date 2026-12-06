@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "ultratech:iron_bolt"
+    },
+    "C": {
+      "item": "ultratech:steel_casing"
+    },
+    "D": {
+      "item": "ultratech:research_data_stage_11"
+    },
+    "G": {
+      "item": "ultratech:steel_gear"
+    },
+    "H": {
+      "item": "ultratech:steel_pressure_vessel"
+    },
+    "M": {
+      "item": "ultratech:turbo_combustion_engine"
+    },
+    "P": {
+      "item": "ultratech:high_pressure_pipe"
+    },
+    "R": {
+      "item": "ultratech:steel_rod"
+    }
+  },
+  "pattern": [
+    "CGC",
+    "PMH",
+    "RDB"
+  ],
+  "result": {
+    "item": "ultratech:gas_turbine"
+  },
+  "show_notification": true
+}

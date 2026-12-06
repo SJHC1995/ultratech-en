@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 120,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:silicon_chip_die"
+      }
+    }
+  ],
+  "machine": "silicon_chip_packager",
+  "processing_time": 180,
+  "results": [
+    {
+      "item": "ultratech:independent_packaged_chip"
+    }
+  ]
+}

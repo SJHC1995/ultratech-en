@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "item": "ultratech:nickel_superalloy_plate"
+    },
+    "R": {
+      "item": "ultratech:nickel_superalloy_ring"
+    },
+    "S": {
+      "item": "ultratech:nickel_superalloy_screw"
+    }
+  },
+  "pattern": [
+    "PSP",
+    "R R",
+    "PSP"
+  ],
+  "result": {
+    "count": 4,
+    "item": "ultratech:nickel_superalloy_casing"
+  },
+  "show_notification": true
+}

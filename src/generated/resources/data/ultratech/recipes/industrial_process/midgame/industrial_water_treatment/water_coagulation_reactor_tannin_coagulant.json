@@ -1,0 +1,29 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 50,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:lifted_water"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:coagulated_water"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:tannin_powder"
+      }
+    }
+  ],
+  "integration_link": "tannin_water_treatment",
+  "machine": "water_coagulation_reactor",
+  "processing_time": 160,
+  "research_cost": 1200,
+  "unlock_stage": 12
+}

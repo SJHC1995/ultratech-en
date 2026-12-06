@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ultratech:sisal_bundle"
+    }
+  ],
+  "result": {
+    "item": "ultratech:sisal_seeds"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "ultratech:titanium_bolt",
+    "ultratech:titanium_nut",
+    "ultratech:titanium_rivet",
+    "ultratech:titanium_screw",
+    "ultratech:titanium_washer",
+    "ultratech:titanium_pin",
+    "ultratech:titanium_key",
+    "ultratech:titanium_circlip",
+    "ultratech:titanium_expansion_bolt",
+    "ultratech:titanium_self_tapping_screw"
+  ]
+}

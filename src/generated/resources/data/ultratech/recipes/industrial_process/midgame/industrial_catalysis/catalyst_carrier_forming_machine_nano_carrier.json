@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 100,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:nano_silica_powder"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:nano_alumina_powder"
+      }
+    }
+  ],
+  "integration_link": "nano_specialty_materials",
+  "machine": "catalyst_carrier_forming_machine",
+  "processing_time": 180,
+  "research_cost": 2200,
+  "results": [
+    {
+      "item": "ultratech:carrier_green_body"
+    }
+  ],
+  "unlock_stage": 22
+}

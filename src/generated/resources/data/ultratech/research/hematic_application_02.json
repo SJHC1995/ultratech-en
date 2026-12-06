@@ -1,0 +1,41 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.hematic_application_02.complete",
+    "research.ultratech.hematic_application_02.archive"
+  ],
+  "completion_key": "research.ultratech.hematic_application_02.complete",
+  "compute_cost": 3072000000000000000,
+  "intro_key": "research.ultratech.hematic_application_02.intro",
+  "introduction": [
+    "research.ultratech.hematic_application_02.intro",
+    "research.ultratech.hematic_application_02.intro_detail"
+  ],
+  "kind": "archive",
+  "minimum_compute_per_tick": 128000000000000,
+  "prerequisites": [
+    "hematic_entropy_infusion"
+  ],
+  "preview_item": "ultratech:hematic_polymer_substrate",
+  "quote_key": "research.ultratech.hematic_application_02.quote",
+  "required_mods": [
+    "bloodmagic"
+  ],
+  "research_id": "hematic_application_02",
+  "research_points": {
+    "base": 1000,
+    "factor": 54,
+    "total": 54000
+  },
+  "research_points_formula": "1000 * 54",
+  "researchable": false,
+  "stage": 17,
+  "stage_machine": false,
+  "technology_level": "10.0",
+  "theory": true,
+  "tier": "tier_3-0",
+  "title_key": "research.ultratech.hematic_application_02.title",
+  "unlock_recipes": [
+    "ultratech:hematic_polymer_infuser"
+  ]
+}

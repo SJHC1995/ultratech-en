@@ -1,0 +1,50 @@
+{
+  "byproduct_percent": 0,
+  "destination_stage": 29,
+  "destination_system": "Antimatter and singularity systems",
+  "energy_per_tick": 800,
+  "id": "superconducting_containment",
+  "inputs": [
+    {
+      "amount": 4,
+      "item": "ultratech:superconducting_solenoid_coil"
+    },
+    {
+      "amount": 250,
+      "fluid": "ultratech:liquid_helium"
+    }
+  ],
+  "machines": [
+    "superconductivity_test_platform"
+  ],
+  "manual_fallback": "helium3_fusion",
+  "missing_endpoints": [],
+  "outputs": [
+    {
+      "amount": 1,
+      "item": "ultratech:magnetic_confinement_bottle"
+    },
+    {
+      "amount": 1,
+      "item": "ultratech:superconducting_magnet"
+    }
+  ],
+  "processing_time": 360,
+  "recovery_route": "cryogen_and_coil_recovery",
+  "research_cost": 2900,
+  "source_stage": 22,
+  "source_system": "Superconducting technology",
+  "spiral_progression": {
+    "auxiliary_module": "cryogenic_recirculation_module",
+    "bottleneck": "cryogenic_heat_leak",
+    "breakthrough": "coolant_recirculation",
+    "crossing_reward": "cryogenic_legacy_upgrade",
+    "legacy_components": [
+      "steel_pressure_vessel",
+      "copper_pipe"
+    ],
+    "output_multiplier_bps": 12000,
+    "terminal_feedback": false
+  },
+  "unlock_stage": 29
+}

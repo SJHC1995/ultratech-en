@@ -1,0 +1,33 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_nanocrystalline_core_material": {
+      "conditions": {
+        "items": [
+          {
+            "tag": "ultratech:future/magnetic_core_materials/nanocrystalline"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:nanocrystalline_magnetic_core"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_nanocrystalline_core_material",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:nanocrystalline_magnetic_core"
+    ]
+  },
+  "sends_telemetry_event": false
+}

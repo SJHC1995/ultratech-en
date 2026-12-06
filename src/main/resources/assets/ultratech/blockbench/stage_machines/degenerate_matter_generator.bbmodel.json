@@ -1,0 +1,33 @@
+{
+  "name": "Degenerate Matter Generator",
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "free"
+  },
+  "model_identifier": "ultratech:degenerate_matter_generator",
+  "industrial_design_brief": {
+    "scale": "single block footprint, oversized industrial silhouette",
+    "dimensions_px": {
+      "width": 26,
+      "height": 30,
+      "depth": 26
+    },
+    "rotational_symmetry": "C6",
+    "realism_notes": "white dwarf lattice with gravitational braces",
+    "mandatory_details": [
+      "service skid/base rails",
+      "maintenance hatch",
+      "bolted panel seams",
+      "pipes or busbars",
+      "stage-appropriate core mechanism",
+      "wear/grime on metal texture"
+    ],
+    "family": "exotic",
+    "stage": 27
+  },
+  "colors": [
+    "#DDE8FF",
+    "#5A6DFF"
+  ],
+  "elements_count": 21
+}

@@ -1,0 +1,35 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 80,
+  "fluid_inputs": [
+    {
+      "amount": 100,
+      "fluid": "ultratech:pneumatic_clean_air"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:dry_plastic_pellet"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:color_masterbatch"
+      }
+    }
+  ],
+  "integration_route": "electrochemical_polymer",
+  "machine": "plastic_color_mixer",
+  "minimum_flops": 32,
+  "processing_time": 75,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:colored_plastic_pellet"
+    }
+  ],
+  "unlock_stage": 12
+}

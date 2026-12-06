@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": {
+      "item": "ultratech:nihility_mechanical_frame"
+    },
+    "M": {
+      "item": "ultratech:nihility_alloy_ingot"
+    }
+  },
+  "pattern": [
+    "MMM",
+    "F F",
+    "MMM"
+  ],
+  "result": {
+    "item": "ultratech:nihility_thermal_dissipation_component"
+  },
+  "show_notification": true
+}

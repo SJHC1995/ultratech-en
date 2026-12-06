@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": {
+      "item": "ultratech:steel_gear"
+    },
+    "R": {
+      "item": "ultratech:steel_rod"
+    }
+  },
+  "pattern": [
+    " G ",
+    "GRG",
+    " G "
+  ],
+  "result": {
+    "item": "ultratech:steel_gear_group"
+  },
+  "show_notification": true
+}

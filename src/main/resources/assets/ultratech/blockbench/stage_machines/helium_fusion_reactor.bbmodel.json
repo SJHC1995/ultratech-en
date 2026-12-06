@@ -1,0 +1,33 @@
+{
+  "name": "Helium Fusion Reactor",
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "free"
+  },
+  "model_identifier": "ultratech:helium_fusion_reactor",
+  "industrial_design_brief": {
+    "scale": "single block footprint, oversized industrial silhouette",
+    "dimensions_px": {
+      "width": 26,
+      "height": 28,
+      "depth": 26
+    },
+    "rotational_symmetry": "C8",
+    "realism_notes": "gold-blue fusion chamber and helium exhaust vanes",
+    "mandatory_details": [
+      "service skid/base rails",
+      "maintenance hatch",
+      "bolted panel seams",
+      "pipes or busbars",
+      "stage-appropriate core mechanism",
+      "wear/grime on metal texture"
+    ],
+    "family": "fusion",
+    "stage": 21
+  },
+  "colors": [
+    "#243E70",
+    "#FFD86A"
+  ],
+  "elements_count": 15
+}

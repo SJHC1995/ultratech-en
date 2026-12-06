@@ -1,0 +1,32 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 96,
+  "fluid_inputs": [
+    {
+      "amount": 50,
+      "fluid": "ultratech:pneumatic_clean_air"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:rubber_sheet"
+      }
+    }
+  ],
+  "integration_route": "electrochemical_polymer",
+  "machine": "rubber_cutting_machine",
+  "minimum_flops": 32,
+  "processing_time": 85,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:rubber_precured_blank"
+    },
+    {
+      "item": "ultratech:rubber_test_coupon"
+    }
+  ],
+  "unlock_stage": 12
+}

@@ -1,0 +1,33 @@
+{
+  "type": "ultratech:fusion_assembly",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mysticalagriculture"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "thermal"
+    }
+  ],
+  "facility": "l2_4x4",
+  "ingredients": [
+    {
+      "count": 1,
+      "item": "mysticalagriculture:inferium_essence"
+    },
+    {
+      "count": 1,
+      "item": "thermal:machine_pulverizer"
+    }
+  ],
+  "required_mods": [
+    "mysticalagriculture",
+    "thermal"
+  ],
+  "research": "mystical_agriculture_stage_6",
+  "result": {
+    "item": "ultratech:inferium_pump_impeller"
+  },
+  "unlock_stage": 6
+}

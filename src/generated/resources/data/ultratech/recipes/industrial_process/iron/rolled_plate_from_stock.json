@@ -1,0 +1,22 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 26,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:rolled_steel_stock"
+      }
+    }
+  ],
+  "integration_route": "mineral_to_metal",
+  "machine": "iron_rolling_mill",
+  "minimum_flops": 4,
+  "processing_time": 280,
+  "results": [
+    {
+      "item": "ultratech:iron_plate"
+    }
+  ],
+  "unlock_stage": 8
+}

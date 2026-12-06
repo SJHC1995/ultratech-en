@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ultratech:glass_batch"
+    },
+    {
+      "item": "ultratech:nano_silica_powder"
+    },
+    {
+      "item": "ultratech:limestone_powder"
+    }
+  ],
+  "result": {
+    "count": 2,
+    "item": "ultratech:optical_glass_batch"
+  }
+}

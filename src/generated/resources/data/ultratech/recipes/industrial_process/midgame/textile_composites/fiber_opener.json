@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 60,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:dried_sisal_fiber"
+      }
+    }
+  ],
+  "machine": "fiber_opener",
+  "processing_time": 140,
+  "results": [
+    {
+      "item": "ultratech:opened_fiber"
+    }
+  ]
+}

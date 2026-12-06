@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "ultratech:iron_bolt"
+    },
+    "C": {
+      "item": "ultratech:steel_casing"
+    },
+    "G": {
+      "item": "ultratech:pressure_gauge"
+    },
+    "P": {
+      "item": "ultratech:high_pressure_pipe"
+    },
+    "T": {
+      "item": "ultratech:low_pressure_steam_turbine"
+    },
+    "W": {
+      "item": "ultratech:reinforced_piston"
+    }
+  },
+  "pattern": [
+    "PGP",
+    "CWC",
+    "BTB"
+  ],
+  "result": {
+    "item": "ultratech:high_pressure_steam_turbine"
+  },
+  "show_notification": true
+}

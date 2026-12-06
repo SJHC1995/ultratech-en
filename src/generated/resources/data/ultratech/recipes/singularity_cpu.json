@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "minecraft:redstone"
+    },
+    "B": {
+      "item": "minecraft:quartz"
+    },
+    "C": {
+      "item": "ultratech:etching_solution"
+    },
+    "E": {
+      "item": "ultratech:singularity_etched_wafer"
+    }
+  },
+  "pattern": [
+    "ABA",
+    "CEC",
+    "ABA"
+  ],
+  "result": {
+    "item": "ultratech:singularity_cpu"
+  },
+  "show_notification": true
+}

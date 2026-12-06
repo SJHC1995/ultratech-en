@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 110,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "minecraft:water"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:mixed_ceramic_powder"
+      }
+    }
+  ],
+  "machine": "ceramic_extruder",
+  "processing_time": 240,
+  "results": [
+    {
+      "item": "ultratech:ceramic_green_body"
+    }
+  ]
+}

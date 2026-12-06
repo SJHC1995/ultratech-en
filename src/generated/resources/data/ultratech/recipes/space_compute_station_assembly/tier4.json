@@ -1,0 +1,242 @@
+{
+  "type": "ultratech:space_compute_station_assembly",
+  "compute_cost": 61440000,
+  "energy_cost": 172800000,
+  "materials": [
+    {
+      "count": 128,
+      "group": "compute",
+      "ingredient": {
+        "item": "ultratech:ultimate_compute_processor"
+      }
+    },
+    {
+      "count": 16,
+      "group": "structure",
+      "ingredient": {
+        "item": "ultratech:tungsten_steel_casing"
+      }
+    },
+    {
+      "count": 8,
+      "group": "structure",
+      "ingredient": {
+        "item": "ultratech:tungsten_steel_plate"
+      }
+    },
+    {
+      "count": 12,
+      "group": "structure",
+      "ingredient": {
+        "item": "ultratech:heavy_structure_frame"
+      }
+    },
+    {
+      "count": 6,
+      "group": "structure",
+      "ingredient": {
+        "item": "ultratech:installation_base"
+      }
+    },
+    {
+      "count": 8,
+      "group": "structure",
+      "ingredient": {
+        "item": "ultratech:deploying_mechanism"
+      }
+    },
+    {
+      "count": 4,
+      "group": "structure",
+      "ingredient": {
+        "item": "ultratech:sun_shield"
+      }
+    },
+    {
+      "count": 6,
+      "group": "structure",
+      "ingredient": {
+        "item": "ultratech:micrometeorite_shield"
+      }
+    },
+    {
+      "count": 32,
+      "group": "electronics",
+      "ingredient": {
+        "item": "ultratech:ultimate_blank_wafer"
+      }
+    },
+    {
+      "count": 8,
+      "group": "electronics",
+      "ingredient": {
+        "item": "ultratech:ultimate_cpu"
+      }
+    },
+    {
+      "count": 4,
+      "group": "electronics",
+      "ingredient": {
+        "item": "ultratech:ultimate_nic"
+      }
+    },
+    {
+      "count": 6,
+      "group": "electronics",
+      "ingredient": {
+        "item": "ultratech:fpga_logic_controller"
+      }
+    },
+    {
+      "count": 9,
+      "group": "energy",
+      "ingredient": {
+        "item": "ultratech:radiation_hardened_solar_wing"
+      }
+    },
+    {
+      "count": 8,
+      "group": "energy",
+      "ingredient": {
+        "item": "ultratech:battery_bank"
+      }
+    },
+    {
+      "count": 5,
+      "group": "energy",
+      "ingredient": {
+        "item": "ultratech:power_management_unit"
+      }
+    },
+    {
+      "count": 2,
+      "group": "energy",
+      "ingredient": {
+        "item": "ultratech:radioisotope_auxiliary_power"
+      }
+    },
+    {
+      "count": 8,
+      "group": "communication",
+      "ingredient": {
+        "item": "ultratech:omnidirectional_antenna"
+      }
+    },
+    {
+      "count": 5,
+      "group": "communication",
+      "ingredient": {
+        "item": "ultratech:directional_antenna"
+      }
+    },
+    {
+      "count": 6,
+      "group": "communication",
+      "ingredient": {
+        "item": "ultratech:transceiver_module"
+      }
+    },
+    {
+      "count": 8,
+      "group": "thermal",
+      "ingredient": {
+        "item": "ultratech:thermal_radiator"
+      }
+    },
+    {
+      "count": 8,
+      "group": "thermal",
+      "ingredient": {
+        "item": "ultratech:ultimate_heat_pipe"
+      }
+    },
+    {
+      "count": 16,
+      "group": "thermal",
+      "ingredient": {
+        "item": "ultratech:insulation_layer"
+      }
+    },
+    {
+      "count": 512,
+      "group": "fastener",
+      "ingredient": {
+        "item": "ultratech:tungsten_bolt"
+      }
+    },
+    {
+      "count": 512,
+      "group": "fastener",
+      "ingredient": {
+        "item": "ultratech:tungsten_nut"
+      }
+    },
+    {
+      "count": 1024,
+      "group": "fastener",
+      "ingredient": {
+        "item": "ultratech:tungsten_washer"
+      }
+    },
+    {
+      "count": 72,
+      "group": "seal",
+      "ingredient": {
+        "item": "ultratech:metal_graphite_ultra_high_pressure_seal"
+      }
+    },
+    {
+      "count": 128,
+      "group": "wiring",
+      "ingredient": {
+        "item": "ultratech:power_harness"
+      }
+    },
+    {
+      "count": 64,
+      "group": "wiring",
+      "ingredient": {
+        "item": "ultratech:signal_harness"
+      }
+    },
+    {
+      "count": 16,
+      "group": "wiring",
+      "ingredient": {
+        "item": "ultratech:waveguide"
+      }
+    },
+    {
+      "count": 8,
+      "group": "propulsion",
+      "ingredient": {
+        "item": "ultratech:attitude_thruster"
+      }
+    },
+    {
+      "count": 4,
+      "group": "propulsion",
+      "ingredient": {
+        "item": "ultratech:propellant_tank"
+      }
+    },
+    {
+      "count": 4,
+      "group": "special",
+      "ingredient": {
+        "item": "ultratech:radiation_shield_layer"
+      }
+    },
+    {
+      "count": 2,
+      "group": "special",
+      "ingredient": {
+        "item": "ultratech:cluster_synchronizer"
+      }
+    }
+  ],
+  "result": {
+    "item": "ultratech:tier4_space_compute_station_assembly_package"
+  },
+  "tier": 4
+}

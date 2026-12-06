@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_cryogenic_panel": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:cryogenic_insulation_panel"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:cryogenic/liquid_nitrogen_tank"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_cryogenic_panel",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:cryogenic/liquid_nitrogen_tank"
+    ]
+  },
+  "sends_telemetry_event": false
+}

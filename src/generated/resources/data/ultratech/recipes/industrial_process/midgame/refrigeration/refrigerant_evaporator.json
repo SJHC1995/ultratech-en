@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 20,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:expanded_refrigerant"
+      }
+    }
+  ],
+  "machine": "refrigerant_evaporator",
+  "processing_time": 100,
+  "results": [
+    {
+      "item": "ultratech:refrigerant_cartridge"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "type": "ultratech:relay_signal_station_assembly",
+  "compute_cost": 24000,
+  "energy_cost": 240000,
+  "materials": [
+    {
+      "count": 4,
+      "group": "structure",
+      "ingredient": {
+        "item": "ultratech:aluminum_casing"
+      }
+    },
+    {
+      "count": 2,
+      "group": "structure",
+      "ingredient": {
+        "item": "ultratech:integrated_structure_frame"
+      }
+    },
+    {
+      "count": 3,
+      "group": "electronics",
+      "ingredient": {
+        "item": "ultratech:basic_blank_wafer"
+      }
+    },
+    {
+      "count": 2,
+      "group": "communication",
+      "ingredient": {
+        "item": "ultratech:omnidirectional_antenna"
+      }
+    },
+    {
+      "count": 1,
+      "group": "communication",
+      "ingredient": {
+        "item": "ultratech:transceiver_module"
+      }
+    },
+    {
+      "count": 8,
+      "group": "wiring",
+      "ingredient": {
+        "item": "ultratech:copper_cable_harness"
+      }
+    },
+    {
+      "count": 1,
+      "group": "energy",
+      "ingredient": {
+        "item": "ultratech:battery_bank"
+      }
+    },
+    {
+      "count": 2,
+      "group": "energy",
+      "ingredient": {
+        "item": "ultratech:solar_wing"
+      }
+    },
+    {
+      "count": 2,
+      "group": "thermal",
+      "ingredient": {
+        "item": "ultratech:thermal_radiator"
+      }
+    },
+    {
+      "count": 2,
+      "group": "thermal",
+      "ingredient": {
+        "item": "ultratech:basic_heat_pipe"
+      }
+    },
+    {
+      "count": 32,
+      "group": "fastener",
+      "ingredient": {
+        "item": "ultratech:steel_bolt"
+      }
+    },
+    {
+      "count": 12,
+      "group": "seal",
+      "ingredient": {
+        "item": "ultratech:silicone_low_pressure_seal"
+      }
+    }
+  ],
+  "result": {
+    "item": "ultratech:relay_signal_station"
+  },
+  "tier": 1
+}

@@ -1,0 +1,76 @@
+{
+  "parent": "minecraft:block/block",
+  "elements": [
+    {
+      "faces": {
+        "down": {
+          "texture": "#pipe"
+        },
+        "east": {
+          "texture": "#pipe"
+        },
+        "north": {
+          "texture": "#end"
+        },
+        "south": {
+          "texture": "#end"
+        },
+        "up": {
+          "texture": "#pipe"
+        },
+        "west": {
+          "texture": "#pipe"
+        }
+      },
+      "from": [
+        10,
+        6,
+        6
+      ],
+      "to": [
+        16,
+        10,
+        10
+      ]
+    },
+    {
+      "faces": {
+        "down": {
+          "texture": "#shaft"
+        },
+        "east": {
+          "texture": "#shaft"
+        },
+        "north": {
+          "texture": "#shaft"
+        },
+        "south": {
+          "texture": "#shaft"
+        },
+        "up": {
+          "texture": "#shaft"
+        },
+        "west": {
+          "texture": "#shaft"
+        }
+      },
+      "from": [
+        10,
+        7,
+        7
+      ],
+      "to": [
+        16,
+        9,
+        9
+      ]
+    }
+  ],
+  "textures": {
+    "collar": "ultratech:block/strain_energy_pipe_collar",
+    "end": "ultratech:block/strain_energy_pipe_end",
+    "particle": "ultratech:block/strain_energy_pipe_pipe",
+    "pipe": "ultratech:block/strain_energy_pipe_pipe",
+    "shaft": "ultratech:block/strain_energy_pipe_shaft"
+  }
+}

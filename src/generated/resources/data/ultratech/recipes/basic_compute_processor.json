@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "ultratech:basic_blank_wafer"
+    },
+    "E": {
+      "item": "ultratech:basic_etched_wafer"
+    },
+    "P": {
+      "item": "ultratech:basic_cpu"
+    },
+    "W": {
+      "item": "ultratech:copper_wire"
+    }
+  },
+  "pattern": [
+    "EEE",
+    "EWP",
+    "EBE"
+  ],
+  "result": {
+    "item": "ultratech:basic_compute_processor"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "ultratech:block/power_relay_station"
+    },
+    "facing=east": {
+      "model": "ultratech:block/power_relay_station",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "ultratech:block/power_relay_station",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/power_relay_station",
+      "y": 270
+    }
+  }
+}

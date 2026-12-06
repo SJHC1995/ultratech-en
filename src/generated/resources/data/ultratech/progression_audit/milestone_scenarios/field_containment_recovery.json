@@ -1,0 +1,9 @@
+{
+  "failure_state": "cryogen_loss_or_field_instability",
+  "id": "field_containment_recovery",
+  "kind": "containment_recovery",
+  "milestone": "field_infrastructure",
+  "recovery_action": "restore_cryogen_coil_and_containment_service",
+  "route": "cryogenic_field_infrastructure",
+  "success_condition": "stable_high_field_service"
+}

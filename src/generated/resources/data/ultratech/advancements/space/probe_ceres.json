@@ -1,0 +1,33 @@
+{
+  "parent": "ultratech:space/first_probe",
+  "criteria": {
+    "arrive": {
+      "conditions": {
+        "to": "ultratech:ceres"
+      },
+      "trigger": "minecraft:changed_dimension"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.space.probe_ceres.description"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:ceres_ice_drill_bit",
+      "nbt": "{Damage:0}"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.space.probe_ceres.title"
+    }
+  },
+  "requirements": [
+    [
+      "arrive"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

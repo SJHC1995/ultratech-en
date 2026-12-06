@@ -1,0 +1,16 @@
+{
+  "capability": "Fusion-scale fields, superconductivity and high-energy tooling",
+  "first_stage": 21,
+  "id": "field_infrastructure",
+  "infrastructure": "Cryogenic loops, superconducting magnets and containment",
+  "last_stage": 25,
+  "pain_point_removed": "Energy density and field stability",
+  "recovery": "Spent high-energy feed returns through dedicated recovery",
+  "required_research": [
+    "helium_fusion_reactor",
+    "tokamak_ring",
+    "muon_generator"
+  ],
+  "target_hours": 175,
+  "throughput": "10,000-1,000,000 FE/t with high-field infrastructure"
+}

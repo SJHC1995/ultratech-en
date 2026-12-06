@@ -1,0 +1,22 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 200,
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "ultratech:final_mix_rubber"
+      }
+    }
+  ],
+  "machine": "rubber_profile_extruder",
+  "processing_time": 240,
+  "results": [
+    {
+      "item": "ultratech:rubber_profile"
+    },
+    {
+      "item": "ultratech:rubber_precured_blank"
+    }
+  ]
+}

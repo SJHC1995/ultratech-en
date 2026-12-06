@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "ultratech:item/quantum_chlor_alkali_hydrogen_fluid_container"
+  }
+}

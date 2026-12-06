@@ -1,0 +1,31 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 480,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:chip_die"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:lead_frame"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:molding_compound"
+      }
+    }
+  ],
+  "machine": "chip_packaging_machine",
+  "processing_time": 360,
+  "results": [
+    {
+      "item": "ultratech:packaged_chip"
+    }
+  ]
+}

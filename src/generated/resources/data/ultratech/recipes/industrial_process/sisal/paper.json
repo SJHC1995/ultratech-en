@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 30,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "minecraft:water"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:short_sisal_fiber"
+      }
+    }
+  ],
+  "machine": "sisal_wet_former",
+  "processing_time": 200,
+  "results": [
+    {
+      "item": "ultratech:insulation_paper"
+    },
+    {
+      "item": "ultratech:filter_paper"
+    }
+  ]
+}

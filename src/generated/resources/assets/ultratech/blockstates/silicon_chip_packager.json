@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/silicon_chip_packager",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/silicon_chip_packager"
+    },
+    "facing=south": {
+      "model": "ultratech:block/silicon_chip_packager",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/silicon_chip_packager",
+      "y": 270
+    }
+  }
+}

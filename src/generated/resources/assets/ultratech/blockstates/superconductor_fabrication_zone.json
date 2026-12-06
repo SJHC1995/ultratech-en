@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/superconductor_fabrication_zone",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/superconductor_fabrication_zone"
+    },
+    "facing=south": {
+      "model": "ultratech:block/superconductor_fabrication_zone",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/superconductor_fabrication_zone",
+      "y": 270
+    }
+  }
+}

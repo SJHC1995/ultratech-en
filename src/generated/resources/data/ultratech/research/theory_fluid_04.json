@@ -1,0 +1,38 @@
+{
+  "branch_slot": 2,
+  "completion_archive": [
+    "research.ultratech.theory_fluid_04.complete",
+    "research.ultratech.theory_fluid_04.archive"
+  ],
+  "completion_key": "research.ultratech.theory_fluid_04.complete",
+  "compute_cost": 9000,
+  "intro_key": "research.ultratech.theory_fluid_04.intro",
+  "introduction": [
+    "research.ultratech.theory_fluid_04.intro",
+    "research.ultratech.theory_fluid_04.intro_detail"
+  ],
+  "kind": "key_branch",
+  "minimum_compute_per_tick": 0,
+  "prerequisites": [
+    "water_wheel",
+    "theory_fluid_03"
+  ],
+  "preview_item": "ultratech:water_wheel",
+  "quote_key": "research.ultratech.theory_fluid_04.quote",
+  "required_mods": [],
+  "research_id": "theory_fluid_04",
+  "research_points": {
+    "base": 1000,
+    "factor": 9,
+    "total": 9000
+  },
+  "research_points_formula": "1000 * 9",
+  "researchable": true,
+  "stage": 2,
+  "stage_machine": false,
+  "technology_level": "1.1",
+  "theory": true,
+  "tier": "tier_1-0",
+  "title_key": "research.ultratech.theory_fluid_04.title",
+  "unlock_recipes": []
+}

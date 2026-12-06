@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": {
+      "item": "ultratech:bronze_gear"
+    },
+    "R": {
+      "item": "ultratech:steel_rod"
+    }
+  },
+  "pattern": [
+    " R ",
+    " G ",
+    " R "
+  ],
+  "result": {
+    "item": "ultratech:transmission_shaft"
+  },
+  "show_notification": true
+}

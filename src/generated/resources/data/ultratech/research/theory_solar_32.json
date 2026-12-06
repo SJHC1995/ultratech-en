@@ -1,0 +1,38 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.theory_solar_32.complete",
+    "research.ultratech.theory_solar_32.archive"
+  ],
+  "completion_key": "research.ultratech.theory_solar_32.complete",
+  "compute_cost": 96000000000000000,
+  "intro_key": "research.ultratech.theory_solar_32.intro",
+  "introduction": [
+    "research.ultratech.theory_solar_32.intro",
+    "research.ultratech.theory_solar_32.intro_detail"
+  ],
+  "kind": "archive",
+  "minimum_compute_per_tick": 4000000000000,
+  "prerequisites": [
+    "solar_thermal_collector",
+    "theory_solar_31"
+  ],
+  "preview_item": "ultratech:solar_thermal_collector",
+  "quote_key": "research.ultratech.theory_solar_32.quote",
+  "required_mods": [],
+  "research_id": "theory_solar_32",
+  "research_points": {
+    "base": 1000,
+    "factor": 51,
+    "total": 51000
+  },
+  "research_points_formula": "1000 * 51",
+  "researchable": false,
+  "stage": 16,
+  "stage_machine": false,
+  "technology_level": "9.1",
+  "theory": true,
+  "tier": "tier_2-2",
+  "title_key": "research.ultratech.theory_solar_32.title",
+  "unlock_recipes": []
+}

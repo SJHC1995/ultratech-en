@@ -1,0 +1,59 @@
+{
+  "alternative_route": "stored_process_gas",
+  "archetype": "industrial_gas_synthesis",
+  "automation_exit": "buffered_gas_synthesis",
+  "batch_boundary": "gas_catalyst_campaign",
+  "batch_guideline": "150 mB nitrogen + 450 mB hydrogen -> 300 mB ammonia",
+  "capability": "high_purity_process_gases",
+  "core_facility": "isotope_cryogenic_complex",
+  "core_facility_bottleneck_removed": "one_pass_fuel_and_warm_process_gases",
+  "core_facility_operating_constraint": "continuous_coolant_fuel_accounting_and_shielded_output",
+  "core_facility_primary_role": "cryogenic",
+  "core_facility_recovery_outlet": "mox_or_vitrified_waste",
+  "core_facility_secondary_benefit": "fission_loops_become_isotope_preheaters",
+  "core_facility_startup_contract": "fuel_batch_coolant_loop_and_shielded_waste_port",
+  "energy_logistics_constraint": "purity_buffer_catalyst_and_process_gas",
+  "evidence_tags": [
+    "operating_constraint",
+    "recovery_outlet",
+    "first_consumer"
+  ],
+  "failure_recovery_state": "purity_shortfall_or_spent_catalyst",
+  "failure_state": "waiting_for_pure_gas_or_pressure",
+  "first_consumer": "precision_campus",
+  "first_stage": 14,
+  "id": "gas_and_catalyst",
+  "integration_links": [
+    "gas_catalyst"
+  ],
+  "jei_category": "industrial_process",
+  "last_stage": 20,
+  "next_objective": "clean_precision_components",
+  "recovery_action": "catalyst_regeneration",
+  "recovery_route": "catalyst_regeneration",
+  "route_variants": [
+    {
+      "complement_bonus_percent": 20,
+      "disposal_outlet": "gas_scrubbing",
+      "energy_multiplier_permille": 1150,
+      "id": "process_gas_capital",
+      "kind": "capital_purity",
+      "primary_output_tag": "ultratech:route_materials/process_gas_feed",
+      "processing_time_multiplier_permille": 850,
+      "recovery_outlet": "catalyst_regeneration",
+      "signature_byproduct": "spent_catalyst"
+    },
+    {
+      "complement_bonus_percent": 20,
+      "disposal_outlet": "gas_scrubbing",
+      "energy_multiplier_permille": 850,
+      "id": "process_gas_resource",
+      "kind": "resource_circular",
+      "primary_output_tag": "ultratech:route_materials/process_gas_feed",
+      "processing_time_multiplier_permille": 1150,
+      "recovery_outlet": "catalyst_regeneration",
+      "signature_byproduct": "spent_catalyst"
+    }
+  ],
+  "status_icon": "gas"
+}

@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 34,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:steel_billet"
+      }
+    }
+  ],
+  "machine": "iron_rolling_mill",
+  "processing_time": 180,
+  "results": [
+    {
+      "item": "ultratech:rolled_steel_stock"
+    }
+  ]
+}

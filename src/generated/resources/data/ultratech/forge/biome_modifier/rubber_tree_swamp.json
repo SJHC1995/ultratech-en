@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "minecraft:swamp",
+  "features": "ultratech:rubber_tree_swamp",
+  "step": "vegetal_decoration"
+}

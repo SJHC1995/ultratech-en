@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/tire_vulcanizer",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/tire_vulcanizer"
+    },
+    "facing=south": {
+      "model": "ultratech:block/tire_vulcanizer",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/tire_vulcanizer",
+      "y": 270
+    }
+  }
+}

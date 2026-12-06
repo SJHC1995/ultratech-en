@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/rubber_hose_crimper",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/rubber_hose_crimper"
+    },
+    "facing=south": {
+      "model": "ultratech:block/rubber_hose_crimper",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/rubber_hose_crimper",
+      "y": 270
+    }
+  }
+}

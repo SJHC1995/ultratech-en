@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 180,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:dried_ceramic_body"
+      }
+    }
+  ],
+  "machine": "ceramic_high_temperature_sintering_furnace",
+  "processing_time": 260,
+  "results": [
+    {
+      "item": "ultratech:sintered_ceramic_part"
+    }
+  ]
+}

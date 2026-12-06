@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 48000,
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "ultratech:draconic_mineral_substrate"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:triple_domain_circuit"
+      }
+    }
+  ],
+  "integration_route": "ae2_factory_fabric",
+  "machine": "controlled_draconic_converter",
+  "minimum_flops": 131072,
+  "processing_time": 480,
+  "results": [
+    {
+      "item": "ultratech:controlled_energy_transformer"
+    }
+  ],
+  "unlock_stage": 23
+}

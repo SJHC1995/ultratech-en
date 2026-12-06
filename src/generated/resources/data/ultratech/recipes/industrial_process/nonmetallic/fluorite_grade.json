@@ -1,0 +1,22 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 24,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:fluorite_concentrate"
+      }
+    }
+  ],
+  "machine": "fluorite_dryer",
+  "processing_time": 150,
+  "results": [
+    {
+      "item": "ultratech:acid_grade_fluorite"
+    },
+    {
+      "item": "ultratech:metallurgical_fluorite"
+    }
+  ]
+}

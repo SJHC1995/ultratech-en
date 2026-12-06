@@ -1,0 +1,33 @@
+{
+  "type": "ultratech:fusion_assembly",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mysticalagriculture"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "avaritia"
+    }
+  ],
+  "facility": "l5_7x7",
+  "ingredients": [
+    {
+      "count": 1,
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "count": 1,
+      "item": "avaritia:neutron_ingot"
+    }
+  ],
+  "required_mods": [
+    "mysticalagriculture",
+    "avaritia"
+  ],
+  "research": "mystical_agriculture_stage_18",
+  "result": {
+    "item": "ultratech:imperium_nickel_foam"
+  },
+  "unlock_stage": 18
+}

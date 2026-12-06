@@ -1,0 +1,57 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "ultratech:block/polyethylene_long_flexible_hose_center"
+      }
+    },
+    {
+      "apply": {
+        "model": "ultratech:block/polyethylene_long_flexible_hose_arm_north"
+      },
+      "when": {
+        "north": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "ultratech:block/polyethylene_long_flexible_hose_arm_south"
+      },
+      "when": {
+        "south": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "ultratech:block/polyethylene_long_flexible_hose_arm_east"
+      },
+      "when": {
+        "east": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "ultratech:block/polyethylene_long_flexible_hose_arm_west"
+      },
+      "when": {
+        "west": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "ultratech:block/polyethylene_long_flexible_hose_arm_up"
+      },
+      "when": {
+        "up": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "ultratech:block/polyethylene_long_flexible_hose_arm_down"
+      },
+      "when": {
+        "down": "true"
+      }
+    }
+  ]
+}

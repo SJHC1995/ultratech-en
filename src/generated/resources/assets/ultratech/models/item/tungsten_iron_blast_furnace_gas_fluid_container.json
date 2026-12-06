@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "ultratech:item/tungsten_iron_blast_furnace_gas_fluid_container"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "ultratech:item/titanium_catalyst_coating_slurry_fluid_fluid_container"
+  }
+}

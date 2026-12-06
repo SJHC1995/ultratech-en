@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "minecraft:desert",
+  "features": "ultratech:crude_oil_lake",
+  "step": "lakes"
+}

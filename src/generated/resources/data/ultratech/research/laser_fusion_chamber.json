@@ -1,0 +1,41 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.laser_fusion_chamber.complete",
+    "research.ultratech.laser_fusion_chamber.archive"
+  ],
+  "completion_key": "research.ultratech.laser_fusion_chamber.complete",
+  "compute_cost": 48000000000000000000,
+  "intro_key": "research.ultratech.laser_fusion_chamber.intro",
+  "introduction": [
+    "research.ultratech.laser_fusion_chamber.intro",
+    "research.ultratech.laser_fusion_chamber.intro_detail"
+  ],
+  "kind": "mainline",
+  "minimum_compute_per_tick": 4000000000000000,
+  "prerequisites": [
+    "stage:23",
+    "theory_magnet_45",
+    "theory_fusion_46"
+  ],
+  "preview_item": "ultratech:laser_fusion_chamber",
+  "quote_key": "research.ultratech.laser_fusion_chamber.quote",
+  "required_mods": [],
+  "research_id": "laser_fusion_chamber",
+  "research_points": {
+    "base": 1000,
+    "factor": 75,
+    "total": 1073741825
+  },
+  "research_points_formula": "1000 * 75",
+  "researchable": true,
+  "stage": 24,
+  "stage_machine": true,
+  "technology_level": "13.1",
+  "theory": false,
+  "tier": "tier_3-2",
+  "title_key": "research.ultratech.laser_fusion_chamber.title",
+  "unlock_recipes": [
+    "ultratech:laser_fusion_chamber"
+  ]
+}

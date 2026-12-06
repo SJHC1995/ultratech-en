@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 50,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:germanium_hydrolysate"
+      }
+    }
+  ],
+  "machine": "dispersed_reduction_furnace",
+  "processing_time": 230,
+  "results": [
+    {
+      "item": "ultratech:germanium_ingot_cast"
+    }
+  ]
+}

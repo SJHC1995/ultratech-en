@@ -1,0 +1,20 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 150,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:precision_metal_blank"
+      }
+    }
+  ],
+  "machine": "gear_hobbing_machine",
+  "processing_time": 220,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:machined_gear_blank"
+    }
+  ]
+}

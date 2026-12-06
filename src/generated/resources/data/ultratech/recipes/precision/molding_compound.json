@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ultratech:pvc_pellet_petro"
+    },
+    {
+      "item": "ultratech:fine_kaolin"
+    },
+    {
+      "item": "ultratech:carbon_powder"
+    }
+  ],
+  "result": {
+    "count": 2,
+    "item": "ultratech:molding_compound"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/fluoride_extraction_column",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/fluoride_extraction_column"
+    },
+    "facing=south": {
+      "model": "ultratech:block/fluoride_extraction_column",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/fluoride_extraction_column",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "branch_slot": 2,
+  "completion_archive": [
+    "research.ultratech.terminal_material_compression.complete",
+    "research.ultratech.terminal_material_compression.archive"
+  ],
+  "completion_key": "research.ultratech.terminal_material_compression.complete",
+  "compute_cost": 768000000000000000000,
+  "intro_key": "research.ultratech.terminal_material_compression.intro",
+  "introduction": [
+    "research.ultratech.terminal_material_compression.intro",
+    "research.ultratech.terminal_material_compression.intro_detail"
+  ],
+  "kind": "magic_integration",
+  "minimum_compute_per_tick": 128000000000000000,
+  "prerequisites": [
+    "avaritia_singularity_preform"
+  ],
+  "preview_item": "ultratech:infinity_feedback_matrix",
+  "quote_key": "research.ultratech.terminal_material_compression.quote",
+  "required_mods": [
+    "avaritia"
+  ],
+  "research_id": "terminal_material_compression",
+  "research_points": {
+    "base": 1000,
+    "factor": 81,
+    "total": 536870911
+  },
+  "research_points_formula": "1000 * 81",
+  "researchable": true,
+  "stage": 26,
+  "stage_machine": false,
+  "technology_level": "14.1",
+  "theory": false,
+  "tier": "tier_4-0",
+  "title_key": "research.ultratech.terminal_material_compression.title",
+  "unlock_recipes": [
+    "ultratech:avaritia_preform_foundry"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 90,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "minecraft:water"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:biomass_slurry"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "ultratech:empty_palm_bunch"
+      }
+    }
+  ],
+  "integration_link": "biomass_pulp",
+  "machine": "pulp_digester",
+  "processing_time": 180,
+  "research_cost": 1200,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:biomass_pulp"
+    }
+  ],
+  "unlock_stage": 12
+}

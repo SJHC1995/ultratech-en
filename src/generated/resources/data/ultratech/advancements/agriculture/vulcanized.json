@@ -1,0 +1,38 @@
+{
+  "parent": "ultratech:agriculture/rubber",
+  "criteria": {
+    "industrial_rubber": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:industrial_rubber"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.agriculture.vulcanized.description"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:industrial_rubber"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.agriculture.vulcanized.title"
+    }
+  },
+  "requirements": [
+    [
+      "industrial_rubber"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

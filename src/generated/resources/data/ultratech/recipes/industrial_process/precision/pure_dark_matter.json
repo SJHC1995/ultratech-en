@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 1600,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:dark_matter_slurry"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:dark_matter_crude"
+      }
+    }
+  ],
+  "machine": "dark_matter_purification_tower",
+  "processing_time": 640,
+  "results": [
+    {
+      "item": "ultratech:pure_dark_matter"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 120,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:oxygen_rich_air"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 200,
+      "fluid": "ultratech:high_purity_oxygen"
+    }
+  ],
+  "machine": "industrial_gas_membrane_separator",
+  "processing_time": 200
+}

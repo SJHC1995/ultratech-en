@@ -1,0 +1,38 @@
+{
+  "parent": "ultratech:energy/fusion_deuterium",
+  "criteria": {
+    "laser_fusion_chamber": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:laser_fusion_chamber"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.energy.laser_fusion.description"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:laser_fusion_chamber"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.energy.laser_fusion.title"
+    }
+  },
+  "requirements": [
+    [
+      "laser_fusion_chamber"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

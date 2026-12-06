@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 90,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:biochemical_powder"
+      }
+    }
+  ],
+  "machine": "enzyme_immobilization_reactor",
+  "processing_time": 200,
+  "results": [
+    {
+      "item": "ultratech:immobilized_enzyme"
+    }
+  ]
+}

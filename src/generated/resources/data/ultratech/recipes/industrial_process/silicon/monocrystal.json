@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 56,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:polysilicon"
+      }
+    }
+  ],
+  "machine": "silicon_crystal_furnace",
+  "processing_time": 280,
+  "results": [
+    {
+      "item": "ultratech:monocrystal_silicon_ingot"
+    }
+  ]
+}

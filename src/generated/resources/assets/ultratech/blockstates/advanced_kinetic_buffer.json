@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "charging=false,discharging=false": {
+      "model": "ultratech:block/advanced_kinetic_buffer"
+    },
+    "charging=false,discharging=true": {
+      "model": "ultratech:block/advanced_kinetic_buffer_active"
+    },
+    "charging=true,discharging=false": {
+      "model": "ultratech:block/advanced_kinetic_buffer_active"
+    },
+    "charging=true,discharging=true": {
+      "model": "ultratech:block/advanced_kinetic_buffer_active"
+    }
+  }
+}

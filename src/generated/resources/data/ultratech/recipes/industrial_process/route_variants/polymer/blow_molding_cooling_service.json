@@ -1,0 +1,32 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 288,
+  "fluid_inputs": [
+    {
+      "amount": 100,
+      "fluid": "ultratech:pneumatic_service_air"
+    },
+    {
+      "amount": 100,
+      "fluid": "ultratech:industrial_cooling_water"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:plastic_parison"
+      }
+    }
+  ],
+  "integration_route": "electrochemical_polymer",
+  "machine": "blow_molding_machine",
+  "minimum_flops": 32,
+  "processing_time": 135,
+  "results": [
+    {
+      "item": "ultratech:blow_molded_part"
+    }
+  ],
+  "unlock_stage": 12
+}

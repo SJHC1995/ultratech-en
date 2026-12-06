@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 50,
+  "fluid_inputs": [
+    {
+      "amount": 1000,
+      "fluid": "ultratech:crude_oil"
+    },
+    {
+      "amount": 250,
+      "fluid": "ultratech:high_purity_water"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 900,
+      "fluid": "ultratech:desalted_crude_oil"
+    }
+  ],
+  "integration_route": "petrochemical_platform",
+  "machine": "petroleum_desalter",
+  "minimum_flops": 32,
+  "processing_time": 120,
+  "unlock_stage": 12
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:quantum_insulated_casing"
+    },
+    "G": {
+      "tag": "ultratech:future/gears/quantum"
+    },
+    "R": {
+      "tag": "ultratech:future/rods/quantum"
+    }
+  },
+  "pattern": [
+    "CGC",
+    "R R",
+    "CGC"
+  ],
+  "result": {
+    "item": "ultratech:quantum_structure_frame"
+  },
+  "show_notification": true
+}

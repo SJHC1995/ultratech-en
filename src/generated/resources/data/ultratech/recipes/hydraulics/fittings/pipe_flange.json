@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    {
+      "item": "ultratech:copper_plate"
+    },
+    {
+      "item": "ultratech:copper_wire"
+    }
+  ],
+  "result": {
+    "item": "ultratech:pipe_flange"
+  }
+}

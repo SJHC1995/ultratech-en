@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 52,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:chlor_alkali_hydrogen"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:tungsten_oxide"
+      }
+    }
+  ],
+  "machine": "hydrogen_reduction_furnace",
+  "processing_time": 260,
+  "results": [
+    {
+      "item": "ultratech:process_tungsten_powder"
+    }
+  ]
+}

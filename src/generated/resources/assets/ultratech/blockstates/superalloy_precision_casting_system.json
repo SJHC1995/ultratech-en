@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/superalloy_precision_casting_system",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/superalloy_precision_casting_system"
+    },
+    "facing=south": {
+      "model": "ultratech:block/superalloy_precision_casting_system",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/superalloy_precision_casting_system",
+      "y": 270
+    }
+  }
+}

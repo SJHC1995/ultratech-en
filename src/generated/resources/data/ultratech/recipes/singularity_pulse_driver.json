@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:advanced_cpu"
+    },
+    "H": {
+      "tag": "ultratech:future/casings/advanced"
+    },
+    "M": {
+      "tag": "ultratech:future/magnetic_cores/advanced"
+    },
+    "W": {
+      "tag": "ultratech:future/coils/advanced"
+    }
+  },
+  "pattern": [
+    "HCH",
+    "WMW",
+    "HCH"
+  ],
+  "result": {
+    "item": "ultratech:singularity_pulse_driver"
+  },
+  "show_notification": true
+}

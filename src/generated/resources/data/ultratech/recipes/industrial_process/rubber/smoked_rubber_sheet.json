@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 0,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:pressed_latex_sheet"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "tag": "minecraft:logs"
+      }
+    }
+  ],
+  "machine": "rubber_smokehouse",
+  "processing_time": 240,
+  "results": [
+    {
+      "item": "ultratech:smoked_rubber_sheet"
+    }
+  ]
+}

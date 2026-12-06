@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "ultratech:iron_bolt"
+    },
+    "D": {
+      "item": "ultratech:steam_piston"
+    },
+    "G": {
+      "item": "ultratech:pressure_gauge"
+    },
+    "H": {
+      "item": "ultratech:steel_pressure_vessel"
+    },
+    "M": {
+      "item": "ultratech:high_pressure_boiler"
+    },
+    "P": {
+      "item": "ultratech:high_pressure_pipe"
+    },
+    "R": {
+      "item": "ultratech:research_data_stage_7"
+    },
+    "W": {
+      "item": "ultratech:reinforced_piston"
+    }
+  },
+  "pattern": [
+    "PGP",
+    "HMW",
+    "RDB"
+  ],
+  "result": {
+    "item": "ultratech:steam_turbine"
+  },
+  "show_notification": true
+}

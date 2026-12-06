@@ -1,0 +1,18 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 46,
+  "fluid_inputs": [
+    {
+      "amount": 1000,
+      "fluid": "ultratech:desalted_crude_oil"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 220,
+      "fluid": "ultratech:petroleum_diesel"
+    }
+  ],
+  "machine": "petroleum_atmospheric_distillation_tower",
+  "processing_time": 260
+}

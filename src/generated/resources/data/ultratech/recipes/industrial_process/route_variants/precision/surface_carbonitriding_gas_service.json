@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 560,
+  "fluid_inputs": [
+    {
+      "amount": 100,
+      "fluid": "ultratech:high_purity_nitrogen"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:nitrided_component"
+      }
+    }
+  ],
+  "integration_route": "precision_campus",
+  "machine": "carbonitriding_furnace",
+  "minimum_flops": 512,
+  "processing_time": 200,
+  "results": [
+    {
+      "item": "ultratech:carbonitrided_component"
+    }
+  ],
+  "unlock_stage": 16
+}

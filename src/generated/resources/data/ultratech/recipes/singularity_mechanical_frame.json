@@ -1,0 +1,32 @@
+{
+  "type": "ultratech:research_shaped",
+  "ingredient_counts": {
+    "F": 1,
+    "M": 8
+  },
+  "key": {
+    "F": {
+      "item": "ultratech:ultimate_mechanical_frame"
+    },
+    "M": {
+      "item": "ultratech:niobium_titanium_ingot"
+    }
+  },
+  "pattern": [
+    "MMM",
+    "MFM",
+    "MMM"
+  ],
+  "prerequisite": {
+    "item": "ultratech:ultimate_mechanical_frame"
+  },
+  "research_cost": 100,
+  "research_data": {
+    "item": "ultratech:research_data_stage_25"
+  },
+  "result": {
+    "count": 2,
+    "item": "ultratech:singularity_mechanical_frame"
+  },
+  "stage": 25
+}

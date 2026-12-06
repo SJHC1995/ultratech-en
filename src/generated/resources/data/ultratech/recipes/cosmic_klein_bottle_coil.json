@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:samarium_iron_nitrogen_magnetic_core"
+    },
+    "M": {
+      "tag": "ultratech:future/alloys/void"
+    },
+    "R": {
+      "tag": "ultratech:future/crystals/spacetime"
+    },
+    "W": {
+      "item": "ultratech:layer_11_pai_winding"
+    }
+  },
+  "pattern": [
+    "WRW",
+    "CMC",
+    "WRW"
+  ],
+  "result": {
+    "item": "ultratech:cosmic_klein_bottle_coil"
+  },
+  "show_notification": true
+}

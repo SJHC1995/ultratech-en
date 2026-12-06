@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 50,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:iron_dust"
+      }
+    }
+  ],
+  "machine": "powder_mixer",
+  "processing_time": 120,
+  "results": [
+    {
+      "item": "ultratech:mixed_metal_powder"
+    }
+  ]
+}

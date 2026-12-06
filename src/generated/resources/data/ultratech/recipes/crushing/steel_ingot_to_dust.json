@@ -1,0 +1,10 @@
+{
+  "type": "ultratech:crushing",
+  "ingredient": {
+    "item": "ultratech:steel_ingot"
+  },
+  "processing_time": 110,
+  "result": {
+    "item": "ultratech:steel_dust"
+  }
+}

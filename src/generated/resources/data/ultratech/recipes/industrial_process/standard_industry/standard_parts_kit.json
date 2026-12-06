@@ -1,0 +1,31 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 30,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:certified_standard_part"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:fastener_kit"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:sealing_kit"
+      }
+    }
+  ],
+  "machine": "parts_packaging_machine",
+  "processing_time": 120,
+  "results": [
+    {
+      "item": "ultratech:standard_parts_kit"
+    }
+  ]
+}

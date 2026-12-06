@@ -1,0 +1,38 @@
+{
+  "parent": "ultratech:energy/solar_power",
+  "criteria": {
+    "solar_thermal_collector": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:solar_thermal_collector"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.energy.solar_thermal.description"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:solar_thermal_collector"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.energy.solar_thermal.title"
+    }
+  },
+  "requirements": [
+    [
+      "solar_thermal_collector"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

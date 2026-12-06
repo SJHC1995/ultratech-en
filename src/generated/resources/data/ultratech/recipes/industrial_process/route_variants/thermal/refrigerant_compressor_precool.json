@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 173,
+  "fluid_inputs": [
+    {
+      "amount": 100,
+      "fluid": "ultratech:cooling_water"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:refrigerant_cartridge"
+      }
+    }
+  ],
+  "integration_route": "thermal_logistics",
+  "machine": "refrigerant_compressor",
+  "minimum_flops": 32,
+  "processing_time": 153,
+  "results": [
+    {
+      "item": "ultratech:high_pressure_refrigerant"
+    }
+  ],
+  "unlock_stage": 12
+}

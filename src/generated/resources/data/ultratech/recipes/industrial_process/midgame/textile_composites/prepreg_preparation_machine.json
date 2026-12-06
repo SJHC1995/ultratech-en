@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 80,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:heat_set_fabric"
+      }
+    }
+  ],
+  "machine": "prepreg_preparation_machine",
+  "processing_time": 180,
+  "results": [
+    {
+      "item": "ultratech:fiber_prepreg"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.degenerate_matter_generator.complete",
+    "research.ultratech.degenerate_matter_generator.archive"
+  ],
+  "completion_key": "research.ultratech.degenerate_matter_generator.complete",
+  "compute_cost": 1536000000000000000000,
+  "intro_key": "research.ultratech.degenerate_matter_generator.intro",
+  "introduction": [
+    "research.ultratech.degenerate_matter_generator.intro",
+    "research.ultratech.degenerate_matter_generator.intro_detail"
+  ],
+  "kind": "mainline",
+  "minimum_compute_per_tick": 128000000000000000,
+  "prerequisites": [
+    "stage:26",
+    "avaritia_singularity_preform",
+    "terminal_material_compression"
+  ],
+  "preview_item": "ultratech:degenerate_matter_generator",
+  "quote_key": "research.ultratech.degenerate_matter_generator.quote",
+  "required_mods": [],
+  "research_id": "degenerate_matter_generator",
+  "research_points": {
+    "base": 1000,
+    "factor": 84,
+    "total": 1073741825
+  },
+  "research_points_formula": "1000 * 84",
+  "researchable": true,
+  "stage": 27,
+  "stage_machine": true,
+  "technology_level": "15.0",
+  "theory": false,
+  "tier": "tier_4-0",
+  "title_key": "research.ultratech.degenerate_matter_generator.title",
+  "unlock_recipes": [
+    "ultratech:degenerate_matter_generator"
+  ]
+}

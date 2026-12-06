@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 300,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:polished_silicon_wafer"
+      }
+    }
+  ],
+  "machine": "silicon_photolithography_machine",
+  "processing_time": 240,
+  "results": [
+    {
+      "item": "ultratech:photolithographic_wafer"
+    }
+  ]
+}

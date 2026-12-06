@@ -1,0 +1,32 @@
+{
+  "parent": "ultratech:endgame/interstellar",
+  "criteria": {
+    "arrive": {
+      "conditions": {
+        "to": "ultratech:space"
+      },
+      "trigger": "minecraft:changed_dimension"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.endgame.proxima.description"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:interstellar_trade_data"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.endgame.proxima.title"
+    }
+  },
+  "requirements": [
+    [
+      "arrive"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

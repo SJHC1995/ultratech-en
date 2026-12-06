@@ -1,0 +1,27 @@
+{
+  "providers": [
+    {
+      "type": "ttf",
+      "file": "ultratech:ultratech_terminal_fallback.ttf",
+      "size": 11.0,
+      "oversample": 2.0,
+      "shift": [
+        0.0,
+        0.0
+      ],
+      "skip": ""
+    },
+    {
+      "type": "reference",
+      "id": "minecraft:include/space"
+    },
+    {
+      "type": "reference",
+      "id": "minecraft:include/default"
+    },
+    {
+      "type": "reference",
+      "id": "minecraft:include/unifont"
+    }
+  ]
+}

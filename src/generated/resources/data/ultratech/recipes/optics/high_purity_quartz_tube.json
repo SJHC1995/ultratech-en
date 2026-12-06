@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "Q": {
+      "item": "ultratech:washed_quartz_sand"
+    }
+  },
+  "pattern": [
+    " Q ",
+    "Q Q",
+    " Q "
+  ],
+  "result": {
+    "count": 2,
+    "item": "ultratech:high_purity_quartz_tube"
+  },
+  "show_notification": true
+}

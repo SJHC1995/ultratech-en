@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 440,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:doped_wafer"
+      }
+    }
+  ],
+  "machine": "wafer_annealing_furnace",
+  "processing_time": 340,
+  "results": [
+    {
+      "item": "ultratech:activated_wafer"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 24,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:ethanol_fermentation_broth"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 400,
+      "fluid": "ultratech:fuel_ethanol"
+    }
+  ],
+  "machine": "molecular_sieve_dehydration_tower",
+  "processing_time": 180
+}

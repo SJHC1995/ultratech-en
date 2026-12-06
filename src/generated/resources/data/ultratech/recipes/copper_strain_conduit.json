@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": {
+      "item": "ultratech:wooden_gear"
+    },
+    "W": {
+      "item": "ultratech:copper_wire"
+    }
+  },
+  "pattern": [
+    " W ",
+    "WGW",
+    " W "
+  ],
+  "result": {
+    "count": 8,
+    "item": "ultratech:copper_strain_conduit"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "ultratech:tungsten_bolt",
+    "ultratech:tungsten_nut",
+    "ultratech:tungsten_rivet",
+    "ultratech:tungsten_screw",
+    "ultratech:tungsten_washer",
+    "ultratech:tungsten_pin",
+    "ultratech:tungsten_key",
+    "ultratech:tungsten_circlip",
+    "ultratech:tungsten_expansion_bolt",
+    "ultratech:tungsten_self_tapping_screw"
+  ]
+}

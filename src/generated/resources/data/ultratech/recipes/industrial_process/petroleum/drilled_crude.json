@@ -1,0 +1,20 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 40,
+  "fluid_results": [
+    {
+      "amount": 1000,
+      "fluid": "ultratech:crude_oil"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:drill_bit"
+      }
+    }
+  ],
+  "machine": "petroleum_drilling_platform",
+  "processing_time": 260
+}

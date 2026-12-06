@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 60,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:composite_molded_part"
+      }
+    }
+  ],
+  "machine": "composite_cutting_machine",
+  "processing_time": 140,
+  "results": [
+    {
+      "item": "ultratech:composite_structural_part"
+    }
+  ]
+}

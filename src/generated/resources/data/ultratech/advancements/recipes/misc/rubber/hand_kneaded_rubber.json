@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_coagulated_latex_sheet": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:coagulated_latex_sheet"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:rubber/hand_kneaded_rubber"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_coagulated_latex_sheet",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:rubber/hand_kneaded_rubber"
+    ]
+  },
+  "sends_telemetry_event": false
+}

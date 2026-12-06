@@ -1,0 +1,39 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.extended_crafting_stage_12.complete",
+    "research.ultratech.extended_crafting_stage_12.archive"
+  ],
+  "completion_key": "research.ultratech.extended_crafting_stage_12.complete",
+  "compute_cost": 3072000000000000,
+  "intro_key": "research.ultratech.extended_crafting_stage_12.intro",
+  "introduction": [
+    "research.ultratech.extended_crafting_stage_12.intro",
+    "research.ultratech.extended_crafting_stage_12.intro_detail"
+  ],
+  "kind": "archive",
+  "minimum_compute_per_tick": 128000000000,
+  "prerequisites": [
+    "stage:12"
+  ],
+  "preview_item": "ultratech:thermoelectric_generator",
+  "quote_key": "research.ultratech.extended_crafting_stage_12.quote",
+  "required_mods": [
+    "extendedcrafting"
+  ],
+  "research_id": "extended_crafting_stage_12",
+  "research_points": {
+    "base": 1000,
+    "factor": 39,
+    "total": 39000
+  },
+  "research_points_formula": "1000 * 39",
+  "researchable": false,
+  "stage": 12,
+  "stage_machine": false,
+  "technology_level": "7.1",
+  "theory": true,
+  "tier": "tier_2-1",
+  "title_key": "research.ultratech.extended_crafting_stage_12.title",
+  "unlock_recipes": []
+}

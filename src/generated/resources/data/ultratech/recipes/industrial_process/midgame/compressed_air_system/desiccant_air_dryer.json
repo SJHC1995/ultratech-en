@@ -1,0 +1,26 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 80,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:pneumatic_refrigerated_dry_air"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 230,
+      "fluid": "ultratech:pneumatic_adsorption_dry_air"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:desiccant_pellet"
+      }
+    }
+  ],
+  "machine": "desiccant_air_dryer",
+  "processing_time": 220
+}

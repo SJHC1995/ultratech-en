@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 150,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:sized_powder_part"
+      }
+    }
+  ],
+  "machine": "powder_injection_molding_machine",
+  "processing_time": 220,
+  "results": [
+    {
+      "item": "ultratech:powder_injection_molded_part"
+    }
+  ]
+}

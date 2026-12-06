@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_loop",
+  "energy_cost": 24000000,
+  "inputs": {
+    "fluids": [
+      {
+        "amount": 250,
+        "fluid": "ultratech:negative_energy_beam"
+      }
+    ]
+  },
+  "integration_link": "scifi_cosmic_machine",
+  "output": {
+    "item": "ultratech:bose_einstein_condensate"
+  },
+  "processing_time": 400,
+  "research_cost": 3000,
+  "unlock_stage": 30
+}

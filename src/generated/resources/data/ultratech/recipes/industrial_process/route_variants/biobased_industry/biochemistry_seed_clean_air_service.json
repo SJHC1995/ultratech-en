@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 200,
+  "fluid_inputs": [
+    {
+      "amount": 100,
+      "fluid": "ultratech:pneumatic_clean_air"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:sterile_culture_medium"
+      }
+    }
+  ],
+  "integration_route": "biobased_industry",
+  "machine": "biological_seed_tank",
+  "minimum_flops": 32,
+  "processing_time": 133,
+  "results": [
+    {
+      "item": "ultratech:seed_culture"
+    }
+  ],
+  "unlock_stage": 12
+}

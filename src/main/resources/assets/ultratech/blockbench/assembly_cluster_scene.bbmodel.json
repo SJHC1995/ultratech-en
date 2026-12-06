@@ -1,0 +1,30 @@
+{
+  "name": "Multi Environment Assembly Robot Cluster Scene",
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "animated_entity_model"
+  },
+  "model_identifier": "ultratech:assembly_cluster_scene",
+  "geckolib_export": {
+    "geo": "assets/ultratech/geo/assembly_cluster_scene.geo.json",
+    "animation": "assets/ultratech/animations/assembly_cluster_scene.animation.json",
+    "texture": "assets/ultratech/textures/gui/assembly_cluster_scene.png"
+  },
+  "animation_contract": {
+    "primary_animation": "animation.ultratech.assembly_cluster.stage_1",
+    "required_bones": [
+      "root",
+      "core",
+      "solar_left_front",
+      "solar_right_front",
+      "solar_left_back",
+      "solar_right_back",
+      "cargo_dock",
+      "robot_a",
+      "robot_b",
+      "weld_node"
+    ],
+    "gui_use": "Rendered inside SpaceIndustryTerminalScreen for the multi-environment assembly robot cluster monitor terminal.",
+    "style": "hard sci-fi low-poly pixel texture, orbit assembly platform, solar wings, robot cluster, welding node"
+  }
+}

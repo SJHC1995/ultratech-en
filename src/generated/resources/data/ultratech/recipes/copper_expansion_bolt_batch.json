@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": {
+      "tag": "ultratech:future/forming_dies/expansion_bolt"
+    },
+    "M": {
+      "tag": "ultratech:future/plates/copper"
+    },
+    "R": {
+      "tag": "ultratech:future/rods/copper"
+    }
+  },
+  "pattern": [
+    " M ",
+    "RFR",
+    " M "
+  ],
+  "result": {
+    "count": 8,
+    "item": "ultratech:copper_expansion_bolt"
+  },
+  "show_notification": true
+}

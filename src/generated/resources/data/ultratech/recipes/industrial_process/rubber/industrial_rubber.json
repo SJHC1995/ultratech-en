@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 26,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:smoked_rubber_sheet"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:sulfur_powder"
+      }
+    }
+  ],
+  "machine": "rubber_vulcanization_tank",
+  "processing_time": 200,
+  "results": [
+    {
+      "item": "ultratech:industrial_rubber"
+    }
+  ]
+}

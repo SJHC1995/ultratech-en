@@ -1,0 +1,39 @@
+{
+  "alternative_route": "helium3_fusion",
+  "archetype": "cryogenic_superconducting",
+  "automation_exit": "cryogenic_field_automation",
+  "batch_boundary": "superconducting_containment_batch",
+  "batch_guideline": "4 coils + 250 mB liquid helium -> 1 field component",
+  "capability": "high_field_containment",
+  "core_facility": "cosmic_terminal_megastructure",
+  "core_facility_bottleneck_removed": "terminal_material_fragility_and_isolated_final_projects",
+  "core_facility_operating_constraint": "stability_budget_controlled_energy_and_terminal_output_route",
+  "core_facility_primary_role": "cosmic",
+  "core_facility_recovery_outlet": "terminal_fragment_recovery",
+  "core_facility_secondary_benefit": "terminal_feedback_retrofits_early_factory_infrastructure",
+  "core_facility_startup_contract": "terminal_preforms_stability_reserve_and_recovery_port",
+  "energy_logistics_constraint": "cryogen_coil_and_high_field_service",
+  "evidence_tags": [
+    "maintenance",
+    "recovery_outlet",
+    "operating_constraint"
+  ],
+  "failure_recovery_state": "cryogen_loss_coil_fault_or_field_instability",
+  "failure_state": "waiting_for_cryogenic_service",
+  "first_consumer": "large_scale_infrastructure",
+  "first_stage": 20,
+  "id": "cryogenic_field_infrastructure",
+  "integration_links": [
+    "fusion_fuel",
+    "fusion_first_wall",
+    "helium3_fusion",
+    "superconducting_containment"
+  ],
+  "jei_category": "industrial_process",
+  "last_stage": 29,
+  "next_objective": "parallelized_industrial_infrastructure",
+  "recovery_action": "cryogen_and_coil_recovery",
+  "recovery_route": "cryogen_and_coil_recovery",
+  "route_variants": [],
+  "status_icon": "cryogenic"
+}

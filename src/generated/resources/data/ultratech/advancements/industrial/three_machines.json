@@ -1,0 +1,68 @@
+{
+  "parent": "ultratech:industrial/first_machine",
+  "criteria": {
+    "boiler": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:low_pressure_boiler"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "gearbox": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:mechanical_gearbox"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "millstone": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:animal_power_millstone"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.industrial.three_machines.description"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:mechanical_gearbox"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.industrial.three_machines.title"
+    }
+  },
+  "requirements": [
+    [
+      "millstone"
+    ],
+    [
+      "gearbox"
+    ],
+    [
+      "boiler"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

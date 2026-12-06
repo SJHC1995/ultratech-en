@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 1000,
+  "fluid_inputs": [
+    {
+      "amount": 100,
+      "fluid": "ultratech:precision_hydraulic_oil"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:superalloy_casting"
+      }
+    }
+  ],
+  "integration_route": "precision_campus",
+  "machine": "isothermal_forging_press",
+  "minimum_flops": 8192,
+  "processing_time": 213,
+  "results": [
+    {
+      "item": "ultratech:superalloy_forging"
+    }
+  ],
+  "unlock_stage": 20
+}

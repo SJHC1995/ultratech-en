@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": {
+      "item": "ultratech:bronze_gear"
+    },
+    "P": {
+      "item": "ultratech:reinforced_strain_energy_pipe"
+    },
+    "Q": {
+      "item": "ultratech:quantum_alloy_wire"
+    }
+  },
+  "pattern": [
+    "QGQ",
+    "QPQ",
+    "QGQ"
+  ],
+  "result": {
+    "count": 4,
+    "item": "ultratech:resonant_strain_energy_pipe"
+  },
+  "show_notification": true
+}

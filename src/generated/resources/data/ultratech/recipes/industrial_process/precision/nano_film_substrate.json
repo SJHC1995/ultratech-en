@@ -1,0 +1,31 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 460,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:ald_precursor_gas"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:epitaxy_substrate"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:ald_precursor"
+      }
+    }
+  ],
+  "machine": "ald_furnace",
+  "processing_time": 380,
+  "results": [
+    {
+      "item": "ultratech:nano_film_substrate"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "type": "ultratech:ceres",
+  "generator": {
+    "type": "ultratech:ceres",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "ultratech:ceres_plains"
+    },
+    "salt": 20260708
+  }
+}

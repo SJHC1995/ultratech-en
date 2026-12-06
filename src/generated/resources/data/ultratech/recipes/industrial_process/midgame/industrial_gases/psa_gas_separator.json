@@ -1,0 +1,22 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 150,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:filtered_compressed_air"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 125,
+      "fluid": "ultratech:oxygen_rich_air"
+    },
+    {
+      "amount": 125,
+      "fluid": "ultratech:nitrogen_rich_air"
+    }
+  ],
+  "machine": "psa_gas_separator",
+  "processing_time": 220
+}

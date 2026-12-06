@@ -1,0 +1,33 @@
+{
+  "type": "ultratech:fusion_assembly",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "extendedcrafting"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ],
+  "facility": "l4_6x6",
+  "ingredients": [
+    {
+      "count": 1,
+      "item": "extendedcrafting:crafting_core"
+    },
+    {
+      "count": 1,
+      "item": "mekanism:alloy_infused"
+    }
+  ],
+  "required_mods": [
+    "extendedcrafting",
+    "mekanism"
+  ],
+  "research": "extended_crafting_stage_8",
+  "result": {
+    "item": "ultratech:assembly_l4_router_5"
+  },
+  "unlock_stage": 8
+}

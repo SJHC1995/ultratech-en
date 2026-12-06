@@ -1,0 +1,27 @@
+{
+  "type": "ultratech:industrial_loop",
+  "energy_cost": 60000000,
+  "inputs": {
+    "items": [
+      {
+        "count": 4,
+        "ingredient": {
+          "item": "ultratech:dimensional_crystal"
+        }
+      },
+      {
+        "count": 4,
+        "ingredient": {
+          "item": "ultratech:higher_dimensional_particle"
+        }
+      }
+    ]
+  },
+  "integration_link": "scifi_cosmic_machine",
+  "output": {
+    "item": "ultratech:temporal_completion_capsule"
+  },
+  "processing_time": 900,
+  "research_cost": 3000,
+  "unlock_stage": 30
+}

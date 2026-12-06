@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:basic_cpu"
+    },
+    "H": {
+      "tag": "ultratech:future/casings/basic"
+    },
+    "M": {
+      "tag": "ultratech:future/magnetic_cores/basic"
+    },
+    "W": {
+      "tag": "ultratech:future/coils/basic"
+    }
+  },
+  "pattern": [
+    "HCH",
+    "WMW",
+    "HCH"
+  ],
+  "result": {
+    "item": "ultratech:micro_direct_current_motor"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ultratech:oil_palm_fruit"
+    }
+  ],
+  "result": {
+    "item": "ultratech:oil_palm_seeds"
+  }
+}

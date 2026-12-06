@@ -1,0 +1,31 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 100,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:rubber_profile"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:steel_plate"
+      }
+    }
+  ],
+  "machine": "rubber_hose_crimper",
+  "processing_time": 180,
+  "results": [
+    {
+      "item": "ultratech:hydraulic_hose_assembly"
+    },
+    {
+      "item": "ultratech:pneumatic_hose_assembly"
+    },
+    {
+      "item": "ultratech:water_hose_assembly"
+    }
+  ]
+}

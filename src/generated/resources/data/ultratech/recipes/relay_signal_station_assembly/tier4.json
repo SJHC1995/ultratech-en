@@ -1,0 +1,109 @@
+{
+  "type": "ultratech:relay_signal_station_assembly",
+  "compute_cost": 3000000,
+  "energy_cost": 15360000,
+  "materials": [
+    {
+      "count": 8,
+      "group": "structure",
+      "ingredient": {
+        "item": "ultratech:tungsten_steel_casing"
+      }
+    },
+    {
+      "count": 6,
+      "group": "structure",
+      "ingredient": {
+        "item": "ultratech:heavy_structure_frame"
+      }
+    },
+    {
+      "count": 8,
+      "group": "electronics",
+      "ingredient": {
+        "item": "ultratech:ultimate_blank_wafer"
+      }
+    },
+    {
+      "count": 5,
+      "group": "communication",
+      "ingredient": {
+        "item": "ultratech:omnidirectional_antenna"
+      }
+    },
+    {
+      "count": 3,
+      "group": "communication",
+      "ingredient": {
+        "item": "ultratech:directional_antenna"
+      }
+    },
+    {
+      "count": 4,
+      "group": "communication",
+      "ingredient": {
+        "item": "ultratech:transceiver_module"
+      }
+    },
+    {
+      "count": 32,
+      "group": "wiring",
+      "ingredient": {
+        "item": "ultratech:radiation_hardened_cable_harness"
+      }
+    },
+    {
+      "count": 4,
+      "group": "energy",
+      "ingredient": {
+        "item": "ultratech:battery_bank"
+      }
+    },
+    {
+      "count": 6,
+      "group": "energy",
+      "ingredient": {
+        "item": "ultratech:radiation_hardened_solar_wing"
+      }
+    },
+    {
+      "count": 3,
+      "group": "thermal",
+      "ingredient": {
+        "item": "ultratech:thermal_radiator"
+      }
+    },
+    {
+      "count": 6,
+      "group": "thermal",
+      "ingredient": {
+        "item": "ultratech:ultimate_heat_pipe"
+      }
+    },
+    {
+      "count": 144,
+      "group": "fastener",
+      "ingredient": {
+        "item": "ultratech:tungsten_bolt"
+      }
+    },
+    {
+      "count": 24,
+      "group": "seal",
+      "ingredient": {
+        "item": "ultratech:metal_seal_ring"
+      }
+    },
+    {
+      "count": 2,
+      "group": "special",
+      "ingredient": {
+        "item": "ultratech:radiation_shield_layer"
+      }
+    }
+  ],
+  "result": {
+    "item": "ultratech:tier4_relay_signal_station"
+  },
+  "tier": 4
+}

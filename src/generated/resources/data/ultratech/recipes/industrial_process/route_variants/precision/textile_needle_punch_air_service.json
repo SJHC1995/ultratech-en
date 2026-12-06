@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 180,
+  "fluid_inputs": [
+    {
+      "amount": 100,
+      "fluid": "ultratech:pneumatic_service_air"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:industrial_fabric"
+      }
+    }
+  ],
+  "integration_route": "precision_campus",
+  "machine": "needle_punch_machine",
+  "minimum_flops": 512,
+  "processing_time": 120,
+  "results": [
+    {
+      "item": "ultratech:nonwoven_fabric"
+    }
+  ],
+  "unlock_stage": 16
+}

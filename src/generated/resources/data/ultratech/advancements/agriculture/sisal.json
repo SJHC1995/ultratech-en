@@ -1,0 +1,38 @@
+{
+  "parent": "ultratech:agriculture/plant_crop",
+  "criteria": {
+    "sisal_bundle": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:sisal_bundle"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.agriculture.sisal.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:sisal_bundle"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.agriculture.sisal.title"
+    }
+  },
+  "requirements": [
+    [
+      "sisal_bundle"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

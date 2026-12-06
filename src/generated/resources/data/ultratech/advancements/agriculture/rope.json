@@ -1,0 +1,38 @@
+{
+  "parent": "ultratech:agriculture/sisal",
+  "criteria": {
+    "sisal_rope": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:sisal_rope"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.agriculture.rope.description"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:sisal_rope"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.agriculture.rope.title"
+    }
+  },
+  "requirements": [
+    [
+      "sisal_rope"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

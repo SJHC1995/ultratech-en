@@ -1,0 +1,33 @@
+{
+  "type": "ultratech:fusion_assembly",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mysticalagriculture"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ],
+  "facility": "l2_4x4",
+  "ingredients": [
+    {
+      "count": 1,
+      "item": "mysticalagriculture:inferium_essence"
+    },
+    {
+      "count": 1,
+      "item": "mekanism:alloy_infused"
+    }
+  ],
+  "required_mods": [
+    "mysticalagriculture",
+    "mekanism"
+  ],
+  "research": "mystical_agriculture_stage_6",
+  "result": {
+    "item": "ultratech:inferium_carbon_fiber"
+  },
+  "unlock_stage": 6
+}

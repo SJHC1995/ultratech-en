@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 38,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:washed_quartz_sand"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:carbon_powder"
+      }
+    }
+  ],
+  "machine": "silicon_smelting_furnace",
+  "processing_time": 220,
+  "results": [
+    {
+      "item": "ultratech:industrial_silicon"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 160,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:liquid_helium"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:nano_pellet_target"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:carbon_nanotube_film"
+      }
+    }
+  ],
+  "machine": "superconductivity_test_platform",
+  "processing_time": 240,
+  "results": [
+    {
+      "item": "ultratech:superconductivity_quality_report"
+    }
+  ]
+}

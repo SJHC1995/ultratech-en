@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/alkali_treatment_tank",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/alkali_treatment_tank"
+    },
+    "facing=south": {
+      "model": "ultratech:block/alkali_treatment_tank",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/alkali_treatment_tank",
+      "y": 270
+    }
+  }
+}

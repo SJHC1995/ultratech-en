@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 90,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:industrial_fabric"
+      }
+    }
+  ],
+  "machine": "needle_punch_machine",
+  "processing_time": 180,
+  "results": [
+    {
+      "item": "ultratech:nonwoven_fabric"
+    }
+  ]
+}

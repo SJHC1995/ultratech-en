@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 360,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:activated_wafer"
+      }
+    }
+  ],
+  "machine": "wafer_probe_station",
+  "processing_time": 260,
+  "results": [
+    {
+      "item": "ultratech:tested_wafer"
+    }
+  ]
+}

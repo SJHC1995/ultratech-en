@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 210,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:precision_component"
+      }
+    }
+  ],
+  "machine": "vacuum_heat_treatment_furnace",
+  "processing_time": 280,
+  "results": [
+    {
+      "item": "ultratech:vacuum_hardened_part"
+    }
+  ]
+}

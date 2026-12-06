@@ -1,0 +1,16 @@
+{
+  "capability": "Continuous steam, fuel and pressure logistics",
+  "first_stage": 6,
+  "id": "thermal_logistics",
+  "infrastructure": "Pressure vessels, valves, steam buses and combustion support",
+  "last_stage": 10,
+  "pain_point_removed": "Unstable fuel and single-machine throughput",
+  "recovery": "Fuel residues become char, heat or controlled disposal",
+  "required_research": [
+    "high_pressure_boiler",
+    "steam_turbine",
+    "turbo_combustion_engine"
+  ],
+  "target_hours": 60,
+  "throughput": "100-1,000 SU/t with batch fuel buffering"
+}

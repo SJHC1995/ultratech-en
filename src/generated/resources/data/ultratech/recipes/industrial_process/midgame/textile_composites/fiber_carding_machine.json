@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 80,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:opened_fiber"
+      }
+    }
+  ],
+  "machine": "fiber_carding_machine",
+  "processing_time": 160,
+  "results": [
+    {
+      "item": "ultratech:fiber_sliver"
+    }
+  ]
+}

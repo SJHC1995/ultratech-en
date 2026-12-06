@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "ultratech:controlled_energy_transformer"
+    },
+    "C": {
+      "item": "ultratech:spacetime_alloy_casing"
+    },
+    "D": {
+      "item": "ultratech:casimir_crystal"
+    },
+    "G": {
+      "item": "ultratech:spacetime_alloy_gear"
+    },
+    "H": {
+      "item": "ultratech:micro_singularity_core"
+    },
+    "M": {
+      "item": "ultratech:singularity_generator"
+    },
+    "P": {
+      "item": "ultratech:spacetime_anchor"
+    },
+    "R": {
+      "item": "ultratech:research_data_stage_29"
+    }
+  },
+  "pattern": [
+    "CGC",
+    "PMH",
+    "RDB"
+  ],
+  "result": {
+    "item": "ultratech:void_energy_siphon"
+  },
+  "show_notification": true
+}

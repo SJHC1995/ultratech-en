@@ -1,0 +1,33 @@
+{
+  "name": "Laser Fusion Chamber",
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "free"
+  },
+  "model_identifier": "ultratech:laser_fusion_chamber",
+  "industrial_design_brief": {
+    "scale": "single block footprint, oversized industrial silhouette",
+    "dimensions_px": {
+      "width": 28,
+      "height": 28,
+      "depth": 28
+    },
+    "rotational_symmetry": "C6",
+    "realism_notes": "faceted target chamber with radial laser emitters",
+    "mandatory_details": [
+      "service skid/base rails",
+      "maintenance hatch",
+      "bolted panel seams",
+      "pipes or busbars",
+      "stage-appropriate core mechanism",
+      "wear/grime on metal texture"
+    ],
+    "family": "fusion",
+    "stage": 24
+  },
+  "colors": [
+    "#20222D",
+    "#6AF7FF"
+  ],
+  "elements_count": 15
+}

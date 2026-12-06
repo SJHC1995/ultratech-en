@@ -1,0 +1,33 @@
+{
+  "type": "ultratech:fusion_assembly",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mysticalagriculture"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ],
+  "facility": "l6_8x8",
+  "ingredients": [
+    {
+      "count": 1,
+      "item": "mysticalagriculture:supremium_essence"
+    },
+    {
+      "count": 1,
+      "item": "mekanism:alloy_infused"
+    }
+  ],
+  "required_mods": [
+    "mysticalagriculture",
+    "mekanism"
+  ],
+  "research": "mystical_agriculture_stage_22",
+  "result": {
+    "item": "ultratech:supremium_silicon_wafer"
+  },
+  "unlock_stage": 23
+}

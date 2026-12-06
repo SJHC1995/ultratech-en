@@ -1,0 +1,39 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.controlled_energy_transformation.complete",
+    "research.ultratech.controlled_energy_transformation.archive"
+  ],
+  "completion_key": "research.ultratech.controlled_energy_transformation.complete",
+  "compute_cost": 96000000000000000000,
+  "intro_key": "research.ultratech.controlled_energy_transformation.intro",
+  "introduction": [
+    "research.ultratech.controlled_energy_transformation.intro",
+    "research.ultratech.controlled_energy_transformation.intro_detail"
+  ],
+  "kind": "archive",
+  "minimum_compute_per_tick": 4000000000000000,
+  "prerequisites": [
+    "draconic_mineral_imprinting"
+  ],
+  "preview_item": "ultratech:controlled_energy_transformer",
+  "quote_key": "research.ultratech.controlled_energy_transformation.quote",
+  "required_mods": [],
+  "research_id": "controlled_energy_transformation",
+  "research_points": {
+    "base": 1000,
+    "factor": 72,
+    "total": 72000
+  },
+  "research_points_formula": "1000 * 72",
+  "researchable": false,
+  "stage": 23,
+  "stage_machine": false,
+  "technology_level": "13.0",
+  "theory": true,
+  "tier": "tier_3-2",
+  "title_key": "research.ultratech.controlled_energy_transformation.title",
+  "unlock_recipes": [
+    "ultratech:controlled_energy_transformer"
+  ]
+}

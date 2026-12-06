@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "tag": "ultratech:future/plates/wood"
+    },
+    "R": {
+      "tag": "ultratech:future/sealing_rings/wood"
+    },
+    "S": {
+      "tag": "ultratech:future/screws/wood"
+    }
+  },
+  "pattern": [
+    "PSP",
+    "SRS",
+    "PSP"
+  ],
+  "result": {
+    "count": 8,
+    "item": "ultratech:wood_insulated_casing"
+  },
+  "show_notification": true
+}

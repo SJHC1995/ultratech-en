@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": {
+      "item": "ultratech:wooden_frame"
+    },
+    "G": {
+      "item": "ultratech:wooden_gear"
+    }
+  },
+  "pattern": [
+    "F F",
+    " G ",
+    " F "
+  ],
+  "result": {
+    "count": 4,
+    "item": "ultratech:wooden_aqueduct"
+  },
+  "show_notification": true
+}

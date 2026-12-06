@@ -1,0 +1,41 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.steam_turbine.complete",
+    "research.ultratech.steam_turbine.archive"
+  ],
+  "completion_key": "research.ultratech.steam_turbine.complete",
+  "compute_cost": 96000000000000,
+  "intro_key": "research.ultratech.steam_turbine.intro",
+  "introduction": [
+    "research.ultratech.steam_turbine.intro",
+    "research.ultratech.steam_turbine.intro_detail"
+  ],
+  "kind": "mainline",
+  "minimum_compute_per_tick": 8000000000,
+  "prerequisites": [
+    "stage:6",
+    "theory_thermo_11",
+    "theory_fluid_12"
+  ],
+  "preview_item": "ultratech:steam_turbine",
+  "quote_key": "research.ultratech.steam_turbine.quote",
+  "required_mods": [],
+  "research_id": "steam_turbine",
+  "research_points": {
+    "base": 1000,
+    "factor": 24,
+    "total": 144000
+  },
+  "research_points_formula": "1000 * 24",
+  "researchable": true,
+  "stage": 7,
+  "stage_machine": true,
+  "technology_level": "5.0",
+  "theory": false,
+  "tier": "tier_1-2",
+  "title_key": "research.ultratech.steam_turbine.title",
+  "unlock_recipes": [
+    "ultratech:steam_turbine"
+  ]
+}

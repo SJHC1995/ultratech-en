@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:precision/topological_inducer"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_topological_insulator_film": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:topological_insulator_film"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_topological_insulator_film",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:precision/topological_inducer"
+    ]
+  },
+  "sends_telemetry_event": false
+}

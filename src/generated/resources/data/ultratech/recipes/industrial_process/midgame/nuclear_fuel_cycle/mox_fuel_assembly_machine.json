@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 150,
+  "ingredients": [
+    {
+      "count": 4,
+      "ingredient": {
+        "item": "ultratech:plutonium_fuel_pellet"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:zirconium_alloy_cladding_tube"
+      }
+    }
+  ],
+  "machine": "mox_fuel_assembly_machine",
+  "processing_time": 220,
+  "results": [
+    {
+      "item": "ultratech:mox_fuel_assembly"
+    }
+  ]
+}

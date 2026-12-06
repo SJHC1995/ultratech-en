@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "item": "minecraft:hopper"
+    },
+    "S": {
+      "item": "ultratech:industrial_steel_block"
+    }
+  },
+  "pattern": [
+    "SSS",
+    "SIS",
+    "S S"
+  ],
+  "result": {
+    "item": "ultratech:multiblock_item_output_port"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Genesis Core",
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "free"
+  },
+  "model_identifier": "ultratech:genesis_core",
+  "industrial_design_brief": {
+    "scale": "single block footprint, oversized industrial silhouette",
+    "dimensions_px": {
+      "width": 32,
+      "height": 32,
+      "depth": 32
+    },
+    "rotational_symmetry": "C12",
+    "realism_notes": "miniature creation lattice and rotating prismatic shell",
+    "mandatory_details": [
+      "service skid/base rails",
+      "maintenance hatch",
+      "bolted panel seams",
+      "pipes or busbars",
+      "stage-appropriate core mechanism",
+      "wear/grime on metal texture"
+    ],
+    "family": "endgame",
+    "stage": 30
+  },
+  "colors": [
+    "#F7E7A4",
+    "#72F7FF"
+  ],
+  "elements_count": 21
+}

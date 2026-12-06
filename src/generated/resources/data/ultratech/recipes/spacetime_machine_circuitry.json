@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:spacetime_machine_circuit_board"
+    },
+    "F": {
+      "item": "ultratech:spacetime_mechanical_frame"
+    },
+    "M": {
+      "item": "ultratech:shadow_alloy_ingot"
+    }
+  },
+  "pattern": [
+    "MCM",
+    "CFC",
+    "MCM"
+  ],
+  "result": {
+    "item": "ultratech:spacetime_machine_circuitry"
+  },
+  "show_notification": true
+}

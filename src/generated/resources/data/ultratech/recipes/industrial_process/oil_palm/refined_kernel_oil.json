@@ -1,0 +1,18 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 130,
+  "fluid_inputs": [
+    {
+      "amount": 300,
+      "fluid": "ultratech:palm_kernel_oil"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 260,
+      "fluid": "ultratech:refined_palm_kernel_oil"
+    }
+  ],
+  "machine": "palm_kernel_refining_tower",
+  "processing_time": 250
+}

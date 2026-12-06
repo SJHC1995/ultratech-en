@@ -1,0 +1,26 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 500,
+  "fluid_inputs": [
+    {
+      "amount": 1000,
+      "fluid": "ultratech:filtered_compressed_air"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:liquid_nitrogen"
+    },
+    {
+      "amount": 300,
+      "fluid": "ultratech:liquid_oxygen"
+    },
+    {
+      "amount": 100,
+      "fluid": "ultratech:liquid_argon"
+    }
+  ],
+  "machine": "air_fractionation_column",
+  "processing_time": 360
+}

@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CCC",
+    "SRS",
+    "PPP"
+  ],
+  "key": {
+    "C": {
+      "item": "ultratech:copper_wire"
+    },
+    "S": {
+      "item": "ultratech:steel_plate"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "P": {
+      "item": "minecraft:smooth_stone_slab"
+    }
+  },
+  "result": {
+    "item": "ultratech:wireless_charging_plate"
+  }
+}

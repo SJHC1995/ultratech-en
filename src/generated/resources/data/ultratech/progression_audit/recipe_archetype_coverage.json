@@ -1,0 +1,548 @@
+{
+  "archetypes": [
+    {
+      "batch_guideline": "1 raw unit -> 2 prepared units",
+      "classified_recipe_count": 29,
+      "failure_state": "waiting_for_mechanical_power",
+      "first_stage": 1,
+      "id": "raw_material_preparation",
+      "input_state": "raw_solid",
+      "jei_category": "crushing",
+      "last_stage": 4,
+      "legacy_components": [
+        "wooden_gear",
+        "wooden_frame"
+      ],
+      "machine_family": "mechanical_preparation",
+      "recovery_policy": "tailings_to_building_or_crushing"
+    },
+    {
+      "batch_guideline": "2 crushed units + 250 mB water -> 2 concentrate + tailings",
+      "classified_recipe_count": 28,
+      "failure_state": "waiting_for_treated_water",
+      "first_stage": 3,
+      "id": "mineral_beneficiation",
+      "input_state": "crushed_mineral_plus_water",
+      "jei_category": "industrial_process",
+      "last_stage": 10,
+      "legacy_components": [
+        "basic_gear",
+        "copper_pipe"
+      ],
+      "machine_family": "washing_and_separation",
+      "recovery_policy": "tailings_to_ceramic_or_recovery"
+    },
+    {
+      "batch_guideline": "2 concentrate -> 2 metal units + slag",
+      "classified_recipe_count": 246,
+      "failure_state": "waiting_for_heat_or_refractory",
+      "first_stage": 4,
+      "id": "metal_smelting",
+      "input_state": "concentrate_or_dust",
+      "jei_category": "industrial_process",
+      "last_stage": 13,
+      "legacy_components": [
+        "iron_plate",
+        "steel_rod"
+      ],
+      "machine_family": "thermal_metalwork",
+      "recovery_policy": "slag_to_recovery_or_refractory_filler"
+    },
+    {
+      "batch_guideline": "2 plates + 1 rod + fasteners -> 1-4 components",
+      "classified_recipe_count": 343,
+      "failure_state": "waiting_for_standard_parts",
+      "first_stage": 4,
+      "id": "standard_components",
+      "input_state": "plate_rod_and_fastener",
+      "jei_category": "industrial_process",
+      "last_stage": 15,
+      "legacy_components": [
+        "steel_rod",
+        "basic_circuit"
+      ],
+      "machine_family": "precision_fabrication",
+      "recovery_policy": "scrap_to_remelt"
+    },
+    {
+      "batch_guideline": "1,000 mB water + fuel -> steam + condensate",
+      "classified_recipe_count": 30,
+      "failure_state": "waiting_for_steam_pressure",
+      "first_stage": 5,
+      "id": "steam_cycle",
+      "input_state": "treated_water_and_fuel",
+      "jei_category": "industrial_process",
+      "last_stage": 12,
+      "legacy_components": [
+        "copper_pipe",
+        "safety_valve"
+      ],
+      "machine_family": "thermal_logistics",
+      "recovery_policy": "condensate_to_treated_water"
+    },
+    {
+      "batch_guideline": "2 biomass + 250 mB water -> intermediate fuel stream",
+      "classified_recipe_count": 187,
+      "failure_state": "waiting_for_biomass_feed",
+      "first_stage": 6,
+      "id": "biofuel_biorefinery",
+      "input_state": "biomass_and_water",
+      "jei_category": "industrial_process",
+      "last_stage": 12,
+      "legacy_components": [
+        "steel_pressure_vessel",
+        "pressure_gauge"
+      ],
+      "machine_family": "biochemical_processing",
+      "recovery_policy": "residue_to_pulp_heat_or_soil"
+    },
+    {
+      "batch_guideline": "800 mB fraction -> 320-480 mB primary product + off-gas",
+      "classified_recipe_count": 76,
+      "failure_state": "waiting_for_catalyst_or_feedstock",
+      "first_stage": 12,
+      "id": "petrochemical_cracking",
+      "input_state": "refined_hydrocarbon",
+      "jei_category": "industrial_loop",
+      "last_stage": 18,
+      "legacy_components": [
+        "steel_pressure_vessel",
+        "pressure_gauge"
+      ],
+      "machine_family": "chemical_reaction",
+      "recovery_policy": "off_gas_to_scrubber_or_generation"
+    },
+    {
+      "batch_guideline": "300 mB reactant + 300 mB reactant -> 500 mB monomer",
+      "classified_recipe_count": 122,
+      "failure_state": "waiting_for_chlor_alkali_feed",
+      "first_stage": 12,
+      "id": "chlor_alkali_polymer",
+      "input_state": "brine_or_olefin",
+      "jei_category": "industrial_process",
+      "last_stage": 18,
+      "legacy_components": [
+        "copper_wire",
+        "basic_circuit"
+      ],
+      "machine_family": "electrochemical_polymer",
+      "recovery_policy": "monomer_to_polymer_or_neutralization"
+    },
+    {
+      "batch_guideline": "150 mB nitrogen + 450 mB hydrogen -> 300 mB ammonia",
+      "classified_recipe_count": 66,
+      "failure_state": "waiting_for_pure_gas_or_pressure",
+      "first_stage": 14,
+      "id": "industrial_gas_synthesis",
+      "input_state": "high_purity_process_gas",
+      "jei_category": "industrial_process",
+      "last_stage": 20,
+      "legacy_components": [
+        "copper_wire",
+        "basic_circuit"
+      ],
+      "machine_family": "pressurized_gas",
+      "recovery_policy": "spent_catalyst_to_regeneration"
+    },
+    {
+      "batch_guideline": "2 high-purity inputs + 1 substrate -> 1 precision component",
+      "classified_recipe_count": 561,
+      "failure_state": "waiting_for_cleanroom_material",
+      "first_stage": 15,
+      "id": "precision_materials",
+      "input_state": "high_purity_solid_or_fluid",
+      "jei_category": "industrial_process",
+      "last_stage": 22,
+      "legacy_components": [
+        "copper_wire",
+        "basic_circuit"
+      ],
+      "machine_family": "clean_precision_processing",
+      "recovery_policy": "reject_to_low_purity_recovery"
+    },
+    {
+      "batch_guideline": "4 coils + 250 mB liquid helium -> 1 field component",
+      "classified_recipe_count": 489,
+      "failure_state": "waiting_for_cryogenic_service",
+      "first_stage": 20,
+      "id": "cryogenic_superconducting",
+      "input_state": "cryogen_and_coil",
+      "jei_category": "industrial_process",
+      "last_stage": 29,
+      "legacy_components": [
+        "steel_pressure_vessel",
+        "copper_pipe"
+      ],
+      "machine_family": "cryogenic_field_processing",
+      "recovery_policy": "coil_scrap_to_material_recovery"
+    },
+    {
+      "batch_guideline": "enrichment chain -> fuel assembly",
+      "classified_recipe_count": 77,
+      "failure_state": "waiting_for_containment_or_isotope_feed",
+      "first_stage": 20,
+      "id": "nuclear_fuel_cycle",
+      "input_state": "isotope_or_fuel_material",
+      "jei_category": "industrial_process",
+      "last_stage": 25,
+      "legacy_components": [
+        "steel_pressure_vessel",
+        "basic_circuit"
+      ],
+      "machine_family": "nuclear_processing",
+      "recovery_policy": "spent_fuel_to_mox_or_vitrification"
+    },
+    {
+      "batch_guideline": "structure parts + startup charge -> sustained infrastructure",
+      "classified_recipe_count": 29,
+      "failure_state": "waiting_for_multiblock_startup",
+      "first_stage": 21,
+      "id": "multiblock_startup",
+      "input_state": "casing_port_and_initial_charge",
+      "jei_category": "industrial_process",
+      "last_stage": 30,
+      "legacy_components": [
+        "reinforced_frame",
+        "basic_circuit"
+      ],
+      "machine_family": "large_infrastructure",
+      "recovery_policy": "maintenance_parts_to_recovery"
+    },
+    {
+      "batch_guideline": "large batch inputs -> scarce terminal material",
+      "classified_recipe_count": 275,
+      "failure_state": "waiting_for_compute_or_containment",
+      "first_stage": 26,
+      "id": "endgame_materials",
+      "input_state": "exotic_material_and_compute",
+      "jei_category": "industrial_process",
+      "last_stage": 30,
+      "legacy_components": [
+        "superconducting_coil",
+        "quantum_circuit"
+      ],
+      "machine_family": "cosmic_processing",
+      "recovery_policy": "exotic_waste_to_terminal_recovery"
+    },
+    {
+      "batch_guideline": "complete input reservation -> checked primary and recovery outputs",
+      "classified_recipe_count": 8,
+      "failure_state": "waiting_for_material_compute_or_bandwidth",
+      "first_stage": 15,
+      "id": "ae2_factory_network",
+      "input_state": "classified_material_batches",
+      "jei_category": "industrial_process",
+      "last_stage": 26,
+      "legacy_components": [
+        "basic_circuit",
+        "steel_pressure_vessel"
+      ],
+      "machine_family": "factory_network",
+      "recovery_policy": "contract_recovery_or_queue"
+    },
+    {
+      "batch_guideline": "2 substrate + catalyst -> 1 infused industrial material",
+      "classified_recipe_count": 15,
+      "failure_state": "waiting_for_domain_material_or_stability",
+      "first_stage": 16,
+      "id": "domain_infusion",
+      "input_state": "industrial_substrate_and_domain_source",
+      "jei_category": "industrial_process",
+      "last_stage": 26,
+      "legacy_components": [
+        "advanced_circuit",
+        "steel_plate"
+      ],
+      "machine_family": "energy_infusion",
+      "recovery_policy": "failure_fragment_to_low_grade_recovery"
+    },
+    {
+      "batch_guideline": "large preform batch -> one terminal component",
+      "classified_recipe_count": 4,
+      "failure_state": "waiting_for_terminal_preform_or_stability",
+      "first_stage": 26,
+      "id": "avaritia_terminal_synthesis",
+      "input_state": "ultratech_megastructure_preforms",
+      "jei_category": "industrial_process",
+      "last_stage": 30,
+      "legacy_components": [
+        "superconducting_coil",
+        "quantum_circuit"
+      ],
+      "machine_family": "terminal_compression",
+      "recovery_policy": "terminal_fragment_to_sealing_or_recovery"
+    },
+    {
+      "batch_guideline": "recovery always returns less than the primary route",
+      "classified_recipe_count": 5,
+      "failure_state": "output_blocked_by_recovery_buffer",
+      "first_stage": 4,
+      "id": "circular_recovery",
+      "input_state": "scrap_waste_or_byproduct",
+      "jei_category": "industrial_loop",
+      "last_stage": 30,
+      "legacy_components": [
+        "steel_rod",
+        "copper_pipe"
+      ],
+      "machine_family": "reclamation",
+      "recovery_policy": "must_declare_next_outlet"
+    },
+    {
+      "batch_guideline": "support recipes retain registered-source traceability",
+      "classified_recipe_count": 1640,
+      "failure_state": "waiting_for_registered_input",
+      "first_stage": 1,
+      "id": "general_fabrication",
+      "input_state": "registered_components",
+      "jei_category": "vanilla_or_external",
+      "last_stage": 30,
+      "legacy_components": [
+        "wooden_gear",
+        "copper_pipe"
+      ],
+      "machine_family": "support_fabrication",
+      "recovery_policy": "recycle_or_explicit_sink"
+    }
+  ],
+  "findings": [],
+  "recipe_count": 4230,
+  "route_recipe_counts": {
+    "ae2_factory_fabric": 8,
+    "biobased_industry": 187,
+    "circular_reclamation": 5,
+    "cosmic_materials": 275,
+    "cryogenic_field_infrastructure": 489,
+    "electrochemical_polymer": 122,
+    "gas_and_catalyst": 66,
+    "large_scale_infrastructure": 29,
+    "mechanical_foundation": 29,
+    "mineral_to_metal": 28,
+    "nuclear_material_cycle": 77,
+    "petrochemical_platform": 76,
+    "precision_campus": 561,
+    "standard_parts_backbone": 2229,
+    "terminal_compression": 4,
+    "thermal_logistics": 30,
+    "three_domain_infusion": 15
+  },
+  "route_variants": [
+    {
+      "covered_recipe_count": 1,
+      "disposal_outlet": "inert_tailings_storage",
+      "id": "mineral_capital",
+      "kind": "capital_purity",
+      "mainline_consumer_recipe_count": 1,
+      "output_kind": "item",
+      "output_tag": "ultratech:route_materials/mineral_feed",
+      "produced_endpoints": [
+        "minecraft:iron_ingot"
+      ],
+      "recovery_outlet": "tailings_to_ceramic_or_recovery",
+      "representative_recipes": [
+        "iron_ingot_from_smelting_raw_iron"
+      ],
+      "route": "mineral_to_metal",
+      "runtime_substitution": true
+    },
+    {
+      "covered_recipe_count": 1,
+      "disposal_outlet": "inert_tailings_storage",
+      "id": "mineral_resource",
+      "kind": "resource_circular",
+      "mainline_consumer_recipe_count": 1,
+      "output_kind": "item",
+      "output_tag": "ultratech:route_materials/mineral_feed",
+      "produced_endpoints": [
+        "minecraft:iron_ingot"
+      ],
+      "recovery_outlet": "tailings_to_ceramic_or_recovery",
+      "representative_recipes": [
+        "industrial_loops/metal_recovery/iron_remelt"
+      ],
+      "route": "mineral_to_metal",
+      "runtime_substitution": true
+    },
+    {
+      "covered_recipe_count": 1,
+      "disposal_outlet": "controlled_flare_stack",
+      "id": "fuel_capital",
+      "kind": "capital_purity",
+      "mainline_consumer_recipe_count": 0,
+      "output_kind": "fluid",
+      "output_tag": "ultratech:route_materials/fuel_feed",
+      "produced_endpoints": [
+        "ultratech:petroleum_diesel"
+      ],
+      "recovery_outlet": "generation_or_scrubbing",
+      "representative_recipes": [
+        "industrial_process/petroleum/atmospheric_diesel"
+      ],
+      "route": "biobased_industry",
+      "runtime_substitution": false
+    },
+    {
+      "covered_recipe_count": 1,
+      "disposal_outlet": "controlled_flare_stack",
+      "id": "fuel_resource",
+      "kind": "resource_circular",
+      "mainline_consumer_recipe_count": 0,
+      "output_kind": "fluid",
+      "output_tag": "ultratech:route_materials/fuel_feed",
+      "produced_endpoints": [
+        "ultratech:palm_biodiesel"
+      ],
+      "recovery_outlet": "generation_or_scrubbing",
+      "representative_recipes": [
+        "industrial_process/oil_palm/biodiesel"
+      ],
+      "route": "biobased_industry",
+      "runtime_substitution": false
+    },
+    {
+      "covered_recipe_count": 1,
+      "disposal_outlet": "polymer_disposal",
+      "id": "polymer_capital",
+      "kind": "capital_purity",
+      "mainline_consumer_recipe_count": 3,
+      "output_kind": "item",
+      "output_tag": "ultratech:route_materials/polymer_feed",
+      "produced_endpoints": [
+        "ultratech:polyethylene_pellet_petro"
+      ],
+      "recovery_outlet": "polymer_regrind",
+      "representative_recipes": [
+        "industrial_process/petroleum/polyethylene"
+      ],
+      "route": "electrochemical_polymer",
+      "runtime_substitution": true
+    },
+    {
+      "covered_recipe_count": 1,
+      "disposal_outlet": "polymer_disposal",
+      "id": "polymer_resource",
+      "kind": "resource_circular",
+      "mainline_consumer_recipe_count": 3,
+      "output_kind": "item",
+      "output_tag": "ultratech:route_materials/polymer_feed",
+      "produced_endpoints": [
+        "ultratech:polyethylene_pellet"
+      ],
+      "recovery_outlet": "polymer_regrind",
+      "representative_recipes": [
+        "industrial_process/sorghum/polyethylene_pellet"
+      ],
+      "route": "electrochemical_polymer",
+      "runtime_substitution": true
+    },
+    {
+      "covered_recipe_count": 1,
+      "disposal_outlet": "gas_scrubbing",
+      "id": "process_gas_capital",
+      "kind": "capital_purity",
+      "mainline_consumer_recipe_count": 0,
+      "output_kind": "fluid",
+      "output_tag": "ultratech:route_materials/process_gas_feed",
+      "produced_endpoints": [
+        "ultratech:dry_compressed_air"
+      ],
+      "recovery_outlet": "catalyst_regeneration",
+      "representative_recipes": [
+        "industrial_process/midgame/industrial_gases/industrial_air_compressor"
+      ],
+      "route": "gas_and_catalyst",
+      "runtime_substitution": false
+    },
+    {
+      "covered_recipe_count": 1,
+      "disposal_outlet": "gas_scrubbing",
+      "id": "process_gas_resource",
+      "kind": "resource_circular",
+      "mainline_consumer_recipe_count": 0,
+      "output_kind": "fluid",
+      "output_tag": "ultratech:route_materials/process_gas_feed",
+      "produced_endpoints": [
+        "ultratech:high_purity_carbon_dioxide"
+      ],
+      "recovery_outlet": "catalyst_regeneration",
+      "representative_recipes": [
+        "industrial_process/midgame/industrial_gases/carbon_dioxide_reclaimer"
+      ],
+      "route": "gas_and_catalyst",
+      "runtime_substitution": false
+    },
+    {
+      "covered_recipe_count": 1,
+      "disposal_outlet": "shielded_storage",
+      "id": "high_purity_capital",
+      "kind": "capital_purity",
+      "mainline_consumer_recipe_count": 1,
+      "output_kind": "item",
+      "output_tag": "ultratech:route_materials/high_purity_feed",
+      "produced_endpoints": [
+        "ultratech:high_purity_graphite"
+      ],
+      "recovery_outlet": "reject_material_recovery",
+      "representative_recipes": [
+        "industrial_process/nonmetallic/high_purity_graphite"
+      ],
+      "route": "precision_campus",
+      "runtime_substitution": true
+    },
+    {
+      "covered_recipe_count": 1,
+      "disposal_outlet": "shielded_storage",
+      "id": "high_purity_resource",
+      "kind": "resource_circular",
+      "mainline_consumer_recipe_count": 1,
+      "output_kind": "item",
+      "output_tag": "ultratech:route_materials/high_purity_feed",
+      "produced_endpoints": [
+        "ultratech:high_purity_graphite"
+      ],
+      "recovery_outlet": "reject_material_recovery",
+      "representative_recipes": [
+        "industrial_process/route_variants/high_purity/nano_carbon_recovery"
+      ],
+      "route": "precision_campus",
+      "runtime_substitution": true
+    },
+    {
+      "covered_recipe_count": 1,
+      "disposal_outlet": "terminal_sealing",
+      "id": "terminal_capital",
+      "kind": "capital_purity",
+      "mainline_consumer_recipe_count": 2,
+      "output_kind": "item",
+      "output_tag": "ultratech:route_materials/terminal_feed",
+      "produced_endpoints": [
+        "ultratech:terminal_preform"
+      ],
+      "recovery_outlet": "exotic_waste_reclaim",
+      "representative_recipes": [
+        "industrial_process/integration_v/core/terminal_preform"
+      ],
+      "route": "cosmic_materials",
+      "runtime_substitution": true
+    },
+    {
+      "covered_recipe_count": 1,
+      "disposal_outlet": "terminal_sealing",
+      "id": "terminal_resource",
+      "kind": "resource_circular",
+      "mainline_consumer_recipe_count": 2,
+      "output_kind": "item",
+      "output_tag": "ultratech:route_materials/terminal_feed",
+      "produced_endpoints": [
+        "ultratech:terminal_preform"
+      ],
+      "recovery_outlet": "exotic_waste_reclaim",
+      "representative_recipes": [
+        "industrial_process/route_variants/terminal/reclaimed_preform"
+      ],
+      "route": "cosmic_materials",
+      "runtime_substitution": true
+    }
+  ],
+  "schema_version": 1
+}

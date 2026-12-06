@@ -1,0 +1,31 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 56,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:hydrochloric_acid"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:mixed_rare_earth_chloride_solution"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:rare_earth_concentrate"
+      }
+    }
+  ],
+  "machine": "rare_earth_decomposition_reactor",
+  "processing_time": 260,
+  "results": [
+    {
+      "item": "ultratech:mixed_rare_earth_chloride"
+    }
+  ]
+}

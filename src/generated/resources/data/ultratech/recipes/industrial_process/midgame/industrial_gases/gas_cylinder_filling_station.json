@@ -1,0 +1,17 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 60,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:high_purity_oxygen"
+    }
+  ],
+  "machine": "gas_cylinder_filling_station",
+  "processing_time": 140,
+  "results": [
+    {
+      "item": "ultratech:oxygen_cylinder"
+    }
+  ]
+}

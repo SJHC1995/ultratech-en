@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "ultratech:item/copper_pneumatic_hot_compressed_air_fluid_container"
+  }
+}

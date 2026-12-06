@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "ultratech:item/cosmic_fluoride_tantalum_solution_fluid_container"
+  }
+}

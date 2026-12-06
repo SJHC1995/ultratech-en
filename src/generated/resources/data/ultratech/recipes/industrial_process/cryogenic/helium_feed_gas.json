@@ -1,0 +1,32 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 200,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:compressed_air"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:helium_rich_natural_gas"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:helium_feedstock_cartridge"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:air_filter_cartridge"
+      }
+    }
+  ],
+  "machine": "air_filtration_compression_unit",
+  "processing_time": 240
+}

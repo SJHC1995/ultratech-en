@@ -1,0 +1,37 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 50,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:cadmium_byproduct"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:tin_concentrate"
+      }
+    }
+  ],
+  "machine": "dispersed_reduction_furnace",
+  "processing_time": 230,
+  "results": [
+    {
+      "item": "ultratech:bismuth_slag"
+    },
+    {
+      "item": "ultratech:refined_bismuth"
+    },
+    {
+      "item": "ultratech:antimony_concentrate"
+    },
+    {
+      "item": "ultratech:crude_antimony"
+    },
+    {
+      "item": "ultratech:sponge_cadmium"
+    }
+  ]
+}

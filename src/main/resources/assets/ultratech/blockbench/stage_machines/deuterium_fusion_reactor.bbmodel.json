@@ -1,0 +1,33 @@
+{
+  "name": "Deuterium Fusion Reactor",
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "free"
+  },
+  "model_identifier": "ultratech:deuterium_fusion_reactor",
+  "industrial_design_brief": {
+    "scale": "single block footprint, oversized industrial silhouette",
+    "dimensions_px": {
+      "width": 26,
+      "height": 26,
+      "depth": 26
+    },
+    "rotational_symmetry": "C8",
+    "realism_notes": "blue plasma bottle with injector petals",
+    "mandatory_details": [
+      "service skid/base rails",
+      "maintenance hatch",
+      "bolted panel seams",
+      "pipes or busbars",
+      "stage-appropriate core mechanism",
+      "wear/grime on metal texture"
+    ],
+    "family": "fusion",
+    "stage": 20
+  },
+  "colors": [
+    "#17446E",
+    "#43E8FF"
+  ],
+  "elements_count": 15
+}

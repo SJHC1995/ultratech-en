@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": {
+      "item": "ultratech:spacetime_mechanical_frame"
+    },
+    "M": {
+      "item": "ultratech:shadow_alloy_ingot"
+    },
+    "T": {
+      "item": "ultratech:spacetime_thermal_dissipation_component"
+    }
+  },
+  "pattern": [
+    "MMM",
+    "FTF",
+    "MMM"
+  ],
+  "result": {
+    "item": "ultratech:spacetime_firebox_component"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,33 @@
+{
+  "type": "ultratech:fusion_assembly",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "extendedcrafting"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "enderio"
+    }
+  ],
+  "facility": "l7_9x9",
+  "ingredients": [
+    {
+      "count": 1,
+      "item": "extendedcrafting:crafting_core"
+    },
+    {
+      "count": 1,
+      "item": "enderio:conduit_binder"
+    }
+  ],
+  "required_mods": [
+    "extendedcrafting",
+    "enderio"
+  ],
+  "research": "extended_crafting_stage_23",
+  "result": {
+    "item": "ultratech:assembly_l7_injector_1"
+  },
+  "unlock_stage": 23
+}

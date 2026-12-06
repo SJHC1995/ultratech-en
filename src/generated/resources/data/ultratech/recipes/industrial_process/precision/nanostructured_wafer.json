@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 430,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:nano_patterned_wafer"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:nanoimprint_template"
+      }
+    }
+  ],
+  "machine": "nanoimprint_machine",
+  "processing_time": 340,
+  "results": [
+    {
+      "item": "ultratech:nanostructured_wafer"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/water_powered_conveyor",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/water_powered_conveyor"
+    },
+    "facing=south": {
+      "model": "ultratech:block/water_powered_conveyor",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/water_powered_conveyor",
+      "y": 270
+    }
+  }
+}

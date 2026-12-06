@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": {
+      "tag": "ultratech:future/forming_dies/key"
+    },
+    "M": {
+      "tag": "ultratech:future/plates/cosmic"
+    },
+    "R": {
+      "tag": "ultratech:future/rods/cosmic"
+    }
+  },
+  "pattern": [
+    " M ",
+    "RFR",
+    " M "
+  ],
+  "result": {
+    "count": 8,
+    "item": "ultratech:cosmic_key"
+  },
+  "show_notification": true
+}

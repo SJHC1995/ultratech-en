@@ -1,0 +1,52 @@
+{
+  "byproduct_percent": 0,
+  "destination_stage": 22,
+  "destination_system": "Catalyst, composite and quantum industry",
+  "energy_per_tick": 420,
+  "id": "nano_specialty_materials",
+  "inputs": [
+    {
+      "amount": 1,
+      "item": "ultratech:nano_silica_powder"
+    },
+    {
+      "amount": 1,
+      "item": "ultratech:nano_alumina_powder"
+    }
+  ],
+  "machines": [
+    "catalyst_carrier_forming_machine",
+    "prepreg_preparation_machine",
+    "quantum_dot_self_assembly_reactor"
+  ],
+  "manual_fallback": "powder_precision_parts",
+  "missing_endpoints": [],
+  "outputs": [
+    {
+      "amount": 1,
+      "item": "ultratech:carrier_green_body"
+    },
+    {
+      "amount": 1,
+      "item": "ultratech:quantum_dot_colloid_capsule"
+    }
+  ],
+  "processing_time": 320,
+  "recovery_route": "reject_material_recovery",
+  "research_cost": 2200,
+  "source_stage": 16,
+  "source_system": "Nanomaterials",
+  "spiral_progression": {
+    "auxiliary_module": "cryogenic_recirculation_module",
+    "bottleneck": "cryogenic_heat_leak",
+    "breakthrough": "coolant_recirculation",
+    "crossing_reward": "cryogenic_legacy_upgrade",
+    "legacy_components": [
+      "steel_pressure_vessel",
+      "copper_pipe"
+    ],
+    "output_multiplier_bps": 12000,
+    "terminal_feedback": false
+  },
+  "unlock_stage": 22
+}

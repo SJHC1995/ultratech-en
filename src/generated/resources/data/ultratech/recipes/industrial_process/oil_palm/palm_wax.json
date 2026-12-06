@@ -1,0 +1,17 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 80,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:palm_oil_33c"
+    }
+  ],
+  "machine": "palm_fractionation_crystallizer",
+  "processing_time": 200,
+  "results": [
+    {
+      "item": "ultratech:palm_wax"
+    }
+  ]
+}

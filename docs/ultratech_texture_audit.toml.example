@@ -1,0 +1,13 @@
+# This file is documentation only. Forge writes the active copy to:
+# config/ultratech_texture_audit.toml
+
+[textureAudit]
+enabled = true
+autoRecordPassing = true
+screenCropSize = 128
+minSharpness = 7.5
+maxColorDistance = 0.55
+maxTransparentLeakRatio = 0.35
+
+# The default key is K. Rebind it in Minecraft Controls:
+# "Texture quality audit / record".

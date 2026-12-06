@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:echo_shard"
+    },
+    {
+      "item": "ultratech:compressed_state_alloy"
+    },
+    {
+      "item": "ultratech:time_crystal"
+    }
+  ],
+  "result": {
+    "item": "ultratech:dark_matter_crude"
+  }
+}

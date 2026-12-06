@@ -1,0 +1,38 @@
+{
+  "parent": "ultratech:agriculture/castor_oil",
+  "criteria": {
+    "nylon_11": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:nylon_11_pellet"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.agriculture.nylon.description"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:nylon_11_pellet"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.agriculture.nylon.title"
+    }
+  },
+  "requirements": [
+    [
+      "nylon_11"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

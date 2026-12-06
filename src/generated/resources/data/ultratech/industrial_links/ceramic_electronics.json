@@ -1,0 +1,47 @@
+{
+  "byproduct_percent": 0,
+  "destination_stage": 17,
+  "destination_system": "Microwave electronics",
+  "energy_per_tick": 220,
+  "id": "ceramic_electronics",
+  "inputs": [
+    {
+      "amount": 1,
+      "item": "ultratech:electronic_ceramic_substrate"
+    },
+    {
+      "amount": 1,
+      "item": "ultratech:ferrite_magnetic_core"
+    }
+  ],
+  "machines": [
+    "ceramic_high_temperature_sintering_furnace",
+    "magnetron"
+  ],
+  "manual_fallback": "powder_precision_parts",
+  "missing_endpoints": [],
+  "outputs": [
+    {
+      "amount": 1,
+      "item": "ultratech:magnetron_module"
+    }
+  ],
+  "processing_time": 280,
+  "recovery_route": "reject_material_recovery",
+  "research_cost": 1700,
+  "source_stage": 15,
+  "source_system": "Ceramics and nanomaterials",
+  "spiral_progression": {
+    "auxiliary_module": "grid_regulator_module",
+    "bottleneck": "grid_instability",
+    "breakthrough": "regulated_power_grid",
+    "crossing_reward": "grid_legacy_upgrade",
+    "legacy_components": [
+      "copper_wire",
+      "basic_circuit"
+    ],
+    "output_multiplier_bps": 12000,
+    "terminal_feedback": false
+  },
+  "unlock_stage": 17
+}

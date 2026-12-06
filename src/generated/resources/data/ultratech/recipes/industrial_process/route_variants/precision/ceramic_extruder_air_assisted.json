@@ -1,0 +1,32 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 250,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "minecraft:water"
+    },
+    {
+      "amount": 100,
+      "fluid": "ultratech:pneumatic_service_air"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:mixed_ceramic_powder"
+      }
+    }
+  ],
+  "integration_route": "precision_campus",
+  "machine": "ceramic_extruder",
+  "minimum_flops": 512,
+  "processing_time": 145,
+  "results": [
+    {
+      "item": "ultratech:ceramic_green_body"
+    }
+  ],
+  "unlock_stage": 16
+}

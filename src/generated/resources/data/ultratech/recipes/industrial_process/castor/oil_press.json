@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 22,
+  "fluid_results": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:castor_oil"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "ultratech:hulled_castor_seed"
+      }
+    }
+  ],
+  "machine": "castor_oil_press",
+  "processing_time": 180,
+  "results": [
+    {
+      "item": "ultratech:castor_meal"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 110,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "minecraft:water"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "ultratech:mixed_ceramic_powder"
+      }
+    }
+  ],
+  "integration_route": "precision_campus",
+  "machine": "ceramic_slip_casting_machine",
+  "minimum_flops": 32,
+  "processing_time": 360,
+  "results": [
+    {
+      "item": "ultratech:ceramic_green_body"
+    }
+  ],
+  "unlock_stage": 11
+}

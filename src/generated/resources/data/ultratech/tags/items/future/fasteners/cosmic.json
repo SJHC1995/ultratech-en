@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "ultratech:cosmic_bolt",
+    "ultratech:cosmic_nut",
+    "ultratech:cosmic_rivet",
+    "ultratech:cosmic_screw",
+    "ultratech:cosmic_washer",
+    "ultratech:cosmic_pin",
+    "ultratech:cosmic_key",
+    "ultratech:cosmic_circlip",
+    "ultratech:cosmic_expansion_bolt",
+    "ultratech:cosmic_self_tapping_screw"
+  ]
+}

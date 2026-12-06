@@ -1,0 +1,20 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 14,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:rock_salt_chunk"
+      }
+    }
+  ],
+  "machine": "chlor_alkali_salt_crusher",
+  "processing_time": 120,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:crushed_salt"
+    }
+  ]
+}

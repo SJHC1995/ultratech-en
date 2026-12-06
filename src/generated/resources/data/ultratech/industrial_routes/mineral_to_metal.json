@@ -1,0 +1,57 @@
+{
+  "alternative_route": "direct_smelting",
+  "archetype": "mineral_beneficiation",
+  "automation_exit": "continuous_ore_preparation",
+  "batch_boundary": "beneficiated_ore_batch",
+  "batch_guideline": "2 crushed units + 250 mB water -> 2 concentrate + tailings",
+  "capability": "continuous_mineral_supply",
+  "core_facility": "electrochemical_grid_center",
+  "core_facility_bottleneck_removed": "single_converter_fe_and_unusable_brine",
+  "core_facility_operating_constraint": "process_gas_continuity_corrosion_service_and_scrubber",
+  "core_facility_primary_role": "electrochemical",
+  "core_facility_recovery_outlet": "off_gas_scrubbing",
+  "core_facility_secondary_benefit": "dc_converters_become_local_regulators",
+  "core_facility_startup_contract": "brine_feed_process_gas_buffer_and_output_bus",
+  "energy_logistics_constraint": "mechanical_to_thermal_material_buffer",
+  "evidence_tags": [
+    "batch_boundary",
+    "consumer_before_stockpiling",
+    "recovery_outlet"
+  ],
+  "failure_recovery_state": "input_grade_or_throughput_shortfall",
+  "failure_state": "waiting_for_treated_water",
+  "first_consumer": "standard_parts_backbone",
+  "first_stage": 3,
+  "id": "mineral_to_metal",
+  "integration_links": [],
+  "jei_category": "industrial_process",
+  "last_stage": 10,
+  "next_objective": "shared_machine_components",
+  "recovery_action": "slag_and_tailings_recovery",
+  "recovery_route": "slag_and_tailings_recovery",
+  "route_variants": [
+    {
+      "complement_bonus_percent": 20,
+      "disposal_outlet": "inert_tailings_storage",
+      "energy_multiplier_permille": 1150,
+      "id": "mineral_capital",
+      "kind": "capital_purity",
+      "primary_output_tag": "ultratech:route_materials/mineral_feed",
+      "processing_time_multiplier_permille": 850,
+      "recovery_outlet": "tailings_to_ceramic_or_recovery",
+      "signature_byproduct": "slag"
+    },
+    {
+      "complement_bonus_percent": 20,
+      "disposal_outlet": "inert_tailings_storage",
+      "energy_multiplier_permille": 850,
+      "id": "mineral_resource",
+      "kind": "resource_circular",
+      "primary_output_tag": "ultratech:route_materials/mineral_feed",
+      "processing_time_multiplier_permille": 1150,
+      "recovery_outlet": "tailings_to_ceramic_or_recovery",
+      "signature_byproduct": "slag"
+    }
+  ],
+  "status_icon": "materials"
+}

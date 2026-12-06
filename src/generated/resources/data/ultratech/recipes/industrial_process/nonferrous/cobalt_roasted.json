@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 24,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:crushed_cobalt_ore"
+      }
+    }
+  ],
+  "machine": "mineral_drying_kiln",
+  "processing_time": 160,
+  "results": [
+    {
+      "item": "ultratech:roasted_cobalt_ore"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 10,
+  "fluid_results": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:pneumatic_filtered_air"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:air_filter_element"
+      }
+    }
+  ],
+  "machine": "pneumatic_primary_air_filter",
+  "processing_time": 100
+}

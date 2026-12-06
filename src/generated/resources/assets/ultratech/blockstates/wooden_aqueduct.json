@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "ultratech:block/wooden_aqueduct",
+      "x": 90
+    },
+    "facing=east": {
+      "model": "ultratech:block/wooden_aqueduct",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/wooden_aqueduct"
+    },
+    "facing=south": {
+      "model": "ultratech:block/wooden_aqueduct",
+      "y": 180
+    },
+    "facing=up": {
+      "model": "ultratech:block/wooden_aqueduct",
+      "x": 270
+    },
+    "facing=west": {
+      "model": "ultratech:block/wooden_aqueduct",
+      "y": 270
+    }
+  }
+}

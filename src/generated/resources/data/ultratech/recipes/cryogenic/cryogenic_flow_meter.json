@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "C": {
+      "item": "ultratech:advanced_circuit"
+    },
+    "I": {
+      "item": "ultratech:cryogenic_insulation_panel"
+    },
+    "T": {
+      "item": "ultratech:titanium_ingot"
+    }
+  },
+  "pattern": [
+    " T ",
+    "ICI",
+    " T "
+  ],
+  "result": {
+    "item": "ultratech:cryogenic_flow_meter"
+  },
+  "show_notification": true
+}

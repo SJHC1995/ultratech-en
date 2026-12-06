@@ -1,0 +1,41 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.stirling_engine.complete",
+    "research.ultratech.stirling_engine.archive"
+  ],
+  "completion_key": "research.ultratech.stirling_engine.complete",
+  "compute_cost": 96000000000000,
+  "intro_key": "research.ultratech.stirling_engine.intro",
+  "introduction": [
+    "research.ultratech.stirling_engine.intro",
+    "research.ultratech.stirling_engine.intro_detail"
+  ],
+  "kind": "mainline",
+  "minimum_compute_per_tick": 8000000000,
+  "prerequisites": [
+    "stage:7",
+    "theory_fluid_13",
+    "theory_thermo_14"
+  ],
+  "preview_item": "ultratech:stirling_engine",
+  "quote_key": "research.ultratech.stirling_engine.quote",
+  "required_mods": [],
+  "research_id": "stirling_engine",
+  "research_points": {
+    "base": 1000,
+    "factor": 27,
+    "total": 180000
+  },
+  "research_points_formula": "1000 * 27",
+  "researchable": true,
+  "stage": 8,
+  "stage_machine": true,
+  "technology_level": "5.1",
+  "theory": false,
+  "tier": "tier_1-2",
+  "title_key": "research.ultratech.stirling_engine.title",
+  "unlock_recipes": [
+    "ultratech:stirling_engine"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "parent": "ultratech:endgame/dyson_50",
+  "criteria": {
+    "tier7_station": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:tier7_space_compute_station_assembly_package"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.endgame.dyson_complete.description"
+    },
+    "frame": "challenge",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:tier7_space_compute_station_assembly_package"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.endgame.dyson_complete.title"
+    }
+  },
+  "requirements": [
+    [
+      "tier7_station"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,26 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 150,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:chlor_alkali_sodium_hydroxide"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 700,
+      "fluid": "ultratech:pine_wood_pulp"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 3,
+      "ingredient": {
+        "item": "ultratech:pine_wood_chip"
+      }
+    }
+  ],
+  "machine": "pine_paper_digester",
+  "processing_time": 500
+}

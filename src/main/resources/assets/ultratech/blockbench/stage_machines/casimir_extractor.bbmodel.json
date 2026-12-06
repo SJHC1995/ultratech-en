@@ -1,0 +1,33 @@
+{
+  "name": "Casimir Extractor",
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "free"
+  },
+  "model_identifier": "ultratech:casimir_extractor",
+  "industrial_design_brief": {
+    "scale": "single block footprint, oversized industrial silhouette",
+    "dimensions_px": {
+      "width": 30,
+      "height": 18,
+      "depth": 30
+    },
+    "rotational_symmetry": "Mirror",
+    "realism_notes": "nano plate vacuum gap with force-field shimmer",
+    "mandatory_details": [
+      "service skid/base rails",
+      "maintenance hatch",
+      "bolted panel seams",
+      "pipes or busbars",
+      "stage-appropriate core mechanism",
+      "wear/grime on metal texture"
+    ],
+    "family": "endgame",
+    "stage": 28
+  },
+  "colors": [
+    "#101018",
+    "#69F0FF"
+  ],
+  "elements_count": 20
+}

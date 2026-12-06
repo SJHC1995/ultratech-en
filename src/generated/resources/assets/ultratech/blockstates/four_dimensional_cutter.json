@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/four_dimensional_cutter",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/four_dimensional_cutter"
+    },
+    "facing=south": {
+      "model": "ultratech:block/four_dimensional_cutter",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/four_dimensional_cutter",
+      "y": 270
+    }
+  }
+}

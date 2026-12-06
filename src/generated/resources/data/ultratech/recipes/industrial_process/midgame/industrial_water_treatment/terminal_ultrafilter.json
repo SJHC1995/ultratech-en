@@ -1,0 +1,26 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 40,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:high_purity_water"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 245,
+      "fluid": "ultratech:ultrapure_water"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:ultrafiltration_membrane_module"
+      }
+    }
+  ],
+  "machine": "terminal_ultrafilter",
+  "processing_time": 160
+}

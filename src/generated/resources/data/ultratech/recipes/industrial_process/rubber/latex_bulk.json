@@ -1,0 +1,20 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 0,
+  "fluid_results": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:rubber_latex"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "ultratech:latex_cup"
+      }
+    }
+  ],
+  "machine": "primitive_wooden_tank",
+  "processing_time": 80
+}

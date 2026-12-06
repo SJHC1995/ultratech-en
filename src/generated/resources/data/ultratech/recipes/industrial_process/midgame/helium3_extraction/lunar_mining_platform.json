@@ -1,0 +1,20 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 400,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:lunar_regolith_dust"
+      }
+    }
+  ],
+  "machine": "lunar_mining_platform",
+  "processing_time": 400,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:lunar_regolith"
+    }
+  ]
+}

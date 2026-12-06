@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/gas_distribution_manifold",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/gas_distribution_manifold"
+    },
+    "facing=south": {
+      "model": "ultratech:block/gas_distribution_manifold",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/gas_distribution_manifold",
+      "y": 270
+    }
+  }
+}

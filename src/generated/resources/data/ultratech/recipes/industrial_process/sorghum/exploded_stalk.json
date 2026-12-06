@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 28,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:high_pressure_steam"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:crushed_sorghum_stalk"
+      }
+    }
+  ],
+  "machine": "steam_explosion_machine",
+  "processing_time": 200,
+  "results": [
+    {
+      "item": "ultratech:exploded_stalk"
+    }
+  ]
+}

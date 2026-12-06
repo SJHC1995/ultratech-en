@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 120,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:mixed_metal_powder"
+      }
+    }
+  ],
+  "machine": "powder_compaction_press",
+  "processing_time": 180,
+  "results": [
+    {
+      "item": "ultratech:powder_compact"
+    }
+  ]
+}

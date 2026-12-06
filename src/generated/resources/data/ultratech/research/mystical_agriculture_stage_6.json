@@ -1,0 +1,39 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.mystical_agriculture_stage_6.complete",
+    "research.ultratech.mystical_agriculture_stage_6.archive"
+  ],
+  "completion_key": "research.ultratech.mystical_agriculture_stage_6.complete",
+  "compute_cost": 192000000000000,
+  "intro_key": "research.ultratech.mystical_agriculture_stage_6.intro",
+  "introduction": [
+    "research.ultratech.mystical_agriculture_stage_6.intro",
+    "research.ultratech.mystical_agriculture_stage_6.intro_detail"
+  ],
+  "kind": "archive",
+  "minimum_compute_per_tick": 8000000000,
+  "prerequisites": [
+    "stage:6"
+  ],
+  "preview_item": "ultratech:high_pressure_boiler",
+  "quote_key": "research.ultratech.mystical_agriculture_stage_6.quote",
+  "required_mods": [
+    "mysticalagriculture"
+  ],
+  "research_id": "mystical_agriculture_stage_6",
+  "research_points": {
+    "base": 1000,
+    "factor": 21,
+    "total": 21000
+  },
+  "research_points_formula": "1000 * 21",
+  "researchable": false,
+  "stage": 6,
+  "stage_machine": false,
+  "technology_level": "4.0",
+  "theory": true,
+  "tier": "tier_1-1",
+  "title_key": "research.ultratech.mystical_agriculture_stage_6.title",
+  "unlock_recipes": []
+}

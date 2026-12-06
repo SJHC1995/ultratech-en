@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "ultratech:item/cosmic_selenium_tellurium_leachate_fluid_container"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 26,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:jojoba_bean"
+      }
+    }
+  ],
+  "machine": "jojoba_dehuller",
+  "processing_time": 160,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:hulled_jojoba_seed"
+    },
+    {
+      "item": "ultratech:jojoba_husk"
+    }
+  ]
+}

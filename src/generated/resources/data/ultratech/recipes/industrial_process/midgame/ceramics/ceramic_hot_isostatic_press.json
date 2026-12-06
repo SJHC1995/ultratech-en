@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 220,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:sintered_ceramic_part"
+      }
+    }
+  ],
+  "machine": "ceramic_hot_isostatic_press",
+  "processing_time": 280,
+  "results": [
+    {
+      "item": "ultratech:high_density_ceramic_part"
+    }
+  ]
+}

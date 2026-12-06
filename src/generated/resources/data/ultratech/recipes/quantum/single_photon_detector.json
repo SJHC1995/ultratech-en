@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ultratech:packaged_chip"
+    },
+    {
+      "item": "ultratech:optical_filter"
+    }
+  ],
+  "result": {
+    "item": "ultratech:single_photon_detector"
+  }
+}

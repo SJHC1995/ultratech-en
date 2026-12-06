@@ -1,0 +1,16 @@
+{
+  "capability": "Expandable electrical grids and automated assembly",
+  "first_stage": 11,
+  "id": "electric_automation",
+  "infrastructure": "Gas turbines, DC conversion, AC distribution and circuits",
+  "last_stage": 15,
+  "pain_point_removed": "Short-range power and hand-fed assembly",
+  "recovery": "Chemical streams gain recovery and routing outlets",
+  "required_research": [
+    "gas_turbine",
+    "dc_converter_station",
+    "ac_substation_tower"
+  ],
+  "target_hours": 75,
+  "throughput": "1,000-10,000 FE/t across a regulated grid"
+}

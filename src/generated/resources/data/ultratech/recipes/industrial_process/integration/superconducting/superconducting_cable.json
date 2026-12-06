@@ -1,0 +1,29 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 400,
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "ultratech:superconducting_solenoid_coil"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:carbon_nanotube_film"
+      }
+    }
+  ],
+  "integration_link": "superconducting_containment",
+  "machine": "superconductivity_test_platform",
+  "processing_time": 240,
+  "research_cost": 2900,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:superconducting_cable"
+    }
+  ],
+  "unlock_stage": 29
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Structure Tiers and Hatches",
+  "icon": "ultratech:advanced_machine_casing",
+  "category": "ultratech:multiblock",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Modular Multiblock Standard$(/l)$(br2)The controller defines the structure, casings carry the body load, and hatches exchange items, fluids, and energy. Every structure slot requires the correct component type and tier."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Tier Chain",
+      "text": "Basic -> Reinforced -> Advanced -> Elite -> Ultimate -> Singularity -> Spacetime -> Nihility$(br2)Every tier has structural and reinforced casings, vents, gearbox casings, circuitry, firebox casings, and item, fluid, and energy input/output hatches. The Blast Furnace remains compatible with Reinforced hardware and legacy steel ports."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Assembly Rules",
+      "text": "Do not mix casing or hatch tiers inside one controller structure. A machine author may allow reinforced casings to replace regular casings. Place the controller, build the prescribed structural and functional components, then right-click the controller with a Multiblock Assembly Wrench. $(br2)A failed validation reports the first invalid position and its required component."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Hatch Roles",
+      "text": "Item Input feeds materials; Item Output extracts products; Energy Input receives FE; Energy Output exports FE; Fluid Input supplies process fluids; Fluid Output removes by-products.$(br2)Every hatch automatically transfers with the adjacent container on its facing side, with a rate set by its tier. Future reactors, fusion systems, and endgame equipment will require complete higher-tier hardware sets."
+    }
+  ]
+}

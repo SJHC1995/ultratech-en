@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ultratech:rhenium_alloy_rod"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "item": "ultratech:rhenium_alloy_screw"
+  }
+}

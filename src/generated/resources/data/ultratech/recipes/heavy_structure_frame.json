@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:steel_reinforced_casing"
+    },
+    "G": {
+      "tag": "ultratech:future/gears/steel"
+    },
+    "R": {
+      "tag": "ultratech:future/rods/steel"
+    }
+  },
+  "pattern": [
+    "CGC",
+    "R R",
+    "CGC"
+  ],
+  "result": {
+    "item": "ultratech:heavy_structure_frame"
+  },
+  "show_notification": true
+}

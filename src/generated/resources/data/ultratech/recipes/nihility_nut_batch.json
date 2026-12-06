@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": {
+      "tag": "ultratech:future/forming_dies/nut"
+    },
+    "M": {
+      "tag": "ultratech:future/plates/nihility"
+    },
+    "R": {
+      "tag": "ultratech:future/rods/nihility"
+    }
+  },
+  "pattern": [
+    " M ",
+    "RFR",
+    " M "
+  ],
+  "result": {
+    "count": 8,
+    "item": "ultratech:nihility_nut"
+  },
+  "show_notification": true
+}

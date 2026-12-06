@@ -1,0 +1,31 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 1280,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:subspace_field_plasma"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:subspace_field_coil"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:near_net_shape_part"
+      }
+    }
+  ],
+  "machine": "subspace_forge",
+  "processing_time": 560,
+  "results": [
+    {
+      "item": "ultratech:compressed_state_alloy"
+    }
+  ]
+}

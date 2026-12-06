@@ -1,0 +1,41 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.mechanical_gearbox.complete",
+    "research.ultratech.mechanical_gearbox.archive"
+  ],
+  "completion_key": "research.ultratech.mechanical_gearbox.complete",
+  "compute_cost": 54000,
+  "intro_key": "research.ultratech.mechanical_gearbox.intro",
+  "introduction": [
+    "research.ultratech.mechanical_gearbox.intro",
+    "research.ultratech.mechanical_gearbox.intro_detail"
+  ],
+  "kind": "mainline",
+  "minimum_compute_per_tick": 0,
+  "prerequisites": [
+    "stage:3",
+    "theory_aero_05",
+    "theory_aero_06"
+  ],
+  "preview_item": "ultratech:mechanical_gearbox",
+  "quote_key": "research.ultratech.mechanical_gearbox.quote",
+  "required_mods": [],
+  "research_id": "mechanical_gearbox",
+  "research_points": {
+    "base": 1000,
+    "factor": 15,
+    "total": 54000
+  },
+  "research_points_formula": "1000 * 15",
+  "researchable": true,
+  "stage": 4,
+  "stage_machine": true,
+  "technology_level": "3.0",
+  "theory": false,
+  "tier": "tier_1-1",
+  "title_key": "research.ultratech.mechanical_gearbox.title",
+  "unlock_recipes": [
+    "ultratech:mechanical_gearbox"
+  ]
+}

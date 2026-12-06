@@ -1,0 +1,39 @@
+{
+  "type": "ultratech:research_shaped",
+  "ingredient_counts": {
+    "C": 4,
+    "F": 2,
+    "G": 1,
+    "M": 2
+  },
+  "key": {
+    "C": {
+      "item": "ultratech:reinforced_machine_casing"
+    },
+    "F": {
+      "item": "ultratech:reinforced_mechanical_frame"
+    },
+    "G": {
+      "item": "ultratech:advanced_gear"
+    },
+    "M": {
+      "item": "ultratech:reinforced_machine_circuit_board"
+    }
+  },
+  "pattern": [
+    "CMC",
+    "FGF",
+    "CMC"
+  ],
+  "prerequisite": {
+    "item": "ultratech:basic_mechanical_frame"
+  },
+  "research_cost": 35,
+  "research_data": {
+    "item": "ultratech:research_data_stage_7"
+  },
+  "result": {
+    "item": "ultratech:lacquer_refining_kettle"
+  },
+  "stage": 7
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": {
+      "item": "ultratech:oil_palm_fruit"
+    },
+    "L": {
+      "item": "minecraft:oak_leaves"
+    },
+    "S": {
+      "item": "ultratech:oil_palm_seeds"
+    }
+  },
+  "pattern": [
+    " L ",
+    "SFS",
+    " S "
+  ],
+  "result": {
+    "item": "ultratech:oil_palm_sapling"
+  },
+  "show_notification": true
+}

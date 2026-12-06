@@ -1,0 +1,26 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 900,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:high_pressure_steam"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 8,
+      "ingredient": {
+        "item": "ultratech:fuel_pellet"
+      }
+    }
+  ],
+  "machine": "fuel_pellet_sintering_furnace",
+  "processing_time": 160,
+  "results": [
+    {
+      "count": 8,
+      "item": "ultratech:sintered_fuel_pellet"
+    }
+  ]
+}

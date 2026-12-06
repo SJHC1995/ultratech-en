@@ -1,0 +1,41 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.breeder_reactor.complete",
+    "research.ultratech.breeder_reactor.archive"
+  ],
+  "completion_key": "research.ultratech.breeder_reactor.complete",
+  "compute_cost": 1536000000000000000,
+  "intro_key": "research.ultratech.breeder_reactor.intro",
+  "introduction": [
+    "research.ultratech.breeder_reactor.intro",
+    "research.ultratech.breeder_reactor.intro_detail"
+  ],
+  "kind": "mainline",
+  "minimum_compute_per_tick": 128000000000000,
+  "prerequisites": [
+    "stage:17",
+    "hematic_essence_containment",
+    "hematic_entropy_infusion"
+  ],
+  "preview_item": "ultratech:breeder_reactor",
+  "quote_key": "research.ultratech.breeder_reactor.quote",
+  "required_mods": [],
+  "research_id": "breeder_reactor",
+  "research_points": {
+    "base": 1000,
+    "factor": 57,
+    "total": 322560000
+  },
+  "research_points_formula": "1000 * 57",
+  "researchable": true,
+  "stage": 18,
+  "stage_machine": true,
+  "technology_level": "10.1",
+  "theory": false,
+  "tier": "tier_3-0",
+  "title_key": "research.ultratech.breeder_reactor.title",
+  "unlock_recipes": [
+    "ultratech:breeder_reactor"
+  ]
+}

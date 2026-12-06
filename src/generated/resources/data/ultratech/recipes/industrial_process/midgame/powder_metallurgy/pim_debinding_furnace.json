@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 180,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:powder_injection_molded_part"
+      }
+    }
+  ],
+  "machine": "pim_debinding_furnace",
+  "processing_time": 240,
+  "results": [
+    {
+      "item": "ultratech:debound_powder_part"
+    }
+  ]
+}

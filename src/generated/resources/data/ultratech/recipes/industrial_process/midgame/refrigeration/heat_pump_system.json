@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 300,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:cooling_water"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:refrigerant_cartridge"
+      }
+    }
+  ],
+  "machine": "heat_pump_system",
+  "processing_time": 260,
+  "results": [
+    {
+      "item": "ultratech:heat_pump_module"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 180,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:ethanol"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 300,
+      "fluid": "ultratech:microwave_extraction_liquor"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:eucalyptus_branch_leaf"
+      }
+    }
+  ],
+  "machine": "microwave_assisted_extractor",
+  "processing_time": 240,
+  "results": [
+    {
+      "item": "ultratech:microwave_extract_concentrate"
+    }
+  ]
+}

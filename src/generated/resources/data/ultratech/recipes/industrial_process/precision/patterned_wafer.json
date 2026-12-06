@@ -1,0 +1,31 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 340,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:photoresist_solution"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:ultra_flat_wafer"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:mask_reticle"
+      }
+    }
+  ],
+  "machine": "photolithography_stepper",
+  "processing_time": 360,
+  "results": [
+    {
+      "item": "ultratech:patterned_wafer"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "C": {
+      "tag": "ultratech:future/casings/nickel_superalloy"
+    },
+    "P": {
+      "tag": "ultratech:future/plates/nickel_superalloy"
+    },
+    "S": {
+      "tag": "ultratech:future/sensors/sensor"
+    }
+  },
+  "pattern": [
+    "P P",
+    "PSP",
+    "PCP"
+  ],
+  "result": {
+    "item": "ultratech:tier5_insulated_space_chestplate"
+  },
+  "show_notification": true
+}

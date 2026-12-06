@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 300,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:ar_coated_optics"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:optical_lens"
+      }
+    }
+  ],
+  "integration_link": "optics_precision",
+  "machine": "microwave_radar_station",
+  "processing_time": 300,
+  "research_cost": 2200,
+  "results": [
+    {
+      "item": "ultratech:microwave_radar_data"
+    }
+  ],
+  "unlock_stage": 22
+}

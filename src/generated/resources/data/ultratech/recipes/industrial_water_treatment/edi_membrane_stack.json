@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:advanced_circuit"
+    },
+    "I": {
+      "item": "ultratech:iron_plate"
+    },
+    "M": {
+      "item": "ultratech:reverse_osmosis_membrane_element"
+    },
+    "R": {
+      "item": "ultratech:ion_exchange_resin"
+    }
+  },
+  "pattern": [
+    "RMR",
+    "ICI",
+    "RMR"
+  ],
+  "result": {
+    "item": "ultratech:edi_membrane_stack"
+  },
+  "show_notification": true
+}

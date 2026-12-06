@@ -1,0 +1,63 @@
+{
+  "alternative_route": "palm_biodiesel",
+  "archetype": "biofuel_biorefinery",
+  "automation_exit": "renewable_feed_processing",
+  "batch_boundary": "biomass_processing_batch",
+  "batch_guideline": "2 biomass + 250 mB water -> intermediate fuel stream",
+  "capability": "renewable_fuel_and_fiber",
+  "core_facility": "electrochemical_grid_center",
+  "core_facility_bottleneck_removed": "single_converter_fe_and_unusable_brine",
+  "core_facility_operating_constraint": "process_gas_continuity_corrosion_service_and_scrubber",
+  "core_facility_primary_role": "electrochemical",
+  "core_facility_recovery_outlet": "off_gas_scrubbing",
+  "core_facility_secondary_benefit": "dc_converters_become_local_regulators",
+  "core_facility_startup_contract": "brine_feed_process_gas_buffer_and_output_bus",
+  "energy_logistics_constraint": "renewable_feed_and_fluid_logistics",
+  "evidence_tags": [
+    "alternative_route",
+    "recovery_outlet",
+    "renewable_supply"
+  ],
+  "failure_recovery_state": "feedstock_gap_or_liquid_output_backpressure",
+  "failure_state": "waiting_for_biomass_feed",
+  "first_consumer": "petrochemical_platform",
+  "first_stage": 6,
+  "id": "biobased_industry",
+  "integration_links": [
+    "biomass_pulp",
+    "tree_extract_chemicals",
+    "tannin_water_treatment",
+    "palm_biodiesel_logistics",
+    "rubber_pressure_seal"
+  ],
+  "jei_category": "industrial_process",
+  "last_stage": 12,
+  "next_objective": "bulk_chemical_feed",
+  "recovery_action": "biomass_and_black_liquor_recovery",
+  "recovery_route": "biomass_and_black_liquor_recovery",
+  "route_variants": [
+    {
+      "complement_bonus_percent": 20,
+      "disposal_outlet": "controlled_flare_stack",
+      "energy_multiplier_permille": 1150,
+      "id": "fuel_capital",
+      "kind": "capital_purity",
+      "primary_output_tag": "ultratech:route_materials/fuel_feed",
+      "processing_time_multiplier_permille": 850,
+      "recovery_outlet": "generation_or_scrubbing",
+      "signature_byproduct": "glycerol_or_off_gas"
+    },
+    {
+      "complement_bonus_percent": 20,
+      "disposal_outlet": "controlled_flare_stack",
+      "energy_multiplier_permille": 850,
+      "id": "fuel_resource",
+      "kind": "resource_circular",
+      "primary_output_tag": "ultratech:route_materials/fuel_feed",
+      "processing_time_multiplier_permille": 1150,
+      "recovery_outlet": "generation_or_scrubbing",
+      "signature_byproduct": "glycerol_or_off_gas"
+    }
+  ],
+  "status_icon": "biomass"
+}

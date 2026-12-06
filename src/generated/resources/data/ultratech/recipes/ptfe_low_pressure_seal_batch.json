@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "M": {
+      "tag": "ultratech:future/seal_materials/ptfe"
+    },
+    "P": {
+      "tag": "ultratech:future/pressure_frames/low_pressure"
+    }
+  },
+  "pattern": [
+    "MPM",
+    "P P",
+    "MPM"
+  ],
+  "result": {
+    "count": 4,
+    "item": "ultratech:ptfe_low_pressure_seal"
+  },
+  "show_notification": true
+}

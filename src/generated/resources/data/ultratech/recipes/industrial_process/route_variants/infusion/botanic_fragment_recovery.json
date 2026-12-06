@@ -1,0 +1,41 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 9200,
+  "ingredients": [
+    {
+      "count": 4,
+      "ingredient": {
+        "item": "ultratech:infusion_substrate"
+      }
+    },
+    {
+      "count": 4,
+      "ingredient": {
+        "item": "ultratech:infusion_failure_fragment"
+      }
+    },
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "minecraft:moss_block"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:monster_essence_catalyst"
+      }
+    }
+  ],
+  "integration_route": "three_domain_infusion",
+  "machine": "botanic_metallurgical_infuser",
+  "minimum_flops": 8192,
+  "processing_time": 520,
+  "results": [
+    {
+      "count": 4,
+      "item": "ultratech:botanic_metal_substrate"
+    }
+  ],
+  "unlock_stage": 18
+}

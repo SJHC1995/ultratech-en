@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:component_zirconium_screw"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_zirconium_rod": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:zirconium_rod"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_zirconium_rod",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:component_zirconium_screw"
+    ]
+  },
+  "sends_telemetry_event": false
+}

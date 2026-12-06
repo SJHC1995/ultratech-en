@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "ultratech:controlled_energy_transformer"
+    },
+    "C": {
+      "item": "ultratech:cosmic_alloy_casing"
+    },
+    "D": {
+      "item": "ultratech:casimir_crystal"
+    },
+    "G": {
+      "item": "ultratech:cosmic_alloy_gear"
+    },
+    "H": {
+      "item": "ultratech:spacetime_anchor"
+    },
+    "M": {
+      "item": "ultratech:void_energy_siphon"
+    },
+    "P": {
+      "item": "ultratech:cosmic_string_fragment"
+    },
+    "R": {
+      "item": "ultratech:research_data_stage_30"
+    }
+  },
+  "pattern": [
+    "CGC",
+    "PMH",
+    "RDB"
+  ],
+  "result": {
+    "item": "ultratech:cosmic_gate"
+  },
+  "show_notification": true
+}

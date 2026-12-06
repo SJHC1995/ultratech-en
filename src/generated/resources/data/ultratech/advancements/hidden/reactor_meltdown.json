@@ -1,0 +1,38 @@
+{
+  "parent": "ultratech:hidden/root",
+  "criteria": {
+    "fission_reactor": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:fission_reactor"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.hidden.reactor_meltdown.description"
+    },
+    "frame": "goal",
+    "hidden": true,
+    "icon": {
+      "item": "ultratech:fission_reactor"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.hidden.reactor_meltdown.title"
+    }
+  },
+  "requirements": [
+    [
+      "fission_reactor"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

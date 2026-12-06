@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 130,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:ground_silicon_wafer"
+      }
+    }
+  ],
+  "machine": "wafer_polishing_machine",
+  "processing_time": 190,
+  "results": [
+    {
+      "item": "ultratech:polished_silicon_wafer"
+    }
+  ]
+}

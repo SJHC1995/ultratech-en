@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_activated_carbon": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:activated_carbon"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:industrial_water_treatment/activated_carbon_filter_media"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_activated_carbon",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:industrial_water_treatment/activated_carbon_filter_media"
+    ]
+  },
+  "sends_telemetry_event": false
+}

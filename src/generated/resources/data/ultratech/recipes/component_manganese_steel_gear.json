@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "item": "ultratech:manganese_steel_ingot"
+    },
+    "P": {
+      "item": "ultratech:manganese_steel_plate"
+    }
+  },
+  "pattern": [
+    " P ",
+    "PIP",
+    " P "
+  ],
+  "result": {
+    "item": "ultratech:manganese_steel_gear"
+  },
+  "show_notification": true
+}

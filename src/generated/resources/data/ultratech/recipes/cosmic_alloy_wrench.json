@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "P": {
+      "item": "ultratech:cosmic_alloy_plate"
+    },
+    "R": {
+      "item": "ultratech:cosmic_alloy_rod"
+    },
+    "S": {
+      "item": "ultratech:cosmic_alloy_screw"
+    }
+  },
+  "pattern": [
+    "S S",
+    " R ",
+    " P "
+  ],
+  "result": {
+    "item": "ultratech:cosmic_alloy_wrench"
+  },
+  "show_notification": true
+}

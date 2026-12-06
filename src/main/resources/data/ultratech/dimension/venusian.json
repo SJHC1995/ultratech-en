@@ -1,0 +1,11 @@
+{
+  "type": "ultratech:venusian",
+  "generator": {
+    "type": "ultratech:venusian",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "ultratech:venusian_plains"
+    },
+    "salt": 20260705
+  }
+}

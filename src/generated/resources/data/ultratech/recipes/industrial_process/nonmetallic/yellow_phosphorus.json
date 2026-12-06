@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 54,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:phosphate_concentrate"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:carbon_powder"
+      }
+    }
+  ],
+  "machine": "phosphorus_electric_furnace",
+  "processing_time": 260,
+  "results": [
+    {
+      "item": "ultratech:yellow_phosphorus"
+    }
+  ]
+}

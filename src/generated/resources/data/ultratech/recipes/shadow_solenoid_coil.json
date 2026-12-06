@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:amorphous_magnetic_core"
+    },
+    "M": {
+      "tag": "ultratech:future/ingots/shadow"
+    },
+    "R": {
+      "tag": "ultratech:future/crystals/void"
+    },
+    "W": {
+      "item": "ultratech:layer_4_pai_winding"
+    }
+  },
+  "pattern": [
+    "WRW",
+    "CMC",
+    "WRW"
+  ],
+  "result": {
+    "item": "ultratech:shadow_solenoid_coil"
+  },
+  "show_notification": true
+}

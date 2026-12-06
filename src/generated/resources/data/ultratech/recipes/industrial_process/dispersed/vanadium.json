@@ -1,0 +1,22 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 50,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:raw_vanadium"
+      }
+    }
+  ],
+  "machine": "vanadium_roasting_kiln",
+  "processing_time": 240,
+  "results": [
+    {
+      "item": "ultratech:vanadium_roasted_material"
+    },
+    {
+      "item": "ultratech:vanadium_pentoxide"
+    }
+  ]
+}

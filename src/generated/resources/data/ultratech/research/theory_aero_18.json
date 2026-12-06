@@ -1,0 +1,38 @@
+{
+  "branch_slot": 2,
+  "completion_archive": [
+    "research.ultratech.theory_aero_18.complete",
+    "research.ultratech.theory_aero_18.archive"
+  ],
+  "completion_key": "research.ultratech.theory_aero_18.complete",
+  "compute_cost": 768000000000000,
+  "intro_key": "research.ultratech.theory_aero_18.intro",
+  "introduction": [
+    "research.ultratech.theory_aero_18.intro",
+    "research.ultratech.theory_aero_18.intro_detail"
+  ],
+  "kind": "key_branch",
+  "minimum_compute_per_tick": 128000000000,
+  "prerequisites": [
+    "piston_combustion_engine",
+    "theory_chem_17"
+  ],
+  "preview_item": "ultratech:piston_combustion_engine",
+  "quote_key": "research.ultratech.theory_aero_18.quote",
+  "required_mods": [],
+  "research_id": "theory_aero_18",
+  "research_points": {
+    "base": 1000,
+    "factor": 30,
+    "total": 2304000
+  },
+  "research_points_formula": "1000 * 30",
+  "researchable": true,
+  "stage": 9,
+  "stage_machine": false,
+  "technology_level": "6.0",
+  "theory": true,
+  "tier": "tier_2-0",
+  "title_key": "research.ultratech.theory_aero_18.title",
+  "unlock_recipes": []
+}

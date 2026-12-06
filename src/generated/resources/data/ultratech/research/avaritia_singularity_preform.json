@@ -1,0 +1,41 @@
+{
+  "branch_slot": 1,
+  "completion_archive": [
+    "research.ultratech.avaritia_singularity_preform.complete",
+    "research.ultratech.avaritia_singularity_preform.archive"
+  ],
+  "completion_key": "research.ultratech.avaritia_singularity_preform.complete",
+  "compute_cost": 768000000000000000000,
+  "intro_key": "research.ultratech.avaritia_singularity_preform.intro",
+  "introduction": [
+    "research.ultratech.avaritia_singularity_preform.intro",
+    "research.ultratech.avaritia_singularity_preform.intro_detail"
+  ],
+  "kind": "magic_integration",
+  "minimum_compute_per_tick": 128000000000000000,
+  "prerequisites": [
+    "stage:26"
+  ],
+  "preview_item": "ultratech:infinity_feedback_matrix",
+  "quote_key": "research.ultratech.avaritia_singularity_preform.quote",
+  "required_mods": [
+    "avaritia"
+  ],
+  "research_id": "avaritia_singularity_preform",
+  "research_points": {
+    "base": 1000,
+    "factor": 81,
+    "total": 536870911
+  },
+  "research_points_formula": "1000 * 81",
+  "researchable": true,
+  "stage": 26,
+  "stage_machine": false,
+  "technology_level": "14.1",
+  "theory": false,
+  "tier": "tier_4-0",
+  "title_key": "research.ultratech.avaritia_singularity_preform.title",
+  "unlock_recipes": [
+    "ultratech:avaritia_preform_foundry"
+  ]
+}

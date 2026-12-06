@@ -1,0 +1,26 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 60,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:palm_fatty_acid_salt"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:oleochemical_intermediate"
+      }
+    }
+  ],
+  "machine": "palm_saponification_kettle",
+  "processing_time": 200,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:palm_surfactant"
+    }
+  ]
+}

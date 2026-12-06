@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/industrial_air_dryer",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/industrial_air_dryer"
+    },
+    "facing=south": {
+      "model": "ultratech:block/industrial_air_dryer",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/industrial_air_dryer",
+      "y": 270
+    }
+  }
+}

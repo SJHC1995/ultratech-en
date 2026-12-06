@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "P": {
+      "item": "ultratech:rubber_seal"
+    }
+  },
+  "pattern": [
+    "P P",
+    "P P",
+    " P "
+  ],
+  "result": {
+    "count": 8,
+    "item": "ultratech:rubber_short_flexible_hose"
+  },
+  "show_notification": true
+}

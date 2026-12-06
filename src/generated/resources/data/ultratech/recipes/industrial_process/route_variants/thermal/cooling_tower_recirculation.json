@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 35,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:cooling_water"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:cold_water_module"
+      }
+    }
+  ],
+  "integration_route": "thermal_logistics",
+  "machine": "industrial_cooling_tower",
+  "minimum_flops": 32,
+  "processing_time": 119,
+  "results": [
+    {
+      "item": "ultratech:cooling_tower_module"
+    }
+  ],
+  "unlock_stage": 12
+}

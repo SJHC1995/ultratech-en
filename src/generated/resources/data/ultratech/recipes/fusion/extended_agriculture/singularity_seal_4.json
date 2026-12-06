@@ -1,0 +1,42 @@
+{
+  "type": "ultratech:fusion_assembly",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "extendedcrafting"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mysticalagriculture"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "pneumaticcraft"
+    }
+  ],
+  "facility": "l4_6x6",
+  "ingredients": [
+    {
+      "count": 1,
+      "item": "extendedcrafting:crafting_core"
+    },
+    {
+      "count": 1,
+      "item": "mysticalagriculture:prudentium_essence"
+    },
+    {
+      "count": 1,
+      "item": "pneumaticcraft:compressed_iron_ingot"
+    }
+  ],
+  "required_mods": [
+    "extendedcrafting",
+    "mysticalagriculture",
+    "pneumaticcraft"
+  ],
+  "research": "mystical_agriculture_stage_14",
+  "result": {
+    "item": "ultratech:singularity_seal_4"
+  },
+  "unlock_stage": 15
+}

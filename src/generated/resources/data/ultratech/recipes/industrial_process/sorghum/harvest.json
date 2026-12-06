@@ -1,0 +1,22 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 12,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:sorghum"
+      }
+    }
+  ],
+  "machine": "sorghum_harvester",
+  "processing_time": 160,
+  "results": [
+    {
+      "item": "ultratech:sorghum_grain"
+    },
+    {
+      "item": "ultratech:sorghum_stalk"
+    }
+  ]
+}

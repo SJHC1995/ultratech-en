@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ultratech:copper_wire"
+    },
+    {
+      "item": "ultratech:copper_wire"
+    },
+    {
+      "item": "ultratech:copper_plate"
+    }
+  ],
+  "result": {
+    "count": 2,
+    "item": "ultratech:bearing_cage"
+  }
+}

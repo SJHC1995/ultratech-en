@@ -1,0 +1,26 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 58,
+  "fluid_inputs": [
+    {
+      "amount": 800,
+      "fluid": "ultratech:petroleum_vacuum_gasoil"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 600,
+      "fluid": "ultratech:petroleum_diesel"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:petrochemical_catalyst"
+      }
+    }
+  ],
+  "machine": "petroleum_hydrocracking_reactor",
+  "processing_time": 260
+}

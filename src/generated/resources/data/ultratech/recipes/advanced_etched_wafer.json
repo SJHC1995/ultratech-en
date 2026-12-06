@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ultratech:advanced_blank_wafer"
+    },
+    {
+      "item": "ultratech:photoresist"
+    },
+    {
+      "item": "ultratech:etching_solution"
+    }
+  ],
+  "result": {
+    "item": "ultratech:advanced_etched_wafer"
+  }
+}

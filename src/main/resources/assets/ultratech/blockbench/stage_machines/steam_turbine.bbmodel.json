@@ -1,0 +1,33 @@
+{
+  "name": "Steam Turbine",
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "free"
+  },
+  "model_identifier": "ultratech:steam_turbine",
+  "industrial_design_brief": {
+    "scale": "single block footprint, oversized industrial silhouette",
+    "dimensions_px": {
+      "width": 22,
+      "height": 18,
+      "depth": 16
+    },
+    "rotational_symmetry": "C4",
+    "realism_notes": "axial turbine drum with steam shroud",
+    "mandatory_details": [
+      "service skid/base rails",
+      "maintenance hatch",
+      "bolted panel seams",
+      "pipes or busbars",
+      "stage-appropriate core mechanism",
+      "wear/grime on metal texture"
+    ],
+    "family": "steam",
+    "stage": 7
+  },
+  "colors": [
+    "#8F99A5",
+    "#5DBAD6"
+  ],
+  "elements_count": 24
+}

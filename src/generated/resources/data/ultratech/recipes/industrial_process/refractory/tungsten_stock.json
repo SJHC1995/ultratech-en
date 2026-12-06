@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 44,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:process_tungsten_powder"
+      }
+    }
+  ],
+  "machine": "powder_metallurgy_press",
+  "processing_time": 220,
+  "results": [
+    {
+      "item": "ultratech:tungsten_stock"
+    }
+  ]
+}

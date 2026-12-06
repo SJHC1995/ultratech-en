@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/fiber_drawing_frame",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/fiber_drawing_frame"
+    },
+    "facing=south": {
+      "model": "ultratech:block/fiber_drawing_frame",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/fiber_drawing_frame",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 58,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:petrochemical_catalyst"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "minecraft:string"
+      }
+    }
+  ],
+  "machine": "petroleum_nylon_polymerization_kettle",
+  "processing_time": 260,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:nylon6_pellet"
+    }
+  ]
+}

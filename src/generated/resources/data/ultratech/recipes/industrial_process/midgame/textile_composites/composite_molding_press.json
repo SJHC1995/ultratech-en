@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 200,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:composite_laminate"
+      }
+    }
+  ],
+  "machine": "composite_molding_press",
+  "processing_time": 260,
+  "results": [
+    {
+      "item": "ultratech:composite_molded_part"
+    }
+  ]
+}

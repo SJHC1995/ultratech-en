@@ -1,0 +1,11 @@
+{
+  "type": "ultratech:mercurian",
+  "generator": {
+    "type": "ultratech:mercurian",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "ultratech:mercurian_plains"
+    },
+    "salt": 20260704
+  }
+}

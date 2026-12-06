@@ -1,0 +1,31 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 600,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:titanium_tetrachloride"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:chlor_alkali_chlorine"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:refined_titanium_tetrachloride"
+      }
+    }
+  ],
+  "machine": "molten_salt_electrolytic_cell",
+  "processing_time": 320,
+  "results": [
+    {
+      "item": "ultratech:titanium_ingot"
+    }
+  ]
+}

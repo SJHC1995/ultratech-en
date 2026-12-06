@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "ultratech:item/titanium_optical_coating_precursor_fluid_container"
+  }
+}

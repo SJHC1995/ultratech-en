@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 250,
+  "fluid_inputs": [
+    {
+      "amount": 100,
+      "fluid": "ultratech:liquid_helium3"
+    },
+    {
+      "amount": 100,
+      "fluid": "ultratech:fusion_deuterium_gas"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 200,
+      "fluid": "ultratech:helium3_deuterium_fuel"
+    }
+  ],
+  "integration_link": "helium3_fusion",
+  "machine": "helium3_liquefier",
+  "processing_time": 240,
+  "research_cost": 2400,
+  "unlock_stage": 24
+}

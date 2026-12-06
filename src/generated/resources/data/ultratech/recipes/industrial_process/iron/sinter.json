@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 18,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:screened_iron_concentrate"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:carbon_powder"
+      }
+    }
+  ],
+  "machine": "iron_sintering_furnace",
+  "processing_time": 180,
+  "results": [
+    {
+      "item": "ultratech:iron_sinter"
+    }
+  ]
+}

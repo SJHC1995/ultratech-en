@@ -1,0 +1,31 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 500,
+  "fluid_inputs": [
+    {
+      "amount": 400,
+      "fluid": "ultratech:quantum_dot_precursor_solution"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:nano_zirconia_powder"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:millikelvin_environment_module"
+      }
+    }
+  ],
+  "machine": "nano_plasma_reactor",
+  "processing_time": 320,
+  "results": [
+    {
+      "item": "ultratech:perovskite_quantum_dots"
+    }
+  ]
+}

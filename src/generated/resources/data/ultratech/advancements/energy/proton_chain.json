@@ -1,0 +1,38 @@
+{
+  "parent": "ultratech:energy/fusion_helium",
+  "criteria": {
+    "proton_accelerator": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:proton_accelerator"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.energy.proton_chain.description"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:proton_accelerator"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.energy.proton_chain.title"
+    }
+  },
+  "requirements": [
+    [
+      "proton_accelerator"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

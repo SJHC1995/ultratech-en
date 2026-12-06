@@ -1,0 +1,17 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 180,
+  "fluid_inputs": [
+    {
+      "amount": 150,
+      "fluid": "ultratech:fusion_tritium_gas"
+    }
+  ],
+  "machine": "tritium_purifier",
+  "processing_time": 240,
+  "results": [
+    {
+      "item": "ultratech:tritium_gas_cylinder"
+    }
+  ]
+}

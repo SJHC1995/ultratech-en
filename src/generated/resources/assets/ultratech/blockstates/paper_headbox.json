@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/paper_headbox",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/paper_headbox"
+    },
+    "facing=south": {
+      "model": "ultratech:block/paper_headbox",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/paper_headbox",
+      "y": 270
+    }
+  }
+}

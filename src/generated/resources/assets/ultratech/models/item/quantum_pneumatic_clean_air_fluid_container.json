@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "ultratech:item/quantum_pneumatic_clean_air_fluid_container"
+  }
+}

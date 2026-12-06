@@ -1,0 +1,41 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 20000,
+  "ingredients": [
+    {
+      "count": 4,
+      "ingredient": {
+        "item": "ultratech:infusion_substrate"
+      }
+    },
+    {
+      "count": 4,
+      "ingredient": {
+        "item": "ultratech:infusion_failure_fragment"
+      }
+    },
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "minecraft:dragon_breath"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:monster_essence_catalyst"
+      }
+    }
+  ],
+  "integration_route": "three_domain_infusion",
+  "machine": "draconic_mineralizer",
+  "minimum_flops": 8192,
+  "processing_time": 640,
+  "results": [
+    {
+      "count": 4,
+      "item": "ultratech:draconic_mineral_substrate"
+    }
+  ],
+  "unlock_stage": 19
+}

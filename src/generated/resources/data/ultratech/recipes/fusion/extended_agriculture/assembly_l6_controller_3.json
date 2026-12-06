@@ -1,0 +1,33 @@
+{
+  "type": "ultratech:fusion_assembly",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "extendedcrafting"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "pneumaticcraft"
+    }
+  ],
+  "facility": "l6_8x8",
+  "ingredients": [
+    {
+      "count": 1,
+      "item": "extendedcrafting:crafting_core"
+    },
+    {
+      "count": 1,
+      "item": "pneumaticcraft:compressed_iron_ingot"
+    }
+  ],
+  "required_mods": [
+    "extendedcrafting",
+    "pneumaticcraft"
+  ],
+  "research": "extended_crafting_stage_19",
+  "result": {
+    "item": "ultratech:assembly_l6_controller_3"
+  },
+  "unlock_stage": 19
+}

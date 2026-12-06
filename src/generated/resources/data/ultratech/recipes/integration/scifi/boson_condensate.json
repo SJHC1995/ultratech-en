@@ -1,0 +1,33 @@
+{
+  "type": "ultratech:industrial_loop",
+  "energy_cost": 30000000,
+  "inputs": {
+    "fluids": [
+      {
+        "amount": 200,
+        "fluid": "ultratech:liquid_helium"
+      }
+    ],
+    "items": [
+      {
+        "count": 1,
+        "ingredient": {
+          "item": "ultratech:quantum_densified_matter"
+        }
+      },
+      {
+        "count": 1,
+        "ingredient": {
+          "item": "ultratech:time_crystal_ingot"
+        }
+      }
+    ]
+  },
+  "integration_link": "scifi_cosmic_machine",
+  "output": {
+    "item": "ultratech:bose_einstein_condensate"
+  },
+  "processing_time": 600,
+  "research_cost": 3000,
+  "unlock_stage": 30
+}

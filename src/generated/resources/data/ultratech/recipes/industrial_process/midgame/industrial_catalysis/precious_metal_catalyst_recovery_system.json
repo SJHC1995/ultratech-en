@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 200,
+  "fluid_inputs": [
+    {
+      "amount": 100,
+      "fluid": "ultratech:catalyst_regeneration_acid"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:spent_catalyst"
+      }
+    }
+  ],
+  "machine": "precious_metal_catalyst_recovery_system",
+  "processing_time": 260,
+  "results": [
+    {
+      "item": "ultratech:precious_metal_salt_residue"
+    },
+    {
+      "item": "ultratech:spent_catalyst_carrier"
+    }
+  ]
+}

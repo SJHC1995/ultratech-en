@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/multiblock_energy_port",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/multiblock_energy_port"
+    },
+    "facing=south": {
+      "model": "ultratech:block/multiblock_energy_port",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/multiblock_energy_port",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/catalyst_acid_regeneration_tank",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/catalyst_acid_regeneration_tank"
+    },
+    "facing=south": {
+      "model": "ultratech:block/catalyst_acid_regeneration_tank",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/catalyst_acid_regeneration_tank",
+      "y": 270
+    }
+  }
+}

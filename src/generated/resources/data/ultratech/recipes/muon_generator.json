@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "ultratech:iron_bolt"
+    },
+    "C": {
+      "item": "ultratech:superconducting_solenoid_coil"
+    },
+    "D": {
+      "item": "ultratech:advanced_circuit"
+    },
+    "H": {
+      "item": "ultratech:controlled_energy_transformer"
+    },
+    "M": {
+      "item": "ultratech:laser_fusion_chamber"
+    },
+    "P": {
+      "item": "ultratech:high_pressure_pipe"
+    },
+    "R": {
+      "item": "ultratech:research_data_stage_25"
+    },
+    "T": {
+      "item": "ultratech:titanium_alloy_casing"
+    }
+  },
+  "pattern": [
+    "TCT",
+    "PMH",
+    "RDB"
+  ],
+  "result": {
+    "item": "ultratech:muon_generator"
+  },
+  "show_notification": true
+}

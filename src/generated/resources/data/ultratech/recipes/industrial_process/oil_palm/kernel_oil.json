@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 90,
+  "fluid_results": [
+    {
+      "amount": 350,
+      "fluid": "ultratech:palm_kernel_oil"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "ultratech:palm_kernel"
+      }
+    }
+  ],
+  "machine": "palm_kernel_press",
+  "processing_time": 200,
+  "results": [
+    {
+      "item": "ultratech:palm_kernel_expeller"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:advanced_circuit"
+    },
+    "F": {
+      "item": "ultratech:advanced_mechanical_frame"
+    },
+    "H": {
+      "item": "ultratech:high_pressure_boiler"
+    },
+    "T": {
+      "item": "ultratech:turbo_combustion_engine"
+    }
+  },
+  "pattern": [
+    "FHF",
+    "TCT",
+    "FHF"
+  ],
+  "result": {
+    "item": "ultratech:electrochemical_grid_array"
+  },
+  "show_notification": true
+}

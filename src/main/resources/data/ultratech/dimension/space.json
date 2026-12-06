@@ -1,0 +1,10 @@
+{
+  "type": "ultratech:space",
+  "generator": {
+    "type": "ultratech:space",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "ultratech:space_void"
+    }
+  }
+}

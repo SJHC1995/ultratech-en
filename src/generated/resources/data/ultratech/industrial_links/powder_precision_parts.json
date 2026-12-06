@@ -1,0 +1,46 @@
+{
+  "byproduct_percent": 0,
+  "destination_stage": 15,
+  "destination_system": "Standard industry",
+  "energy_per_tick": 180,
+  "id": "powder_precision_parts",
+  "inputs": [
+    {
+      "amount": 1,
+      "item": "ultratech:powder_metallurgy_gear"
+    },
+    {
+      "amount": 1,
+      "item": "ultratech:machined_gear_blank"
+    }
+  ],
+  "machines": [
+    "parts_packaging_machine"
+  ],
+  "manual_fallback": "powder_metallurgy_parts",
+  "missing_endpoints": [],
+  "outputs": [
+    {
+      "amount": 1,
+      "item": "ultratech:precision_gear"
+    }
+  ],
+  "processing_time": 220,
+  "recovery_route": "scrap_remelt",
+  "research_cost": 1500,
+  "source_stage": 14,
+  "source_system": "Powder metallurgy",
+  "spiral_progression": {
+    "auxiliary_module": "grid_regulator_module",
+    "bottleneck": "grid_instability",
+    "breakthrough": "regulated_power_grid",
+    "crossing_reward": "grid_legacy_upgrade",
+    "legacy_components": [
+      "copper_wire",
+      "basic_circuit"
+    ],
+    "output_multiplier_bps": 12000,
+    "terminal_feedback": false
+  },
+  "unlock_stage": 15
+}

@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "ultratech:iron_bolt"
+    },
+    "F": {
+      "item": "ultratech:wooden_frame"
+    },
+    "G": {
+      "item": "ultratech:wooden_gear"
+    },
+    "R": {
+      "item": "ultratech:research_data_stage_1"
+    },
+    "S": {
+      "item": "ultratech:stone_millstone"
+    }
+  },
+  "pattern": [
+    "FGF",
+    "RSR",
+    "FBF"
+  ],
+  "result": {
+    "item": "ultratech:animal_power_millstone"
+  },
+  "show_notification": true
+}

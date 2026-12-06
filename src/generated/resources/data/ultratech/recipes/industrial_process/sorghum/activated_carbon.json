@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 24,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:high_pressure_steam"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:biochar"
+      }
+    }
+  ],
+  "machine": "activation_furnace",
+  "processing_time": 180,
+  "results": [
+    {
+      "item": "ultratech:activated_carbon"
+    }
+  ]
+}

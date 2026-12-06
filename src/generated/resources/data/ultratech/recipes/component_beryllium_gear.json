@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "item": "ultratech:beryllium_ingot"
+    },
+    "P": {
+      "item": "ultratech:beryllium_plate"
+    }
+  },
+  "pattern": [
+    " P ",
+    "PIP",
+    " P "
+  ],
+  "result": {
+    "item": "ultratech:beryllium_gear"
+  },
+  "show_notification": true
+}

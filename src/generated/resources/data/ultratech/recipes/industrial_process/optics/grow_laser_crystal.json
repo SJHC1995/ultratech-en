@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 500,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:liquid_argon"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:laser_crystal_charge"
+      }
+    }
+  ],
+  "machine": "laser_crystal_growth_furnace",
+  "processing_time": 360,
+  "results": [
+    {
+      "item": "ultratech:laser_crystal_rod"
+    }
+  ]
+}

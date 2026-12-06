@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:advanced_circuit"
+    },
+    "F": {
+      "item": "ultratech:steel_rod"
+    },
+    "G": {
+      "item": "ultratech:steel_gear"
+    },
+    "P": {
+      "item": "ultratech:steel_plate"
+    },
+    "R": {
+      "item": "ultratech:research_data_stage_16"
+    },
+    "W": {
+      "item": "ultratech:copper_wire"
+    }
+  },
+  "pattern": [
+    "PRP",
+    "GCG",
+    "PWF"
+  ],
+  "result": {
+    "item": "ultratech:catalyst_calcination_activation_furnace"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,31 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 320,
+  "fluid_inputs": [
+    {
+      "amount": 100,
+      "fluid": "ultratech:industrial_cooling_water"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "ultratech:dry_plastic_pellet"
+      }
+    }
+  ],
+  "integration_route": "electrochemical_polymer",
+  "machine": "single_screw_extruder",
+  "minimum_flops": 32,
+  "processing_time": 150,
+  "results": [
+    {
+      "item": "ultratech:plastic_profile"
+    },
+    {
+      "item": "ultratech:plastic_rod_stock"
+    }
+  ],
+  "unlock_stage": 12
+}

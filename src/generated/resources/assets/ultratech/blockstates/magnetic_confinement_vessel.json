@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/magnetic_confinement_vessel",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/magnetic_confinement_vessel"
+    },
+    "facing=south": {
+      "model": "ultratech:block/magnetic_confinement_vessel",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/magnetic_confinement_vessel",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "ultratech:block/draconic_mineralizer_bottom",
+    "side": "ultratech:block/draconic_mineralizer",
+    "top": "ultratech:block/draconic_mineralizer_top"
+  }
+}

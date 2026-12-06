@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 400,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:magnetron_module"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:laser_tube"
+      }
+    }
+  ],
+  "machine": "klystron",
+  "processing_time": 320,
+  "results": [
+    {
+      "item": "ultratech:klystron_module"
+    }
+  ]
+}

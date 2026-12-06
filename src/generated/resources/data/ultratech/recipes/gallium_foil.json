@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ultratech:gallium_plate"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "item": "ultratech:gallium_foil"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.piston_combustion_engine.complete",
+    "research.ultratech.piston_combustion_engine.archive"
+  ],
+  "completion_key": "research.ultratech.piston_combustion_engine.complete",
+  "compute_cost": 1536000000000000,
+  "intro_key": "research.ultratech.piston_combustion_engine.intro",
+  "introduction": [
+    "research.ultratech.piston_combustion_engine.intro",
+    "research.ultratech.piston_combustion_engine.intro_detail"
+  ],
+  "kind": "mainline",
+  "minimum_compute_per_tick": 128000000000,
+  "prerequisites": [
+    "stage:8",
+    "theory_gradient_15",
+    "theory_gradient_16"
+  ],
+  "preview_item": "ultratech:piston_combustion_engine",
+  "quote_key": "research.ultratech.piston_combustion_engine.quote",
+  "required_mods": [],
+  "research_id": "piston_combustion_engine",
+  "research_points": {
+    "base": 1000,
+    "factor": 30,
+    "total": 4608000
+  },
+  "research_points_formula": "1000 * 30",
+  "researchable": true,
+  "stage": 9,
+  "stage_machine": true,
+  "technology_level": "6.0",
+  "theory": false,
+  "tier": "tier_2-0",
+  "title_key": "research.ultratech.piston_combustion_engine.title",
+  "unlock_recipes": [
+    "ultratech:piston_combustion_engine"
+  ]
+}

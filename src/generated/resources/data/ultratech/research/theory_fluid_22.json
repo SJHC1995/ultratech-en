@@ -1,0 +1,38 @@
+{
+  "branch_slot": 2,
+  "completion_archive": [
+    "research.ultratech.theory_fluid_22.complete",
+    "research.ultratech.theory_fluid_22.archive"
+  ],
+  "completion_key": "research.ultratech.theory_fluid_22.complete",
+  "compute_cost": 768000000000000,
+  "intro_key": "research.ultratech.theory_fluid_22.intro",
+  "introduction": [
+    "research.ultratech.theory_fluid_22.intro",
+    "research.ultratech.theory_fluid_22.intro_detail"
+  ],
+  "kind": "key_branch",
+  "minimum_compute_per_tick": 128000000000,
+  "prerequisites": [
+    "gas_turbine",
+    "theory_chem_21"
+  ],
+  "preview_item": "ultratech:gas_turbine",
+  "quote_key": "research.ultratech.theory_fluid_22.quote",
+  "required_mods": [],
+  "research_id": "theory_fluid_22",
+  "research_points": {
+    "base": 1000,
+    "factor": 36,
+    "total": 3456000
+  },
+  "research_points_formula": "1000 * 36",
+  "researchable": true,
+  "stage": 11,
+  "stage_machine": false,
+  "technology_level": "7.0",
+  "theory": true,
+  "tier": "tier_2-0",
+  "title_key": "research.ultratech.theory_fluid_22.title",
+  "unlock_recipes": []
+}

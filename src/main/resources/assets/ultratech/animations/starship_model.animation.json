@@ -1,0 +1,134 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.ultratech.starship.idle": {
+      "loop": true,
+      "animation_length": 4,
+      "bones": {
+        "fuselage": {"rotation": {"0.0": [0, 0, -0.08], "2.0": [0.08, 0.12, 0.08], "4.0": [0, 0, -0.08]}},
+        "engine_flame_cluster": {"scale": {"0.0": [0.04, 0.04, 0.04], "4.0": [0.04, 0.04, 0.04]}},
+        "communication_antenna": {"rotation": {"0.0": [0, 0, 0], "4.0": [0, 22, 0]}}
+      }
+    },
+    "animation.ultratech.starship.engine_startup": {
+      "animation_length": 2.5,
+      "bones": {
+        "engine_flame_cluster": {"scale": {"0.0": [0.04, 0.04, 0.04], "0.7": [0.24, 0.22, 0.22], "1.4": [0.62, 0.54, 0.54], "2.5": [0.82, 0.66, 0.66]}},
+        "main_engine": {"rotation": {"0.0": [0, 0, 0], "0.6": [0, 0, 2], "1.2": [0, 0, -2], "2.5": [0, 0, 0]}},
+        "left_engine": {"rotation": {"0.0": [0, 0, 0], "1.2": [0, -3, 0], "2.5": [0, 0, 0]}},
+        "right_engine": {"rotation": {"0.0": [0, 0, 0], "1.2": [0, 3, 0], "2.5": [0, 0, 0]}},
+        "left_outer_engine": {"rotation": {"0.0": [0, 0, 0], "1.2": [0, -4, 0], "2.5": [0, 0, 0]}},
+        "right_outer_engine": {"rotation": {"0.0": [0, 0, 0], "1.2": [0, 4, 0], "2.5": [0, 0, 0]}}
+      }
+    },
+    "animation.ultratech.starship.engine_shutdown": {
+      "animation_length": 1.8,
+      "bones": {
+        "engine_flame_cluster": {"scale": {"0.0": [0.82, 0.66, 0.66], "1.2": [0.18, 0.15, 0.15], "1.8": [0.04, 0.04, 0.04]}},
+        "fuselage": {"rotation": {"0.0": [0, 0, 0], "1.8": [0, 0, 0]}}
+      }
+    },
+    "animation.ultratech.starship.cruise": {
+      "loop": true,
+      "animation_length": 5,
+      "bones": {
+        "fuselage": {"rotation": {"0.0": [-0.12, -0.28, -0.16], "2.5": [0.12, 0.28, 0.16], "5.0": [-0.12, -0.28, -0.16]}},
+        "engine_flame_cluster": {"scale": {"0.0": [0.62, 0.48, 0.48], "0.55": [0.82, 0.62, 0.62], "1.1": [0.60, 0.46, 0.46], "5.0": [0.68, 0.52, 0.52]}},
+        "attitude_thruster_front_left": {"scale": {"0.0": [1, 1, 1], "1.25": [1.22, 1.12, 1.12], "2.5": [1, 1, 1], "5.0": [1, 1, 1]}},
+        "attitude_thruster_rear_right": {"scale": {"0.0": [1, 1, 1], "2.5": [1.2, 1.12, 1.12], "3.4": [1, 1, 1], "5.0": [1, 1, 1]}}
+      }
+    },
+    "animation.ultratech.starship.accelerate": {
+      "loop": true,
+      "animation_length": 2.2,
+      "bones": {
+        "fuselage": {"rotation": {"0.0": [-0.6, 0, -0.25], "1.1": [-0.3, 0, 0.25], "2.2": [-0.6, 0, -0.25]}},
+        "engine_flame_cluster": {"scale": {"0.0": [0.82, 0.62, 0.62], "0.55": [1.08, 0.78, 0.78], "1.1": [0.82, 0.62, 0.62], "2.2": [0.96, 0.70, 0.70]}},
+        "speed_indicator": {"scale": {"0.0": [1, 1, 1.1], "2.2": [1, 1, 3.0]}}
+      }
+    },
+    "animation.ultratech.starship.decelerate": {
+      "animation_length": 2.4,
+      "bones": {
+        "fuselage": {"rotation": {"0.0": [0, 0, 0], "1.2": [0.7, -1.2, 0.35], "2.4": [0.16, -0.3, 0]}},
+        "engine_flame_cluster": {"scale": {"0.0": [0.72, 0.58, 0.58], "1.4": [0.34, 0.28, 0.28], "2.4": [0.14, 0.12, 0.12]}}
+      }
+    },
+    "animation.ultratech.starship.orbit_insertion": {
+      "animation_length": 12,
+      "bones": {
+        "fuselage": {
+          "rotation": {
+            "0.0": [0, 0, 0],
+            "2.0": [0.6, 2.0, -0.5],
+            "4.0": [0.8, 4.0, 0.4],
+            "6.5": [0.35, 5.5, 0.25],
+            "9.0": [0.1, 6.3, -0.08],
+            "12.0": [0, 6.8, 0]
+          }
+        },
+        "engine_flame_cluster": {
+          "scale": {
+            "0.0": [0.96, 0.70, 0.70],
+            "2.0": [0.82, 0.62, 0.62],
+            "4.0": [0.62, 0.50, 0.50],
+            "6.5": [0.38, 0.32, 0.32],
+            "9.0": [0.14, 0.12, 0.12],
+            "12.0": [0.06, 0.06, 0.06]
+          }
+        },
+        "speed_indicator": {"scale": {"0.0": [1, 1, 3.0], "6.0": [1, 1, 1.55], "12.0": [1, 1, 0.65]}},
+        "attitude_thruster_front_left": {"scale": {"0.0": [1.45, 1.35, 1.35], "2.0": [1, 1, 1], "12.0": [1, 1, 1]}},
+        "attitude_thruster_rear_right": {"scale": {"0.0": [1, 1, 1], "3.0": [1.45, 1.35, 1.35], "5.0": [1, 1, 1], "12.0": [1, 1, 1]}}
+      }
+    },
+    "animation.ultratech.starship.orbit_drift": {
+      "loop": true,
+      "animation_length": 6,
+      "bones": {
+        "fuselage": {"rotation": {"0.0": [0, 6.8, -0.25], "3.0": [0.25, 7.6, 0.25], "6.0": [0, 6.8, -0.25]}},
+        "engine_flame_cluster": {"scale": {"0.0": [0.08, 0.08, 0.08], "3.0": [0.14, 0.12, 0.12], "6.0": [0.08, 0.08, 0.08]}},
+        "communication_antenna": {"rotation": {"0.0": [0, 0, 0], "6.0": [0, 360, 0]}}
+      }
+    },
+    "animation.ultratech.starship.deorbit_burn": {
+      "animation_length": 3.5,
+      "bones": {
+        "fuselage": {"rotation": {"0.0": [0, 6.7, 0], "1.4": [-0.9, 2.5, 0.6], "3.5": [-1.5, 0.4, 0.2]}},
+        "engine_flame_cluster": {"scale": {"0.0": [0.12, 0.10, 0.10], "0.8": [0.54, 0.42, 0.42], "1.7": [0.88, 0.66, 0.66], "3.5": [0.62, 0.50, 0.50]}}
+      }
+    },
+    "animation.ultratech.starship.landing_approach": {
+      "loop": true,
+      "animation_length": 4,
+      "bones": {
+        "fuselage": {"rotation": {"0.0": [-1.4, 0, 0.3], "2.0": [-0.7, 0, -0.1], "4.0": [-1.4, 0, 0.3]}},
+        "engine_flame_cluster": {"scale": {"0.0": [0.42, 0.34, 0.34], "2.0": [0.22, 0.18, 0.18], "4.0": [0.42, 0.34, 0.34]}}
+      }
+    },
+    "animation.ultratech.starship.antenna_rotate": {
+      "loop": true,
+      "animation_length": 3,
+      "bones": {
+        "communication_antenna": {"rotation": {"0.0": [0, 0, 0], "3.0": [0, 360, 0]}}
+      }
+    },
+    "animation.ultratech.starship.docking": {
+      "animation_length": 4.5,
+      "bones": {
+        "fuselage": {"rotation": {"0.0": [0, 2.8, 0], "2.0": [0, 0.4, 0], "4.5": [0, -0.5, 0]}},
+        "docking_port": {"scale": {"0.0": [1, 1, 1], "2.2": [1.24, 1.24, 1.24], "4.5": [1, 1, 1]}},
+        "engine_flame_cluster": {"scale": {"0.0": [0.16, 0.14, 0.14], "4.5": [0.04, 0.04, 0.04]}}
+      }
+    },
+    "animation.ultratech.starship.warp_drive": {
+      "loop": true,
+      "animation_length": 1.6,
+      "bones": {
+        "fuselage": {"rotation": {"0.0": [0, 0, -0.35], "0.8": [0, 0, 0.35], "1.6": [0, 0, -0.35]}},
+        "engine_flame_cluster": {"scale": {"0.0": [0.92, 0.70, 0.70], "0.8": [1.12, 0.82, 0.82], "1.6": [0.92, 0.70, 0.70]}},
+        "speed_indicator": {"scale": {"0.0": [1, 1, 3.2], "1.6": [1, 1, 4.0]}}
+      }
+    }
+  }
+}

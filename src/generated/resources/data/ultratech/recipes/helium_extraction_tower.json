@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:elite_cpu"
+    },
+    "F": {
+      "item": "ultratech:steel_pressure_vessel"
+    },
+    "G": {
+      "item": "ultratech:titanium_gear"
+    },
+    "P": {
+      "item": "ultratech:titanium_plate"
+    },
+    "R": {
+      "item": "ultratech:research_data_stage_19"
+    },
+    "W": {
+      "item": "ultratech:copper_wire"
+    }
+  },
+  "pattern": [
+    "PRP",
+    "GCG",
+    "PWF"
+  ],
+  "result": {
+    "item": "ultratech:helium_extraction_tower"
+  },
+  "show_notification": true
+}

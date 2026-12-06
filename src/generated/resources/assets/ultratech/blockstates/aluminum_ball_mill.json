@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/aluminum_ball_mill",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/aluminum_ball_mill"
+    },
+    "facing=south": {
+      "model": "ultratech:block/aluminum_ball_mill",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/aluminum_ball_mill",
+      "y": 270
+    }
+  }
+}

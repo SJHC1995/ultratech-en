@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_loop",
+  "energy_cost": 4320,
+  "inputs": {
+    "fluids": [
+      {
+        "amount": 250,
+        "fluid": "ultratech:high_pressure_steam"
+      }
+    ],
+    "items": [
+      {
+        "count": 2,
+        "ingredient": {
+          "item": "ultratech:biochar"
+        }
+      }
+    ]
+  },
+  "loop_condition": "recipe.ultratech.industrial_loop.biomass.activation.condition",
+  "output": {
+    "item": "ultratech:activated_carbon"
+  },
+  "processing_time": 180
+}

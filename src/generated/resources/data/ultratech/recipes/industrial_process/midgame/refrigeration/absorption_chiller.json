@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 50,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:low_pressure_steam"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:heat_pump_module"
+      }
+    }
+  ],
+  "machine": "absorption_chiller",
+  "processing_time": 200,
+  "results": [
+    {
+      "item": "ultratech:cold_water_module"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "type": "ultratech:industrial_loop",
+  "byproducts": [
+    {
+      "item": "ultratech:blast_furnace_slag"
+    }
+  ],
+  "energy_cost": 12800,
+  "inputs": {
+    "items": [
+      {
+        "count": 2,
+        "ingredient": {
+          "item": "ultratech:titanium_alloy_scrap"
+        }
+      }
+    ]
+  },
+  "loop_condition": "recipe.ultratech.industrial_loop.metal_recovery.titanium_scrap_reclaim.condition",
+  "output": {
+    "item": "ultratech:titanium_ingot"
+  },
+  "processing_time": 320
+}

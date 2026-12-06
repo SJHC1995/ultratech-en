@@ -1,0 +1,20 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 120,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:optical_glass_ingot"
+      }
+    }
+  ],
+  "machine": "optical_glass_cutter",
+  "processing_time": 200,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:formed_optical_glass_blank"
+    }
+  ]
+}

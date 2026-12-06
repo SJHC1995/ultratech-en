@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "ultratech:dark_matter_bolt",
+    "ultratech:dark_matter_nut",
+    "ultratech:dark_matter_rivet",
+    "ultratech:dark_matter_screw",
+    "ultratech:dark_matter_washer",
+    "ultratech:dark_matter_pin",
+    "ultratech:dark_matter_key",
+    "ultratech:dark_matter_circlip",
+    "ultratech:dark_matter_expansion_bolt",
+    "ultratech:dark_matter_self_tapping_screw"
+  ]
+}

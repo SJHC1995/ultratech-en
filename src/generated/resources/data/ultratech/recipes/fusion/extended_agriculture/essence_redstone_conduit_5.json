@@ -1,0 +1,42 @@
+{
+  "type": "ultratech:fusion_assembly",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "extendedcrafting"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mysticalagriculture"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "pneumaticcraft"
+    }
+  ],
+  "facility": "l5_7x7",
+  "ingredients": [
+    {
+      "count": 1,
+      "item": "extendedcrafting:crafting_core"
+    },
+    {
+      "count": 1,
+      "item": "mysticalagriculture:tertium_essence"
+    },
+    {
+      "count": 1,
+      "item": "pneumaticcraft:compressed_iron_ingot"
+    }
+  ],
+  "required_mods": [
+    "extendedcrafting",
+    "mysticalagriculture",
+    "pneumaticcraft"
+  ],
+  "research": "extended_crafting_stage_16",
+  "result": {
+    "item": "ultratech:essence_redstone_conduit_5"
+  },
+  "unlock_stage": 16
+}

@@ -1,0 +1,26 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 0,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:rubber_latex"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:plant_ash"
+      }
+    }
+  ],
+  "machine": "latex_coagulation_vat",
+  "processing_time": 180,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:coagulated_latex_sheet"
+    }
+  ]
+}

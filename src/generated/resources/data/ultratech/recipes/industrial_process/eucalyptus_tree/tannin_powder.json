@@ -1,0 +1,18 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 90,
+  "fluid_inputs": [
+    {
+      "amount": 300,
+      "fluid": "ultratech:tannin_solution"
+    }
+  ],
+  "machine": "eucalyptus_tannin_dryer",
+  "processing_time": 200,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:tannin_powder"
+    }
+  ]
+}

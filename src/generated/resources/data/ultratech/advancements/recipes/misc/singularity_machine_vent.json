@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_singularity_mechanical_frame": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:singularity_mechanical_frame"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:singularity_machine_vent"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_singularity_mechanical_frame",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:singularity_machine_vent"
+    ]
+  },
+  "sends_telemetry_event": false
+}

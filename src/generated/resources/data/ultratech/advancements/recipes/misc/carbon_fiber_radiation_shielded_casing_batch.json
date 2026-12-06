@@ -1,0 +1,33 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_carbon_fiber_plate_tag": {
+      "conditions": {
+        "items": [
+          {
+            "tag": "ultratech:future/plates/carbon_fiber"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:carbon_fiber_radiation_shielded_casing_batch"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_carbon_fiber_plate_tag",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:carbon_fiber_radiation_shielded_casing_batch"
+    ]
+  },
+  "sends_telemetry_event": false
+}

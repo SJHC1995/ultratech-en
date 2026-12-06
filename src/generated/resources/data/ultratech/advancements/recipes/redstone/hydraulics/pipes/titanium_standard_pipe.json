@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_hydraulic_material_titanium_standard_pipe": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:titanium_plate"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:hydraulics/pipes/titanium_standard_pipe"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_hydraulic_material_titanium_standard_pipe",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:hydraulics/pipes/titanium_standard_pipe"
+    ]
+  },
+  "sends_telemetry_event": false
+}

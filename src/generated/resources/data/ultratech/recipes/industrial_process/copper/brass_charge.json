@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 24,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:cathode_copper"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "minecraft:gold_ingot"
+      }
+    }
+  ],
+  "machine": "copper_brass_furnace",
+  "processing_time": 180,
+  "results": [
+    {
+      "item": "ultratech:brass_charge"
+    }
+  ]
+}

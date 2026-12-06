@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_ro_membrane": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:reverse_osmosis_membrane_element"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:industrial_water_treatment/edi_membrane_stack"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_ro_membrane",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:industrial_water_treatment/edi_membrane_stack"
+    ]
+  },
+  "sends_telemetry_event": false
+}

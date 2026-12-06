@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/twin_screw_extruder",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/twin_screw_extruder"
+    },
+    "facing=south": {
+      "model": "ultratech:block/twin_screw_extruder",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/twin_screw_extruder",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 18,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:raw_nickel"
+      }
+    }
+  ],
+  "machine": "mineral_jaw_crusher",
+  "processing_time": 120,
+  "results": [
+    {
+      "item": "ultratech:crushed_cobalt_ore"
+    }
+  ]
+}

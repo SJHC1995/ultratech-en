@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ultratech:rubber_tree_fruit"
+    }
+  ],
+  "result": {
+    "item": "ultratech:rubber_tree_seeds"
+  }
+}

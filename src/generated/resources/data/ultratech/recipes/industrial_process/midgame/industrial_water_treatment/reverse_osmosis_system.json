@@ -1,0 +1,30 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 150,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:ultrafiltered_water"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 180,
+      "fluid": "ultratech:reverse_osmosis_permeate"
+    },
+    {
+      "amount": 70,
+      "fluid": "ultratech:reverse_osmosis_brine"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:reverse_osmosis_membrane_element"
+      }
+    }
+  ],
+  "machine": "reverse_osmosis_system",
+  "processing_time": 260
+}

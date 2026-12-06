@@ -1,0 +1,23 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 50,
+  "fluid_inputs": [
+    {
+      "amount": 800,
+      "fluid": "ultratech:petroleum_residual_oil"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 300,
+      "fluid": "ultratech:petroleum_asphalt"
+    }
+  ],
+  "machine": "petroleum_delayed_coker",
+  "processing_time": 260,
+  "results": [
+    {
+      "item": "ultratech:petroleum_coke"
+    }
+  ]
+}

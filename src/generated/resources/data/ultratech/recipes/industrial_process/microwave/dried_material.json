@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 200,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "minecraft:water"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:cellulose_slurry"
+      }
+    }
+  ],
+  "machine": "microwave_dryer",
+  "processing_time": 220,
+  "results": [
+    {
+      "item": "ultratech:dried_process_material"
+    }
+  ]
+}

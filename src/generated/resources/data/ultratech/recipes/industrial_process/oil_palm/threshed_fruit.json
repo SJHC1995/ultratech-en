@@ -1,0 +1,23 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 60,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:sterilized_palm_fruit_bunch"
+      }
+    }
+  ],
+  "machine": "palm_thresher",
+  "processing_time": 160,
+  "results": [
+    {
+      "count": 6,
+      "item": "ultratech:palm_fruit"
+    },
+    {
+      "item": "ultratech:empty_palm_bunch"
+    }
+  ]
+}

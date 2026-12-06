@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ultratech:quantum_dot_solution"
+    },
+    {
+      "item": "ultratech:topological_quantum_material"
+    }
+  ],
+  "result": {
+    "item": "ultratech:time_crystal_seed"
+  }
+}

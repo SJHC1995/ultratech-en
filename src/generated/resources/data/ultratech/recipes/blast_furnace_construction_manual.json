@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:book"
+    },
+    {
+      "item": "ultratech:steel_plate"
+    }
+  ],
+  "result": {
+    "item": "ultratech:blast_furnace_construction_manual"
+  }
+}

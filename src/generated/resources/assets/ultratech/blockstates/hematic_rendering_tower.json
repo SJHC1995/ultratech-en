@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/hematic_rendering_tower",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/hematic_rendering_tower"
+    },
+    "facing=south": {
+      "model": "ultratech:block/hematic_rendering_tower",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/hematic_rendering_tower",
+      "y": 270
+    }
+  }
+}

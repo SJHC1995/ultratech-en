@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 50,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:high_pressure_refrigerant"
+      }
+    }
+  ],
+  "machine": "refrigerant_condenser",
+  "processing_time": 120,
+  "results": [
+    {
+      "item": "ultratech:condensed_refrigerant"
+    }
+  ]
+}

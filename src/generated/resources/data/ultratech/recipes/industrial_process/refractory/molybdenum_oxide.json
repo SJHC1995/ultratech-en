@@ -1,0 +1,22 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 24,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:molybdenum_concentrate"
+      }
+    }
+  ],
+  "machine": "mineral_drying_kiln",
+  "processing_time": 160,
+  "results": [
+    {
+      "item": "ultratech:molybdenum_oxide"
+    },
+    {
+      "item": "ultratech:rhenium_byproduct"
+    }
+  ]
+}

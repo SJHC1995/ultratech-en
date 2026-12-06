@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 350,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:topological_quantum_crystal"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:quantum_readout_circuit"
+      }
+    }
+  ],
+  "machine": "quantum_sensor_packager",
+  "processing_time": 320,
+  "results": [
+    {
+      "item": "ultratech:quantum_sensor"
+    }
+  ]
+}

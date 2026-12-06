@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "item": "ultratech:rhenium_ingot"
+    },
+    "P": {
+      "item": "ultratech:rhenium_plate"
+    }
+  },
+  "pattern": [
+    " P ",
+    "PIP",
+    " P "
+  ],
+  "result": {
+    "item": "ultratech:rhenium_gear"
+  },
+  "show_notification": true
+}

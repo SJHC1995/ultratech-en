@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/superconductivity_test_platform",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/superconductivity_test_platform"
+    },
+    "facing=south": {
+      "model": "ultratech:block/superconductivity_test_platform",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/superconductivity_test_platform",
+      "y": 270
+    }
+  }
+}

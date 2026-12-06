@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_singularity_blank_wafer": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:singularity_blank_wafer"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:singularity_etched_wafer"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_singularity_blank_wafer",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:singularity_etched_wafer"
+    ]
+  },
+  "sends_telemetry_event": false
+}

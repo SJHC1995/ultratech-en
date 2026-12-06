@@ -1,0 +1,22 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 200,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:nano_sol_gel"
+    },
+    {
+      "amount": 250,
+      "fluid": "minecraft:water"
+    }
+  ],
+  "machine": "hydrothermal_autoclave",
+  "processing_time": 260,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:nano_crystal_feedstock"
+    }
+  ]
+}

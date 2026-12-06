@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/pine_plantation",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/pine_plantation"
+    },
+    "facing=south": {
+      "model": "ultratech:block/pine_plantation",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/pine_plantation",
+      "y": 270
+    }
+  }
+}

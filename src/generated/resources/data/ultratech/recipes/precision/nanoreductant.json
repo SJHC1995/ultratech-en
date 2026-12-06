@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ultratech:carbon_powder"
+    },
+    {
+      "item": "ultratech:ethanol_bucket"
+    }
+  ],
+  "result": {
+    "count": 2,
+    "item": "ultratech:nanoreductant"
+  }
+}

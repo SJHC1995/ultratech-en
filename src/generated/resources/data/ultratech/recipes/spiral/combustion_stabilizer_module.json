@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:basic_circuit"
+    },
+    "G": {
+      "item": "ultratech:pressure_gauge"
+    },
+    "P": {
+      "item": "ultratech:steel_pressure_vessel"
+    },
+    "S": {
+      "item": "ultratech:steel_plate"
+    }
+  },
+  "pattern": [
+    "GPG",
+    "SCS",
+    "GPG"
+  ],
+  "result": {
+    "item": "ultratech:combustion_stabilizer_module"
+  },
+  "show_notification": true
+}

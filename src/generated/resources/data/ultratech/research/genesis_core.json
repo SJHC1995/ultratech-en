@@ -1,0 +1,41 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.genesis_core.complete",
+    "research.ultratech.genesis_core.archive"
+  ],
+  "completion_key": "research.ultratech.genesis_core.complete",
+  "compute_cost": 3072000000000000000000000,
+  "intro_key": "research.ultratech.genesis_core.intro",
+  "introduction": [
+    "research.ultratech.genesis_core.intro",
+    "research.ultratech.genesis_core.intro_detail"
+  ],
+  "kind": "mainline",
+  "minimum_compute_per_tick": 256000000000000000000,
+  "prerequisites": [
+    "stage:29",
+    "theory_curvature_57",
+    "theory_void_58"
+  ],
+  "preview_item": "ultratech:genesis_core",
+  "quote_key": "research.ultratech.genesis_core.quote",
+  "required_mods": [],
+  "research_id": "genesis_core",
+  "research_points": {
+    "base": 1000,
+    "factor": 93,
+    "total": 1073741825
+  },
+  "research_points_formula": "1000 * 93",
+  "researchable": true,
+  "stage": 30,
+  "stage_machine": true,
+  "technology_level": "14.1",
+  "theory": false,
+  "tier": "tier_5-0",
+  "title_key": "research.ultratech.genesis_core.title",
+  "unlock_recipes": [
+    "ultratech:genesis_core"
+  ]
+}

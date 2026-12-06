@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ultratech:tungsten_rhenium_cable"
+    },
+    {
+      "item": "ultratech:superconducting_film"
+    }
+  ],
+  "result": {
+    "item": "ultratech:subspace_field_coil"
+  }
+}

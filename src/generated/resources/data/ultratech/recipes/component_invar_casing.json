@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "item": "ultratech:invar_plate"
+    },
+    "R": {
+      "item": "ultratech:invar_ring"
+    },
+    "S": {
+      "item": "ultratech:invar_screw"
+    }
+  },
+  "pattern": [
+    "PSP",
+    "R R",
+    "PSP"
+  ],
+  "result": {
+    "count": 4,
+    "item": "ultratech:invar_casing"
+  },
+  "show_notification": true
+}

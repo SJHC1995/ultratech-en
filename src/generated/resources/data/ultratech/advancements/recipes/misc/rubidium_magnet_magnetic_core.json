@@ -1,0 +1,33 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_rubidium_magnet_core_material": {
+      "conditions": {
+        "items": [
+          {
+            "tag": "ultratech:future/magnetic_core_materials/rubidium_magnet"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:rubidium_magnet_magnetic_core"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_rubidium_magnet_core_material",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:rubidium_magnet_magnetic_core"
+    ]
+  },
+  "sends_telemetry_event": false
+}

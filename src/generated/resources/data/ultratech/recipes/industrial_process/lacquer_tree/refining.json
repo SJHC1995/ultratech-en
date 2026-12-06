@@ -1,0 +1,18 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 80,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:filtered_lacquer"
+    }
+  ],
+  "machine": "lacquer_refining_kettle",
+  "processing_time": 250,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:refined_lacquer"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 0,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "minecraft:bone_block"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:plant_ash"
+      }
+    }
+  ],
+  "integration_route": "mechanical_foundation",
+  "machine": "primitive_kiln",
+  "minimum_flops": 0,
+  "processing_time": 260,
+  "results": [
+    {
+      "item": "ultratech:simple_calcium_oxide"
+    }
+  ],
+  "unlock_stage": 3
+}

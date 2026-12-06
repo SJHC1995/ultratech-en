@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "ultratech:iron_bolt"
+    },
+    "C": {
+      "item": "ultratech:spacetime_alloy_casing"
+    },
+    "D": {
+      "item": "ultratech:micro_singularity_core"
+    },
+    "G": {
+      "item": "ultratech:spacetime_alloy_gear"
+    },
+    "H": {
+      "item": "ultratech:superconducting_magnet"
+    },
+    "M": {
+      "item": "ultratech:casimir_extractor"
+    },
+    "P": {
+      "item": "ultratech:casimir_crystal"
+    },
+    "R": {
+      "item": "ultratech:research_data_stage_29"
+    }
+  },
+  "pattern": [
+    "CGC",
+    "PMH",
+    "RDB"
+  ],
+  "result": {
+    "item": "ultratech:singularity_generator"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "ultratech:iron_bolt"
+    },
+    "C": {
+      "item": "ultratech:steel_casing"
+    },
+    "D": {
+      "item": "ultratech:advanced_circuit"
+    },
+    "M": {
+      "item": "ultratech:ac_substation_tower"
+    },
+    "R": {
+      "item": "ultratech:research_data_stage_15"
+    },
+    "S": {
+      "item": "ultratech:silicon_wafer"
+    },
+    "W": {
+      "item": "ultratech:copper_wire"
+    }
+  },
+  "pattern": [
+    "SWS",
+    "CMC",
+    "RDB"
+  ],
+  "result": {
+    "item": "ultratech:photovoltaic_matrix"
+  },
+  "show_notification": true
+}

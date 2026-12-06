@@ -1,0 +1,34 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 18000,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:botanic_metal_substrate"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:hematic_polymer_substrate"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:draconic_mineral_substrate"
+      }
+    }
+  ],
+  "integration_route": "three_domain_infusion",
+  "machine": "industrial_contract_interface",
+  "minimum_flops": 8192,
+  "processing_time": 400,
+  "results": [
+    {
+      "item": "ultratech:triple_domain_circuit"
+    }
+  ],
+  "unlock_stage": 18
+}

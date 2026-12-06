@@ -1,0 +1,36 @@
+{
+  "alternative_route": "distributed_machine_cluster",
+  "archetype": "multiblock_startup",
+  "automation_exit": "distributed_machine_cluster",
+  "batch_boundary": "multiblock_startup_campaign",
+  "batch_guideline": "structure parts + startup charge -> sustained infrastructure",
+  "capability": "parallelized_industrial_infrastructure",
+  "core_facility": "cosmic_terminal_megastructure",
+  "core_facility_bottleneck_removed": "terminal_material_fragility_and_isolated_final_projects",
+  "core_facility_operating_constraint": "stability_budget_controlled_energy_and_terminal_output_route",
+  "core_facility_primary_role": "cosmic",
+  "core_facility_recovery_outlet": "terminal_fragment_recovery",
+  "core_facility_secondary_benefit": "terminal_feedback_retrofits_early_factory_infrastructure",
+  "core_facility_startup_contract": "terminal_preforms_stability_reserve_and_recovery_port",
+  "energy_logistics_constraint": "parallel_energy_logistics_and_maintenance",
+  "evidence_tags": [
+    "parallelization",
+    "maintenance",
+    "visible_next_objective"
+  ],
+  "failure_recovery_state": "structure_fault_or_maintenance_backlog",
+  "failure_state": "waiting_for_multiblock_startup",
+  "first_consumer": "cosmic_materials",
+  "first_stage": 21,
+  "id": "large_scale_infrastructure",
+  "integration_links": [
+    "ruins_research"
+  ],
+  "jei_category": "industrial_process",
+  "last_stage": 30,
+  "next_objective": "spacetime_and_topology_materials",
+  "recovery_action": "maintenance_recovery",
+  "recovery_route": "maintenance_recovery",
+  "route_variants": [],
+  "status_icon": "infrastructure"
+}

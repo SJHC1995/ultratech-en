@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 150,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:industrial_rubber"
+      }
+    }
+  ],
+  "machine": "rubber_masticator",
+  "processing_time": 220,
+  "results": [
+    {
+      "item": "ultratech:masticated_rubber"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 100,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:roving"
+      }
+    }
+  ],
+  "machine": "ring_spinning_frame",
+  "processing_time": 180,
+  "results": [
+    {
+      "item": "ultratech:fine_yarn"
+    }
+  ]
+}

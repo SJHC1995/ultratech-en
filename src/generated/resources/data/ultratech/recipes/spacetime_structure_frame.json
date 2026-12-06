@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:spacetime_thermal_casing"
+    },
+    "G": {
+      "tag": "ultratech:future/gears/spacetime"
+    },
+    "R": {
+      "tag": "ultratech:future/rods/spacetime"
+    }
+  },
+  "pattern": [
+    "CGC",
+    "R R",
+    "CGC"
+  ],
+  "result": {
+    "item": "ultratech:spacetime_structure_frame"
+  },
+  "show_notification": true
+}

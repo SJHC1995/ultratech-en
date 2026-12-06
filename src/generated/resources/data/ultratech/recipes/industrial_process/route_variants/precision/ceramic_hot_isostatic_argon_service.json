@@ -1,0 +1,32 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 500,
+  "fluid_inputs": [
+    {
+      "amount": 150,
+      "fluid": "ultratech:high_purity_argon"
+    },
+    {
+      "amount": 50,
+      "fluid": "ultratech:precision_hydraulic_oil"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:sintered_ceramic_part"
+      }
+    }
+  ],
+  "integration_route": "precision_campus",
+  "machine": "ceramic_hot_isostatic_press",
+  "minimum_flops": 512,
+  "processing_time": 165,
+  "results": [
+    {
+      "item": "ultratech:high_density_ceramic_part"
+    }
+  ],
+  "unlock_stage": 16
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "tag": "ultratech:future/insulations/ceramic"
+    },
+    "W": {
+      "tag": "ultratech:future/wire_bundles/copper"
+    }
+  },
+  "pattern": [
+    "IWI",
+    "WWW",
+    "IWI"
+  ],
+  "result": {
+    "item": "ultratech:layer_6_ceramic_winding"
+  },
+  "show_notification": true
+}

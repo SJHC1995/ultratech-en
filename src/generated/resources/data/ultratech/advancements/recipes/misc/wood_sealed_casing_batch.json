@@ -1,0 +1,33 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:wood_sealed_casing_batch"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_wood_plate_tag": {
+      "conditions": {
+        "items": [
+          {
+            "tag": "ultratech:future/plates/wood"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_wood_plate_tag",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:wood_sealed_casing_batch"
+    ]
+  },
+  "sends_telemetry_event": false
+}

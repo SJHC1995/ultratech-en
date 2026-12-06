@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:advanced_machine_casing"
+    },
+    "F": {
+      "item": "ultratech:advanced_mechanical_frame"
+    },
+    "H": {
+      "item": "ultratech:copper_pipe"
+    }
+  },
+  "pattern": [
+    "CCC",
+    "CHC",
+    "CFC"
+  ],
+  "result": {
+    "item": "ultratech:advanced_fluid_input_hatch"
+  },
+  "show_notification": true
+}

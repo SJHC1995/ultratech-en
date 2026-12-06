@@ -1,0 +1,20 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 600,
+  "fluid_results": [
+    {
+      "amount": 1000,
+      "fluid": "ultratech:molten_optical_glass"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "ultratech:optical_glass_batch"
+      }
+    }
+  ],
+  "machine": "optical_glass_melting_furnace",
+  "processing_time": 360
+}

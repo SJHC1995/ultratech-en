@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 350,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:dried_catalyst"
+      }
+    }
+  ],
+  "machine": "catalyst_calcination_activation_furnace",
+  "processing_time": 320,
+  "results": [
+    {
+      "item": "ultratech:active_catalyst"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "parent": "ultratech:energy/first_fe",
+  "criteria": {
+    "photovoltaic_matrix": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:photovoltaic_matrix"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.energy.solar_power.description"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:photovoltaic_matrix"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.energy.solar_power.title"
+    }
+  },
+  "requirements": [
+    [
+      "photovoltaic_matrix"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

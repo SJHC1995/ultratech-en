@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": {
+      "item": "ultratech:bronze_gear"
+    },
+    "W": {
+      "item": "ultratech:nihility_alloy_wire"
+    }
+  },
+  "pattern": [
+    " W ",
+    "WGW",
+    " W "
+  ],
+  "result": {
+    "count": 8,
+    "item": "ultratech:nihility_strain_conduit"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,33 @@
+{
+  "parent": "ultratech:hidden/root",
+  "criteria": {
+    "arrive": {
+      "conditions": {
+        "to": "ultratech:moon"
+      },
+      "trigger": "minecraft:changed_dimension"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.hidden.moon_survivor.description"
+    },
+    "frame": "goal",
+    "hidden": true,
+    "icon": {
+      "item": "ultratech:space_helmet",
+      "nbt": "{Damage:0}"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.hidden.moon_survivor.title"
+    }
+  },
+  "requirements": [
+    [
+      "arrive"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

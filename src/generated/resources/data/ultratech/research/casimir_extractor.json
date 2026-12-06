@@ -1,0 +1,41 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.casimir_extractor.complete",
+    "research.ultratech.casimir_extractor.archive"
+  ],
+  "completion_key": "research.ultratech.casimir_extractor.complete",
+  "compute_cost": 48000000000000000000000,
+  "intro_key": "research.ultratech.casimir_extractor.intro",
+  "introduction": [
+    "research.ultratech.casimir_extractor.intro",
+    "research.ultratech.casimir_extractor.intro_detail"
+  ],
+  "kind": "mainline",
+  "minimum_compute_per_tick": 4000000000000000000,
+  "prerequisites": [
+    "stage:27",
+    "theory_degenerate_53",
+    "theory_density_54"
+  ],
+  "preview_item": "ultratech:casimir_extractor",
+  "quote_key": "research.ultratech.casimir_extractor.quote",
+  "required_mods": [],
+  "research_id": "casimir_extractor",
+  "research_points": {
+    "base": 1000,
+    "factor": 87,
+    "total": 1073741825
+  },
+  "research_points_formula": "1000 * 87",
+  "researchable": true,
+  "stage": 28,
+  "stage_machine": true,
+  "technology_level": "14.1",
+  "theory": false,
+  "tier": "tier_4-1",
+  "title_key": "research.ultratech.casimir_extractor.title",
+  "unlock_recipes": [
+    "ultratech:casimir_extractor"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 900000,
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "tag": "ultratech:route_materials/terminal_feed"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:quantum_bridge_anchor"
+      }
+    }
+  ],
+  "integration_route": "terminal_compression",
+  "machine": "avaritia_preform_foundry",
+  "minimum_flops": 2097152,
+  "processing_time": 1600,
+  "results": [
+    {
+      "item": "ultratech:infinity_feedback_matrix"
+    }
+  ],
+  "unlock_stage": 26
+}

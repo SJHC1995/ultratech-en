@@ -1,0 +1,38 @@
+{
+  "parent": "ultratech:materials/first_ingot",
+  "criteria": {
+    "bronze": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:bronze_ingot"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.materials.alloy_bronze.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:bronze_ingot"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.materials.alloy_bronze.title"
+    }
+  },
+  "requirements": [
+    [
+      "bronze"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

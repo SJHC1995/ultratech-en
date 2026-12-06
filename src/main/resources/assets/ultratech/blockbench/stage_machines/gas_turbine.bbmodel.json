@@ -1,0 +1,33 @@
+{
+  "name": "Gas Turbine",
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "free"
+  },
+  "model_identifier": "ultratech:gas_turbine",
+  "industrial_design_brief": {
+    "scale": "single block footprint, oversized industrial silhouette",
+    "dimensions_px": {
+      "width": 24,
+      "height": 18,
+      "depth": 18
+    },
+    "rotational_symmetry": "C4",
+    "realism_notes": "jet turbine cone, compressor rings, hot nozzle",
+    "mandatory_details": [
+      "service skid/base rails",
+      "maintenance hatch",
+      "bolted panel seams",
+      "pipes or busbars",
+      "stage-appropriate core mechanism",
+      "wear/grime on metal texture"
+    ],
+    "family": "combustion",
+    "stage": 11
+  },
+  "colors": [
+    "#51555C",
+    "#FF9A30"
+  ],
+  "elements_count": 24
+}

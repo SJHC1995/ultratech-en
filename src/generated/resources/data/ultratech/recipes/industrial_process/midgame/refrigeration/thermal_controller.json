@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 20,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "minecraft:comparator"
+      }
+    }
+  ],
+  "machine": "thermal_controller",
+  "processing_time": 80,
+  "results": [
+    {
+      "item": "ultratech:heat_pump_module"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "type": "ultratech:martian",
+  "generator": {
+    "type": "ultratech:martian",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "ultratech:martian_plains"
+    },
+    "salt": 20260703
+  }
+}

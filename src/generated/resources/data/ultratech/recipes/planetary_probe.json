@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "ultratech:piezoelectric_acceleration_sensor"
+    },
+    "C": {
+      "item": "ultratech:advanced_circuit"
+    },
+    "N": {
+      "item": "ultratech:spacecraft_navigation_core"
+    },
+    "R": {
+      "item": "ultratech:research_data_stage_24"
+    },
+    "S": {
+      "item": "ultratech:steel_plate"
+    },
+    "W": {
+      "item": "ultratech:silver_wire"
+    }
+  },
+  "pattern": [
+    "ARA",
+    "CNC",
+    "SWS"
+  ],
+  "result": {
+    "item": "ultratech:planetary_probe"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "M": {
+      "tag": "ultratech:future/magnetic_core_materials/neodymium_iron_boron"
+    }
+  },
+  "pattern": [
+    "MMM",
+    "M M",
+    "MMM"
+  ],
+  "result": {
+    "item": "ultratech:neodymium_iron_boron_magnetic_core"
+  },
+  "show_notification": true
+}

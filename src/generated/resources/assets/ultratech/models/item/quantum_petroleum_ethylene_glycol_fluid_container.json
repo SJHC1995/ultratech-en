@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "ultratech:item/quantum_petroleum_ethylene_glycol_fluid_container"
+  }
+}

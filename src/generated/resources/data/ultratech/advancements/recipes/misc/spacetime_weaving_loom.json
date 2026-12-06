@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_previous_megastructure_material": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:parallel_universe_data"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:spacetime_weaving_loom"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_previous_megastructure_material",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:spacetime_weaving_loom"
+    ]
+  },
+  "sends_telemetry_event": false
+}

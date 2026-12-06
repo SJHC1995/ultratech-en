@@ -1,0 +1,10 @@
+{
+  "type": "ultratech:crushing",
+  "ingredient": {
+    "item": "minecraft:copper_ingot"
+  },
+  "processing_time": 100,
+  "result": {
+    "item": "ultratech:copper_dust"
+  }
+}

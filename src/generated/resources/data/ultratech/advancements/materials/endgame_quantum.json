@@ -1,0 +1,38 @@
+{
+  "parent": "ultratech:materials/endgame_shadow",
+  "criteria": {
+    "quantum_alloy": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:quantum_alloy_ingot"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.materials.endgame_quantum.description"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:quantum_alloy_ingot"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.materials.endgame_quantum.title"
+    }
+  },
+  "requirements": [
+    [
+      "quantum_alloy"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

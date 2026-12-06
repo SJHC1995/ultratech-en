@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": {
+      "item": "ultratech:advanced_mechanical_frame"
+    },
+    "M": {
+      "item": "ultratech:stainless_steel_ingot"
+    },
+    "T": {
+      "item": "ultratech:advanced_thermal_dissipation_component"
+    }
+  },
+  "pattern": [
+    "MMM",
+    "FTF",
+    "MMM"
+  ],
+  "result": {
+    "item": "ultratech:advanced_firebox_component"
+  },
+  "show_notification": true
+}

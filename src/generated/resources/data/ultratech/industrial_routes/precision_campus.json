@@ -1,0 +1,62 @@
+{
+  "alternative_route": "powder_precision_parts",
+  "archetype": "precision_materials",
+  "automation_exit": "parallel_precision_cells",
+  "batch_boundary": "precision_component_lot",
+  "batch_guideline": "2 high-purity inputs + 1 substrate -> 1 precision component",
+  "capability": "clean_precision_components",
+  "core_facility": "superconducting_fusion_field",
+  "core_facility_bottleneck_removed": "field_loss_and_single_reactor_throughput",
+  "core_facility_operating_constraint": "continuous_cryogen_magnet_service_and_blanket_recovery",
+  "core_facility_primary_role": "field",
+  "core_facility_recovery_outlet": "helium_and_coil_recovery",
+  "core_facility_secondary_benefit": "older_reactors_become_preheat_and_buffer_service",
+  "core_facility_startup_contract": "charged_magnets_cryogen_loop_and_fuel_manifold",
+  "energy_logistics_constraint": "clean_feed_cooling_and_parallel_fe",
+  "evidence_tags": [
+    "parallelization",
+    "visible_constraint",
+    "recovery_outlet"
+  ],
+  "failure_recovery_state": "contaminated_feed_or_reject_buffer_full",
+  "failure_state": "waiting_for_cleanroom_material",
+  "first_consumer": "cryogenic_field_infrastructure",
+  "first_stage": 15,
+  "id": "precision_campus",
+  "integration_links": [
+    "ceramic_electronics",
+    "nano_specialty_materials",
+    "silicon_quantum",
+    "optics_precision"
+  ],
+  "jei_category": "industrial_process",
+  "last_stage": 22,
+  "next_objective": "high_field_containment",
+  "recovery_action": "reject_material_recovery",
+  "recovery_route": "reject_material_recovery",
+  "route_variants": [
+    {
+      "complement_bonus_percent": 20,
+      "disposal_outlet": "shielded_storage",
+      "energy_multiplier_permille": 1150,
+      "id": "high_purity_capital",
+      "kind": "capital_purity",
+      "primary_output_tag": "ultratech:route_materials/high_purity_feed",
+      "processing_time_multiplier_permille": 850,
+      "recovery_outlet": "reject_material_recovery",
+      "signature_byproduct": "low_purity_reject"
+    },
+    {
+      "complement_bonus_percent": 20,
+      "disposal_outlet": "shielded_storage",
+      "energy_multiplier_permille": 850,
+      "id": "high_purity_resource",
+      "kind": "resource_circular",
+      "primary_output_tag": "ultratech:route_materials/high_purity_feed",
+      "processing_time_multiplier_permille": 1150,
+      "recovery_outlet": "reject_material_recovery",
+      "signature_byproduct": "low_purity_reject"
+    }
+  ],
+  "status_icon": "precision"
+}

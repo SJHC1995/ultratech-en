@@ -1,0 +1,38 @@
+{
+  "parent": "ultratech:agriculture/bioethanol",
+  "criteria": {
+    "bioplastic_part": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:bioplastic_part"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.agriculture.bioplastic.description"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:bioplastic_part"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.agriculture.bioplastic.title"
+    }
+  },
+  "requirements": [
+    [
+      "bioplastic_part"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

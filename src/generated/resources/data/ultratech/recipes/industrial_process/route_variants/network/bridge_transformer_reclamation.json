@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 36000,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:quantum_bridge_anchor"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:triple_domain_circuit"
+      }
+    }
+  ],
+  "integration_route": "ae2_factory_fabric",
+  "machine": "controlled_draconic_converter",
+  "minimum_flops": 131072,
+  "processing_time": 900,
+  "results": [
+    {
+      "item": "ultratech:controlled_energy_transformer"
+    }
+  ],
+  "unlock_stage": 23
+}

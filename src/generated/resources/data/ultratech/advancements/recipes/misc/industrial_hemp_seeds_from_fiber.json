@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_industrial_hemp_fiber": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:industrial_hemp_fiber"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:industrial_hemp_seeds_from_fiber"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_industrial_hemp_fiber",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:industrial_hemp_seeds_from_fiber"
+    ]
+  },
+  "sends_telemetry_event": false
+}

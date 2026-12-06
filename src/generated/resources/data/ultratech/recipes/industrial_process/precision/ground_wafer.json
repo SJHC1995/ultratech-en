@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 230,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:semiconductor_lapping_slurry"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:raw_wafer_slice"
+      }
+    }
+  ],
+  "machine": "wafer_lapping_machine",
+  "processing_time": 280,
+  "results": [
+    {
+      "item": "ultratech:ground_wafer"
+    }
+  ]
+}

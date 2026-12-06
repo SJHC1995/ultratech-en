@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 34,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:bleach"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:fine_kaolin"
+      }
+    }
+  ],
+  "machine": "kaolin_bleaching_separator",
+  "processing_time": 200,
+  "results": [
+    {
+      "item": "ultratech:high_white_kaolin"
+    }
+  ]
+}

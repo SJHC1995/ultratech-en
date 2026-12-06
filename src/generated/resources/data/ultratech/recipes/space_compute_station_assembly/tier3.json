@@ -1,0 +1,221 @@
+{
+  "type": "ultratech:space_compute_station_assembly",
+  "compute_cost": 7680000,
+  "energy_cost": 28800000,
+  "materials": [
+    {
+      "count": 32,
+      "group": "compute",
+      "ingredient": {
+        "item": "ultratech:elite_compute_processor"
+      }
+    },
+    {
+      "count": 12,
+      "group": "structure",
+      "ingredient": {
+        "item": "ultratech:titanium_alloy_casing"
+      }
+    },
+    {
+      "count": 6,
+      "group": "structure",
+      "ingredient": {
+        "item": "ultratech:titanium_alloy_plate"
+      }
+    },
+    {
+      "count": 8,
+      "group": "structure",
+      "ingredient": {
+        "item": "ultratech:heavy_structure_frame"
+      }
+    },
+    {
+      "count": 4,
+      "group": "structure",
+      "ingredient": {
+        "item": "ultratech:installation_base"
+      }
+    },
+    {
+      "count": 6,
+      "group": "structure",
+      "ingredient": {
+        "item": "ultratech:deploying_mechanism"
+      }
+    },
+    {
+      "count": 2,
+      "group": "structure",
+      "ingredient": {
+        "item": "ultratech:sun_shield"
+      }
+    },
+    {
+      "count": 16,
+      "group": "electronics",
+      "ingredient": {
+        "item": "ultratech:elite_blank_wafer"
+      }
+    },
+    {
+      "count": 6,
+      "group": "electronics",
+      "ingredient": {
+        "item": "ultratech:elite_cpu"
+      }
+    },
+    {
+      "count": 3,
+      "group": "electronics",
+      "ingredient": {
+        "item": "ultratech:elite_nic"
+      }
+    },
+    {
+      "count": 4,
+      "group": "electronics",
+      "ingredient": {
+        "item": "ultratech:electronic_pid_controller"
+      }
+    },
+    {
+      "count": 7,
+      "group": "energy",
+      "ingredient": {
+        "item": "ultratech:thermal_solar_wing"
+      }
+    },
+    {
+      "count": 6,
+      "group": "energy",
+      "ingredient": {
+        "item": "ultratech:battery_bank"
+      }
+    },
+    {
+      "count": 4,
+      "group": "energy",
+      "ingredient": {
+        "item": "ultratech:power_management_unit"
+      }
+    },
+    {
+      "count": 1,
+      "group": "energy",
+      "ingredient": {
+        "item": "ultratech:radioisotope_auxiliary_power"
+      }
+    },
+    {
+      "count": 6,
+      "group": "communication",
+      "ingredient": {
+        "item": "ultratech:omnidirectional_antenna"
+      }
+    },
+    {
+      "count": 4,
+      "group": "communication",
+      "ingredient": {
+        "item": "ultratech:directional_antenna"
+      }
+    },
+    {
+      "count": 4,
+      "group": "communication",
+      "ingredient": {
+        "item": "ultratech:transceiver_module"
+      }
+    },
+    {
+      "count": 6,
+      "group": "thermal",
+      "ingredient": {
+        "item": "ultratech:thermal_radiator"
+      }
+    },
+    {
+      "count": 6,
+      "group": "thermal",
+      "ingredient": {
+        "item": "ultratech:elite_heat_pipe"
+      }
+    },
+    {
+      "count": 12,
+      "group": "thermal",
+      "ingredient": {
+        "item": "ultratech:insulation_layer"
+      }
+    },
+    {
+      "count": 256,
+      "group": "fastener",
+      "ingredient": {
+        "item": "ultratech:titanium_bolt"
+      }
+    },
+    {
+      "count": 256,
+      "group": "fastener",
+      "ingredient": {
+        "item": "ultratech:titanium_nut"
+      }
+    },
+    {
+      "count": 512,
+      "group": "fastener",
+      "ingredient": {
+        "item": "ultratech:titanium_washer"
+      }
+    },
+    {
+      "count": 96,
+      "group": "seal",
+      "ingredient": {
+        "item": "ultratech:ceramic_high_pressure_seal"
+      }
+    },
+    {
+      "count": 96,
+      "group": "wiring",
+      "ingredient": {
+        "item": "ultratech:power_harness"
+      }
+    },
+    {
+      "count": 48,
+      "group": "wiring",
+      "ingredient": {
+        "item": "ultratech:signal_harness"
+      }
+    },
+    {
+      "count": 12,
+      "group": "wiring",
+      "ingredient": {
+        "item": "ultratech:waveguide"
+      }
+    },
+    {
+      "count": 6,
+      "group": "propulsion",
+      "ingredient": {
+        "item": "ultratech:attitude_thruster"
+      }
+    },
+    {
+      "count": 3,
+      "group": "propulsion",
+      "ingredient": {
+        "item": "ultratech:propellant_tank"
+      }
+    }
+  ],
+  "result": {
+    "item": "ultratech:tier3_space_compute_station_assembly_package"
+  },
+  "tier": 3
+}

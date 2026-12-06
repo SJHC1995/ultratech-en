@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/multi_environment_assembly_robot_cluster_deployment_terminal",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/multi_environment_assembly_robot_cluster_deployment_terminal"
+    },
+    "facing=south": {
+      "model": "ultratech:block/multi_environment_assembly_robot_cluster_deployment_terminal",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/multi_environment_assembly_robot_cluster_deployment_terminal",
+      "y": 270
+    }
+  }
+}

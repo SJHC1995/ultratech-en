@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "ultratech:item/shadow_polymer_spinning_solution_fluid_container"
+  }
+}

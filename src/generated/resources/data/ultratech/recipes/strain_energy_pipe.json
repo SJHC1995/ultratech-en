@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": {
+      "item": "ultratech:bronze_gear"
+    },
+    "W": {
+      "item": "ultratech:copper_wire"
+    }
+  },
+  "pattern": [
+    "WGW",
+    "WWW",
+    "WGW"
+  ],
+  "result": {
+    "count": 4,
+    "item": "ultratech:strain_energy_pipe"
+  },
+  "show_notification": true
+}

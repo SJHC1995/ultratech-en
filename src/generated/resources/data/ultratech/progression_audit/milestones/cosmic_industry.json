@@ -1,0 +1,16 @@
+{
+  "capability": "Quantum computation, spacetime materials and terminal industry",
+  "first_stage": 26,
+  "id": "cosmic_industry",
+  "infrastructure": "Exotic containment, megastructures and cosmic logistics",
+  "last_stage": 30,
+  "pain_point_removed": "Material limits, compute ceiling and cross-region logistics",
+  "recovery": "Endgame waste particle reclaim and explicit disposal endpoints",
+  "required_research": [
+    "strange_matter_compressor",
+    "singularity_generator",
+    "genesis_core"
+  ],
+  "target_hours": 255,
+  "throughput": "Rare batch outputs with controlled multi-billion FE projects"
+}

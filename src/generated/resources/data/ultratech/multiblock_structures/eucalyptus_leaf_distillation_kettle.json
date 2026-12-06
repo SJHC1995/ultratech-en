@@ -1,0 +1,366 @@
+{
+  "blocks": [
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "basic",
+      "x": -2,
+      "y": 0,
+      "z": -1
+    },
+    {
+      "type": "port",
+      "port": "energy_input",
+      "tier": "basic",
+      "x": -2,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "basic",
+      "x": -2,
+      "y": 0,
+      "z": 1
+    },
+    {
+      "type": "port",
+      "port": "item_input",
+      "tier": "basic",
+      "x": -2,
+      "y": 1,
+      "z": -1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "basic",
+      "x": -2,
+      "y": 1,
+      "z": 0
+    },
+    {
+      "type": "port",
+      "port": "fluid_input",
+      "tier": "basic",
+      "x": -2,
+      "y": 1,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "basic",
+      "x": -2,
+      "y": 2,
+      "z": -1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "basic",
+      "x": -2,
+      "y": 2,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "basic",
+      "x": -2,
+      "y": 2,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "basic",
+      "x": -1,
+      "y": 0,
+      "z": -1
+    },
+    {
+      "type": "component",
+      "component": "firebox_casing",
+      "tier": "basic",
+      "x": -1,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "basic",
+      "x": -1,
+      "y": 0,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "basic",
+      "x": -1,
+      "y": 1,
+      "z": -1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "basic",
+      "x": -1,
+      "y": 1,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "basic",
+      "x": -1,
+      "y": 1,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "basic",
+      "x": -1,
+      "y": 2,
+      "z": -1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "basic",
+      "x": -1,
+      "y": 2,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "basic",
+      "x": -1,
+      "y": 2,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "basic",
+      "x": 0,
+      "y": 0,
+      "z": -1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "basic",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "basic",
+      "x": 0,
+      "y": 0,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "basic",
+      "x": 0,
+      "y": 1,
+      "z": -1
+    },
+    {
+      "type": "controller",
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "basic",
+      "x": 0,
+      "y": 1,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "basic",
+      "x": 0,
+      "y": 2,
+      "z": -1
+    },
+    {
+      "type": "component",
+      "component": "machine_circuitry",
+      "tier": "basic",
+      "x": 0,
+      "y": 2,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "basic",
+      "x": 0,
+      "y": 2,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "basic",
+      "x": 1,
+      "y": 0,
+      "z": -1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "basic",
+      "x": 1,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "basic",
+      "x": 1,
+      "y": 0,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "basic",
+      "x": 1,
+      "y": 1,
+      "z": -1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "basic",
+      "x": 1,
+      "y": 1,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "basic",
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "basic",
+      "x": 1,
+      "y": 2,
+      "z": -1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "basic",
+      "x": 1,
+      "y": 2,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "basic",
+      "x": 1,
+      "y": 2,
+      "z": 1
+    },
+    {
+      "type": "component",
+      "component": "machine_vent",
+      "tier": "basic",
+      "x": 2,
+      "y": 0,
+      "z": -1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "basic",
+      "x": 2,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "type": "component",
+      "component": "machine_vent",
+      "tier": "basic",
+      "x": 2,
+      "y": 0,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "basic",
+      "x": 2,
+      "y": 1,
+      "z": -1
+    },
+    {
+      "type": "port",
+      "port": "fluid_output",
+      "tier": "basic",
+      "x": 2,
+      "y": 1,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "basic",
+      "x": 2,
+      "y": 1,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "basic",
+      "x": 2,
+      "y": 2,
+      "z": -1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "basic",
+      "x": 2,
+      "y": 2,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "basic",
+      "x": 2,
+      "y": 2,
+      "z": 1
+    }
+  ],
+  "id": "ultratech:eucalyptus_leaf_distillation_kettle",
+  "name": "Plant Essential Oil Distillery",
+  "name_zh": "Plant Essential Oil Distillery",
+  "tier": "basic"
+}

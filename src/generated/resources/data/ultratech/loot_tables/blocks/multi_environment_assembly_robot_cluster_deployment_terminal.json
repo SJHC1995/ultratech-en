@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "ultratech:multi_environment_assembly_robot_cluster_deployment_terminal"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ]
+}

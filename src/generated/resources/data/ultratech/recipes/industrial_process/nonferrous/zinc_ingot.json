@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 36,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:cathode_zinc"
+      }
+    }
+  ],
+  "machine": "mineral_reverberatory_furnace",
+  "processing_time": 180,
+  "results": [
+    {
+      "item": "ultratech:zinc_ingot_cast"
+    }
+  ]
+}

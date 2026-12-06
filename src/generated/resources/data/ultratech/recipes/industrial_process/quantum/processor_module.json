@@ -1,0 +1,31 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 800,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:superconducting_qubit_chip"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:quantum_memory_unit"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:quantum_readout_circuit"
+      }
+    }
+  ],
+  "machine": "quantum_processor_assembly_table",
+  "processing_time": 480,
+  "results": [
+    {
+      "item": "ultratech:quantum_processor_module"
+    }
+  ]
+}

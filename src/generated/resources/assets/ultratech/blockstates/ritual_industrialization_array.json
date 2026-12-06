@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/ritual_industrialization_array",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/ritual_industrialization_array"
+    },
+    "facing=south": {
+      "model": "ultratech:block/ritual_industrialization_array",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/ritual_industrialization_array",
+      "y": 270
+    }
+  }
+}

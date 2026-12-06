@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 205,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:titanium_stock"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:carbide_cutting_tool"
+      }
+    }
+  ],
+  "machine": "deep_hole_drilling_machine",
+  "processing_time": 260,
+  "results": [
+    {
+      "item": "ultratech:deep_bore_precision_shaft"
+    }
+  ]
+}

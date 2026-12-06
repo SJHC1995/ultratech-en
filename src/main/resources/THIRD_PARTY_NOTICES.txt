@@ -1,0 +1,17 @@
+UltraTech third-party notices
+=============================
+
+Immersive Engineering watermill structure reference
+---------------------------------------------------
+The UltraTech water wheel mesh at
+assets/ultratech/models/block/water_wheel/ultratech_water_wheel.obj
+was remodelled from the public Immersive Engineering 1.20.1 watermill OBJ
+proportions as a modelling reference, then rescaled, rethemed, renamed, and
+paired with a new UltraTech procedural texture.
+
+Original project: Immersive Engineering
+Original author credit in OBJ: Damien A.W. Hazard
+Repository: https://github.com/BluSunrize/ImmersiveEngineering
+License note: Immersive Engineering uses "Blu's License of Common Sense";
+this notice is included to preserve visible attribution for the modelling
+reference. UltraTech does not include the original watermill texture.

@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 200,
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "ultratech:copper_wire"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:laser_tube"
+      }
+    }
+  ],
+  "machine": "magnetron",
+  "processing_time": 240,
+  "results": [
+    {
+      "item": "ultratech:magnetron_module"
+    }
+  ]
+}

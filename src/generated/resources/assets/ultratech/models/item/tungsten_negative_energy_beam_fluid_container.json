@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "ultratech:item/tungsten_negative_energy_beam_fluid_container"
+  }
+}

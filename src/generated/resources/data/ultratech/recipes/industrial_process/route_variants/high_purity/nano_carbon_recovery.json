@@ -1,0 +1,22 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 42,
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "ultratech:nano_particle_concentrate"
+      }
+    }
+  ],
+  "integration_route": "precision_campus",
+  "machine": "graphitization_furnace",
+  "minimum_flops": 8192,
+  "processing_time": 360,
+  "results": [
+    {
+      "item": "ultratech:high_purity_graphite"
+    }
+  ],
+  "unlock_stage": 20
+}

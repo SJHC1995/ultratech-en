@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:cobalt_iron_magnetic_core"
+    },
+    "M": {
+      "tag": "ultratech:future/alloys/superconducting"
+    },
+    "R": {
+      "tag": "ultratech:future/coolants/liquid_helium"
+    },
+    "W": {
+      "item": "ultratech:layer_14_pai_winding"
+    }
+  },
+  "pattern": [
+    "WRW",
+    "CMC",
+    "WRW"
+  ],
+  "result": {
+    "item": "ultratech:superconducting_fibonacci_coil"
+  },
+  "show_notification": true
+}

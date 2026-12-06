@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/twisting_machine",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/twisting_machine"
+    },
+    "facing=south": {
+      "model": "ultratech:block/twisting_machine",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/twisting_machine",
+      "y": 270
+    }
+  }
+}

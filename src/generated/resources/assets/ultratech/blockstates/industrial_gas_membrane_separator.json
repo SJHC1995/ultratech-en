@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/industrial_gas_membrane_separator",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/industrial_gas_membrane_separator"
+    },
+    "facing=south": {
+      "model": "ultratech:block/industrial_gas_membrane_separator",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/industrial_gas_membrane_separator",
+      "y": 270
+    }
+  }
+}

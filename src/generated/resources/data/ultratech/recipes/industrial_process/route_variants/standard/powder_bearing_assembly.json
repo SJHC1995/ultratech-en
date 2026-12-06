@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 180,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:powder_metallurgy_bearing"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:bearing_cage"
+      }
+    }
+  ],
+  "integration_route": "standard_parts_backbone",
+  "machine": "bearing_assembler",
+  "minimum_flops": 4,
+  "processing_time": 240,
+  "results": [
+    {
+      "item": "ultratech:bearing_assembly"
+    }
+  ],
+  "unlock_stage": 8
+}

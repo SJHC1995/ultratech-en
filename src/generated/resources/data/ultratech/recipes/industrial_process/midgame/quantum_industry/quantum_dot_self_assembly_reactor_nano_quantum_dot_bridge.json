@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 300,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:cadmium_selenide_quantum_dots"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:indium_phosphide_quantum_dots"
+      }
+    }
+  ],
+  "integration_link": "nano_specialty_materials",
+  "machine": "quantum_dot_self_assembly_reactor",
+  "processing_time": 300,
+  "research_cost": 2200,
+  "results": [
+    {
+      "item": "ultratech:quantum_dot_colloid_capsule"
+    }
+  ],
+  "unlock_stage": 22
+}

@@ -1,0 +1,41 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.tokamak_ring.complete",
+    "research.ultratech.tokamak_ring.archive"
+  ],
+  "completion_key": "research.ultratech.tokamak_ring.complete",
+  "compute_cost": 48000000000000000000,
+  "intro_key": "research.ultratech.tokamak_ring.intro",
+  "introduction": [
+    "research.ultratech.tokamak_ring.intro",
+    "research.ultratech.tokamak_ring.intro_detail"
+  ],
+  "kind": "mainline",
+  "minimum_compute_per_tick": 4000000000000000,
+  "prerequisites": [
+    "stage:22",
+    "theory_qcd_43",
+    "theory_magnet_44"
+  ],
+  "preview_item": "ultratech:tokamak_ring",
+  "quote_key": "research.ultratech.tokamak_ring.quote",
+  "required_mods": [],
+  "research_id": "tokamak_ring",
+  "research_points": {
+    "base": 1000,
+    "factor": 72,
+    "total": 1073741825
+  },
+  "research_points_formula": "1000 * 72",
+  "researchable": true,
+  "stage": 23,
+  "stage_machine": true,
+  "technology_level": "13.0",
+  "theory": false,
+  "tier": "tier_3-2",
+  "title_key": "research.ultratech.tokamak_ring.title",
+  "unlock_recipes": [
+    "ultratech:tokamak_ring"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "ultratech:precision_solar_array"
+    },
+    "C": {
+      "item": "ultratech:advanced_circuit"
+    },
+    "F": {
+      "item": "ultratech:elite_mechanical_frame"
+    },
+    "M": {
+      "item": "ultratech:mox_fuel_assembly"
+    },
+    "R": {
+      "item": "ultratech:molten_salt_reactor"
+    },
+    "S": {
+      "item": "ultratech:solar_thermal_power_field"
+    }
+  },
+  "pattern": [
+    "FSF",
+    "RCA",
+    "FMF"
+  ],
+  "result": {
+    "item": "ultratech:nuclear_salt_power_complex"
+  },
+  "show_notification": true
+}

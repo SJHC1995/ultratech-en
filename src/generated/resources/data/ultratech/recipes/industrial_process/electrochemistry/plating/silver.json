@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 100,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:silver_plating_electrolyte"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:precision_metal_blank"
+      }
+    }
+  ],
+  "machine": "electroplating_tank",
+  "processing_time": 180,
+  "results": [
+    {
+      "item": "ultratech:silver_plated_component"
+    }
+  ]
+}

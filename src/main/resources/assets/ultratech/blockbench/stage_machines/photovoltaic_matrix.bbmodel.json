@@ -1,0 +1,33 @@
+{
+  "name": "Photovoltaic Matrix",
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "free"
+  },
+  "model_identifier": "ultratech:photovoltaic_matrix",
+  "industrial_design_brief": {
+    "scale": "single block footprint, oversized industrial silhouette",
+    "dimensions_px": {
+      "width": 28,
+      "height": 8,
+      "depth": 28
+    },
+    "rotational_symmetry": "C4",
+    "realism_notes": "folded solar matrix panels on servo pedestal",
+    "mandatory_details": [
+      "service skid/base rails",
+      "maintenance hatch",
+      "bolted panel seams",
+      "pipes or busbars",
+      "stage-appropriate core mechanism",
+      "wear/grime on metal texture"
+    ],
+    "family": "electric",
+    "stage": 15
+  },
+  "colors": [
+    "#101B35",
+    "#37C7FF"
+  ],
+  "elements_count": 13
+}

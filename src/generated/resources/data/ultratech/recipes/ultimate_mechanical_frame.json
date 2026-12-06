@@ -1,0 +1,32 @@
+{
+  "type": "ultratech:research_shaped",
+  "ingredient_counts": {
+    "F": 1,
+    "M": 8
+  },
+  "key": {
+    "F": {
+      "item": "ultratech:elite_mechanical_frame"
+    },
+    "M": {
+      "item": "ultratech:tungsten_steel_ingot"
+    }
+  },
+  "pattern": [
+    "MMM",
+    "MFM",
+    "MMM"
+  ],
+  "prerequisite": {
+    "item": "ultratech:elite_mechanical_frame"
+  },
+  "research_cost": 88,
+  "research_data": {
+    "item": "ultratech:research_data_stage_22"
+  },
+  "result": {
+    "count": 2,
+    "item": "ultratech:ultimate_mechanical_frame"
+  },
+  "stage": 22
+}

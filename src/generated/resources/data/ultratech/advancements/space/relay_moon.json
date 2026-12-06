@@ -1,0 +1,38 @@
+{
+  "parent": "ultratech:space/probe_moon",
+  "criteria": {
+    "relay": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:relay_signal_station"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.space.relay_moon.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:relay_signal_station"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.space.relay_moon.title"
+    }
+  },
+  "requirements": [
+    [
+      "relay"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

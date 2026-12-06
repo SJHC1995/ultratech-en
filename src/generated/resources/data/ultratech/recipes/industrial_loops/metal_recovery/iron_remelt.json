@@ -1,0 +1,32 @@
+{
+  "type": "ultratech:industrial_loop",
+  "byproducts": [
+    {
+      "item": "ultratech:steelmaking_slag"
+    }
+  ],
+  "catalyst": {
+    "consumed": true,
+    "count": 1,
+    "ingredient": {
+      "item": "minecraft:coal"
+    }
+  },
+  "energy_cost": 8100,
+  "inputs": {
+    "items": [
+      {
+        "count": 3,
+        "ingredient": {
+          "item": "ultratech:iron_dust"
+        }
+      }
+    ]
+  },
+  "loop_condition": "recipe.ultratech.industrial_loop.metal_recovery.iron_remelt.condition",
+  "output": {
+    "count": 2,
+    "item": "minecraft:iron_ingot"
+  },
+  "processing_time": 240
+}

@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "ultratech:iron_bolt"
+    },
+    "D": {
+      "item": "ultratech:research_data_stage_5"
+    },
+    "F": {
+      "item": "ultratech:wooden_frame"
+    },
+    "M": {
+      "item": "ultratech:mechanical_gearbox"
+    },
+    "P": {
+      "item": "ultratech:copper_pipe"
+    },
+    "S": {
+      "item": "ultratech:copper_boiler_shell"
+    },
+    "V": {
+      "item": "ultratech:safety_valve"
+    },
+    "W": {
+      "item": "ultratech:steam_piston"
+    }
+  },
+  "pattern": [
+    "PVP",
+    "SMW",
+    "DBF"
+  ],
+  "result": {
+    "item": "ultratech:low_pressure_boiler"
+  },
+  "show_notification": true
+}

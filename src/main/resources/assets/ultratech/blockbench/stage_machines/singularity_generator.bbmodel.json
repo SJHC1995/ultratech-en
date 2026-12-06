@@ -1,0 +1,33 @@
+{
+  "name": "Singularity Generator",
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "free"
+  },
+  "model_identifier": "ultratech:singularity_generator",
+  "industrial_design_brief": {
+    "scale": "single block footprint, oversized industrial silhouette",
+    "dimensions_px": {
+      "width": 30,
+      "height": 30,
+      "depth": 30
+    },
+    "rotational_symmetry": "C8",
+    "realism_notes": "black-hole core suspended in nested containment rings",
+    "mandatory_details": [
+      "service skid/base rails",
+      "maintenance hatch",
+      "bolted panel seams",
+      "pipes or busbars",
+      "stage-appropriate core mechanism",
+      "wear/grime on metal texture"
+    ],
+    "family": "endgame",
+    "stage": 29
+  },
+  "colors": [
+    "#05050B",
+    "#FFFFFF"
+  ],
+  "elements_count": 21
+}

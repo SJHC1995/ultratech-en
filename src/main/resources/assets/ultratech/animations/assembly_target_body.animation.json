@@ -1,0 +1,27 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.ultratech.assembly_target_body.orbit": {
+      "loop": true,
+      "animation_length": 8,
+      "bones": {
+        "planet": {
+          "rotation": {
+            "0.0": [0, 0, 0],
+            "4.0": [0, 180, 0],
+            "8.0": [0, 360, 0]
+          }
+        },
+        "terminator_panel": {
+          "position": {
+            "0.0": [0, 0, 0],
+            "2.0": [-3, 0, 0],
+            "4.0": [0, 0, 0],
+            "6.0": [3, 0, 0],
+            "8.0": [0, 0, 0]
+          }
+        }
+      }
+    }
+  }
+}

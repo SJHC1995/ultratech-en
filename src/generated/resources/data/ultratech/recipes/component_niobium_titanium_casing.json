@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "item": "ultratech:niobium_titanium_plate"
+    },
+    "R": {
+      "item": "ultratech:niobium_titanium_ring"
+    },
+    "S": {
+      "item": "ultratech:niobium_titanium_screw"
+    }
+  },
+  "pattern": [
+    "PSP",
+    "R R",
+    "PSP"
+  ],
+  "result": {
+    "count": 4,
+    "item": "ultratech:niobium_titanium_casing"
+  },
+  "show_notification": true
+}

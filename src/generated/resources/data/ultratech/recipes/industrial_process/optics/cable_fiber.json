@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 120,
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "ultratech:coated_optical_fiber"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:optical_adhesive"
+      }
+    }
+  ],
+  "machine": "fiber_coating_curing_machine",
+  "processing_time": 220,
+  "results": [
+    {
+      "item": "ultratech:optical_cable"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ultratech:calendula"
+    }
+  ],
+  "result": {
+    "item": "ultratech:calendula_seeds"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 180,
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "ultratech:final_mix_rubber"
+      }
+    }
+  ],
+  "machine": "rubber_calender",
+  "processing_time": 220,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:rubber_sheet"
+    },
+    {
+      "item": "ultratech:rubberized_cord_fabric"
+    }
+  ]
+}

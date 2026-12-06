@@ -1,0 +1,10 @@
+{
+  "type": "ultratech:saturnian",
+  "generator": {
+    "type": "ultratech:saturnian",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "ultratech:saturnian_core"
+    }
+  }
+}

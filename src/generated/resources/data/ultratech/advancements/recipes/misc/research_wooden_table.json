@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:research_wooden_table"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_wooden_frame": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:wooden_frame"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_wooden_frame",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:research_wooden_table"
+    ]
+  },
+  "sends_telemetry_event": false
+}

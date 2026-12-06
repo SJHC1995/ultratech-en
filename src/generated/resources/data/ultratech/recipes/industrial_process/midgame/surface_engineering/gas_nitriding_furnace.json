@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 220,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:carburized_component"
+      }
+    }
+  ],
+  "machine": "gas_nitriding_furnace",
+  "processing_time": 260,
+  "results": [
+    {
+      "item": "ultratech:nitrided_component"
+    }
+  ]
+}

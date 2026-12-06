@@ -1,0 +1,41 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.deuterium_fusion_reactor.complete",
+    "research.ultratech.deuterium_fusion_reactor.archive"
+  ],
+  "completion_key": "research.ultratech.deuterium_fusion_reactor.complete",
+  "compute_cost": 1536000000000000000,
+  "intro_key": "research.ultratech.deuterium_fusion_reactor.intro",
+  "introduction": [
+    "research.ultratech.deuterium_fusion_reactor.intro",
+    "research.ultratech.deuterium_fusion_reactor.intro_detail"
+  ],
+  "kind": "mainline",
+  "minimum_compute_per_tick": 128000000000000,
+  "prerequisites": [
+    "stage:19",
+    "draconic_field_stabilization",
+    "draconic_mineral_imprinting"
+  ],
+  "preview_item": "ultratech:deuterium_fusion_reactor",
+  "quote_key": "research.ultratech.deuterium_fusion_reactor.quote",
+  "required_mods": [],
+  "research_id": "deuterium_fusion_reactor",
+  "research_points": {
+    "base": 1000,
+    "factor": 63,
+    "total": 1073741825
+  },
+  "research_points_formula": "1000 * 63",
+  "researchable": true,
+  "stage": 20,
+  "stage_machine": true,
+  "technology_level": "11.1",
+  "theory": false,
+  "tier": "tier_3-1",
+  "title_key": "research.ultratech.deuterium_fusion_reactor.title",
+  "unlock_recipes": [
+    "ultratech:deuterium_fusion_reactor"
+  ]
+}

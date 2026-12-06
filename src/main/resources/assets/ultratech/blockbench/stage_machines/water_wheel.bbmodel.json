@@ -1,0 +1,33 @@
+{
+  "name": "Water Wheel",
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "free"
+  },
+  "model_identifier": "ultratech:water_wheel",
+  "industrial_design_brief": {
+    "scale": "single block footprint, oversized industrial silhouette",
+    "dimensions_px": {
+      "width": 24,
+      "height": 28,
+      "depth": 12
+    },
+    "rotational_symmetry": "C8",
+    "realism_notes": "oversized wooden wheel with wet bronze hub",
+    "mandatory_details": [
+      "service skid/base rails",
+      "maintenance hatch",
+      "bolted panel seams",
+      "pipes or busbars",
+      "stage-appropriate core mechanism",
+      "wear/grime on metal texture"
+    ],
+    "family": "primitive",
+    "stage": 2
+  },
+  "colors": [
+    "#426E92",
+    "#B78345"
+  ],
+  "elements_count": 14
+}

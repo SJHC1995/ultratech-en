@@ -1,0 +1,26 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 180,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:rolled_copper_plate"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:laser_tube"
+      }
+    }
+  ],
+  "machine": "laser_cutting_machine",
+  "processing_time": 220,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:precision_sheet"
+    }
+  ]
+}

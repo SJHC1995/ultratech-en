@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": {
+      "item": "ultratech:tungsten_gear"
+    },
+    "R": {
+      "item": "ultratech:tungsten_rod"
+    }
+  },
+  "pattern": [
+    " G ",
+    "GRG",
+    " G "
+  ],
+  "result": {
+    "item": "ultratech:tungsten_gear_group"
+  },
+  "show_notification": true
+}

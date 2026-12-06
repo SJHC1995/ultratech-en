@@ -1,0 +1,20 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 0,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:pine_sapling"
+      }
+    }
+  ],
+  "machine": "pine_plantation",
+  "processing_time": 192000,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:pine_log"
+    }
+  ]
+}

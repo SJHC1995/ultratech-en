@@ -1,0 +1,23 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 60,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:rubber_sheet"
+      }
+    }
+  ],
+  "machine": "rubber_cutting_machine",
+  "processing_time": 140,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:rubber_precured_blank"
+    },
+    {
+      "item": "ultratech:rubber_test_coupon"
+    }
+  ]
+}

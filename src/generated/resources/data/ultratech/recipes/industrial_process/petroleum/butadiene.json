@@ -1,0 +1,18 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 64,
+  "fluid_inputs": [
+    {
+      "amount": 800,
+      "fluid": "ultratech:petroleum_cracked_gas"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 180,
+      "fluid": "ultratech:petroleum_butadiene"
+    }
+  ],
+  "machine": "petroleum_steam_cracker",
+  "processing_time": 280
+}

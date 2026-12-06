@@ -1,0 +1,18 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 120,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:uranium_sulfate_solution"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 400,
+      "fluid": "ultratech:purified_uranium_solution"
+    }
+  ],
+  "machine": "uranium_solvent_extraction_tower",
+  "processing_time": 200
+}

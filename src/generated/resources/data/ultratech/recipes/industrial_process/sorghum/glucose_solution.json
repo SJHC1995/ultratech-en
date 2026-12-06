@@ -1,0 +1,26 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 18,
+  "fluid_results": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:glucose_solution"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:gelatinized_starch"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:enzyme"
+      }
+    }
+  ],
+  "machine": "saccharification_tank",
+  "processing_time": 180
+}

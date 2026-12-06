@@ -1,0 +1,33 @@
+{
+  "name": "Solar Thermal Collector",
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "free"
+  },
+  "model_identifier": "ultratech:solar_thermal_collector",
+  "industrial_design_brief": {
+    "scale": "single block footprint, oversized industrial silhouette",
+    "dimensions_px": {
+      "width": 30,
+      "height": 14,
+      "depth": 24
+    },
+    "rotational_symmetry": "C2",
+    "realism_notes": "parabolic mirror trough and molten heat pipe",
+    "mandatory_details": [
+      "service skid/base rails",
+      "maintenance hatch",
+      "bolted panel seams",
+      "pipes or busbars",
+      "stage-appropriate core mechanism",
+      "wear/grime on metal texture"
+    ],
+    "family": "electric",
+    "stage": 16
+  },
+  "colors": [
+    "#F0D066",
+    "#B24820"
+  ],
+  "elements_count": 13
+}

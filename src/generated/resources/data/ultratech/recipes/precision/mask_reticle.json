@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ultratech:industrial_glass"
+    },
+    {
+      "item": "ultratech:precision_design_blueprint"
+    },
+    {
+      "item": "minecraft:redstone"
+    }
+  ],
+  "result": {
+    "item": "ultratech:mask_reticle"
+  }
+}

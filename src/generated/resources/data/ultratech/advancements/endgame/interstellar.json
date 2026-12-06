@@ -1,0 +1,38 @@
+{
+  "parent": "ultratech:endgame/endgame_material",
+  "criteria": {
+    "interstellar_data": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:interstellar_trade_data"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.endgame.interstellar.description"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:interstellar_trade_data"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.endgame.interstellar.title"
+    }
+  },
+  "requirements": [
+    [
+      "interstellar_data"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

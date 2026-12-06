@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 100,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:nonwoven_fabric"
+      }
+    }
+  ],
+  "machine": "heat_setting_machine",
+  "processing_time": 200,
+  "results": [
+    {
+      "item": "ultratech:heat_set_fabric"
+    }
+  ]
+}

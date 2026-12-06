@@ -1,0 +1,21 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 100,
+  "fluid_inputs": [
+    {
+      "amount": 200,
+      "fluid": "ultratech:dt_fuel"
+    }
+  ],
+  "integration_link": "fusion_fuel",
+  "machine": "fusion_fuel_injector",
+  "processing_time": 180,
+  "research_cost": 4800,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:fusion_fuel_target"
+    }
+  ],
+  "unlock_stage": 24
+}

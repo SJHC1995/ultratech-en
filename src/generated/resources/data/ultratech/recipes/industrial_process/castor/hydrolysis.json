@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 32,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:castor_oil"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:plant_ash"
+      }
+    }
+  ],
+  "machine": "castor_hydrolysis_kettle",
+  "processing_time": 220,
+  "results": [
+    {
+      "item": "ultratech:castor_oil_acid"
+    },
+    {
+      "item": "ultratech:castor_glycerol"
+    }
+  ]
+}

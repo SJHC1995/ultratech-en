@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": {
+      "item": "ultratech:advanced_circuit"
+    },
+    "I": {
+      "item": "ultratech:steel_ingot"
+    }
+  },
+  "pattern": [
+    " I ",
+    "IFI",
+    " I "
+  ],
+  "result": {
+    "item": "ultratech:helium_feedstock_cartridge"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/chlorination_distillation_column",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/chlorination_distillation_column"
+    },
+    "facing=south": {
+      "model": "ultratech:block/chlorination_distillation_column",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/chlorination_distillation_column",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 400,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:precision_metal_blank"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:laser_crystal"
+      }
+    }
+  ],
+  "integration_link": "optics_precision",
+  "machine": "laser_cladding_machine",
+  "processing_time": 300,
+  "research_cost": 2200,
+  "results": [
+    {
+      "item": "ultratech:laser_clad_component"
+    }
+  ],
+  "unlock_stage": 22
+}

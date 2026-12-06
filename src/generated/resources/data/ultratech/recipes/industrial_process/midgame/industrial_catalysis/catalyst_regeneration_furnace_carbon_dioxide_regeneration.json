@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 250,
+  "fluid_inputs": [
+    {
+      "amount": 100,
+      "fluid": "ultratech:high_purity_carbon_dioxide"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:spent_catalyst"
+      }
+    }
+  ],
+  "integration_link": "gas_catalyst",
+  "machine": "catalyst_regeneration_furnace",
+  "processing_time": 280,
+  "research_cost": 1700,
+  "results": [
+    {
+      "item": "ultratech:regenerated_catalyst"
+    }
+  ],
+  "unlock_stage": 17
+}

@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 450,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:superconducting_film"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:nano_alumina_powder"
+      }
+    }
+  ],
+  "machine": "josephson_junction_fabrication_system",
+  "processing_time": 360,
+  "results": [
+    {
+      "item": "ultratech:josephson_junction"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 300,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:deep_bore_precision_shaft"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:mirror_metal_part"
+      }
+    }
+  ],
+  "machine": "ultra_precision_lathe",
+  "processing_time": 340,
+  "results": [
+    {
+      "item": "ultratech:ultra_precision_rotor"
+    }
+  ]
+}

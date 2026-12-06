@@ -1,0 +1,11 @@
+{
+  "type": "ultratech:lunar",
+  "generator": {
+    "type": "ultratech:lunar",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "ultratech:moon_plains"
+    },
+    "salt": 20260702
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/industrial_loom",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/industrial_loom"
+    },
+    "facing=south": {
+      "model": "ultratech:block/industrial_loom",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/industrial_loom",
+      "y": 270
+    }
+  }
+}

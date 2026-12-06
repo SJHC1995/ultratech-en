@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 46,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:silicon_trichlorosilane"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:industrial_silicon"
+      }
+    }
+  ],
+  "machine": "silicon_polysilicon_reactor",
+  "processing_time": 260,
+  "results": [
+    {
+      "item": "ultratech:polysilicon"
+    }
+  ]
+}

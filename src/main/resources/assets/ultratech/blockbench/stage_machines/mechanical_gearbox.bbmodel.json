@@ -1,0 +1,33 @@
+{
+  "name": "Mechanical Gearbox",
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "free"
+  },
+  "model_identifier": "ultratech:mechanical_gearbox",
+  "industrial_design_brief": {
+    "scale": "single block footprint, oversized industrial silhouette",
+    "dimensions_px": {
+      "width": 16,
+      "height": 16,
+      "depth": 16
+    },
+    "rotational_symmetry": "C2",
+    "realism_notes": "interlocked brass gears in riveted casing",
+    "mandatory_details": [
+      "service skid/base rails",
+      "maintenance hatch",
+      "bolted panel seams",
+      "pipes or busbars",
+      "stage-appropriate core mechanism",
+      "wear/grime on metal texture"
+    ],
+    "family": "primitive",
+    "stage": 4
+  },
+  "colors": [
+    "#B88738",
+    "#56524A"
+  ],
+  "elements_count": 12
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "ultratech:item/steel_precision_hydraulic_oil_fluid_container"
+  }
+}

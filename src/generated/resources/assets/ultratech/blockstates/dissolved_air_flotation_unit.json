@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/dissolved_air_flotation_unit",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/dissolved_air_flotation_unit"
+    },
+    "facing=south": {
+      "model": "ultratech:block/dissolved_air_flotation_unit",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/dissolved_air_flotation_unit",
+      "y": 270
+    }
+  }
+}

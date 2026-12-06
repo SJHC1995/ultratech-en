@@ -1,0 +1,31 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 420,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:photoresist_solution"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:ultra_flat_wafer"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:electron_resist"
+      }
+    }
+  ],
+  "machine": "electron_beam_lithography_machine",
+  "processing_time": 420,
+  "results": [
+    {
+      "item": "ultratech:nano_patterned_wafer"
+    }
+  ]
+}

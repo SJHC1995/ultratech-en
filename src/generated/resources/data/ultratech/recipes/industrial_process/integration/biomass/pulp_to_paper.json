@@ -1,0 +1,23 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 40,
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "ultratech:biomass_pulp"
+      }
+    }
+  ],
+  "integration_link": "biomass_pulp",
+  "machine": "paper_headbox",
+  "processing_time": 120,
+  "research_cost": 1200,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:wet_paper_web"
+    }
+  ],
+  "unlock_stage": 12
+}

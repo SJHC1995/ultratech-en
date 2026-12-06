@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 42,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:aluminum_hydroxide_precipitate"
+      }
+    }
+  ],
+  "machine": "aluminum_rotary_kiln",
+  "processing_time": 240,
+  "results": [
+    {
+      "item": "ultratech:alumina"
+    }
+  ]
+}

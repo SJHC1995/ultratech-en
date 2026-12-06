@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "item": "ultratech:chromium_plate"
+    },
+    "R": {
+      "item": "ultratech:chromium_ring"
+    },
+    "S": {
+      "item": "ultratech:chromium_screw"
+    }
+  },
+  "pattern": [
+    "PSP",
+    "R R",
+    "PSP"
+  ],
+  "result": {
+    "count": 4,
+    "item": "ultratech:chromium_casing"
+  },
+  "show_notification": true
+}

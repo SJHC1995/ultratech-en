@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "E": {
+      "item": "ultratech:etching_solution"
+    },
+    "S": {
+      "item": "ultratech:ultimate_cpu"
+    },
+    "W": {
+      "item": "ultratech:gold_wire"
+    }
+  },
+  "pattern": [
+    " W ",
+    "ESE",
+    " W "
+  ],
+  "result": {
+    "count": 6,
+    "item": "ultratech:singularity_blank_wafer"
+  },
+  "show_notification": true
+}

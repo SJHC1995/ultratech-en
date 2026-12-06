@@ -1,0 +1,20 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 34,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:zinc_sulfate_solution"
+    }
+  ],
+  "machine": "zinc_purification_tank",
+  "processing_time": 140,
+  "results": [
+    {
+      "item": "ultratech:purified_zinc_liquor"
+    },
+    {
+      "item": "ultratech:cadmium_byproduct"
+    }
+  ]
+}

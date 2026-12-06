@@ -1,0 +1,113 @@
+{
+  "parent": "ultratech:agriculture/precision_oil",
+  "criteria": {
+    "biodiesel": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:palm_biodiesel"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "bioplastic": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:bioplastic_part"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "lubricant": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:precision_lubricant"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "nylon": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:nylon_11_pellet"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "rope": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:sisal_rope"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "rubber": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:industrial_rubber"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.agriculture.all_plants.description"
+    },
+    "frame": "challenge",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:precision_lubricant"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.agriculture.all_plants.title"
+    }
+  },
+  "requirements": [
+    [
+      "bioplastic"
+    ],
+    [
+      "rubber"
+    ],
+    [
+      "biodiesel"
+    ],
+    [
+      "nylon"
+    ],
+    [
+      "rope"
+    ],
+    [
+      "lubricant"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

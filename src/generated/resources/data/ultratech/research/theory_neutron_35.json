@@ -1,0 +1,38 @@
+{
+  "branch_slot": 1,
+  "completion_archive": [
+    "research.ultratech.theory_neutron_35.complete",
+    "research.ultratech.theory_neutron_35.archive"
+  ],
+  "completion_key": "research.ultratech.theory_neutron_35.complete",
+  "compute_cost": 768000000000000000,
+  "intro_key": "research.ultratech.theory_neutron_35.intro",
+  "introduction": [
+    "research.ultratech.theory_neutron_35.intro",
+    "research.ultratech.theory_neutron_35.intro_detail"
+  ],
+  "kind": "key_branch",
+  "minimum_compute_per_tick": 128000000000000,
+  "prerequisites": [
+    "breeder_reactor",
+    "theory_neutron_34"
+  ],
+  "preview_item": "ultratech:breeder_reactor",
+  "quote_key": "research.ultratech.theory_neutron_35.quote",
+  "required_mods": [],
+  "research_id": "theory_neutron_35",
+  "research_points": {
+    "base": 1000,
+    "factor": 57,
+    "total": 161280000
+  },
+  "research_points_formula": "1000 * 57",
+  "researchable": true,
+  "stage": 18,
+  "stage_machine": false,
+  "technology_level": "10.1",
+  "theory": true,
+  "tier": "tier_3-0",
+  "title_key": "research.ultratech.theory_neutron_35.title",
+  "unlock_recipes": []
+}

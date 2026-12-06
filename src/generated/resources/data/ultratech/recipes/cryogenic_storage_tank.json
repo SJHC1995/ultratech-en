@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:elite_cpu"
+    },
+    "F": {
+      "item": "ultratech:steel_pressure_vessel"
+    },
+    "G": {
+      "item": "ultratech:titanium_gear"
+    },
+    "I": {
+      "item": "ultratech:cryogenic_insulation_panel"
+    },
+    "P": {
+      "item": "ultratech:titanium_plate"
+    },
+    "R": {
+      "item": "ultratech:research_data_stage_19"
+    }
+  },
+  "pattern": [
+    "PIP",
+    "GCG",
+    "PRF"
+  ],
+  "result": {
+    "item": "ultratech:cryogenic_storage_tank"
+  },
+  "show_notification": true
+}

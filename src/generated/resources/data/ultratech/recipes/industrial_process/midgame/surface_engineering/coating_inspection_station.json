@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 50,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:induction_hardened_component"
+      }
+    }
+  ],
+  "machine": "coating_inspection_station",
+  "processing_time": 120,
+  "results": [
+    {
+      "item": "ultratech:coating_quality_report"
+    }
+  ]
+}

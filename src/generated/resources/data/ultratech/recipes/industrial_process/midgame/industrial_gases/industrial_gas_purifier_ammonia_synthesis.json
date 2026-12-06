@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 100,
+  "fluid_inputs": [
+    {
+      "amount": 150,
+      "fluid": "ultratech:high_purity_nitrogen"
+    },
+    {
+      "amount": 450,
+      "fluid": "ultratech:high_purity_hydrogen"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 300,
+      "fluid": "ultratech:ammonia"
+    }
+  ],
+  "integration_link": "gas_catalyst",
+  "machine": "industrial_gas_purifier",
+  "processing_time": 180,
+  "research_cost": 1700,
+  "unlock_stage": 17
+}

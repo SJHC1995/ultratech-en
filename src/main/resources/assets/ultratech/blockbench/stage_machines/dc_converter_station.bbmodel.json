@@ -1,0 +1,33 @@
+{
+  "name": "DC Converter Station",
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "free"
+  },
+  "model_identifier": "ultratech:dc_converter_station",
+  "industrial_design_brief": {
+    "scale": "single block footprint, oversized industrial silhouette",
+    "dimensions_px": {
+      "width": 20,
+      "height": 22,
+      "depth": 20
+    },
+    "rotational_symmetry": "C2",
+    "realism_notes": "rectifier columns, bus bars, red polarity core",
+    "mandatory_details": [
+      "service skid/base rails",
+      "maintenance hatch",
+      "bolted panel seams",
+      "pipes or busbars",
+      "stage-appropriate core mechanism",
+      "wear/grime on metal texture"
+    ],
+    "family": "electric",
+    "stage": 13
+  },
+  "colors": [
+    "#7A828C",
+    "#F04444"
+  ],
+  "elements_count": 18
+}

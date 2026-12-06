@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "ultratech:block/scanner_terminal",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "ultratech:block/scanner_terminal",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "ultratech:block/scanner_terminal",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/scanner_terminal",
+      "y": 270
+    }
+  }
+}

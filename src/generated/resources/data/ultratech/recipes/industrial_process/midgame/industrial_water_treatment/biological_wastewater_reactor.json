@@ -1,0 +1,31 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 120,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:flotation_effluent"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 220,
+      "fluid": "ultratech:biologically_treated_water"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:biological_nutrient_salt"
+      }
+    }
+  ],
+  "machine": "biological_wastewater_reactor",
+  "processing_time": 300,
+  "results": [
+    {
+      "item": "ultratech:water_treatment_sludge"
+    }
+  ]
+}

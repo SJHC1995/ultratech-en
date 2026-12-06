@@ -1,0 +1,31 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 12,
+  "fluid_inputs": [
+    {
+      "amount": 1000,
+      "fluid": "ultratech:liquid_nitrogen"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 1000,
+      "fluid": "ultratech:liquid_nitrogen"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:liquid_nitrogen_tank"
+      }
+    }
+  ],
+  "machine": "cryogenic_storage_tank",
+  "processing_time": 40,
+  "results": [
+    {
+      "item": "ultratech:liquid_nitrogen_tank"
+    }
+  ]
+}

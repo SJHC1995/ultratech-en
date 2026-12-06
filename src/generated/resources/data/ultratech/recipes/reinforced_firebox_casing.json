@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:reinforced_firebox_component"
+    },
+    "F": {
+      "item": "ultratech:reinforced_mechanical_frame"
+    },
+    "M": {
+      "item": "ultratech:steel_ingot"
+    }
+  },
+  "pattern": [
+    "MCM",
+    "CFC",
+    "MCM"
+  ],
+  "result": {
+    "item": "ultratech:reinforced_firebox_casing"
+  },
+  "show_notification": true
+}

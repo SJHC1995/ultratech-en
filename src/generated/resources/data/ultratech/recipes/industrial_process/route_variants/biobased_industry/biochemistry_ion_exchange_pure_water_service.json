@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 200,
+  "fluid_inputs": [
+    {
+      "amount": 100,
+      "fluid": "ultratech:high_purity_water"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:clarified_fermentation_liquor"
+      }
+    }
+  ],
+  "integration_route": "biobased_industry",
+  "machine": "biochemical_ion_exchange_column",
+  "minimum_flops": 32,
+  "processing_time": 133,
+  "results": [
+    {
+      "item": "ultratech:purified_biochemical_product"
+    }
+  ],
+  "unlock_stage": 12
+}

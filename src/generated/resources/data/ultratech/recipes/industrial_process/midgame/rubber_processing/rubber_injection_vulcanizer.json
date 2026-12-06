@@ -1,0 +1,20 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 250,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:final_mix_rubber"
+      }
+    }
+  ],
+  "machine": "rubber_injection_vulcanizer",
+  "processing_time": 280,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:precision_rubber_part"
+    }
+  ]
+}

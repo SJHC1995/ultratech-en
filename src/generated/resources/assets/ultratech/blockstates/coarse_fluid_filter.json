@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/coarse_fluid_filter",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/coarse_fluid_filter"
+    },
+    "facing=south": {
+      "model": "ultratech:block/coarse_fluid_filter",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/coarse_fluid_filter",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 150,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:pneumatic_dewatered_air"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 240,
+      "fluid": "ultratech:pneumatic_refrigerated_dry_air"
+    }
+  ],
+  "machine": "refrigerated_air_dryer",
+  "processing_time": 180
+}

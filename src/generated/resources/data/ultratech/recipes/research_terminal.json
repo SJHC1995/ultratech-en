@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:basic_cpu"
+    },
+    "D": {
+      "item": "ultratech:relay_logic_controller"
+    },
+    "G": {
+      "item": "ultratech:led_panel"
+    },
+    "H": {
+      "item": "ultratech:copper_heat_sink"
+    },
+    "S": {
+      "item": "ultratech:iron_plate"
+    }
+  },
+  "pattern": [
+    "SGS",
+    "CDC",
+    "SHS"
+  ],
+  "result": {
+    "item": "ultratech:research_terminal"
+  },
+  "show_notification": true
+}

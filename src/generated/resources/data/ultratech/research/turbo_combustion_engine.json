@@ -1,0 +1,41 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.turbo_combustion_engine.complete",
+    "research.ultratech.turbo_combustion_engine.archive"
+  ],
+  "completion_key": "research.ultratech.turbo_combustion_engine.complete",
+  "compute_cost": 1536000000000000,
+  "intro_key": "research.ultratech.turbo_combustion_engine.intro",
+  "introduction": [
+    "research.ultratech.turbo_combustion_engine.intro",
+    "research.ultratech.turbo_combustion_engine.intro_detail"
+  ],
+  "kind": "mainline",
+  "minimum_compute_per_tick": 128000000000,
+  "prerequisites": [
+    "stage:9",
+    "theory_chem_17",
+    "theory_aero_18"
+  ],
+  "preview_item": "ultratech:turbo_combustion_engine",
+  "quote_key": "research.ultratech.turbo_combustion_engine.quote",
+  "required_mods": [],
+  "research_id": "turbo_combustion_engine",
+  "research_points": {
+    "base": 1000,
+    "factor": 33,
+    "total": 5760000
+  },
+  "research_points_formula": "1000 * 33",
+  "researchable": true,
+  "stage": 10,
+  "stage_machine": true,
+  "technology_level": "6.1",
+  "theory": false,
+  "tier": "tier_2-0",
+  "title_key": "research.ultratech.turbo_combustion_engine.title",
+  "unlock_recipes": [
+    "ultratech:turbo_combustion_engine"
+  ]
+}

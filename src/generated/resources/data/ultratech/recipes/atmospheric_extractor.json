@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "ultratech:basic_circuit"
+    },
+    "C": {
+      "tag": "ultratech:future/casings/nickel_superalloy"
+    },
+    "H": {
+      "tag": "ultratech:future/pipes/high"
+    },
+    "P": {
+      "tag": "ultratech:future/plates/nickel_superalloy"
+    },
+    "S": {
+      "tag": "ultratech:future/seals/high"
+    }
+  },
+  "pattern": [
+    "PHP",
+    "SCS",
+    "PBP"
+  ],
+  "result": {
+    "item": "ultratech:atmospheric_extractor"
+  },
+  "show_notification": true
+}

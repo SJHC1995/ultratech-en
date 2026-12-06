@@ -1,0 +1,20 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 40,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:palm_kernel_expeller"
+      }
+    }
+  ],
+  "machine": "palm_feed_pelletizer",
+  "processing_time": 100,
+  "results": [
+    {
+      "count": 3,
+      "item": "ultratech:feed_pellet"
+    }
+  ]
+}

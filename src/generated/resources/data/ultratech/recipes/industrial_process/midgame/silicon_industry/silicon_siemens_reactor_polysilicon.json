@@ -1,0 +1,21 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 600,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:silicon_trichlorosilane"
+    },
+    {
+      "amount": 100,
+      "fluid": "ultratech:high_purity_hydrogen"
+    }
+  ],
+  "machine": "silicon_siemens_reactor",
+  "processing_time": 360,
+  "results": [
+    {
+      "item": "ultratech:polysilicon_rod"
+    }
+  ]
+}

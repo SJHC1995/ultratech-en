@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 300,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:metallurgical_grade_silicon"
+      }
+    }
+  ],
+  "machine": "silicon_fluidized_bed_reactor",
+  "processing_time": 260,
+  "results": [
+    {
+      "item": "ultratech:silicon_process_powder"
+    }
+  ]
+}

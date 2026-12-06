@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/void_energy_siphon",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/void_energy_siphon"
+    },
+    "facing=south": {
+      "model": "ultratech:block/void_energy_siphon",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/void_energy_siphon",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "criteria": {
+    "probe": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:planetary_probe"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.space.first_probe.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:planetary_probe"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.space.first_probe.title"
+    }
+  },
+  "requirements": [
+    [
+      "probe"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,40 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 60,
+  "fluid_inputs": [
+    {
+      "amount": 100,
+      "fluid": "ultratech:ammonia"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:catalyst_impregnation_liquor"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:finished_catalyst_carrier"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:metal_salt"
+      }
+    }
+  ],
+  "integration_link": "gas_catalyst",
+  "machine": "active_component_impregnation_machine",
+  "processing_time": 200,
+  "research_cost": 1700,
+  "results": [
+    {
+      "item": "ultratech:impregnated_catalyst"
+    }
+  ],
+  "unlock_stage": 17
+}

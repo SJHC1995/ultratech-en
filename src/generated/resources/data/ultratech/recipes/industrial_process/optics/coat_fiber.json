@@ -1,0 +1,26 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 120,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:fiber_coating_resin"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "ultratech:bare_optical_fiber"
+      }
+    }
+  ],
+  "machine": "fiber_coating_curing_machine",
+  "processing_time": 220,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:coated_optical_fiber"
+    }
+  ]
+}

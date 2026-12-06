@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 20,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:alkali_liquor"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:exploded_stalk"
+      }
+    }
+  ],
+  "machine": "alkali_treatment_tank",
+  "processing_time": 180,
+  "results": [
+    {
+      "item": "ultratech:cellulose_slurry"
+    },
+    {
+      "item": "ultratech:lignin"
+    }
+  ]
+}

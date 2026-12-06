@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/strange_matter_cultivation_ring",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/strange_matter_cultivation_ring"
+    },
+    "facing=south": {
+      "model": "ultratech:block/strange_matter_cultivation_ring",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/strange_matter_cultivation_ring",
+      "y": 270
+    }
+  }
+}

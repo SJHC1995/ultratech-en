@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 150,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:formed_optical_glass_blank"
+      }
+    }
+  ],
+  "machine": "glass_annealing_furnace",
+  "processing_time": 260,
+  "results": [
+    {
+      "item": "ultratech:annealed_optical_glass_blank"
+    }
+  ]
+}

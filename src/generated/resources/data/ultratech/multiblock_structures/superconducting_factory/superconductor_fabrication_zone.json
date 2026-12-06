@@ -1,0 +1,2700 @@
+{
+  "blocks": [
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -5,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -5,
+      "y": 0,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -5,
+      "y": 0,
+      "z": 2
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -5,
+      "y": 0,
+      "z": 3
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -5,
+      "y": 0,
+      "z": 4
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -5,
+      "y": 0,
+      "z": 5
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -5,
+      "y": 0,
+      "z": 6
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -5,
+      "y": 0,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -5,
+      "y": 1,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -5,
+      "y": 1,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -5,
+      "y": 1,
+      "z": 2
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -5,
+      "y": 1,
+      "z": 3
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -5,
+      "y": 1,
+      "z": 4
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -5,
+      "y": 1,
+      "z": 5
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -5,
+      "y": 1,
+      "z": 6
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -5,
+      "y": 1,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -5,
+      "y": 2,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -5,
+      "y": 2,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -5,
+      "y": 2,
+      "z": 2
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -5,
+      "y": 2,
+      "z": 3
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -5,
+      "y": 2,
+      "z": 4
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -5,
+      "y": 2,
+      "z": 5
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -5,
+      "y": 2,
+      "z": 6
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -5,
+      "y": 2,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -5,
+      "y": 3,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -5,
+      "y": 3,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -5,
+      "y": 3,
+      "z": 2
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -5,
+      "y": 3,
+      "z": 3
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -5,
+      "y": 3,
+      "z": 4
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -5,
+      "y": 3,
+      "z": 5
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -5,
+      "y": 3,
+      "z": 6
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -5,
+      "y": 3,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -5,
+      "y": 4,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -5,
+      "y": 4,
+      "z": 1
+    },
+    {
+      "type": "component",
+      "component": "machine_vent",
+      "tier": "singularity",
+      "x": -5,
+      "y": 4,
+      "z": 2
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -5,
+      "y": 4,
+      "z": 3
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -5,
+      "y": 4,
+      "z": 4
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -5,
+      "y": 4,
+      "z": 5
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -5,
+      "y": 4,
+      "z": 6
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -5,
+      "y": 4,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -5,
+      "y": 5,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -5,
+      "y": 5,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -5,
+      "y": 5,
+      "z": 2
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -5,
+      "y": 5,
+      "z": 3
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -5,
+      "y": 5,
+      "z": 4
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -5,
+      "y": 5,
+      "z": 5
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -5,
+      "y": 5,
+      "z": 6
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -5,
+      "y": 5,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -4,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -4,
+      "y": 0,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -4,
+      "y": 0,
+      "z": 2
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -4,
+      "y": 0,
+      "z": 3
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -4,
+      "y": 0,
+      "z": 4
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -4,
+      "y": 0,
+      "z": 5
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -4,
+      "y": 0,
+      "z": 6
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -4,
+      "y": 0,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -4,
+      "y": 1,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -4,
+      "y": 1,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -4,
+      "y": 2,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -4,
+      "y": 2,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -4,
+      "y": 3,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -4,
+      "y": 3,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -4,
+      "y": 4,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -4,
+      "y": 4,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -4,
+      "y": 5,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -4,
+      "y": 5,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -4,
+      "y": 5,
+      "z": 2
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -4,
+      "y": 5,
+      "z": 3
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -4,
+      "y": 5,
+      "z": 4
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -4,
+      "y": 5,
+      "z": 5
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -4,
+      "y": 5,
+      "z": 6
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -4,
+      "y": 5,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -3,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -3,
+      "y": 0,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -3,
+      "y": 0,
+      "z": 2
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -3,
+      "y": 0,
+      "z": 3
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -3,
+      "y": 0,
+      "z": 4
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -3,
+      "y": 0,
+      "z": 5
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -3,
+      "y": 0,
+      "z": 6
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -3,
+      "y": 0,
+      "z": 7
+    },
+    {
+      "type": "port",
+      "port": "item_input",
+      "tier": "singularity",
+      "x": -3,
+      "y": 1,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -3,
+      "y": 1,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -3,
+      "y": 2,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -3,
+      "y": 2,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -3,
+      "y": 3,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -3,
+      "y": 3,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -3,
+      "y": 4,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -3,
+      "y": 4,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -3,
+      "y": 5,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -3,
+      "y": 5,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -3,
+      "y": 5,
+      "z": 2
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -3,
+      "y": 5,
+      "z": 3
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -3,
+      "y": 5,
+      "z": 4
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -3,
+      "y": 5,
+      "z": 5
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -3,
+      "y": 5,
+      "z": 6
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -3,
+      "y": 5,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -2,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -2,
+      "y": 0,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -2,
+      "y": 0,
+      "z": 2
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -2,
+      "y": 0,
+      "z": 3
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -2,
+      "y": 0,
+      "z": 4
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -2,
+      "y": 0,
+      "z": 5
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -2,
+      "y": 0,
+      "z": 6
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -2,
+      "y": 0,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -2,
+      "y": 1,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -2,
+      "y": 1,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -2,
+      "y": 2,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -2,
+      "y": 2,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -2,
+      "y": 3,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -2,
+      "y": 3,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -2,
+      "y": 4,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -2,
+      "y": 4,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -2,
+      "y": 5,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -2,
+      "y": 5,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -2,
+      "y": 5,
+      "z": 2
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -2,
+      "y": 5,
+      "z": 3
+    },
+    {
+      "type": "component",
+      "component": "machine_circuitry",
+      "tier": "singularity",
+      "x": -2,
+      "y": 5,
+      "z": 4
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -2,
+      "y": 5,
+      "z": 5
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -2,
+      "y": 5,
+      "z": 6
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -2,
+      "y": 5,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -1,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -1,
+      "y": 0,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -1,
+      "y": 0,
+      "z": 2
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -1,
+      "y": 0,
+      "z": 3
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -1,
+      "y": 0,
+      "z": 4
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -1,
+      "y": 0,
+      "z": 5
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -1,
+      "y": 0,
+      "z": 6
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -1,
+      "y": 0,
+      "z": 7
+    },
+    {
+      "type": "port",
+      "port": "fluid_input",
+      "tier": "singularity",
+      "x": -1,
+      "y": 1,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -1,
+      "y": 1,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -1,
+      "y": 2,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -1,
+      "y": 2,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -1,
+      "y": 3,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -1,
+      "y": 3,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -1,
+      "y": 4,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -1,
+      "y": 4,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -1,
+      "y": 5,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -1,
+      "y": 5,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -1,
+      "y": 5,
+      "z": 2
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -1,
+      "y": 5,
+      "z": 3
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -1,
+      "y": 5,
+      "z": 4
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -1,
+      "y": 5,
+      "z": 5
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -1,
+      "y": 5,
+      "z": 6
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": -1,
+      "y": 5,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 0,
+      "y": 0,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 0,
+      "y": 0,
+      "z": 2
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 0,
+      "y": 0,
+      "z": 3
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 0,
+      "y": 0,
+      "z": 4
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 0,
+      "y": 0,
+      "z": 5
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 0,
+      "y": 0,
+      "z": 6
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 0,
+      "y": 0,
+      "z": 7
+    },
+    {
+      "type": "controller",
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 0,
+      "y": 1,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 0,
+      "y": 2,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 0,
+      "y": 2,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 0,
+      "y": 3,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 0,
+      "y": 3,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 0,
+      "y": 4,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 0,
+      "y": 4,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 0,
+      "y": 5,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 0,
+      "y": 5,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 0,
+      "y": 5,
+      "z": 2
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 0,
+      "y": 5,
+      "z": 3
+    },
+    {
+      "type": "component",
+      "component": "machine_circuitry",
+      "tier": "singularity",
+      "x": 0,
+      "y": 5,
+      "z": 4
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 0,
+      "y": 5,
+      "z": 5
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 0,
+      "y": 5,
+      "z": 6
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 0,
+      "y": 5,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 1,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 1,
+      "y": 0,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 1,
+      "y": 0,
+      "z": 2
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 1,
+      "y": 0,
+      "z": 3
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 1,
+      "y": 0,
+      "z": 4
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 1,
+      "y": 0,
+      "z": 5
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 1,
+      "y": 0,
+      "z": 6
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 1,
+      "y": 0,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 1,
+      "y": 1,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 1,
+      "y": 1,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 1,
+      "y": 2,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 1,
+      "y": 2,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 1,
+      "y": 3,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 1,
+      "y": 3,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 1,
+      "y": 4,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 1,
+      "y": 4,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 1,
+      "y": 5,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 1,
+      "y": 5,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 1,
+      "y": 5,
+      "z": 2
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 1,
+      "y": 5,
+      "z": 3
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 1,
+      "y": 5,
+      "z": 4
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 1,
+      "y": 5,
+      "z": 5
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 1,
+      "y": 5,
+      "z": 6
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 1,
+      "y": 5,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 2,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 2,
+      "y": 0,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 2,
+      "y": 0,
+      "z": 2
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 2,
+      "y": 0,
+      "z": 3
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 2,
+      "y": 0,
+      "z": 4
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 2,
+      "y": 0,
+      "z": 5
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 2,
+      "y": 0,
+      "z": 6
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 2,
+      "y": 0,
+      "z": 7
+    },
+    {
+      "type": "port",
+      "port": "item_output",
+      "tier": "singularity",
+      "x": 2,
+      "y": 1,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 2,
+      "y": 1,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 2,
+      "y": 2,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 2,
+      "y": 2,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 2,
+      "y": 3,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 2,
+      "y": 3,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 2,
+      "y": 4,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 2,
+      "y": 4,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 2,
+      "y": 5,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 2,
+      "y": 5,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 2,
+      "y": 5,
+      "z": 2
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 2,
+      "y": 5,
+      "z": 3
+    },
+    {
+      "type": "component",
+      "component": "machine_circuitry",
+      "tier": "singularity",
+      "x": 2,
+      "y": 5,
+      "z": 4
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 2,
+      "y": 5,
+      "z": 5
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 2,
+      "y": 5,
+      "z": 6
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 2,
+      "y": 5,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 3,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 3,
+      "y": 0,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 3,
+      "y": 0,
+      "z": 2
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 3,
+      "y": 0,
+      "z": 3
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 3,
+      "y": 0,
+      "z": 4
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 3,
+      "y": 0,
+      "z": 5
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 3,
+      "y": 0,
+      "z": 6
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 3,
+      "y": 0,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 3,
+      "y": 1,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 3,
+      "y": 1,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 3,
+      "y": 2,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 3,
+      "y": 2,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 3,
+      "y": 3,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 3,
+      "y": 3,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 3,
+      "y": 4,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 3,
+      "y": 4,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 3,
+      "y": 5,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 3,
+      "y": 5,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 3,
+      "y": 5,
+      "z": 2
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 3,
+      "y": 5,
+      "z": 3
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 3,
+      "y": 5,
+      "z": 4
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 3,
+      "y": 5,
+      "z": 5
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 3,
+      "y": 5,
+      "z": 6
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 3,
+      "y": 5,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 4,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 4,
+      "y": 0,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 4,
+      "y": 0,
+      "z": 2
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 4,
+      "y": 0,
+      "z": 3
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 4,
+      "y": 0,
+      "z": 4
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 4,
+      "y": 0,
+      "z": 5
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 4,
+      "y": 0,
+      "z": 6
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 4,
+      "y": 0,
+      "z": 7
+    },
+    {
+      "type": "port",
+      "port": "energy_input",
+      "tier": "singularity",
+      "x": 4,
+      "y": 1,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 4,
+      "y": 1,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 4,
+      "y": 2,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 4,
+      "y": 2,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 4,
+      "y": 3,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 4,
+      "y": 3,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 4,
+      "y": 4,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 4,
+      "y": 4,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 4,
+      "y": 5,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 4,
+      "y": 5,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 4,
+      "y": 5,
+      "z": 2
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 4,
+      "y": 5,
+      "z": 3
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 4,
+      "y": 5,
+      "z": 4
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 4,
+      "y": 5,
+      "z": 5
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 4,
+      "y": 5,
+      "z": 6
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 4,
+      "y": 5,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 5,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 5,
+      "y": 0,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 5,
+      "y": 0,
+      "z": 2
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 5,
+      "y": 0,
+      "z": 3
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 5,
+      "y": 0,
+      "z": 4
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 5,
+      "y": 0,
+      "z": 5
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 5,
+      "y": 0,
+      "z": 6
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 5,
+      "y": 0,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 5,
+      "y": 1,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 5,
+      "y": 1,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 5,
+      "y": 2,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 5,
+      "y": 2,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 5,
+      "y": 3,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 5,
+      "y": 3,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 5,
+      "y": 4,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 5,
+      "y": 4,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 5,
+      "y": 5,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 5,
+      "y": 5,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 5,
+      "y": 5,
+      "z": 2
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 5,
+      "y": 5,
+      "z": 3
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 5,
+      "y": 5,
+      "z": 4
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 5,
+      "y": 5,
+      "z": 5
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 5,
+      "y": 5,
+      "z": 6
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 5,
+      "y": 5,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 6,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 6,
+      "y": 0,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 6,
+      "y": 0,
+      "z": 2
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 6,
+      "y": 0,
+      "z": 3
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 6,
+      "y": 0,
+      "z": 4
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 6,
+      "y": 0,
+      "z": 5
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 6,
+      "y": 0,
+      "z": 6
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 6,
+      "y": 0,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 6,
+      "y": 1,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 6,
+      "y": 1,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 6,
+      "y": 1,
+      "z": 2
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 6,
+      "y": 1,
+      "z": 3
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 6,
+      "y": 1,
+      "z": 4
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 6,
+      "y": 1,
+      "z": 5
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 6,
+      "y": 1,
+      "z": 6
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 6,
+      "y": 1,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 6,
+      "y": 2,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 6,
+      "y": 2,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 6,
+      "y": 2,
+      "z": 2
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 6,
+      "y": 2,
+      "z": 3
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 6,
+      "y": 2,
+      "z": 4
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 6,
+      "y": 2,
+      "z": 5
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 6,
+      "y": 2,
+      "z": 6
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 6,
+      "y": 2,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 6,
+      "y": 3,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 6,
+      "y": 3,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 6,
+      "y": 3,
+      "z": 2
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 6,
+      "y": 3,
+      "z": 3
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 6,
+      "y": 3,
+      "z": 4
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 6,
+      "y": 3,
+      "z": 5
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 6,
+      "y": 3,
+      "z": 6
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 6,
+      "y": 3,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 6,
+      "y": 4,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 6,
+      "y": 4,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 6,
+      "y": 4,
+      "z": 2
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 6,
+      "y": 4,
+      "z": 3
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 6,
+      "y": 4,
+      "z": 4
+    },
+    {
+      "type": "component",
+      "component": "machine_vent",
+      "tier": "singularity",
+      "x": 6,
+      "y": 4,
+      "z": 5
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 6,
+      "y": 4,
+      "z": 6
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 6,
+      "y": 4,
+      "z": 7
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 6,
+      "y": 5,
+      "z": 0
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 6,
+      "y": 5,
+      "z": 1
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 6,
+      "y": 5,
+      "z": 2
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 6,
+      "y": 5,
+      "z": 3
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 6,
+      "y": 5,
+      "z": 4
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 6,
+      "y": 5,
+      "z": 5
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 6,
+      "y": 5,
+      "z": 6
+    },
+    {
+      "type": "casing",
+      "allow_reinforced_casing": true,
+      "tier": "singularity",
+      "x": 6,
+      "y": 5,
+      "z": 7
+    }
+  ],
+  "dimensions": {
+    "depth": 8,
+    "height": 6,
+    "width": 12
+  },
+  "id": "ultratech:superconducting_factory/superconductor_fabrication_zone",
+  "name": "Superconductor Fabrication Zone",
+  "name_zh": "Superconductor Fabrication Zone",
+  "research_stage": 25,
+  "tier": "singularity"
+}

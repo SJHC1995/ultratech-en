@@ -1,0 +1,31 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 90,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "minecraft:water"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:ceramic_slurry"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:kaolin_ceramic_powder"
+      }
+    }
+  ],
+  "machine": "ceramic_batch_mixer",
+  "processing_time": 180,
+  "results": [
+    {
+      "item": "ultratech:mixed_ceramic_powder"
+    }
+  ]
+}

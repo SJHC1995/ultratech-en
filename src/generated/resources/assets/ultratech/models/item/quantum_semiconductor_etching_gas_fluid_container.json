@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "ultratech:item/quantum_semiconductor_etching_gas_fluid_container"
+  }
+}

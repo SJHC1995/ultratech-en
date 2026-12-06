@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/faster_than_light_particle_accelerator",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/faster_than_light_particle_accelerator"
+    },
+    "facing=south": {
+      "model": "ultratech:block/faster_than_light_particle_accelerator",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/faster_than_light_particle_accelerator",
+      "y": 270
+    }
+  }
+}

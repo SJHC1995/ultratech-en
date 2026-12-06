@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": {
+      "item": "ultratech:reinforced_mechanical_frame"
+    },
+    "M": {
+      "item": "ultratech:steel_ingot"
+    }
+  },
+  "pattern": [
+    "MMM",
+    "F F",
+    "MMM"
+  ],
+  "result": {
+    "item": "ultratech:reinforced_thermal_dissipation_component"
+  },
+  "show_notification": true
+}

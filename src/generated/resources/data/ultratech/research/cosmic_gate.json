@@ -1,0 +1,41 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.cosmic_gate.complete",
+    "research.ultratech.cosmic_gate.archive"
+  ],
+  "completion_key": "research.ultratech.cosmic_gate.complete",
+  "compute_cost": 3072000000000000000000000,
+  "intro_key": "research.ultratech.cosmic_gate.intro",
+  "introduction": [
+    "research.ultratech.cosmic_gate.intro",
+    "research.ultratech.cosmic_gate.intro_detail"
+  ],
+  "kind": "mainline",
+  "minimum_compute_per_tick": 256000000000000000000,
+  "prerequisites": [
+    "stage:29",
+    "theory_curvature_57",
+    "theory_void_58"
+  ],
+  "preview_item": "ultratech:cosmic_gate",
+  "quote_key": "research.ultratech.cosmic_gate.quote",
+  "required_mods": [],
+  "research_id": "cosmic_gate",
+  "research_points": {
+    "base": 1000,
+    "factor": 93,
+    "total": 1073741825
+  },
+  "research_points_formula": "1000 * 93",
+  "researchable": true,
+  "stage": 30,
+  "stage_machine": true,
+  "technology_level": "14.1",
+  "theory": false,
+  "tier": "tier_5-0",
+  "title_key": "research.ultratech.cosmic_gate.title",
+  "unlock_recipes": [
+    "ultratech:cosmic_gate"
+  ]
+}

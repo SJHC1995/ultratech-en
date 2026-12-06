@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 28,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:converter_steel"
+      }
+    }
+  ],
+  "machine": "iron_continuous_caster",
+  "processing_time": 180,
+  "results": [
+    {
+      "item": "ultratech:steel_billet"
+    }
+  ]
+}

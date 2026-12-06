@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/subspace_forge",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/subspace_forge"
+    },
+    "facing=south": {
+      "model": "ultratech:block/subspace_forge",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/subspace_forge",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "ultratech:elite_blank_wafer"
+    },
+    "R": {
+      "item": "ultratech:elite_ram"
+    },
+    "S": {
+      "item": "ultratech:silicon_wafer"
+    },
+    "W": {
+      "item": "ultratech:gold_wire"
+    }
+  },
+  "pattern": [
+    "RBS",
+    "RWR",
+    "RSR"
+  ],
+  "result": {
+    "item": "ultratech:elite_compute_storage"
+  },
+  "show_notification": true
+}

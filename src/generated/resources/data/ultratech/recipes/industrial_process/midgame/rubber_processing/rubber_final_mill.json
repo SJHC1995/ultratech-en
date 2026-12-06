@@ -1,0 +1,32 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 130,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:compounded_rubber"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:vulcanizing_sulfur"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:rubber_accelerator_cz"
+      }
+    }
+  ],
+  "machine": "rubber_final_mill",
+  "processing_time": 200,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:final_mix_rubber"
+    }
+  ]
+}

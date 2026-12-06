@@ -1,0 +1,15 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 60,
+  "machine": "eucalyptus_harvester",
+  "processing_time": 240,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:eucalyptus_log"
+    },
+    {
+      "item": "ultratech:eucalyptus_branch_leaf"
+    }
+  ]
+}

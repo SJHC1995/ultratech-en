@@ -1,0 +1,31 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 16,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "minecraft:water"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:starch_slurry"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:sorghum_grain"
+      }
+    }
+  ],
+  "machine": "starch_separator",
+  "processing_time": 160,
+  "results": [
+    {
+      "item": "ultratech:bran"
+    }
+  ]
+}

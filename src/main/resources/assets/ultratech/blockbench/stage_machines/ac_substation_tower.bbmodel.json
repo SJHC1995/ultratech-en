@@ -1,0 +1,33 @@
+{
+  "name": "AC Substation Tower",
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "free"
+  },
+  "model_identifier": "ultratech:ac_substation_tower",
+  "industrial_design_brief": {
+    "scale": "single block footprint, oversized industrial silhouette",
+    "dimensions_px": {
+      "width": 24,
+      "height": 30,
+      "depth": 24
+    },
+    "rotational_symmetry": "C4",
+    "realism_notes": "open lattice tower with ceramic insulators",
+    "mandatory_details": [
+      "service skid/base rails",
+      "maintenance hatch",
+      "bolted panel seams",
+      "pipes or busbars",
+      "stage-appropriate core mechanism",
+      "wear/grime on metal texture"
+    ],
+    "family": "electric",
+    "stage": 14
+  },
+  "colors": [
+    "#A4AAB2",
+    "#54A8FF"
+  ],
+  "elements_count": 15
+}

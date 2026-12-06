@@ -1,0 +1,22 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 60,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:clean_standard_part"
+      }
+    }
+  ],
+  "machine": "standard_parts_inspection_station",
+  "processing_time": 140,
+  "results": [
+    {
+      "item": "ultratech:certified_standard_part"
+    },
+    {
+      "item": "ultratech:standard_parts_quality_report"
+    }
+  ]
+}

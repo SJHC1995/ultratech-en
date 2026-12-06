@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "ultratech:block/water_flow_sensor"
+    }
+  }
+}

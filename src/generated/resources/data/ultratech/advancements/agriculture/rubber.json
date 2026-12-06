@@ -1,0 +1,38 @@
+{
+  "parent": "ultratech:agriculture/plant_crop",
+  "criteria": {
+    "rubber_fruit": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:rubber_tree_fruit"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.agriculture.rubber.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:rubber_tree_fruit"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.agriculture.rubber.title"
+    }
+  },
+  "requirements": [
+    [
+      "rubber_fruit"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

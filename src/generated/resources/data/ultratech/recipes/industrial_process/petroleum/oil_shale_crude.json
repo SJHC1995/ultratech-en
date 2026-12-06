@@ -1,0 +1,20 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 28,
+  "fluid_results": [
+    {
+      "amount": 350,
+      "fluid": "ultratech:crude_oil"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:oil_shale_chunk"
+      }
+    }
+  ],
+  "machine": "petroleum_oil_gas_separator",
+  "processing_time": 180
+}

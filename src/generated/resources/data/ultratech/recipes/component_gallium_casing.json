@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "item": "ultratech:gallium_plate"
+    },
+    "R": {
+      "item": "ultratech:gallium_ring"
+    },
+    "S": {
+      "item": "ultratech:gallium_screw"
+    }
+  },
+  "pattern": [
+    "PSP",
+    "R R",
+    "PSP"
+  ],
+  "result": {
+    "count": 4,
+    "item": "ultratech:gallium_casing"
+  },
+  "show_notification": true
+}

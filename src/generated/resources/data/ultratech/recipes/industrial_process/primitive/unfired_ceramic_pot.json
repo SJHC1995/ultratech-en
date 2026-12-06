@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 0,
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "ultratech:mixed_mortar_ball"
+      }
+    },
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "minecraft:clay_ball"
+      }
+    }
+  ],
+  "machine": "primitive_mortar_workbench",
+  "processing_time": 100,
+  "results": [
+    {
+      "item": "ultratech:mixed_mortar_hard_ceramic_pot_embryo"
+    }
+  ]
+}

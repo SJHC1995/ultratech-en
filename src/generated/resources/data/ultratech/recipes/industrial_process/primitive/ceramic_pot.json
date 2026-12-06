@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 0,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:mixed_mortar_hard_ceramic_pot_embryo"
+      }
+    }
+  ],
+  "machine": "primitive_kiln",
+  "processing_time": 220,
+  "results": [
+    {
+      "item": "ultratech:mixed_mortar_hard_ceramic_pot"
+    }
+  ]
+}

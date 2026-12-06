@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 22,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:sisal_rope"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:industrial_sisal_cloth"
+      }
+    }
+  ],
+  "machine": "sisal_rope_maker",
+  "processing_time": 170,
+  "results": [
+    {
+      "item": "ultratech:polishing_wheel"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/rubber_compound_mixer",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/rubber_compound_mixer"
+    },
+    "facing=south": {
+      "model": "ultratech:block/rubber_compound_mixer",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/rubber_compound_mixer",
+      "y": 270
+    }
+  }
+}

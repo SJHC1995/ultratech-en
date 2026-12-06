@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 20,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:cathode_copper"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:tin_ingot"
+      }
+    }
+  ],
+  "machine": "copper_bronze_furnace",
+  "processing_time": 180,
+  "results": [
+    {
+      "item": "ultratech:bronze_charge"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "P": {
+      "item": "ultratech:steel_plate"
+    }
+  },
+  "pattern": [
+    "P P",
+    "P P",
+    " P "
+  ],
+  "result": {
+    "count": 8,
+    "item": "ultratech:corrugated_steel_long_flexible_hose"
+  },
+  "show_notification": true
+}

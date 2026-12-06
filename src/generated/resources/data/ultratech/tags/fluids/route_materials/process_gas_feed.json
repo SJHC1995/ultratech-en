@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "ultratech:dry_compressed_air",
+    "ultratech:high_purity_carbon_dioxide"
+  ]
+}

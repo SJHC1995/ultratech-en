@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/jojoba_precision_filter",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/jojoba_precision_filter"
+    },
+    "facing=south": {
+      "model": "ultratech:block/jojoba_precision_filter",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/jojoba_precision_filter",
+      "y": 270
+    }
+  }
+}

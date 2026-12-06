@@ -1,0 +1,33 @@
+{
+  "name": "Fission Reactor",
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "free"
+  },
+  "model_identifier": "ultratech:fission_reactor",
+  "industrial_design_brief": {
+    "scale": "single block footprint, oversized industrial silhouette",
+    "dimensions_px": {
+      "width": 24,
+      "height": 26,
+      "depth": 24
+    },
+    "rotational_symmetry": "C4",
+    "realism_notes": "armored reactor vessel, control rods, hazard glow",
+    "mandatory_details": [
+      "service skid/base rails",
+      "maintenance hatch",
+      "bolted panel seams",
+      "pipes or busbars",
+      "stage-appropriate core mechanism",
+      "wear/grime on metal texture"
+    ],
+    "family": "nuclear",
+    "stage": 17
+  },
+  "colors": [
+    "#3D4B3A",
+    "#9CFF4E"
+  ],
+  "elements_count": 20
+}

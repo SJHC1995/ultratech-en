@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:precision_solar_array"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_thermoelectric_generator": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:thermoelectric_generator"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_thermoelectric_generator",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:precision_solar_array"
+    ]
+  },
+  "sends_telemetry_event": false
+}

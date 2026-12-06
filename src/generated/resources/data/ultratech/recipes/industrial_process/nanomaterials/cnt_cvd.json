@@ -1,0 +1,36 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 400,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:nano_carbon_feedstock"
+    },
+    {
+      "amount": 100,
+      "fluid": "ultratech:liquid_argon"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:carbon_catalyst_substrate"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:nano_iron_powder"
+      }
+    }
+  ],
+  "machine": "nano_cvd_furnace",
+  "processing_time": 320,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:carbon_nanotube_powder"
+    }
+  ]
+}

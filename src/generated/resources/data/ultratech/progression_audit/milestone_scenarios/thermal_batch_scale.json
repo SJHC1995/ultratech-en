@@ -1,0 +1,9 @@
+{
+  "failure_state": "fuel_water_or_pressure_shortfall",
+  "id": "thermal_batch_scale",
+  "kind": "batch_scale",
+  "milestone": "thermal_logistics",
+  "recovery_action": "restore_fuel_water_and_condensate_loop",
+  "route": "thermal_logistics",
+  "success_condition": "continuous_steam_and_condensate"
+}

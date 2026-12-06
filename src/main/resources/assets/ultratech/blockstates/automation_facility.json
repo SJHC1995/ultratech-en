@@ -1,0 +1,5 @@
+{
+  "variants": {
+    "": { "model": "ultratech:block/automation_facility" }
+  }
+}

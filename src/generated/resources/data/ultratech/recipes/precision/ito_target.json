@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ultratech:indium_ingot_cast"
+    },
+    {
+      "item": "ultratech:tin_ingot"
+    },
+    {
+      "item": "ultratech:gallium_ingot"
+    }
+  ],
+  "result": {
+    "item": "ultratech:ito_target"
+  }
+}

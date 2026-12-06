@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "item": "ultratech:quantum_alloy_ingot"
+    },
+    "P": {
+      "item": "ultratech:quantum_alloy_plate"
+    }
+  },
+  "pattern": [
+    " P ",
+    "PIP",
+    " P "
+  ],
+  "result": {
+    "item": "ultratech:quantum_alloy_gear"
+  },
+  "show_notification": true
+}

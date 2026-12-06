@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "tag": "ultratech:future/fluid_channels/flow_4x"
+    },
+    "F": {
+      "item": "ultratech:titanium_bolt"
+    },
+    "M": {
+      "tag": "ultratech:future/connector_housings/fluid_coupler"
+    },
+    "S": {
+      "item": "ultratech:ceramic_high_pressure_seal"
+    }
+  },
+  "pattern": [
+    "FSF",
+    "CMC",
+    "FSF"
+  ],
+  "result": {
+    "item": "ultratech:flow_4x_fluid_coupler"
+  },
+  "show_notification": true
+}

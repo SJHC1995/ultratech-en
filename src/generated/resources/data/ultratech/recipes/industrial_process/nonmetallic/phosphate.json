@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 26,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:phosphate_slurry"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "minecraft:bone_block"
+      }
+    }
+  ],
+  "machine": "nonmetallic_flotation_cell",
+  "processing_time": 170,
+  "results": [
+    {
+      "item": "ultratech:phosphate_concentrate"
+    }
+  ]
+}

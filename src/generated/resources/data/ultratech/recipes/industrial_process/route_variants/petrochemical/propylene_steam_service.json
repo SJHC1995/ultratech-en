@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 104,
+  "fluid_inputs": [
+    {
+      "amount": 800,
+      "fluid": "ultratech:petroleum_naphtha"
+    },
+    {
+      "amount": 250,
+      "fluid": "ultratech:high_pressure_steam"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 240,
+      "fluid": "ultratech:petroleum_propylene"
+    }
+  ],
+  "integration_route": "petrochemical_platform",
+  "machine": "petroleum_steam_cracker",
+  "minimum_flops": 32,
+  "processing_time": 180,
+  "unlock_stage": 12
+}

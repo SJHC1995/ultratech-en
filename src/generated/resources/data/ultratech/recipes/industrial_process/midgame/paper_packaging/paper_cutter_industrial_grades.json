@@ -1,0 +1,22 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 40,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:paper_roll"
+      }
+    }
+  ],
+  "machine": "paper_cutter",
+  "processing_time": 100,
+  "results": [
+    {
+      "item": "ultratech:industrial_filter_paper"
+    },
+    {
+      "item": "ultratech:industrial_insulation_paper"
+    }
+  ]
+}

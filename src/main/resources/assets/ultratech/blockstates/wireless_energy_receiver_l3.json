@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "ultratech:block/wireless_energy_receiver_l3" },
+    "facing=east": { "model": "ultratech:block/wireless_energy_receiver_l3", "y": 90 },
+    "facing=south": { "model": "ultratech:block/wireless_energy_receiver_l3", "y": 180 },
+    "facing=west": { "model": "ultratech:block/wireless_energy_receiver_l3", "y": 270 }
+  }
+}

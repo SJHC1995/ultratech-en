@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": "ultratech:oil_shale_ore_overworld",
+  "step": "underground_ores"
+}

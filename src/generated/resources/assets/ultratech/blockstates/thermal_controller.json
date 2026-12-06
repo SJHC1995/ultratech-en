@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/thermal_controller",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/thermal_controller"
+    },
+    "facing=south": {
+      "model": "ultratech:block/thermal_controller",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/thermal_controller",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "ultratech:steel_bolt"
+    },
+    "P": {
+      "item": "ultratech:steel_plate"
+    }
+  },
+  "pattern": [
+    "BPB",
+    " P ",
+    "BPB"
+  ],
+  "result": {
+    "count": 2,
+    "item": "ultratech:high_pressure_pipe"
+  },
+  "show_notification": true
+}

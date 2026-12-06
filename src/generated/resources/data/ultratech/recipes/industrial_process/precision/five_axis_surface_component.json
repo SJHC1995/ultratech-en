@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 260,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:precision_metal_blank"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:carbide_cutting_tool"
+      }
+    }
+  ],
+  "machine": "five_axis_machining_center",
+  "processing_time": 320,
+  "results": [
+    {
+      "item": "ultratech:five_axis_surface_component"
+    }
+  ]
+}

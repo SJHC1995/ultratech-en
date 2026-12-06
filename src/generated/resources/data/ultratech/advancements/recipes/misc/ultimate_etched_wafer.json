@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:ultimate_etched_wafer"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_ultimate_blank_wafer": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:ultimate_blank_wafer"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_ultimate_blank_wafer",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:ultimate_etched_wafer"
+    ]
+  },
+  "sends_telemetry_event": false
+}

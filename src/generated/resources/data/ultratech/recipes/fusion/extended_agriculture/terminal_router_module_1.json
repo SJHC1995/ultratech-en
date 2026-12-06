@@ -1,0 +1,42 @@
+{
+  "type": "ultratech:fusion_assembly",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "extendedcrafting"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mysticalagriculture"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ],
+  "facility": "l5_7x7",
+  "ingredients": [
+    {
+      "count": 1,
+      "item": "extendedcrafting:ultimate_singularity"
+    },
+    {
+      "count": 1,
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "count": 1,
+      "item": "mekanism:alloy_infused"
+    }
+  ],
+  "required_mods": [
+    "extendedcrafting",
+    "mysticalagriculture",
+    "mekanism"
+  ],
+  "research": "mystical_agriculture_stage_18",
+  "result": {
+    "item": "ultratech:terminal_router_module_1"
+  },
+  "unlock_stage": 21
+}

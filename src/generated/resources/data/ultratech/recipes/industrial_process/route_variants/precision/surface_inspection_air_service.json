@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 100,
+  "fluid_inputs": [
+    {
+      "amount": 50,
+      "fluid": "ultratech:pneumatic_clean_air"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:induction_hardened_component"
+      }
+    }
+  ],
+  "integration_route": "precision_campus",
+  "machine": "coating_inspection_station",
+  "minimum_flops": 512,
+  "processing_time": 80,
+  "results": [
+    {
+      "item": "ultratech:coating_quality_report"
+    }
+  ],
+  "unlock_stage": 16
+}

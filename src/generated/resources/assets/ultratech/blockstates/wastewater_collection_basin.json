@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/wastewater_collection_basin",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/wastewater_collection_basin"
+    },
+    "facing=south": {
+      "model": "ultratech:block/wastewater_collection_basin",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/wastewater_collection_basin",
+      "y": 270
+    }
+  }
+}

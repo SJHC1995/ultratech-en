@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/aluminum_molten_salt_cell",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/aluminum_molten_salt_cell"
+    },
+    "facing=south": {
+      "model": "ultratech:block/aluminum_molten_salt_cell",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/aluminum_molten_salt_cell",
+      "y": 270
+    }
+  }
+}

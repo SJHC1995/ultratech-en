@@ -1,0 +1,29 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 300,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:wet_aerogel_gel"
+    },
+    {
+      "amount": 500,
+      "fluid": "ultratech:supercritical_carbon_dioxide"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:activated_carbon"
+      }
+    }
+  ],
+  "machine": "supercritical_dryer",
+  "processing_time": 300,
+  "results": [
+    {
+      "item": "ultratech:carbon_aerogel"
+    }
+  ]
+}

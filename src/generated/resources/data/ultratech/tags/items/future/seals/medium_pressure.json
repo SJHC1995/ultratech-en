@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "ultratech:rubber_medium_pressure_seal",
+    "ultratech:silicone_medium_pressure_seal",
+    "ultratech:ptfe_medium_pressure_seal",
+    "ultratech:metal_graphite_medium_pressure_seal",
+    "ultratech:carbon_fiber_medium_pressure_seal",
+    "ultratech:ceramic_medium_pressure_seal",
+    "ultratech:diamond_medium_pressure_seal",
+    "ultratech:boron_nitride_medium_pressure_seal",
+    "ultratech:silicon_carbide_medium_pressure_seal",
+    "ultratech:alumina_medium_pressure_seal"
+  ]
+}

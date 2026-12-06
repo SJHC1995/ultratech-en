@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 240,
+  "fluid_inputs": [
+    {
+      "amount": 100,
+      "fluid": "ultratech:pneumatic_clean_air"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:ply_yarn"
+      }
+    }
+  ],
+  "integration_route": "precision_campus",
+  "machine": "industrial_loom",
+  "minimum_flops": 512,
+  "processing_time": 146,
+  "results": [
+    {
+      "item": "ultratech:industrial_fabric"
+    }
+  ],
+  "unlock_stage": 16
+}

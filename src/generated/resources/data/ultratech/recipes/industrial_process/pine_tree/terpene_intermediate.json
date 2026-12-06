@@ -1,0 +1,26 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 130,
+  "fluid_inputs": [
+    {
+      "amount": 300,
+      "fluid": "ultratech:refined_turpentine"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 260,
+      "fluid": "ultratech:terpene_intermediate"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:terpene_catalyst"
+      }
+    }
+  ],
+  "machine": "terpene_synthesis_tower",
+  "processing_time": 350
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/chlor_alkali_salt_crusher",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/chlor_alkali_salt_crusher"
+    },
+    "facing=south": {
+      "model": "ultratech:block/chlor_alkali_salt_crusher",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/chlor_alkali_salt_crusher",
+      "y": 270
+    }
+  }
+}

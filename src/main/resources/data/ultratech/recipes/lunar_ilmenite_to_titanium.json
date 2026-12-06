@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:blasting",
+  "ingredient": {
+    "item": "ultratech:lunar_ilmenite_concentrate"
+  },
+  "result": "ultratech:titanium_ingot",
+  "experience": 0.7,
+  "cookingtime": 200
+}

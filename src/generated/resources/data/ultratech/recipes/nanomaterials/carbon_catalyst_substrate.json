@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "ultratech:activated_carbon"
+    },
+    "C": {
+      "item": "ultratech:copper_plate"
+    },
+    "S": {
+      "item": "ultratech:nickel_dust"
+    }
+  },
+  "pattern": [
+    "ACA",
+    "CSC",
+    "ACA"
+  ],
+  "result": {
+    "count": 2,
+    "item": "ultratech:carbon_catalyst_substrate"
+  },
+  "show_notification": true
+}

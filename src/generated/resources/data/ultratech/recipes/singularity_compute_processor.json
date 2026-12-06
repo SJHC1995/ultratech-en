@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "ultratech:singularity_blank_wafer"
+    },
+    "E": {
+      "item": "ultratech:singularity_etched_wafer"
+    },
+    "P": {
+      "item": "ultratech:ultimate_compute_processor"
+    },
+    "W": {
+      "item": "ultratech:singularity_alloy_wire"
+    }
+  },
+  "pattern": [
+    "EEE",
+    "EWP",
+    "EBE"
+  ],
+  "result": {
+    "item": "ultratech:singularity_compute_processor"
+  },
+  "show_notification": true
+}

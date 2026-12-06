@@ -1,0 +1,39 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.mystical_agriculture_stage_26.complete",
+    "research.ultratech.mystical_agriculture_stage_26.archive"
+  ],
+  "completion_key": "research.ultratech.mystical_agriculture_stage_26.complete",
+  "compute_cost": 3072000000000000000000,
+  "intro_key": "research.ultratech.mystical_agriculture_stage_26.intro",
+  "introduction": [
+    "research.ultratech.mystical_agriculture_stage_26.intro",
+    "research.ultratech.mystical_agriculture_stage_26.intro_detail"
+  ],
+  "kind": "archive",
+  "minimum_compute_per_tick": 128000000000000000,
+  "prerequisites": [
+    "stage:26"
+  ],
+  "preview_item": "ultratech:strange_matter_compressor",
+  "quote_key": "research.ultratech.mystical_agriculture_stage_26.quote",
+  "required_mods": [
+    "mysticalagriculture"
+  ],
+  "research_id": "mystical_agriculture_stage_26",
+  "research_points": {
+    "base": 1000,
+    "factor": 81,
+    "total": 81000
+  },
+  "research_points_formula": "1000 * 81",
+  "researchable": false,
+  "stage": 26,
+  "stage_machine": false,
+  "technology_level": "14.1",
+  "theory": true,
+  "tier": "tier_4-0",
+  "title_key": "research.ultratech.mystical_agriculture_stage_26.title",
+  "unlock_recipes": []
+}

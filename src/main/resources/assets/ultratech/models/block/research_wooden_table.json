@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "ultratech:block/research_wooden_table_bottom",
+    "up": "ultratech:block/research_wooden_table_top",
+    "north": "ultratech:block/research_wooden_table_side",
+    "south": "ultratech:block/research_wooden_table_side",
+    "east": "ultratech:block/research_wooden_table_side",
+    "west": "ultratech:block/research_wooden_table_side",
+    "particle": "ultratech:block/research_wooden_table_side"
+  }
+}

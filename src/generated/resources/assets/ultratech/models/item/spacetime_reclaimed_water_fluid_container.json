@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "ultratech:item/spacetime_reclaimed_water_fluid_container"
+  }
+}

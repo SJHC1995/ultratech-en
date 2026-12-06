@@ -1,0 +1,20 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 22,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:carded_sisal_sliver"
+      }
+    }
+  ],
+  "machine": "sisal_spinning_machine",
+  "processing_time": 170,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:sisal_yarn"
+    }
+  ]
+}

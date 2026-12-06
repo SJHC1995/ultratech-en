@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/dispersed_metal_leaching_tank",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/dispersed_metal_leaching_tank"
+    },
+    "facing=south": {
+      "model": "ultratech:block/dispersed_metal_leaching_tank",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/dispersed_metal_leaching_tank",
+      "y": 270
+    }
+  }
+}

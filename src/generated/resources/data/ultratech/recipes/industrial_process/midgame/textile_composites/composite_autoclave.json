@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 250,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:fiber_prepreg"
+      }
+    }
+  ],
+  "machine": "composite_autoclave",
+  "processing_time": 300,
+  "results": [
+    {
+      "item": "ultratech:composite_laminate"
+    }
+  ]
+}

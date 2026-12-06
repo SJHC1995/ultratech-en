@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "tag": "ultratech:future/plates/stone"
+    },
+    "R": {
+      "tag": "ultratech:future/sealing_rings/stone"
+    },
+    "S": {
+      "tag": "ultratech:future/screws/stone"
+    }
+  },
+  "pattern": [
+    "PSP",
+    "SRS",
+    "PSP"
+  ],
+  "result": {
+    "count": 8,
+    "item": "ultratech:stone_blastproof_casing"
+  },
+  "show_notification": true
+}

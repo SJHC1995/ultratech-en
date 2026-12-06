@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "ultratech:ferrite_magnetic_core",
+    "ultratech:silicon_steel_magnetic_core",
+    "ultratech:permalloy_magnetic_core",
+    "ultratech:amorphous_magnetic_core",
+    "ultratech:nanocrystalline_magnetic_core",
+    "ultratech:neodymium_magnet_magnetic_core",
+    "ultratech:samarium_cobalt_magnetic_core",
+    "ultratech:rubidium_magnet_magnetic_core",
+    "ultratech:neodymium_iron_boron_magnetic_core"
+  ]
+}

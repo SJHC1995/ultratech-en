@@ -1,0 +1,26 @@
+{
+  "name": "Blast Furnace",
+  "icon": "ultratech:multiblock_blast_furnace_controller",
+  "category": "ultratech:multiblock",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)3 x 3 x 3 blast furnace$(/l)$(br2)Place the controller, then build the body two blocks in the direction it faces. The center of the middle layer is an air cavity."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Ground Layer",
+      "text": "Viewed from the controller toward the furnace body:$(br)Front: Item Input | Controller | Item Output$(br)Middle: Steel Casing x3$(br)Rear: Steel Casing | Energy Port | Steel Casing"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Upper Layers",
+      "text": "Middle layer: Front Steel Casing x3; Middle Steel Casing | Air | Steel Casing; Rear Steel Casing | Fluid Input | Steel Casing.$(br2)Top layer: all Steel Casings except the rear-center Fluid Output Port."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Operation",
+      "text": "Input Iron Sinter and Coke. Supply 30 FE/t through the Energy Port and 2 mB/t Compressed Air through the Fluid Input Port.$(br2)Each 260-tick batch yields Pig Iron, Blast Furnace Slag, and Blast Furnace Gas. Use the Multiblock Assembly Wrench on the controller to form it."
+    }
+  ]
+}

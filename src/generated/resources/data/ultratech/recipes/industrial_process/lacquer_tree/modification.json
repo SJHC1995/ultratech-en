@@ -1,0 +1,26 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 100,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:refined_lacquer"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:lacquer_additive"
+      }
+    }
+  ],
+  "machine": "lacquer_modifier_reactor",
+  "processing_time": 300,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:modified_lacquer_resin"
+    }
+  ]
+}

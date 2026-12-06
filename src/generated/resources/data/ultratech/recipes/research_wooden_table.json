@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "minecraft:book"
+    },
+    "F": {
+      "item": "ultratech:wooden_frame"
+    },
+    "P": {
+      "tag": "minecraft:planks"
+    },
+    "T": {
+      "item": "minecraft:crafting_table"
+    }
+  },
+  "pattern": [
+    "PBP",
+    "FTF",
+    "F F"
+  ],
+  "result": {
+    "item": "ultratech:research_wooden_table"
+  },
+  "show_notification": true
+}

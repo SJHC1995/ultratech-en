@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "M": {
+      "tag": "ultratech:future/seal_materials/carbon_fiber"
+    },
+    "P": {
+      "tag": "ultratech:future/pressure_frames/high_pressure"
+    }
+  },
+  "pattern": [
+    "MPM",
+    "P P",
+    "MPM"
+  ],
+  "result": {
+    "count": 4,
+    "item": "ultratech:carbon_fiber_high_pressure_seal"
+  },
+  "show_notification": true
+}

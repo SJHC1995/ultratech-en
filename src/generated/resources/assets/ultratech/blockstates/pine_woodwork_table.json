@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/pine_woodwork_table",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/pine_woodwork_table"
+    },
+    "facing=south": {
+      "model": "ultratech:block/pine_woodwork_table",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/pine_woodwork_table",
+      "y": 270
+    }
+  }
+}

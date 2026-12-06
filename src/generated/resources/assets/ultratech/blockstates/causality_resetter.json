@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/causality_resetter",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/causality_resetter"
+    },
+    "facing=south": {
+      "model": "ultratech:block/causality_resetter",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/causality_resetter",
+      "y": 270
+    }
+  }
+}

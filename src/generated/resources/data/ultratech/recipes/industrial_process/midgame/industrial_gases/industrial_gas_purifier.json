@@ -1,0 +1,18 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 100,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:nitrogen_rich_air"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 200,
+      "fluid": "ultratech:high_purity_nitrogen"
+    }
+  ],
+  "machine": "industrial_gas_purifier",
+  "processing_time": 180
+}

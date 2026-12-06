@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 58,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "tag": "ultratech:route_materials/high_purity_feed"
+      }
+    }
+  ],
+  "machine": "graphitization_furnace",
+  "processing_time": 280,
+  "results": [
+    {
+      "item": "ultratech:artificial_graphite"
+    }
+  ]
+}

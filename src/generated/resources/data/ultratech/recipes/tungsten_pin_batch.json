@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": {
+      "tag": "ultratech:future/forming_dies/pin"
+    },
+    "M": {
+      "tag": "ultratech:future/plates/tungsten"
+    },
+    "R": {
+      "tag": "ultratech:future/rods/tungsten"
+    }
+  },
+  "pattern": [
+    " M ",
+    "RFR",
+    " M "
+  ],
+  "result": {
+    "count": 8,
+    "item": "ultratech:tungsten_pin"
+  },
+  "show_notification": true
+}

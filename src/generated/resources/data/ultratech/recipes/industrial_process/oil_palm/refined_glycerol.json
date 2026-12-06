@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 150,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:crude_palm_glycerol"
+      }
+    }
+  ],
+  "machine": "palm_refining_tower",
+  "processing_time": 300,
+  "results": [
+    {
+      "item": "ultratech:refined_palm_glycerol"
+    }
+  ]
+}

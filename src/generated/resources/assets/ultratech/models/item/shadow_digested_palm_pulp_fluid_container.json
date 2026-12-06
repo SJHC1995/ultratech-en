@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "ultratech:item/shadow_digested_palm_pulp_fluid_container"
+  }
+}

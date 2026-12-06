@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ultratech:nickel_superalloy_rod"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "item": "ultratech:nickel_superalloy_screw"
+  }
+}

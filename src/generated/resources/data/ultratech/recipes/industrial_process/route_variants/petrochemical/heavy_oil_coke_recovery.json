@@ -1,0 +1,26 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 78,
+  "fluid_inputs": [
+    {
+      "amount": 1000,
+      "fluid": "ultratech:petroleum_heavy_oil"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 200,
+      "fluid": "ultratech:petroleum_asphalt"
+    }
+  ],
+  "integration_route": "petrochemical_platform",
+  "machine": "petroleum_delayed_coker",
+  "minimum_flops": 32,
+  "processing_time": 420,
+  "results": [
+    {
+      "item": "ultratech:petroleum_coke"
+    }
+  ],
+  "unlock_stage": 12
+}

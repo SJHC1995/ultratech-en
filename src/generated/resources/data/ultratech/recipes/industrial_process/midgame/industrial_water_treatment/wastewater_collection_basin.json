@@ -1,0 +1,18 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 10,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:reverse_osmosis_brine"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:mixed_wastewater"
+    }
+  ],
+  "machine": "wastewater_collection_basin",
+  "processing_time": 100
+}

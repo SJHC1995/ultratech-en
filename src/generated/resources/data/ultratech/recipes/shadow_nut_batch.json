@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": {
+      "tag": "ultratech:future/forming_dies/nut"
+    },
+    "M": {
+      "tag": "ultratech:future/plates/shadow"
+    },
+    "R": {
+      "tag": "ultratech:future/rods/shadow"
+    }
+  },
+  "pattern": [
+    " M ",
+    "RFR",
+    " M "
+  ],
+  "result": {
+    "count": 8,
+    "item": "ultratech:shadow_nut"
+  },
+  "show_notification": true
+}

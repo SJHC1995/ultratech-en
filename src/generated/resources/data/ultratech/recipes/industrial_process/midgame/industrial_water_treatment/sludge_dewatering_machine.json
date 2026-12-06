@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 80,
+  "fluid_results": [
+    {
+      "amount": 150,
+      "fluid": "ultratech:water_treatment_blowdown"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "ultratech:water_treatment_sludge"
+      }
+    }
+  ],
+  "machine": "sludge_dewatering_machine",
+  "processing_time": 220,
+  "results": [
+    {
+      "item": "ultratech:sludge_cake"
+    }
+  ]
+}

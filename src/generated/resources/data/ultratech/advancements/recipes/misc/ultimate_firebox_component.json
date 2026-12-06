@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:ultimate_firebox_component"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_ultimate_thermal_dissipation_component": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:ultimate_thermal_dissipation_component"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_ultimate_thermal_dissipation_component",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:ultimate_firebox_component"
+    ]
+  },
+  "sends_telemetry_event": false
+}

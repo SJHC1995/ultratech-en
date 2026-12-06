@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "ultratech:iron_bolt"
+    },
+    "D": {
+      "item": "ultratech:steel_rod"
+    },
+    "H": {
+      "item": "ultratech:steel_pressure_vessel"
+    },
+    "M": {
+      "item": "ultratech:steam_turbine"
+    },
+    "P": {
+      "item": "ultratech:copper_pipe"
+    },
+    "R": {
+      "item": "ultratech:research_data_stage_8"
+    },
+    "V": {
+      "item": "ultratech:safety_valve"
+    },
+    "W": {
+      "item": "ultratech:steam_piston"
+    }
+  },
+  "pattern": [
+    "PVP",
+    "HMW",
+    "RDB"
+  ],
+  "result": {
+    "item": "ultratech:stirling_engine"
+  },
+  "show_notification": true
+}

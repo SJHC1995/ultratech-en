@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 390,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:oxide_film_wafer"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:pvd_target"
+      }
+    }
+  ],
+  "machine": "pvd_system",
+  "processing_time": 360,
+  "results": [
+    {
+      "item": "ultratech:metallized_wafer"
+    }
+  ]
+}

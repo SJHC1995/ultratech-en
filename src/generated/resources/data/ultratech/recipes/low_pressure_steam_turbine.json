@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "ultratech:iron_bolt"
+    },
+    "C": {
+      "item": "ultratech:copper_plate"
+    },
+    "G": {
+      "item": "ultratech:bronze_gear"
+    },
+    "P": {
+      "item": "ultratech:copper_pipe"
+    },
+    "S": {
+      "item": "ultratech:kinetic_output_shaft"
+    },
+    "W": {
+      "item": "ultratech:steam_piston"
+    }
+  },
+  "pattern": [
+    "PGP",
+    "CWC",
+    "BSB"
+  ],
+  "result": {
+    "item": "ultratech:low_pressure_steam_turbine"
+  },
+  "show_notification": true
+}

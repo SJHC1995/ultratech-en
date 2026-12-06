@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 100,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:palm_shell"
+      }
+    }
+  ],
+  "machine": "palm_activation_kiln",
+  "processing_time": 300,
+  "results": [
+    {
+      "item": "ultratech:palm_shell_charcoal"
+    }
+  ]
+}

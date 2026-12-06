@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "ultratech:ac_substation_tower"
+    },
+    "C": {
+      "item": "ultratech:advanced_circuit"
+    },
+    "F": {
+      "item": "ultratech:elite_mechanical_frame"
+    },
+    "S": {
+      "item": "ultratech:precision_solar_array"
+    },
+    "T": {
+      "item": "ultratech:solar_thermal_collector"
+    }
+  },
+  "pattern": [
+    "FSF",
+    "TCA",
+    "FSF"
+  ],
+  "result": {
+    "item": "ultratech:solar_thermal_power_field"
+  },
+  "show_notification": true
+}

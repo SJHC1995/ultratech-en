@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "item": "ultratech:tin_plate"
+    },
+    "R": {
+      "item": "ultratech:tin_ring"
+    },
+    "S": {
+      "item": "ultratech:tin_screw"
+    }
+  },
+  "pattern": [
+    "PSP",
+    "R R",
+    "PSP"
+  ],
+  "result": {
+    "count": 4,
+    "item": "ultratech:tin_casing"
+  },
+  "show_notification": true
+}

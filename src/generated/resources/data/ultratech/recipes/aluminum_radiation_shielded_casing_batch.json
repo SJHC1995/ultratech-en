@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "tag": "ultratech:future/plates/aluminum"
+    },
+    "R": {
+      "tag": "ultratech:future/sealing_rings/aluminum"
+    },
+    "S": {
+      "tag": "ultratech:future/screws/aluminum"
+    }
+  },
+  "pattern": [
+    "PSP",
+    "SRS",
+    "PSP"
+  ],
+  "result": {
+    "count": 8,
+    "item": "ultratech:aluminum_radiation_shielded_casing"
+  },
+  "show_notification": true
+}

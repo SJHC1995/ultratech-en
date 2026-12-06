@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 100,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:mixed_ceramic_powder"
+      }
+    }
+  ],
+  "machine": "ceramic_dry_press",
+  "processing_time": 180,
+  "results": [
+    {
+      "item": "ultratech:ceramic_green_body"
+    }
+  ]
+}

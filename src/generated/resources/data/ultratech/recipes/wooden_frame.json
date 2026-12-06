@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "tag": "minecraft:planks"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    "P P",
+    "SSS",
+    " P "
+  ],
+  "result": {
+    "item": "ultratech:wooden_frame"
+  },
+  "show_notification": true
+}

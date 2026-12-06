@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": {
+      "item": "ultratech:singularity_mechanical_frame"
+    },
+    "M": {
+      "item": "ultratech:niobium_titanium_ingot"
+    }
+  },
+  "pattern": [
+    " M ",
+    "MFM",
+    " M "
+  ],
+  "result": {
+    "item": "ultratech:singularity_mechanical_gear"
+  },
+  "show_notification": true
+}

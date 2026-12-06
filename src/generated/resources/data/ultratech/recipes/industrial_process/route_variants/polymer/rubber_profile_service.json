@@ -1,0 +1,31 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 320,
+  "fluid_inputs": [
+    {
+      "amount": 100,
+      "fluid": "ultratech:pneumatic_service_air"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "ultratech:final_mix_rubber"
+      }
+    }
+  ],
+  "integration_route": "electrochemical_polymer",
+  "machine": "rubber_profile_extruder",
+  "minimum_flops": 32,
+  "processing_time": 150,
+  "results": [
+    {
+      "item": "ultratech:rubber_profile"
+    },
+    {
+      "item": "ultratech:rubber_precured_blank"
+    }
+  ],
+  "unlock_stage": 12
+}

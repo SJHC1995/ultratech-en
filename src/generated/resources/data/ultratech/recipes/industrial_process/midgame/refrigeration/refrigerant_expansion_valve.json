@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 10,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:condensed_refrigerant"
+      }
+    }
+  ],
+  "machine": "refrigerant_expansion_valve",
+  "processing_time": 80,
+  "results": [
+    {
+      "item": "ultratech:expanded_refrigerant"
+    }
+  ]
+}

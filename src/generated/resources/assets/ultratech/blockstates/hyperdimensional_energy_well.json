@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/hyperdimensional_energy_well",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/hyperdimensional_energy_well"
+    },
+    "facing=south": {
+      "model": "ultratech:block/hyperdimensional_energy_well",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/hyperdimensional_energy_well",
+      "y": 270
+    }
+  }
+}

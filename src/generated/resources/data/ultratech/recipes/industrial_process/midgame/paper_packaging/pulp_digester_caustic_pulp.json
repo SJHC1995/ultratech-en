@@ -1,0 +1,35 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 150,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:chlor_alkali_sodium_hydroxide"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 150,
+      "fluid": "ultratech:black_liquor"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "ultratech:pine_wood_chip"
+      }
+    }
+  ],
+  "integration_link": "caustic_pulp_alumina",
+  "machine": "pulp_digester",
+  "processing_time": 240,
+  "research_cost": 1300,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:raw_pulp"
+    }
+  ],
+  "unlock_stage": 13
+}

@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 16,
+  "fluid_results": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:iron_coal_tar"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "minecraft:coal"
+      }
+    }
+  ],
+  "machine": "iron_coke_oven",
+  "processing_time": 220,
+  "results": [
+    {
+      "item": "ultratech:coke"
+    }
+  ]
+}

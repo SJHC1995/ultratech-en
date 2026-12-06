@@ -1,0 +1,39 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.lunar_mining_platform.complete",
+    "research.ultratech.lunar_mining_platform.archive"
+  ],
+  "completion_key": "research.ultratech.lunar_mining_platform.complete",
+  "compute_cost": 96000000000000000000,
+  "intro_key": "research.ultratech.lunar_mining_platform.intro",
+  "introduction": [
+    "research.ultratech.lunar_mining_platform.intro",
+    "research.ultratech.lunar_mining_platform.intro_detail"
+  ],
+  "kind": "archive",
+  "minimum_compute_per_tick": 4000000000000000,
+  "prerequisites": [
+    "stage:22"
+  ],
+  "preview_item": "ultratech:lunar_mining_platform",
+  "quote_key": "research.ultratech.lunar_mining_platform.quote",
+  "required_mods": [],
+  "research_id": "lunar_mining_platform",
+  "research_points": {
+    "base": 1000,
+    "factor": 69,
+    "total": 69000
+  },
+  "research_points_formula": "1000 * 69",
+  "researchable": false,
+  "stage": 22,
+  "stage_machine": false,
+  "technology_level": "12.1",
+  "theory": true,
+  "tier": "tier_3-1",
+  "title_key": "research.ultratech.lunar_mining_platform.title",
+  "unlock_recipes": [
+    "ultratech:lunar_mining_platform"
+  ]
+}

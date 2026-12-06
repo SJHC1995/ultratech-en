@@ -1,0 +1,32 @@
+{
+  "parent": "ultratech:space/first_probe",
+  "criteria": {
+    "arrive": {
+      "conditions": {
+        "to": "ultratech:moon"
+      },
+      "trigger": "minecraft:changed_dimension"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.space.probe_moon.description"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:moon_rock_fragment"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.space.probe_moon.title"
+    }
+  },
+  "requirements": [
+    [
+      "arrive"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

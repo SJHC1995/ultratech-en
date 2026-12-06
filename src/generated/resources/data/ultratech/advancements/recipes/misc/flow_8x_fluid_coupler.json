@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_diamond_seal": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:diamond_ultra_high_pressure_seal"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:flow_8x_fluid_coupler"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_diamond_seal",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:flow_8x_fluid_coupler"
+    ]
+  },
+  "sends_telemetry_event": false
+}

@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "level=0": {
+      "model": "ultratech:block/precision_dielectric_fluid_fluid"
+    },
+    "level=1": {
+      "model": "ultratech:block/precision_dielectric_fluid_fluid"
+    },
+    "level=10": {
+      "model": "ultratech:block/precision_dielectric_fluid_fluid"
+    },
+    "level=11": {
+      "model": "ultratech:block/precision_dielectric_fluid_fluid"
+    },
+    "level=12": {
+      "model": "ultratech:block/precision_dielectric_fluid_fluid"
+    },
+    "level=13": {
+      "model": "ultratech:block/precision_dielectric_fluid_fluid"
+    },
+    "level=14": {
+      "model": "ultratech:block/precision_dielectric_fluid_fluid"
+    },
+    "level=15": {
+      "model": "ultratech:block/precision_dielectric_fluid_fluid"
+    },
+    "level=2": {
+      "model": "ultratech:block/precision_dielectric_fluid_fluid"
+    },
+    "level=3": {
+      "model": "ultratech:block/precision_dielectric_fluid_fluid"
+    },
+    "level=4": {
+      "model": "ultratech:block/precision_dielectric_fluid_fluid"
+    },
+    "level=5": {
+      "model": "ultratech:block/precision_dielectric_fluid_fluid"
+    },
+    "level=6": {
+      "model": "ultratech:block/precision_dielectric_fluid_fluid"
+    },
+    "level=7": {
+      "model": "ultratech:block/precision_dielectric_fluid_fluid"
+    },
+    "level=8": {
+      "model": "ultratech:block/precision_dielectric_fluid_fluid"
+    },
+    "level=9": {
+      "model": "ultratech:block/precision_dielectric_fluid_fluid"
+    }
+  }
+}

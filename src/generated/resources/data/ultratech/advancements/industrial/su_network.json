@@ -1,0 +1,38 @@
+{
+  "parent": "ultratech:industrial/first_su",
+  "criteria": {
+    "strain_pipe": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:strain_energy_pipe"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.industrial.su_network.description"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:strain_energy_pipe"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.industrial.su_network.title"
+    }
+  },
+  "requirements": [
+    [
+      "strain_pipe"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

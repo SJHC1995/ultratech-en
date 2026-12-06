@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 46,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:precision_hydraulic_oil"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:precision_lubricant"
+      }
+    }
+  ],
+  "machine": "jojoba_vacuum_deaerator",
+  "processing_time": 240,
+  "results": [
+    {
+      "item": "ultratech:aviation_hydraulic_oil"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Multiblock Infrastructure",
+  "description": "Assembly diagrams and operating references for UltraTech multiblock machines.",
+  "icon": "ultratech:multiblock_blast_furnace_controller",
+  "sortnum": 0
+}

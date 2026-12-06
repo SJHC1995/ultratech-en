@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/optical_glass_cutter",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/optical_glass_cutter"
+    },
+    "facing=south": {
+      "model": "ultratech:block/optical_glass_cutter",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/optical_glass_cutter",
+      "y": 270
+    }
+  }
+}

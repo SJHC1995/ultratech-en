@@ -1,0 +1,29 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 30,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:industrial_rubber"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:carbon_powder"
+      }
+    }
+  ],
+  "machine": "rubber_compound_mixer",
+  "processing_time": 180,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:rubber_seal"
+    },
+    {
+      "item": "ultratech:rubber_conveyor_belt"
+    }
+  ]
+}

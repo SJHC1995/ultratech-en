@@ -1,0 +1,10 @@
+{
+  "type": "ultratech:crushing",
+  "ingredient": {
+    "item": "ultratech:silver_ingot"
+  },
+  "processing_time": 100,
+  "result": {
+    "item": "ultratech:silver_dust"
+  }
+}

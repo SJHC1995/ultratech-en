@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 300,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:powder_compact"
+      }
+    }
+  ],
+  "machine": "powder_sintering_furnace",
+  "processing_time": 280,
+  "results": [
+    {
+      "item": "ultratech:powder_sintered_part"
+    }
+  ]
+}

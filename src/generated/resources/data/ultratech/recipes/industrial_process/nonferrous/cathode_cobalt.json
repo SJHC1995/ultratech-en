@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 280,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:cobalt_sulfate_solution"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:cobalt_purified_liquor"
+      }
+    }
+  ],
+  "machine": "mineral_electrolytic_cell",
+  "processing_time": 240,
+  "results": [
+    {
+      "item": "ultratech:cathode_cobalt"
+    },
+    {
+      "item": "ultratech:cobalt_powder"
+    }
+  ]
+}

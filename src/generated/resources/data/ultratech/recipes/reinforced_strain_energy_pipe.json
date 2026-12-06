@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": {
+      "item": "ultratech:bronze_gear"
+    },
+    "P": {
+      "item": "ultratech:strain_energy_pipe"
+    },
+    "S": {
+      "item": "ultratech:steel_wire"
+    }
+  },
+  "pattern": [
+    "SGS",
+    "SPS",
+    "SGS"
+  ],
+  "result": {
+    "count": 4,
+    "item": "ultratech:reinforced_strain_energy_pipe"
+  },
+  "show_notification": true
+}

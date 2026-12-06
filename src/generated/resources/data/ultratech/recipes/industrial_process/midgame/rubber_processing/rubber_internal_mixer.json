@@ -1,0 +1,32 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 200,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:masticated_rubber"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:carbon_black_n330"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:rubber_process_oil"
+      }
+    }
+  ],
+  "machine": "rubber_internal_mixer",
+  "processing_time": 240,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:compounded_rubber"
+    }
+  ]
+}

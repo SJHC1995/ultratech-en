@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 30,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:crushed_bauxite"
+      }
+    }
+  ],
+  "machine": "aluminum_ball_mill",
+  "processing_time": 160,
+  "results": [
+    {
+      "item": "ultratech:milled_bauxite"
+    }
+  ]
+}

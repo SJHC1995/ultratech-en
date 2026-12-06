@@ -1,0 +1,9 @@
+{
+  "failure_state": "grid_shortfall_or_component_backpressure",
+  "id": "electric_recovery_restart",
+  "kind": "recovery_restart",
+  "milestone": "electric_automation",
+  "recovery_action": "restore_grid_and_scrap_remelt_route",
+  "route": "standard_parts_backbone",
+  "success_condition": "regulated_component_assembly"
+}

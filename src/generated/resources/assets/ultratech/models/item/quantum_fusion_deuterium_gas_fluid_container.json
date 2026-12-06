@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "ultratech:item/quantum_fusion_deuterium_gas_fluid_container"
+  }
+}

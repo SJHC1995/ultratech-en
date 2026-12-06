@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 200,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:seed_culture"
+      }
+    }
+  ],
+  "machine": "industrial_fermenter",
+  "processing_time": 300,
+  "results": [
+    {
+      "item": "ultratech:biochemical_fermentation_broth"
+    }
+  ]
+}

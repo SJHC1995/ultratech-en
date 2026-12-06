@@ -1,0 +1,45 @@
+{
+  "type": "ultratech:industrial_process",
+  "compatibility_mode": "full_only",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "botania"
+    }
+  ],
+  "energy_per_tick": 8000,
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "botania:mana_powder"
+      }
+    },
+    {
+      "count": 8,
+      "ingredient": {
+        "item": "ultratech:infusion_substrate"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:monster_essence_catalyst"
+      }
+    }
+  ],
+  "integration_route": "three_domain_infusion",
+  "machine": "botanic_metallurgical_infuser",
+  "minimum_flops": 512,
+  "processing_time": 320,
+  "required_mods": [
+    "botania"
+  ],
+  "results": [
+    {
+      "count": 4,
+      "item": "ultratech:botanic_metal_substrate"
+    }
+  ],
+  "unlock_stage": 16
+}

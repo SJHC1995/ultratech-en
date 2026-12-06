@@ -1,0 +1,31 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 40,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:chlor_alkali_sodium_hydroxide"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:milled_bauxite"
+      }
+    }
+  ],
+  "integration_link": "caustic_pulp_alumina",
+  "machine": "aluminum_digestion_reactor",
+  "processing_time": 240,
+  "research_cost": 1300,
+  "results": [
+    {
+      "item": "ultratech:sodium_aluminate_liquor"
+    },
+    {
+      "item": "ultratech:red_mud"
+    }
+  ],
+  "unlock_stage": 13
+}

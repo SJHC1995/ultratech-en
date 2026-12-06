@@ -1,0 +1,35 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 100,
+  "fluid_inputs": [
+    {
+      "amount": 100,
+      "fluid": "ultratech:high_purity_nitrogen"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:petrochemical_catalyst"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "minecraft:string"
+      }
+    }
+  ],
+  "integration_route": "petrochemical_platform",
+  "machine": "petroleum_nylon_polymerization_kettle",
+  "minimum_flops": 32,
+  "processing_time": 190,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:nylon6_pellet"
+    }
+  ],
+  "unlock_stage": 12
+}

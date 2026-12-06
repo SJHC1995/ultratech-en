@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:advanced_circuit"
+    },
+    "I": {
+      "item": "ultratech:steel_ingot"
+    },
+    "S": {
+      "item": "ultratech:silicon_wafer"
+    }
+  },
+  "pattern": [
+    "ISI",
+    "SCS",
+    "ISI"
+  ],
+  "result": {
+    "count": 8,
+    "item": "ultratech:grinding_media"
+  },
+  "show_notification": true
+}

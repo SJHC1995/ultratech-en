@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "ultratech:copper_bolt",
+    "ultratech:copper_nut",
+    "ultratech:copper_rivet",
+    "ultratech:copper_screw",
+    "ultratech:copper_washer",
+    "ultratech:copper_pin",
+    "ultratech:copper_key",
+    "ultratech:copper_circlip",
+    "ultratech:copper_expansion_bolt",
+    "ultratech:copper_self_tapping_screw"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 28,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:kaolin_slurry"
+    }
+  ],
+  "machine": "kaolin_hydrocyclone",
+  "processing_time": 180,
+  "results": [
+    {
+      "item": "ultratech:fine_kaolin"
+    }
+  ]
+}

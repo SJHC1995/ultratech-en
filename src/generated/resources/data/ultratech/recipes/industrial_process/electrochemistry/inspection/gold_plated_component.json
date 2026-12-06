@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 40,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:gold_plated_component"
+      }
+    }
+  ],
+  "machine": "plating_thickness_tester",
+  "processing_time": 100,
+  "results": [
+    {
+      "item": "ultratech:plating_quality_report"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "B": {
+      "item": "ultratech:iron_bolt"
+    },
+    "F": {
+      "item": "ultratech:wooden_frame"
+    }
+  },
+  "pattern": [
+    "B B",
+    " F ",
+    " B "
+  ],
+  "result": {
+    "item": "ultratech:wrench"
+  },
+  "show_notification": true
+}

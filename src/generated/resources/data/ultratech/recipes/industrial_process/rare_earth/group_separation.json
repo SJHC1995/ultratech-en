@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 64,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:rare_earth_extractant_p507"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:mixed_rare_earth_chloride"
+      }
+    }
+  ],
+  "machine": "rare_earth_solvent_extraction_tower",
+  "processing_time": 280,
+  "results": [
+    {
+      "item": "ultratech:light_rare_earth_group"
+    },
+    {
+      "item": "ultratech:heavy_rare_earth_group"
+    }
+  ]
+}

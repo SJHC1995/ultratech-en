@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:neodymium_iron_boron_magnetic_core"
+    },
+    "M": {
+      "tag": "ultratech:future/wire_bundles/copper"
+    },
+    "R": {
+      "tag": "ultratech:future/insulations/rubber"
+    },
+    "W": {
+      "item": "ultratech:layer_9_enamel_winding"
+    }
+  },
+  "pattern": [
+    "WRW",
+    "CMC",
+    "WRW"
+  ],
+  "result": {
+    "item": "ultratech:copper_topological_coil"
+  },
+  "show_notification": true
+}

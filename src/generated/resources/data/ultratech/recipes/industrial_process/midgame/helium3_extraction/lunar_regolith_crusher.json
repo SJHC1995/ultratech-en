@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 100,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:lunar_regolith"
+      }
+    }
+  ],
+  "machine": "lunar_regolith_crusher",
+  "processing_time": 180,
+  "results": [
+    {
+      "item": "ultratech:crushed_lunar_regolith"
+    }
+  ]
+}

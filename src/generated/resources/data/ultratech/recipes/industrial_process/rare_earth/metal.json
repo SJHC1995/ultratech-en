@@ -1,0 +1,22 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 72,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:rare_earth_oxide"
+      }
+    }
+  ],
+  "machine": "rare_earth_molten_salt_cell",
+  "processing_time": 300,
+  "results": [
+    {
+      "item": "ultratech:rare_earth_metal"
+    },
+    {
+      "item": "ultratech:rare_earth_magnet_blend"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 180,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "minecraft:water"
+    },
+    {
+      "amount": 100,
+      "fluid": "ultratech:pneumatic_clean_air"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:ceramic_slurry"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:kaolin_ceramic_powder"
+      }
+    }
+  ],
+  "integration_route": "precision_campus",
+  "machine": "ceramic_batch_mixer",
+  "minimum_flops": 512,
+  "processing_time": 110,
+  "results": [
+    {
+      "item": "ultratech:mixed_ceramic_powder"
+    }
+  ],
+  "unlock_stage": 16
+}

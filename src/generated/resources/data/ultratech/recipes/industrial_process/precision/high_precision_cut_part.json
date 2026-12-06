@@ -1,0 +1,31 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 280,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:waterjet_slurry"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:precision_sheet"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:abrasive_garnet"
+      }
+    }
+  ],
+  "machine": "waterjet_cutting_machine",
+  "processing_time": 300,
+  "results": [
+    {
+      "item": "ultratech:high_precision_cut_part"
+    }
+  ]
+}

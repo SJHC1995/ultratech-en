@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ultratech:refined_silver"
+    },
+    {
+      "item": "ultratech:nitric_acid_bucket"
+    }
+  ],
+  "result": {
+    "count": 2,
+    "item": "ultratech:metal_salt"
+  }
+}

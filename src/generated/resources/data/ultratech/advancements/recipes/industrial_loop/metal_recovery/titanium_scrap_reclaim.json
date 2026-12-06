@@ -1,0 +1,36 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:industrial_loops/metal_recovery/titanium_scrap_reclaim"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_titanium_alloy_scrap": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:titanium_alloy_scrap"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_titanium_alloy_scrap"
+    ],
+    [
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:industrial_loops/metal_recovery/titanium_scrap_reclaim"
+    ]
+  }
+}

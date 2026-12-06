@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "ultratech:item/spacetime_dark_matter_slurry_fluid_container"
+  }
+}

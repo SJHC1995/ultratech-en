@@ -1,0 +1,26 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 0,
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "ultratech:copper_wire"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:industrial_rubber"
+      }
+    }
+  ],
+  "machine": "microwave_coaxial_line_fabricator",
+  "processing_time": 140,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:microwave_coaxial_line"
+    }
+  ]
+}

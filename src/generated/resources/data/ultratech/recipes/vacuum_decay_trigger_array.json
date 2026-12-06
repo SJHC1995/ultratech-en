@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:nihility_machine_circuit_board"
+    },
+    "F": {
+      "item": "ultratech:nihility_mechanical_frame"
+    },
+    "X": {
+      "item": "ultratech:micro_singularity_core"
+    },
+    "Y": {
+      "item": "ultratech:strange_matter_droplet"
+    }
+  },
+  "pattern": [
+    "FCF",
+    "XYX",
+    "FCF"
+  ],
+  "result": {
+    "item": "ultratech:vacuum_decay_trigger_array"
+  },
+  "show_notification": true
+}

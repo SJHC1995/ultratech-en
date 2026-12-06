@@ -1,0 +1,20 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 100,
+  "fluid_results": [
+    {
+      "amount": 750,
+      "fluid": "ultratech:digested_palm_pulp"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 4,
+      "ingredient": {
+        "item": "ultratech:palm_fruit"
+      }
+    }
+  ],
+  "machine": "palm_digester_tank",
+  "processing_time": 180
+}

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "ultratech:block/industrial_steel_slab"
+    },
+    "type=double": {
+      "model": "ultratech:block/industrial_steel_block"
+    },
+    "type=top": {
+      "model": "ultratech:block/industrial_steel_slab_top"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "E": {
+      "item": "ultratech:etching_solution"
+    },
+    "S": {
+      "item": "ultratech:iron_plate"
+    },
+    "W": {
+      "item": "ultratech:copper_wire"
+    }
+  },
+  "pattern": [
+    " W ",
+    "ESE",
+    " W "
+  ],
+  "result": {
+    "count": 6,
+    "item": "ultratech:basic_blank_wafer"
+  },
+  "show_notification": true
+}

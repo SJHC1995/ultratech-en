@@ -1,0 +1,41 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.draconic_application_04.complete",
+    "research.ultratech.draconic_application_04.archive"
+  ],
+  "completion_key": "research.ultratech.draconic_application_04.complete",
+  "compute_cost": 3072000000000000000,
+  "intro_key": "research.ultratech.draconic_application_04.intro",
+  "introduction": [
+    "research.ultratech.draconic_application_04.intro",
+    "research.ultratech.draconic_application_04.intro_detail"
+  ],
+  "kind": "archive",
+  "minimum_compute_per_tick": 128000000000000,
+  "prerequisites": [
+    "draconic_mineral_imprinting"
+  ],
+  "preview_item": "ultratech:draconic_mineral_substrate",
+  "quote_key": "research.ultratech.draconic_application_04.quote",
+  "required_mods": [
+    "draconicevolution"
+  ],
+  "research_id": "draconic_application_04",
+  "research_points": {
+    "base": 1000,
+    "factor": 60,
+    "total": 60000
+  },
+  "research_points_formula": "1000 * 60",
+  "researchable": false,
+  "stage": 19,
+  "stage_machine": false,
+  "technology_level": "11.0",
+  "theory": true,
+  "tier": "tier_3-0",
+  "title_key": "research.ultratech.draconic_application_04.title",
+  "unlock_recipes": [
+    "ultratech:controlled_draconic_converter"
+  ]
+}

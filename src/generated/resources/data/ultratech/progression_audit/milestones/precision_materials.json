@@ -1,0 +1,16 @@
+{
+  "capability": "High-purity materials, cold processing and parallel lines",
+  "first_stage": 16,
+  "id": "precision_materials",
+  "infrastructure": "Low-temperature handling, precision machines and material buses",
+  "last_stage": 20,
+  "pain_point_removed": "Impure supply and slow single-path processing",
+  "recovery": "Catalyst, black liquor and metal scrap reuse loops",
+  "required_research": [
+    "solar_thermal_collector",
+    "fission_reactor",
+    "deuterium_fusion_reactor"
+  ],
+  "target_hours": 100,
+  "throughput": "Parallel process cells with high-purity feed buffers"
+}

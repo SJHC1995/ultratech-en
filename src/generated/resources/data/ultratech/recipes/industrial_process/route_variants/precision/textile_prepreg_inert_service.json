@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 160,
+  "fluid_inputs": [
+    {
+      "amount": 100,
+      "fluid": "ultratech:high_purity_nitrogen"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:heat_set_fabric"
+      }
+    }
+  ],
+  "integration_route": "precision_campus",
+  "machine": "prepreg_preparation_machine",
+  "minimum_flops": 512,
+  "processing_time": 120,
+  "results": [
+    {
+      "item": "ultratech:fiber_prepreg"
+    }
+  ],
+  "unlock_stage": 16
+}

@@ -1,0 +1,22 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 42,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:light_burned_magnesia"
+      }
+    }
+  ],
+  "machine": "magnesite_sintering_kiln",
+  "processing_time": 240,
+  "results": [
+    {
+      "item": "ultratech:dead_burned_magnesia"
+    },
+    {
+      "item": "ultratech:refractory_brick_batch"
+    }
+  ]
+}

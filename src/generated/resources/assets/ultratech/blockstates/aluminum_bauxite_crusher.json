@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/aluminum_bauxite_crusher",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/aluminum_bauxite_crusher"
+    },
+    "facing=south": {
+      "model": "ultratech:block/aluminum_bauxite_crusher",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/aluminum_bauxite_crusher",
+      "y": 270
+    }
+  }
+}

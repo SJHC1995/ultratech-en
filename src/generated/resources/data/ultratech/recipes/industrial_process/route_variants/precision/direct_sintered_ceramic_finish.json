@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 260,
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "ultratech:sintered_ceramic_part"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:nano_alumina_powder"
+      }
+    }
+  ],
+  "integration_route": "precision_campus",
+  "machine": "ceramic_processing_center",
+  "minimum_flops": 32,
+  "processing_time": 420,
+  "results": [
+    {
+      "item": "ultratech:precision_ceramic_part"
+    }
+  ],
+  "unlock_stage": 11
+}

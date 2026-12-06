@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "ultratech:item/endgame_animated/endgame_cosmic_cable_animated"
+  }
+}

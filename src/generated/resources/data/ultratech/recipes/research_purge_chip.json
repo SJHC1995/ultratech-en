@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:nihility_alloy_casing"
+    },
+    "N": {
+      "item": "ultratech:endgame_nihility_quintessence"
+    },
+    "R": {
+      "item": "ultratech:research_data_stage_30"
+    },
+    "V": {
+      "item": "ultratech:endgame_nihility_circuit_board"
+    }
+  },
+  "pattern": [
+    "NVN",
+    "CRC",
+    "NVN"
+  ],
+  "result": {
+    "item": "ultratech:research_purge_chip"
+  },
+  "show_notification": true
+}

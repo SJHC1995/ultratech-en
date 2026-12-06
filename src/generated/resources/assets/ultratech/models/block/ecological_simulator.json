@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "ultratech:block/ecological_simulator_bottom",
+    "side": "ultratech:block/ecological_simulator",
+    "top": "ultratech:block/ecological_simulator_top"
+  }
+}

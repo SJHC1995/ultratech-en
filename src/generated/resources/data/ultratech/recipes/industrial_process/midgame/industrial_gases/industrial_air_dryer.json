@@ -1,0 +1,18 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 50,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:dry_compressed_air"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:filtered_compressed_air"
+    }
+  ],
+  "machine": "industrial_air_dryer",
+  "processing_time": 120
+}

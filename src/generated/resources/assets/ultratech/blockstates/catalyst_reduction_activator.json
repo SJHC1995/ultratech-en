@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/catalyst_reduction_activator",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/catalyst_reduction_activator"
+    },
+    "facing=south": {
+      "model": "ultratech:block/catalyst_reduction_activator",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/catalyst_reduction_activator",
+      "y": 270
+    }
+  }
+}

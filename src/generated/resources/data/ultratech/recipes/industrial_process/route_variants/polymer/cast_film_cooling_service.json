@@ -1,0 +1,32 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 256,
+  "fluid_inputs": [
+    {
+      "amount": 100,
+      "fluid": "ultratech:industrial_cooling_water"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "ultratech:dry_plastic_pellet"
+      }
+    }
+  ],
+  "integration_route": "electrochemical_polymer",
+  "machine": "cast_film_machine",
+  "minimum_flops": 32,
+  "processing_time": 140,
+  "results": [
+    {
+      "item": "ultratech:plastic_sheet"
+    },
+    {
+      "count": 2,
+      "item": "ultratech:plastic_film"
+    }
+  ],
+  "unlock_stage": 12
+}

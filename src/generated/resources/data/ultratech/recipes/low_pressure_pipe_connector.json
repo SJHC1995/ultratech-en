@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "tag": "ultratech:future/pipes/low_pressure"
+    },
+    "F": {
+      "item": "ultratech:steel_bolt"
+    },
+    "M": {
+      "tag": "ultratech:future/connector_housings/pipe_connector"
+    },
+    "S": {
+      "item": "ultratech:metal_graphite_low_pressure_seal"
+    }
+  },
+  "pattern": [
+    "FSF",
+    "CMC",
+    "FSF"
+  ],
+  "result": {
+    "item": "ultratech:low_pressure_pipe_connector"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Molten Salt Reactor",
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "free"
+  },
+  "model_identifier": "ultratech:molten_salt_reactor",
+  "industrial_design_brief": {
+    "scale": "single block footprint, oversized industrial silhouette",
+    "dimensions_px": {
+      "width": 26,
+      "height": 24,
+      "depth": 26
+    },
+    "rotational_symmetry": "C4",
+    "realism_notes": "glowing salt loops around graphite moderator",
+    "mandatory_details": [
+      "service skid/base rails",
+      "maintenance hatch",
+      "bolted panel seams",
+      "pipes or busbars",
+      "stage-appropriate core mechanism",
+      "wear/grime on metal texture"
+    ],
+    "family": "nuclear",
+    "stage": 19
+  },
+  "colors": [
+    "#52514A",
+    "#FF9E38"
+  ],
+  "elements_count": 22
+}

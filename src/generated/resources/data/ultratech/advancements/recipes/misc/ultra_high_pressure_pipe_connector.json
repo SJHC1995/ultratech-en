@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_diamond_seal": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:diamond_ultra_high_pressure_seal"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:ultra_high_pressure_pipe_connector"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_diamond_seal",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:ultra_high_pressure_pipe_connector"
+    ]
+  },
+  "sends_telemetry_event": false
+}

@@ -1,0 +1,24 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 0,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:eucommia_sapling"
+      }
+    }
+  ],
+  "machine": "eucommia_plantation",
+  "processing_time": 240000,
+  "results": [
+    {
+      "count": 3,
+      "item": "ultratech:eucommia_bark"
+    },
+    {
+      "count": 3,
+      "item": "ultratech:eucommia_leaf"
+    }
+  ]
+}

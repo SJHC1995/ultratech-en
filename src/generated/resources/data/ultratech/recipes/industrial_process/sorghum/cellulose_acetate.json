@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 32,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:acetic_acid"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:high_purity_cellulose"
+      }
+    }
+  ],
+  "machine": "esterification_reactor",
+  "processing_time": 200,
+  "results": [
+    {
+      "item": "ultratech:cellulose_acetate"
+    }
+  ]
+}

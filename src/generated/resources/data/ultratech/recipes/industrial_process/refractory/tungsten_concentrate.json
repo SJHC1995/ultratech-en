@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 20,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "minecraft:water"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:raw_tungsten"
+      }
+    }
+  ],
+  "machine": "mineral_jig",
+  "processing_time": 160,
+  "results": [
+    {
+      "item": "ultratech:tungsten_concentrate"
+    }
+  ]
+}

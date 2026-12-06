@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "ultratech:nano_alumina_powder"
+    },
+    "C": {
+      "item": "ultratech:copper_plate"
+    },
+    "S": {
+      "item": "minecraft:quartz"
+    }
+  },
+  "pattern": [
+    "ACA",
+    "CSC",
+    "ACA"
+  ],
+  "result": {
+    "item": "ultratech:optical_coating_target"
+  },
+  "show_notification": true
+}

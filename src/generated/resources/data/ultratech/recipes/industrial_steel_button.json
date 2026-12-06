@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    {
+      "item": "ultratech:industrial_steel_block"
+    }
+  ],
+  "result": {
+    "item": "ultratech:industrial_steel_button"
+  }
+}

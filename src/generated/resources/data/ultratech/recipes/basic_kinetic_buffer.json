@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "ultratech:iron_bolt"
+    },
+    "F": {
+      "item": "ultratech:wooden_frame"
+    },
+    "G": {
+      "item": "ultratech:wet_gear"
+    }
+  },
+  "pattern": [
+    "FBF",
+    "BGB",
+    "FBF"
+  ],
+  "result": {
+    "item": "ultratech:basic_kinetic_buffer"
+  },
+  "show_notification": true
+}

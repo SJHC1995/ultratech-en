@@ -1,0 +1,39 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.rubber_compound_mixer.complete",
+    "research.ultratech.rubber_compound_mixer.archive"
+  ],
+  "completion_key": "research.ultratech.rubber_compound_mixer.complete",
+  "compute_cost": 192000000000000,
+  "intro_key": "research.ultratech.rubber_compound_mixer.intro",
+  "introduction": [
+    "research.ultratech.rubber_compound_mixer.intro",
+    "research.ultratech.rubber_compound_mixer.intro_detail"
+  ],
+  "kind": "archive",
+  "minimum_compute_per_tick": 8000000000,
+  "prerequisites": [
+    "stage:8"
+  ],
+  "preview_item": "ultratech:rubber_compound_mixer",
+  "quote_key": "research.ultratech.rubber_compound_mixer.quote",
+  "required_mods": [],
+  "research_id": "rubber_compound_mixer",
+  "research_points": {
+    "base": 1000,
+    "factor": 27,
+    "total": 27000
+  },
+  "research_points_formula": "1000 * 27",
+  "researchable": false,
+  "stage": 8,
+  "stage_machine": false,
+  "technology_level": "5.1",
+  "theory": true,
+  "tier": "tier_1-2",
+  "title_key": "research.ultratech.rubber_compound_mixer.title",
+  "unlock_recipes": [
+    "ultratech:rubber_compound_mixer"
+  ]
+}

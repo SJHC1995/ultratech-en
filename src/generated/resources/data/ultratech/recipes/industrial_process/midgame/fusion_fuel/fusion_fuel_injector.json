@@ -1,0 +1,18 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 100,
+  "fluid_inputs": [
+    {
+      "amount": 200,
+      "fluid": "ultratech:deuterium_tritium_mix"
+    }
+  ],
+  "machine": "fusion_fuel_injector",
+  "processing_time": 180,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:fusion_fuel_target"
+    }
+  ]
+}

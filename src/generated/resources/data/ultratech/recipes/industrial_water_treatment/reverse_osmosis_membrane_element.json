@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:advanced_circuit"
+    },
+    "F": {
+      "item": "ultratech:filter_paper"
+    },
+    "I": {
+      "item": "ultratech:iron_plate"
+    },
+    "Q": {
+      "item": "minecraft:quartz"
+    }
+  },
+  "pattern": [
+    "QFQ",
+    "ICI",
+    "QFQ"
+  ],
+  "result": {
+    "item": "ultratech:reverse_osmosis_membrane_element"
+  },
+  "show_notification": true
+}

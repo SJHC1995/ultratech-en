@@ -1,0 +1,33 @@
+{
+  "name": "Cosmic Gate",
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "free"
+  },
+  "model_identifier": "ultratech:cosmic_gate",
+  "industrial_design_brief": {
+    "scale": "single block footprint, oversized industrial silhouette",
+    "dimensions_px": {
+      "width": 32,
+      "height": 36,
+      "depth": 12
+    },
+    "rotational_symmetry": "C2",
+    "realism_notes": "standing portal gate with gold star lattice",
+    "mandatory_details": [
+      "service skid/base rails",
+      "maintenance hatch",
+      "bolted panel seams",
+      "pipes or busbars",
+      "stage-appropriate core mechanism",
+      "wear/grime on metal texture"
+    ],
+    "family": "endgame",
+    "stage": 30
+  },
+  "colors": [
+    "#18245E",
+    "#FFD36A"
+  ],
+  "elements_count": 20
+}

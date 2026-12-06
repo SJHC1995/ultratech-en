@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 280,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:powder_metallurgy_gear"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:nano_alumina_powder"
+      }
+    }
+  ],
+  "integration_route": "standard_parts_backbone",
+  "machine": "gear_grinding_machine",
+  "minimum_flops": 4,
+  "processing_time": 380,
+  "results": [
+    {
+      "item": "ultratech:precision_gear"
+    }
+  ],
+  "unlock_stage": 8
+}

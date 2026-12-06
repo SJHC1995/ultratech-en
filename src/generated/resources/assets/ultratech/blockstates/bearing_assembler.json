@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/bearing_assembler",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/bearing_assembler"
+    },
+    "facing=south": {
+      "model": "ultratech:block/bearing_assembler",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/bearing_assembler",
+      "y": 270
+    }
+  }
+}

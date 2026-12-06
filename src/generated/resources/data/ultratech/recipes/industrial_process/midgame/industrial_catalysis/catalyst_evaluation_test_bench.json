@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 50,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:reduced_catalyst"
+      }
+    }
+  ],
+  "machine": "catalyst_evaluation_test_bench",
+  "processing_time": 160,
+  "results": [
+    {
+      "item": "ultratech:catalyst_quality_report"
+    }
+  ]
+}

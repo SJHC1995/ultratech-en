@@ -1,0 +1,35 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 0,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "minecraft:water"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 3,
+      "ingredient": {
+        "item": "minecraft:charcoal"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:loess"
+      }
+    }
+  ],
+  "integration_route": "mechanical_foundation",
+  "machine": "primitive_mortar_workbench",
+  "minimum_flops": 0,
+  "processing_time": 180,
+  "results": [
+    {
+      "count": 4,
+      "item": "ultratech:briquette"
+    }
+  ],
+  "unlock_stage": 4
+}

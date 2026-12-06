@@ -1,0 +1,36 @@
+{
+  "temperature": -0.35,
+  "downfall": 0.0,
+  "has_precipitation": false,
+  "effects": {
+    "sky_color": 0,
+    "fog_color": 1051864,
+    "water_color": 2631720,
+    "water_fog_color": 2631720
+  },
+  "spawners": {},
+  "spawn_costs": {},
+  "carvers": {},
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "ultratech:lunar_ilmenite_ore",
+      "ultratech:lunar_titanium_ore",
+      "ultratech:lunar_iron_ore",
+      "ultratech:lunar_aluminum_ore",
+      "ultratech:lunar_silicon_ore",
+      "ultratech:lunar_magnesium_ore",
+      "ultratech:lunar_copper_ore",
+      "ultratech:solar_wind_enriched_regolith"
+    ],
+    [],
+    [],
+    [],
+    []
+  ]
+}

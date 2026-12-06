@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "C": {
+      "item": "ultratech:advanced_circuit"
+    },
+    "G": {
+      "item": "ultratech:advanced_gear"
+    },
+    "P": {
+      "item": "ultratech:steel_plate"
+    },
+    "V": {
+      "item": "ultratech:steel_standard_pipe"
+    },
+    "W": {
+      "item": "ultratech:copper_wire"
+    }
+  },
+  "pattern": [
+    "PWP",
+    "GCG",
+    "PVP"
+  ],
+  "result": {
+    "item": "ultratech:centrifugal_pump_elite"
+  },
+  "show_notification": true
+}

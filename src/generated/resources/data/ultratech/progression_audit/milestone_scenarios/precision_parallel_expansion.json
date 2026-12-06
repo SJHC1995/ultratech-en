@@ -1,0 +1,9 @@
+{
+  "failure_state": "contaminated_feed_or_reject_buffer_full",
+  "id": "precision_parallel_expansion",
+  "kind": "parallel_expansion",
+  "milestone": "precision_materials",
+  "recovery_action": "restore_clean_feed_and_reject_recovery",
+  "route": "precision_campus",
+  "success_condition": "clean_parallel_material_cells"
+}

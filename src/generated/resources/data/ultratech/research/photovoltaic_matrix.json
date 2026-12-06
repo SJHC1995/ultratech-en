@@ -1,0 +1,41 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.photovoltaic_matrix.complete",
+    "research.ultratech.photovoltaic_matrix.archive"
+  ],
+  "completion_key": "research.ultratech.photovoltaic_matrix.complete",
+  "compute_cost": 48000000000000000,
+  "intro_key": "research.ultratech.photovoltaic_matrix.intro",
+  "introduction": [
+    "research.ultratech.photovoltaic_matrix.intro",
+    "research.ultratech.photovoltaic_matrix.intro_detail"
+  ],
+  "kind": "mainline",
+  "minimum_compute_per_tick": 4000000000000,
+  "prerequisites": [
+    "stage:14",
+    "theory_power_27",
+    "theory_power_28"
+  ],
+  "preview_item": "ultratech:photovoltaic_matrix",
+  "quote_key": "research.ultratech.photovoltaic_matrix.quote",
+  "required_mods": [],
+  "research_id": "photovoltaic_matrix",
+  "research_points": {
+    "base": 1000,
+    "factor": 48,
+    "total": 11520000
+  },
+  "research_points_formula": "1000 * 48",
+  "researchable": true,
+  "stage": 15,
+  "stage_machine": true,
+  "technology_level": "9.0",
+  "theory": false,
+  "tier": "tier_2-2",
+  "title_key": "research.ultratech.photovoltaic_matrix.title",
+  "unlock_recipes": [
+    "ultratech:photovoltaic_matrix"
+  ]
+}

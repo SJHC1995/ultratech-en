@@ -1,0 +1,26 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 36,
+  "fluid_inputs": [
+    {
+      "amount": 300,
+      "fluid": "ultratech:chlor_alkali_chlorine"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 300,
+      "fluid": "ultratech:chlor_alkali_vinyl_chloride"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:carbon_powder"
+      }
+    }
+  ],
+  "machine": "chlor_alkali_chlorination_reactor",
+  "processing_time": 220
+}

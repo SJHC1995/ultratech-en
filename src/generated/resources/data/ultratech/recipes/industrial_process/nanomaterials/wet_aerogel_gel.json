@@ -1,0 +1,18 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 120,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:nano_sol_gel"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:wet_aerogel_gel"
+    }
+  ],
+  "machine": "sol_gel_reactor",
+  "processing_time": 220
+}

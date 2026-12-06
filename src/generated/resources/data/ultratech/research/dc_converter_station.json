@@ -1,0 +1,41 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.dc_converter_station.complete",
+    "research.ultratech.dc_converter_station.archive"
+  ],
+  "completion_key": "research.ultratech.dc_converter_station.complete",
+  "compute_cost": 48000000000000000,
+  "intro_key": "research.ultratech.dc_converter_station.intro",
+  "introduction": [
+    "research.ultratech.dc_converter_station.intro",
+    "research.ultratech.dc_converter_station.intro_detail"
+  ],
+  "kind": "mainline",
+  "minimum_compute_per_tick": 4000000000000,
+  "prerequisites": [
+    "stage:12",
+    "theory_gradient_23",
+    "theory_gradient_24"
+  ],
+  "preview_item": "ultratech:dc_converter_station",
+  "quote_key": "research.ultratech.dc_converter_station.quote",
+  "required_mods": [],
+  "research_id": "dc_converter_station",
+  "research_points": {
+    "base": 1000,
+    "factor": 42,
+    "total": 9216000
+  },
+  "research_points_formula": "1000 * 42",
+  "researchable": true,
+  "stage": 13,
+  "stage_machine": true,
+  "technology_level": "8.0",
+  "theory": false,
+  "tier": "tier_2-1",
+  "title_key": "research.ultratech.dc_converter_station.title",
+  "unlock_recipes": [
+    "ultratech:dc_converter_station"
+  ]
+}

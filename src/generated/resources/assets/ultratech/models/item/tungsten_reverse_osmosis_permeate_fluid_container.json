@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "ultratech:item/tungsten_reverse_osmosis_permeate_fluid_container"
+  }
+}

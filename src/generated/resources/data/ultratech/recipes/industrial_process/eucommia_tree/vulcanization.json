@@ -1,0 +1,26 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 100,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:refined_eucommia_rubber"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:sulfur_powder"
+      }
+    }
+  ],
+  "machine": "eucommia_vulcanization_tank",
+  "processing_time": 250,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:eucommia_rubber_product"
+    }
+  ]
+}

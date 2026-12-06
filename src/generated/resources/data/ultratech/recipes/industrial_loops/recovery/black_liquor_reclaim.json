@@ -1,0 +1,23 @@
+{
+  "type": "ultratech:industrial_loop",
+  "byproducts": [
+    {
+      "item": "ultratech:biochar"
+    }
+  ],
+  "energy_cost": 5200,
+  "inputs": {
+    "fluids": [
+      {
+        "amount": 500,
+        "fluid": "ultratech:black_liquor"
+      }
+    ]
+  },
+  "loop_condition": "recipe.ultratech.industrial_loop.recovery.black_liquor_reclaim.condition",
+  "output": {
+    "amount": 300,
+    "fluid": "ultratech:distilled_water"
+  },
+  "processing_time": 300
+}

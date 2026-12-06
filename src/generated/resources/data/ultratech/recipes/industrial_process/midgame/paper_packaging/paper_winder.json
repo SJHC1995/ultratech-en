@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 50,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:dry_paper"
+      }
+    }
+  ],
+  "machine": "paper_winder",
+  "processing_time": 120,
+  "results": [
+    {
+      "item": "ultratech:paper_roll"
+    }
+  ]
+}

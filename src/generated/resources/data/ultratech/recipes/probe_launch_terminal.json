@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:advanced_circuit"
+    },
+    "L": {
+      "item": "ultratech:relay_logic_controller"
+    },
+    "N": {
+      "item": "ultratech:spacecraft_navigation_core"
+    },
+    "S": {
+      "item": "ultratech:steel_plate"
+    },
+    "W": {
+      "item": "ultratech:silver_wire"
+    }
+  },
+  "pattern": [
+    "SNS",
+    "CLC",
+    "SWS"
+  ],
+  "result": {
+    "item": "ultratech:probe_launch_terminal"
+  },
+  "show_notification": true
+}

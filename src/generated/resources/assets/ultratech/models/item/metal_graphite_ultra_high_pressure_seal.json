@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "ultratech:item/metal_graphite_ultra_high_pressure_seal"
+  }
+}

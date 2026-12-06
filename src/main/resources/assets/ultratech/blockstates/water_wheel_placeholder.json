@@ -1,0 +1,9 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "ultratech:block/water_wheel_placeholder"
+      }
+    }
+  ]
+}

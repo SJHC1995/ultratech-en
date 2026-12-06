@@ -1,0 +1,38 @@
+{
+  "parent": "ultratech:agriculture/plant_crop",
+  "criteria": {
+    "jojoba_bean": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:jojoba_bean"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.agriculture.jojoba.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:jojoba_bean"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.agriculture.jojoba.title"
+    }
+  },
+  "requirements": [
+    [
+      "jojoba_bean"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

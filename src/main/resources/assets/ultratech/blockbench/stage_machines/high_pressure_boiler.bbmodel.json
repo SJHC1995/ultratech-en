@@ -1,0 +1,33 @@
+{
+  "name": "High-Pressure Boiler",
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "free"
+  },
+  "model_identifier": "ultratech:high_pressure_boiler",
+  "industrial_design_brief": {
+    "scale": "single block footprint, oversized industrial silhouette",
+    "dimensions_px": {
+      "width": 18,
+      "height": 24,
+      "depth": 18
+    },
+    "rotational_symmetry": "C1",
+    "realism_notes": "reinforced steel boiler, double valve crown",
+    "mandatory_details": [
+      "service skid/base rails",
+      "maintenance hatch",
+      "bolted panel seams",
+      "pipes or busbars",
+      "stage-appropriate core mechanism",
+      "wear/grime on metal texture"
+    ],
+    "family": "steam",
+    "stage": 6
+  },
+  "colors": [
+    "#6B7078",
+    "#D9793D"
+  ],
+  "elements_count": 21
+}

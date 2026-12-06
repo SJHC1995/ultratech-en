@@ -1,0 +1,39 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.organic_electrosynthesis_reactor.complete",
+    "research.ultratech.organic_electrosynthesis_reactor.archive"
+  ],
+  "completion_key": "research.ultratech.organic_electrosynthesis_reactor.complete",
+  "compute_cost": 3072000000000000,
+  "intro_key": "research.ultratech.organic_electrosynthesis_reactor.intro",
+  "introduction": [
+    "research.ultratech.organic_electrosynthesis_reactor.intro",
+    "research.ultratech.organic_electrosynthesis_reactor.intro_detail"
+  ],
+  "kind": "archive",
+  "minimum_compute_per_tick": 128000000000,
+  "prerequisites": [
+    "stage:12"
+  ],
+  "preview_item": "ultratech:organic_electrosynthesis_reactor",
+  "quote_key": "research.ultratech.organic_electrosynthesis_reactor.quote",
+  "required_mods": [],
+  "research_id": "organic_electrosynthesis_reactor",
+  "research_points": {
+    "base": 1000,
+    "factor": 39,
+    "total": 39000
+  },
+  "research_points_formula": "1000 * 39",
+  "researchable": false,
+  "stage": 12,
+  "stage_machine": false,
+  "technology_level": "7.1",
+  "theory": true,
+  "tier": "tier_2-1",
+  "title_key": "research.ultratech.organic_electrosynthesis_reactor.title",
+  "unlock_recipes": [
+    "ultratech:organic_electrosynthesis_reactor"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Muon Generator",
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "free"
+  },
+  "model_identifier": "ultratech:muon_generator",
+  "industrial_design_brief": {
+    "scale": "single block footprint, oversized industrial silhouette",
+    "dimensions_px": {
+      "width": 24,
+      "height": 28,
+      "depth": 24
+    },
+    "rotational_symmetry": "C4",
+    "realism_notes": "muon cascade column with violet decay rings",
+    "mandatory_details": [
+      "service skid/base rails",
+      "maintenance hatch",
+      "bolted panel seams",
+      "pipes or busbars",
+      "stage-appropriate core mechanism",
+      "wear/grime on metal texture"
+    ],
+    "family": "exotic",
+    "stage": 25
+  },
+  "colors": [
+    "#251B38",
+    "#BA68FF"
+  ],
+  "elements_count": 21
+}

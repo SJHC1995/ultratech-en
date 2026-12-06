@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_compressed_air_joint": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:compressed_air_joint"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:compressed_air_system/stainless_compressed_air_pipe"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_compressed_air_joint",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:compressed_air_system/stainless_compressed_air_pipe"
+    ]
+  },
+  "sends_telemetry_event": false
+}

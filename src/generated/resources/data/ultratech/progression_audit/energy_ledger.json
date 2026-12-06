@@ -1,0 +1,968 @@
+{
+  "carriers": [
+    {
+      "display_unit": "FE",
+      "id": "fe",
+      "ieu_per_unit": 1
+    },
+    {
+      "display_unit": "SU",
+      "id": "su",
+      "ieu_per_unit": 4
+    },
+    {
+      "display_unit": "mB low-pressure steam",
+      "id": "low_pressure_steam",
+      "ieu_per_unit": 8
+    },
+    {
+      "display_unit": "mB high-pressure steam",
+      "id": "high_pressure_steam",
+      "ieu_per_unit": 32
+    },
+    {
+      "display_unit": "mB thermal fluid",
+      "id": "thermal_fluid",
+      "ieu_per_unit": 4
+    },
+    {
+      "display_unit": "mB chemical fuel",
+      "id": "chemical_fuel",
+      "ieu_per_unit": 40
+    },
+    {
+      "display_unit": "nuclear fuel unit",
+      "id": "nuclear_fuel",
+      "ieu_per_unit": 1000000
+    },
+    {
+      "display_unit": "fusion fuel unit",
+      "id": "fusion_fuel",
+      "ieu_per_unit": 20000000
+    }
+  ],
+  "conversions": [
+    {
+      "byproduct_outlet": "ash_or_flue_gas_recovery",
+      "cooling_requirement": "treated_water_and_condensate_return",
+      "efficiency_permille": 720,
+      "first_stage": 5,
+      "id": "low_pressure_boiler",
+      "input": "chemical_fuel",
+      "output": "low_pressure_steam"
+    },
+    {
+      "byproduct_outlet": "ash_or_flue_gas_recovery",
+      "cooling_requirement": "reinforced_condensate_loop",
+      "efficiency_permille": 660,
+      "first_stage": 6,
+      "id": "high_pressure_boiler",
+      "input": "chemical_fuel",
+      "output": "high_pressure_steam"
+    },
+    {
+      "byproduct_outlet": "condensate_return",
+      "cooling_requirement": "condenser_and_cooling_loop",
+      "efficiency_permille": 760,
+      "first_stage": 7,
+      "id": "steam_turbine",
+      "input": "high_pressure_steam",
+      "output": "su"
+    },
+    {
+      "byproduct_outlet": "low_grade_heat",
+      "cooling_requirement": "hot_and_cold_side_service",
+      "efficiency_permille": 700,
+      "first_stage": 8,
+      "id": "stirling_cycle",
+      "input": "thermal_fluid",
+      "output": "su"
+    },
+    {
+      "byproduct_outlet": "exhaust_to_scrubbing_or_generation",
+      "cooling_requirement": "radiator_or_heat_recovery",
+      "efficiency_permille": 780,
+      "first_stage": 9,
+      "id": "combustion_generator",
+      "input": "chemical_fuel",
+      "output": "fe"
+    },
+    {
+      "byproduct_outlet": "conversion_heat",
+      "cooling_requirement": "converter_busbar_and_transformer_cooling",
+      "efficiency_permille": 920,
+      "first_stage": 10,
+      "id": "mechanical_grid_conversion",
+      "input": "su",
+      "output": "fe"
+    },
+    {
+      "byproduct_outlet": "conversion_heat",
+      "cooling_requirement": "busbar_and_transformer_cooling",
+      "efficiency_permille": 920,
+      "first_stage": 13,
+      "id": "grid_distribution",
+      "input": "fe",
+      "output": "fe"
+    },
+    {
+      "byproduct_outlet": "spent_fuel_route",
+      "cooling_requirement": "pressurized_coolant_service",
+      "efficiency_permille": 830,
+      "first_stage": 17,
+      "id": "fission_generation",
+      "input": "nuclear_fuel",
+      "output": "fe"
+    },
+    {
+      "byproduct_outlet": "helium_and_coil_recovery",
+      "cooling_requirement": "cryogenic_field_and_blanket_cooling",
+      "efficiency_permille": 880,
+      "first_stage": 20,
+      "id": "fusion_generation",
+      "input": "fusion_fuel",
+      "output": "fe"
+    },
+    {
+      "byproduct_outlet": "exotic_waste_recovery",
+      "cooling_requirement": "containment_and_thermal_rejection",
+      "efficiency_permille": 900,
+      "first_stage": 25,
+      "id": "exotic_conversion",
+      "input": "fe",
+      "output": "fe"
+    }
+  ],
+  "core_facilities": [
+    {
+      "bottleneck_removed": "single_shaft_torque",
+      "capability": "su_distribution_and_mineral_preparation",
+      "first_stage": 1,
+      "id": "mechanical_transmission_hall",
+      "last_stage": 3,
+      "legacy_component_a": "wooden_gear",
+      "legacy_component_a_stage": 0,
+      "legacy_component_b": "copper_plate",
+      "legacy_component_b_stage": 0,
+      "operating_constraint": "flow_or_wind_input_and_loaded_output_shaft",
+      "primary_role": "distribution",
+      "recovery_outlet": "tailings_to_building",
+      "representative_controller": "mechanical_gearbox",
+      "secondary_benefit": "legacy_mills_provide_auxiliary_torque",
+      "startup_contract": "aligned_shaft_feed_and_tailings_bin",
+      "startup_energy_carrier": "SU"
+    },
+    {
+      "bottleneck_removed": "disposable_water_and_unstable_pressure",
+      "capability": "steam_condensate_and_pressure_logistics",
+      "first_stage": 4,
+      "id": "steamworks",
+      "last_stage": 6,
+      "legacy_component_a": "copper_pipe",
+      "legacy_component_a_stage": 3,
+      "legacy_component_b": "safety_valve",
+      "legacy_component_b_stage": 3,
+      "operating_constraint": "fuel_water_pressure_and_condensate_loop",
+      "primary_role": "thermal",
+      "recovery_outlet": "condensate_return",
+      "representative_controller": "high_pressure_boiler",
+      "secondary_benefit": "low_pressure_boilers_become_preheaters",
+      "startup_contract": "treated_water_valve_group_and_return_pipe",
+      "startup_energy_carrier": "LOW_PRESSURE_STEAM"
+    },
+    {
+      "bottleneck_removed": "batch_fuel_and_uncontrolled_exhaust",
+      "capability": "continuous_fuel_and_combustion",
+      "first_stage": 7,
+      "id": "fuel_refinery_island",
+      "last_stage": 9,
+      "legacy_component_a": "steel_pressure_vessel",
+      "legacy_component_a_stage": 5,
+      "legacy_component_b": "pressure_gauge",
+      "legacy_component_b_stage": 6,
+      "operating_constraint": "continuous_fuel_feed_temperature_and_exhaust_route",
+      "primary_role": "fuel",
+      "recovery_outlet": "generation_or_scrubbing",
+      "representative_controller": "turbo_combustion_engine",
+      "secondary_benefit": "biofuels_remain_resilient_backup",
+      "startup_contract": "fuel_buffer_process_gas_and_scrubber_connection",
+      "startup_energy_carrier": "CHEMICAL_FUEL"
+    },
+    {
+      "bottleneck_removed": "single_converter_fe_and_unusable_brine",
+      "capability": "fe_grid_chlor_alkali_and_water_treatment",
+      "first_stage": 10,
+      "id": "electrochemical_grid_center",
+      "last_stage": 12,
+      "legacy_component_a": "copper_wire",
+      "legacy_component_a_stage": 9,
+      "legacy_component_b": "basic_circuit",
+      "legacy_component_b_stage": 9,
+      "operating_constraint": "process_gas_continuity_corrosion_service_and_scrubber",
+      "primary_role": "electrochemical",
+      "recovery_outlet": "off_gas_scrubbing",
+      "representative_controller": "electrochemical_grid_array",
+      "secondary_benefit": "dc_converters_become_local_regulators",
+      "startup_contract": "brine_feed_process_gas_buffer_and_output_bus",
+      "startup_energy_carrier": "FE"
+    },
+    {
+      "bottleneck_removed": "manual_component_bundles_and_unbuffered_generation",
+      "capability": "batch_assembly_and_material_network",
+      "first_stage": 13,
+      "id": "precision_assembly_campus",
+      "last_stage": 15,
+      "legacy_component_a": "steel_rod",
+      "legacy_component_a_stage": 11,
+      "legacy_component_b": "basic_circuit",
+      "legacy_component_b_stage": 12,
+      "operating_constraint": "daylight_sky_exposure_cooling_and_output_storage",
+      "primary_role": "assembly",
+      "recovery_outlet": "scrap_remelt",
+      "representative_controller": "precision_solar_array",
+      "secondary_benefit": "photovoltaics_supply_distributed_auxiliary_power",
+      "startup_contract": "water_cooling_material_buffer_and_grid_bus",
+      "startup_energy_carrier": "FE"
+    },
+    {
+      "bottleneck_removed": "mixed_grade_feed_and_contaminated_catalysts",
+      "capability": "polymer_catalyst_and_clean_materials",
+      "first_stage": 16,
+      "id": "high_purity_materials_plant",
+      "last_stage": 18,
+      "legacy_component_a": "advanced_circuit",
+      "legacy_component_a_stage": 14,
+      "legacy_component_b": "steel_plate",
+      "legacy_component_b_stage": 13,
+      "operating_constraint": "stable_power_clean_feed_and_recovery_capacity",
+      "primary_role": "purity",
+      "recovery_outlet": "reject_material_recovery",
+      "representative_controller": "botanic_metallurgical_infuser",
+      "secondary_benefit": "prior_chemical_lines_supply_bulk_precursors",
+      "startup_contract": "classified_feed_clean_water_and_reject_buffer",
+      "startup_energy_carrier": "FE"
+    },
+    {
+      "bottleneck_removed": "one_pass_fuel_and_warm_process_gases",
+      "capability": "fuel_cycle_and_cryogenic_service",
+      "first_stage": 19,
+      "id": "isotope_cryogenic_complex",
+      "last_stage": 21,
+      "legacy_component_a": "solar_thermal_power_field",
+      "legacy_component_a_stage": 16,
+      "legacy_component_b": "precision_solar_array",
+      "legacy_component_b_stage": 13,
+      "operating_constraint": "continuous_coolant_fuel_accounting_and_shielded_output",
+      "primary_role": "cryogenic",
+      "recovery_outlet": "mox_or_vitrified_waste",
+      "representative_controller": "nuclear_salt_power_complex",
+      "secondary_benefit": "fission_loops_become_isotope_preheaters",
+      "startup_contract": "fuel_batch_coolant_loop_and_shielded_waste_port",
+      "startup_energy_carrier": "NUCLEAR_FUEL"
+    },
+    {
+      "bottleneck_removed": "field_loss_and_single_reactor_throughput",
+      "capability": "magnetic_confinement_and_fusion",
+      "first_stage": 22,
+      "id": "superconducting_fusion_field",
+      "last_stage": 24,
+      "legacy_component_a": "superconducting_solenoid_coil",
+      "legacy_component_a_stage": 20,
+      "legacy_component_b": "cryogenic_pipe",
+      "legacy_component_b_stage": 20,
+      "operating_constraint": "continuous_cryogen_magnet_service_and_blanket_recovery",
+      "primary_role": "field",
+      "recovery_outlet": "helium_and_coil_recovery",
+      "representative_controller": "tokamak_ring",
+      "secondary_benefit": "older_reactors_become_preheat_and_buffer_service",
+      "startup_contract": "charged_magnets_cryogen_loop_and_fuel_manifold",
+      "startup_energy_carrier": "FUSION_FUEL"
+    },
+    {
+      "bottleneck_removed": "serial_exotic_processing_and_compute_starvation",
+      "capability": "compute_bound_exotic_materials",
+      "first_stage": 25,
+      "id": "quantum_matter_foundry",
+      "last_stage": 27,
+      "legacy_component_a": "superconducting_solenoid_coil",
+      "legacy_component_a_stage": 22,
+      "legacy_component_b": "cryogenic_pipe",
+      "legacy_component_b_stage": 22,
+      "operating_constraint": "stable_compute_allocation_containment_and_output_backpressure",
+      "primary_role": "quantum",
+      "recovery_outlet": "exotic_waste_reclaim",
+      "representative_controller": "strange_matter_compressor",
+      "secondary_benefit": "fusion_fields_supply_high_density_preconditioning",
+      "startup_contract": "compute_reservation_field_parts_and_reclaim_line",
+      "startup_energy_carrier": "FE"
+    },
+    {
+      "bottleneck_removed": "terminal_material_fragility_and_isolated_final_projects",
+      "capability": "terminal_feedback_and_spacetime_projects",
+      "first_stage": 28,
+      "id": "cosmic_terminal_megastructure",
+      "last_stage": 30,
+      "legacy_component_a": "quantum_logic_controller",
+      "legacy_component_a_stage": 25,
+      "legacy_component_b": "quantum_structure_frame",
+      "legacy_component_b_stage": 25,
+      "operating_constraint": "stability_budget_controlled_energy_and_terminal_output_route",
+      "primary_role": "cosmic",
+      "recovery_outlet": "terminal_fragment_recovery",
+      "representative_controller": "cosmic_gate",
+      "secondary_benefit": "terminal_feedback_retrofits_early_factory_infrastructure",
+      "startup_contract": "terminal_preforms_stability_reserve_and_recovery_port",
+      "startup_energy_carrier": "FE"
+    }
+  ],
+  "fuel_profiles": [
+    {
+      "carrier": "chemical_fuel",
+      "first_stage": 4,
+      "id": "biomass_char",
+      "ieu_per_unit": 18000,
+      "residue_outlet": "ash_to_soil_or_filler",
+      "source_route": "biobased_industry"
+    },
+    {
+      "carrier": "chemical_fuel",
+      "first_stage": 7,
+      "id": "fuel_ethanol",
+      "ieu_per_unit": 28000,
+      "residue_outlet": "condensate_and_co2_reuse",
+      "source_route": "biobased_industry"
+    },
+    {
+      "carrier": "chemical_fuel",
+      "first_stage": 9,
+      "id": "palm_biodiesel",
+      "ieu_per_unit": 36000,
+      "residue_outlet": "glycerol_to_chemical_route",
+      "source_route": "biobased_industry"
+    },
+    {
+      "carrier": "chemical_fuel",
+      "first_stage": 12,
+      "id": "petroleum_distillate",
+      "ieu_per_unit": 44000,
+      "residue_outlet": "off_gas_to_scrubbing_or_generation",
+      "source_route": "petrochemical_platform"
+    },
+    {
+      "carrier": "chemical_fuel",
+      "first_stage": 14,
+      "id": "hydrogen_process_gas",
+      "ieu_per_unit": 54000,
+      "residue_outlet": "water_recovery",
+      "source_route": "gas_and_catalyst"
+    },
+    {
+      "carrier": "nuclear_fuel",
+      "first_stage": 20,
+      "id": "uranium_fuel",
+      "ieu_per_unit": 2000000000,
+      "residue_outlet": "mox_or_vitrified_waste",
+      "source_route": "nuclear_material_cycle"
+    },
+    {
+      "carrier": "fusion_fuel",
+      "first_stage": 22,
+      "id": "dt_fusion_fuel",
+      "ieu_per_unit": 20000000,
+      "residue_outlet": "helium_and_coil_recovery",
+      "source_route": "cryogenic_field_infrastructure"
+    }
+  ],
+  "internal_unit": "IEU",
+  "minimum_buffer_ticks": 12000,
+  "normal_load_percent": 80,
+  "player_visible_unit_policy": "preserve_native_units",
+  "route_variants": [
+    {
+      "complement_bonus_percent": 20,
+      "consumer": "metal and standard parts",
+      "disposal_outlet": "inert_tailings_storage",
+      "energy_multiplier_permille": 1150,
+      "first_stage": 3,
+      "id": "mineral_capital",
+      "kind": "capital_purity",
+      "last_stage": 10,
+      "output_kind": "item",
+      "primary_output_tag": "ultratech:route_materials/mineral_feed",
+      "processing_time_multiplier_permille": 850,
+      "produced_endpoints": [
+        "minecraft:iron_ingot"
+      ],
+      "recovery_outlet": "tailings_to_ceramic_or_recovery",
+      "representative_recipes": [
+        "iron_ingot_from_smelting_raw_iron"
+      ],
+      "research": "high_pressure_boiler",
+      "route": "mineral_to_metal",
+      "runtime_substitution": true,
+      "signature_byproduct": "slag",
+      "source": "ore concentrate"
+    },
+    {
+      "complement_bonus_percent": 20,
+      "consumer": "metal and standard parts",
+      "disposal_outlet": "inert_tailings_storage",
+      "energy_multiplier_permille": 850,
+      "first_stage": 3,
+      "id": "mineral_resource",
+      "kind": "resource_circular",
+      "last_stage": 10,
+      "output_kind": "item",
+      "primary_output_tag": "ultratech:route_materials/mineral_feed",
+      "processing_time_multiplier_permille": 1150,
+      "produced_endpoints": [
+        "minecraft:iron_ingot"
+      ],
+      "recovery_outlet": "tailings_to_ceramic_or_recovery",
+      "representative_recipes": [
+        "industrial_loops/metal_recovery/iron_remelt"
+      ],
+      "research": "high_pressure_boiler",
+      "route": "mineral_to_metal",
+      "runtime_substitution": true,
+      "signature_byproduct": "slag",
+      "source": "ore concentrate"
+    },
+    {
+      "complement_bonus_percent": 20,
+      "consumer": "combustion and chemical heat",
+      "disposal_outlet": "controlled_flare_stack",
+      "energy_multiplier_permille": 1150,
+      "first_stage": 7,
+      "id": "fuel_capital",
+      "kind": "capital_purity",
+      "last_stage": 12,
+      "output_kind": "fluid",
+      "primary_output_tag": "ultratech:route_materials/fuel_feed",
+      "processing_time_multiplier_permille": 850,
+      "produced_endpoints": [
+        "ultratech:petroleum_diesel"
+      ],
+      "recovery_outlet": "generation_or_scrubbing",
+      "representative_recipes": [
+        "industrial_process/petroleum/atmospheric_diesel"
+      ],
+      "research": "piston_combustion_engine",
+      "route": "biobased_industry",
+      "runtime_substitution": false,
+      "signature_byproduct": "glycerol_or_off_gas",
+      "source": "biomass or petroleum feed"
+    },
+    {
+      "complement_bonus_percent": 20,
+      "consumer": "combustion and chemical heat",
+      "disposal_outlet": "controlled_flare_stack",
+      "energy_multiplier_permille": 850,
+      "first_stage": 7,
+      "id": "fuel_resource",
+      "kind": "resource_circular",
+      "last_stage": 12,
+      "output_kind": "fluid",
+      "primary_output_tag": "ultratech:route_materials/fuel_feed",
+      "processing_time_multiplier_permille": 1150,
+      "produced_endpoints": [
+        "ultratech:palm_biodiesel"
+      ],
+      "recovery_outlet": "generation_or_scrubbing",
+      "representative_recipes": [
+        "industrial_process/oil_palm/biodiesel"
+      ],
+      "research": "piston_combustion_engine",
+      "route": "biobased_industry",
+      "runtime_substitution": false,
+      "signature_byproduct": "glycerol_or_off_gas",
+      "source": "biomass or petroleum feed"
+    },
+    {
+      "complement_bonus_percent": 20,
+      "consumer": "seals, cable and casing polymer",
+      "disposal_outlet": "polymer_disposal",
+      "energy_multiplier_permille": 1150,
+      "first_stage": 12,
+      "id": "polymer_capital",
+      "kind": "capital_purity",
+      "last_stage": 18,
+      "output_kind": "item",
+      "primary_output_tag": "ultratech:route_materials/polymer_feed",
+      "processing_time_multiplier_permille": 850,
+      "produced_endpoints": [
+        "ultratech:polyethylene_pellet_petro"
+      ],
+      "recovery_outlet": "polymer_regrind",
+      "representative_recipes": [
+        "industrial_process/petroleum/polyethylene"
+      ],
+      "research": "thermoelectric_generator",
+      "route": "electrochemical_polymer",
+      "runtime_substitution": true,
+      "signature_byproduct": "reclaim_pellet",
+      "source": "bio-resin or chlor-alkali olefin"
+    },
+    {
+      "complement_bonus_percent": 20,
+      "consumer": "seals, cable and casing polymer",
+      "disposal_outlet": "polymer_disposal",
+      "energy_multiplier_permille": 850,
+      "first_stage": 12,
+      "id": "polymer_resource",
+      "kind": "resource_circular",
+      "last_stage": 18,
+      "output_kind": "item",
+      "primary_output_tag": "ultratech:route_materials/polymer_feed",
+      "processing_time_multiplier_permille": 1150,
+      "produced_endpoints": [
+        "ultratech:polyethylene_pellet"
+      ],
+      "recovery_outlet": "polymer_regrind",
+      "representative_recipes": [
+        "industrial_process/sorghum/polyethylene_pellet"
+      ],
+      "research": "thermoelectric_generator",
+      "route": "electrochemical_polymer",
+      "runtime_substitution": true,
+      "signature_byproduct": "reclaim_pellet",
+      "source": "bio-resin or chlor-alkali olefin"
+    },
+    {
+      "complement_bonus_percent": 20,
+      "consumer": "ammonia, inert gas and catalyst service",
+      "disposal_outlet": "gas_scrubbing",
+      "energy_multiplier_permille": 1150,
+      "first_stage": 14,
+      "id": "process_gas_capital",
+      "kind": "capital_purity",
+      "last_stage": 20,
+      "output_kind": "fluid",
+      "primary_output_tag": "ultratech:route_materials/process_gas_feed",
+      "processing_time_multiplier_permille": 850,
+      "produced_endpoints": [
+        "ultratech:dry_compressed_air"
+      ],
+      "recovery_outlet": "catalyst_regeneration",
+      "representative_recipes": [
+        "industrial_process/midgame/industrial_gases/industrial_air_compressor"
+      ],
+      "research": "ac_substation_tower",
+      "route": "gas_and_catalyst",
+      "runtime_substitution": false,
+      "signature_byproduct": "spent_catalyst",
+      "source": "air separation or recovered off-gas"
+    },
+    {
+      "complement_bonus_percent": 20,
+      "consumer": "ammonia, inert gas and catalyst service",
+      "disposal_outlet": "gas_scrubbing",
+      "energy_multiplier_permille": 850,
+      "first_stage": 14,
+      "id": "process_gas_resource",
+      "kind": "resource_circular",
+      "last_stage": 20,
+      "output_kind": "fluid",
+      "primary_output_tag": "ultratech:route_materials/process_gas_feed",
+      "processing_time_multiplier_permille": 1150,
+      "produced_endpoints": [
+        "ultratech:high_purity_carbon_dioxide"
+      ],
+      "recovery_outlet": "catalyst_regeneration",
+      "representative_recipes": [
+        "industrial_process/midgame/industrial_gases/carbon_dioxide_reclaimer"
+      ],
+      "research": "ac_substation_tower",
+      "route": "gas_and_catalyst",
+      "runtime_substitution": false,
+      "signature_byproduct": "spent_catalyst",
+      "source": "air separation or recovered off-gas"
+    },
+    {
+      "complement_bonus_percent": 20,
+      "consumer": "semiconductor and precision component",
+      "disposal_outlet": "shielded_storage",
+      "energy_multiplier_permille": 1150,
+      "first_stage": 16,
+      "id": "high_purity_capital",
+      "kind": "capital_purity",
+      "last_stage": 22,
+      "output_kind": "item",
+      "primary_output_tag": "ultratech:route_materials/high_purity_feed",
+      "processing_time_multiplier_permille": 850,
+      "produced_endpoints": [
+        "ultratech:high_purity_graphite"
+      ],
+      "recovery_outlet": "reject_material_recovery",
+      "representative_recipes": [
+        "industrial_process/nonmetallic/high_purity_graphite"
+      ],
+      "research": "solar_thermal_collector",
+      "route": "precision_campus",
+      "runtime_substitution": true,
+      "signature_byproduct": "low_purity_reject",
+      "source": "wet chemistry or vacuum thermal feed"
+    },
+    {
+      "complement_bonus_percent": 20,
+      "consumer": "semiconductor and precision component",
+      "disposal_outlet": "shielded_storage",
+      "energy_multiplier_permille": 850,
+      "first_stage": 16,
+      "id": "high_purity_resource",
+      "kind": "resource_circular",
+      "last_stage": 22,
+      "output_kind": "item",
+      "primary_output_tag": "ultratech:route_materials/high_purity_feed",
+      "processing_time_multiplier_permille": 1150,
+      "produced_endpoints": [
+        "ultratech:high_purity_graphite"
+      ],
+      "recovery_outlet": "reject_material_recovery",
+      "representative_recipes": [
+        "industrial_process/route_variants/high_purity/nano_carbon_recovery"
+      ],
+      "research": "solar_thermal_collector",
+      "route": "precision_campus",
+      "runtime_substitution": true,
+      "signature_byproduct": "low_purity_reject",
+      "source": "wet chemistry or vacuum thermal feed"
+    },
+    {
+      "complement_bonus_percent": 20,
+      "consumer": "terminal material and feedback retrofit",
+      "disposal_outlet": "terminal_sealing",
+      "energy_multiplier_permille": 1150,
+      "first_stage": 26,
+      "id": "terminal_capital",
+      "kind": "capital_purity",
+      "last_stage": 30,
+      "output_kind": "item",
+      "primary_output_tag": "ultratech:route_materials/terminal_feed",
+      "processing_time_multiplier_permille": 850,
+      "produced_endpoints": [
+        "ultratech:terminal_preform"
+      ],
+      "recovery_outlet": "exotic_waste_reclaim",
+      "representative_recipes": [
+        "industrial_process/integration_v/core/terminal_preform"
+      ],
+      "research": "strange_matter_compressor",
+      "route": "cosmic_materials",
+      "runtime_substitution": true,
+      "signature_byproduct": "exotic_fragment",
+      "source": "high-energy reaction or reclaimed exotic waste"
+    },
+    {
+      "complement_bonus_percent": 20,
+      "consumer": "terminal material and feedback retrofit",
+      "disposal_outlet": "terminal_sealing",
+      "energy_multiplier_permille": 850,
+      "first_stage": 26,
+      "id": "terminal_resource",
+      "kind": "resource_circular",
+      "last_stage": 30,
+      "output_kind": "item",
+      "primary_output_tag": "ultratech:route_materials/terminal_feed",
+      "processing_time_multiplier_permille": 1150,
+      "produced_endpoints": [
+        "ultratech:terminal_preform"
+      ],
+      "recovery_outlet": "exotic_waste_reclaim",
+      "representative_recipes": [
+        "industrial_process/route_variants/terminal/reclaimed_preform"
+      ],
+      "research": "strange_matter_compressor",
+      "route": "cosmic_materials",
+      "runtime_substitution": true,
+      "signature_byproduct": "exotic_fragment",
+      "source": "high-energy reaction or reclaimed exotic waste"
+    }
+  ],
+  "runtime_generation_profiles": [
+    {
+      "availability_permille": 1000,
+      "continuous_equivalent_output_per_machine": 10,
+      "continuous_output_ieu_per_machine": 40,
+      "first_stage": 1,
+      "id": "mechanical_renewables",
+      "last_stage": 3,
+      "machine": "water_wheel",
+      "machines_for_recommended_supply": 4,
+      "operating_contract": "valid_flow_and_output_shaft",
+      "output_carrier": "su",
+      "rated_output_ieu_per_machine": 40,
+      "rated_output_per_machine": 10,
+      "runtime_source": "WaterWheelBlockEntity.DRIVEN_OUTPUT_MILLI_SU"
+    },
+    {
+      "availability_permille": 1000,
+      "continuous_equivalent_output_per_machine": 24,
+      "continuous_output_ieu_per_machine": 768,
+      "first_stage": 4,
+      "id": "steamworks",
+      "last_stage": 6,
+      "machine": "high_pressure_boiler",
+      "machines_for_recommended_supply": 2,
+      "operating_contract": "fuel_water_pressure_and_condensate",
+      "output_carrier": "high_pressure_steam",
+      "rated_output_ieu_per_machine": 768,
+      "rated_output_per_machine": 24,
+      "runtime_source": "HighPressureSteamBoilerBlockEntity.STEAM_PER_TICK"
+    },
+    {
+      "availability_permille": 1000,
+      "continuous_equivalent_output_per_machine": 760,
+      "continuous_output_ieu_per_machine": 3040,
+      "first_stage": 7,
+      "id": "fuel_refinery",
+      "last_stage": 9,
+      "machine": "gas_turbine",
+      "machines_for_recommended_supply": 5,
+      "operating_contract": "process_gas_and_blade_temperature",
+      "output_carrier": "su",
+      "rated_output_ieu_per_machine": 3040,
+      "rated_output_per_machine": 760,
+      "runtime_source": "GasTurbineBlockEntity.BASE_OUTPUT_SU"
+    },
+    {
+      "availability_permille": 1000,
+      "continuous_equivalent_output_per_machine": 8000,
+      "continuous_output_ieu_per_machine": 8000,
+      "first_stage": 10,
+      "id": "electrochemical_grid",
+      "last_stage": 12,
+      "machine": "electrochemical_grid_array",
+      "machines_for_recommended_supply": 16,
+      "operating_contract": "270_mB_process_gas_per_tick_and_advanced_grid_array",
+      "output_carrier": "fe",
+      "rated_output_ieu_per_machine": 8000,
+      "rated_output_per_machine": 8000,
+      "runtime_source": "SuperconductingFactoryControllerBlockEntity.ELECTROCHEMICAL_GRID_ARRAY"
+    },
+    {
+      "availability_permille": 500,
+      "continuous_equivalent_output_per_machine": 50000,
+      "continuous_output_ieu_per_machine": 50000,
+      "first_stage": 13,
+      "id": "precision_grid",
+      "last_stage": 15,
+      "machine": "precision_solar_array",
+      "machines_for_recommended_supply": 25,
+      "operating_contract": "daylight_water_cooling_and_advanced_solar_array",
+      "output_carrier": "fe",
+      "rated_output_ieu_per_machine": 100000,
+      "rated_output_per_machine": 100000,
+      "runtime_source": "SuperconductingFactoryControllerBlockEntity.PRECISION_SOLAR_ARRAY"
+    },
+    {
+      "availability_permille": 500,
+      "continuous_equivalent_output_per_machine": 800000,
+      "continuous_output_ieu_per_machine": 800000,
+      "first_stage": 16,
+      "id": "high_purity_heat",
+      "last_stage": 18,
+      "machine": "solar_thermal_power_field",
+      "machines_for_recommended_supply": 16,
+      "operating_contract": "daylight_industrial_cooling_water_and_return_loop",
+      "output_carrier": "fe",
+      "rated_output_ieu_per_machine": 1600000,
+      "rated_output_per_machine": 1600000,
+      "runtime_source": "SuperconductingFactoryControllerBlockEntity.SOLAR_THERMAL_POWER_FIELD"
+    },
+    {
+      "availability_permille": 1000,
+      "continuous_equivalent_output_per_machine": 16000000,
+      "continuous_output_ieu_per_machine": 16000000,
+      "first_stage": 19,
+      "id": "isotope_cryogenic",
+      "last_stage": 21,
+      "machine": "nuclear_salt_power_complex",
+      "machines_for_recommended_supply": 8,
+      "operating_contract": "mox_fuel_cold_molten_salt_and_spent_fuel_recovery",
+      "output_carrier": "fe",
+      "rated_output_ieu_per_machine": 16000000,
+      "rated_output_per_machine": 16000000,
+      "runtime_source": "SuperconductingFactoryControllerBlockEntity.NUCLEAR_SALT_POWER_COMPLEX"
+    },
+    {
+      "availability_permille": 1000,
+      "continuous_equivalent_output_per_machine": 112000000,
+      "continuous_output_ieu_per_machine": 112000000,
+      "first_stage": 22,
+      "id": "superconducting_fusion",
+      "last_stage": 24,
+      "machine": "tokamak_ring",
+      "machines_for_recommended_supply": 12,
+      "operating_contract": "fuel_magnets_and_external_preheat",
+      "output_carrier": "fe",
+      "rated_output_ieu_per_machine": 112000000,
+      "rated_output_per_machine": 112000000,
+      "runtime_source": "TokamakRingBlockEntity.scaledEndgameOutput"
+    },
+    {
+      "availability_permille": 1000,
+      "continuous_equivalent_output_per_machine": 672000,
+      "continuous_output_ieu_per_machine": 672000,
+      "first_stage": 25,
+      "id": "quantum_matter",
+      "last_stage": 27,
+      "machine": "degenerate_matter_generator",
+      "machines_for_recommended_supply": 18602,
+      "operating_contract": "dark_matter_and_grid_input",
+      "output_carrier": "fe",
+      "rated_output_ieu_per_machine": 672000,
+      "rated_output_per_machine": 672000,
+      "runtime_source": "DegenerateMatterGeneratorBlockEntity.scaledEndgameOutput"
+    },
+    {
+      "availability_permille": 1000,
+      "continuous_equivalent_output_per_machine": 368640000,
+      "continuous_output_ieu_per_machine": 368640000,
+      "first_stage": 28,
+      "id": "cosmic_terminal",
+      "last_stage": 30,
+      "machine": "genesis_core",
+      "machines_for_recommended_supply": 340,
+      "operating_contract": "cosmic_shard_stability_and_grid_input",
+      "output_carrier": "fe",
+      "rated_output_ieu_per_machine": 368640000,
+      "rated_output_per_machine": 368640000,
+      "runtime_source": "GenesisCoreBlockEntity.scaledEndgameOutput"
+    }
+  ],
+  "schema_version": 3,
+  "stage_budgets": [
+    {
+      "first_stage": 1,
+      "id": "mechanical",
+      "last_stage": 3,
+      "logistics_load_ieu": 2,
+      "minimum_buffer_ieu": 1476000,
+      "nominal_supply_ieu": 98,
+      "peak_load_ieu": 49,
+      "process_load_ieu": 10,
+      "recommended_supply_ieu": 123,
+      "recovery_load_ieu": 2,
+      "utility_load_ieu": 5
+    },
+    {
+      "first_stage": 4,
+      "id": "steam",
+      "last_stage": 6,
+      "logistics_load_ieu": 25,
+      "minimum_buffer_ieu": 15000000,
+      "nominal_supply_ieu": 1000,
+      "peak_load_ieu": 500,
+      "process_load_ieu": 100,
+      "recommended_supply_ieu": 1250,
+      "recovery_load_ieu": 25,
+      "utility_load_ieu": 50
+    },
+    {
+      "first_stage": 7,
+      "id": "fuel",
+      "last_stage": 9,
+      "logistics_load_ieu": 250,
+      "minimum_buffer_ieu": 150000000,
+      "nominal_supply_ieu": 10000,
+      "peak_load_ieu": 5000,
+      "process_load_ieu": 1000,
+      "recommended_supply_ieu": 12500,
+      "recovery_load_ieu": 250,
+      "utility_load_ieu": 500
+    },
+    {
+      "first_stage": 10,
+      "id": "electrochemical",
+      "last_stage": 12,
+      "logistics_load_ieu": 2500,
+      "minimum_buffer_ieu": 1500000000,
+      "nominal_supply_ieu": 100000,
+      "peak_load_ieu": 50000,
+      "process_load_ieu": 10000,
+      "recommended_supply_ieu": 125000,
+      "recovery_load_ieu": 2500,
+      "utility_load_ieu": 5000
+    },
+    {
+      "first_stage": 13,
+      "id": "precision",
+      "last_stage": 15,
+      "logistics_load_ieu": 25000,
+      "minimum_buffer_ieu": 15000000000,
+      "nominal_supply_ieu": 1000000,
+      "peak_load_ieu": 500000,
+      "process_load_ieu": 100000,
+      "recommended_supply_ieu": 1250000,
+      "recovery_load_ieu": 25000,
+      "utility_load_ieu": 50000
+    },
+    {
+      "first_stage": 16,
+      "id": "high_purity",
+      "last_stage": 18,
+      "logistics_load_ieu": 250000,
+      "minimum_buffer_ieu": 150000000000,
+      "nominal_supply_ieu": 10000000,
+      "peak_load_ieu": 5000000,
+      "process_load_ieu": 1000000,
+      "recommended_supply_ieu": 12500000,
+      "recovery_load_ieu": 250000,
+      "utility_load_ieu": 500000
+    },
+    {
+      "first_stage": 19,
+      "id": "isotope_cryogenic",
+      "last_stage": 21,
+      "logistics_load_ieu": 2500000,
+      "minimum_buffer_ieu": 1500000000000,
+      "nominal_supply_ieu": 100000000,
+      "peak_load_ieu": 50000000,
+      "process_load_ieu": 10000000,
+      "recommended_supply_ieu": 125000000,
+      "recovery_load_ieu": 2500000,
+      "utility_load_ieu": 5000000
+    },
+    {
+      "first_stage": 22,
+      "id": "superconducting_fusion",
+      "last_stage": 24,
+      "logistics_load_ieu": 25000000,
+      "minimum_buffer_ieu": 15000000000000,
+      "nominal_supply_ieu": 1000000000,
+      "peak_load_ieu": 500000000,
+      "process_load_ieu": 100000000,
+      "recommended_supply_ieu": 1250000000,
+      "recovery_load_ieu": 25000000,
+      "utility_load_ieu": 50000000
+    },
+    {
+      "first_stage": 25,
+      "id": "quantum_matter",
+      "last_stage": 27,
+      "logistics_load_ieu": 250000000,
+      "minimum_buffer_ieu": 150000000000000,
+      "nominal_supply_ieu": 10000000000,
+      "peak_load_ieu": 5000000000,
+      "process_load_ieu": 1000000000,
+      "recommended_supply_ieu": 12500000000,
+      "recovery_load_ieu": 250000000,
+      "utility_load_ieu": 500000000
+    },
+    {
+      "first_stage": 28,
+      "id": "cosmic_terminal",
+      "last_stage": 30,
+      "logistics_load_ieu": 2500000000,
+      "minimum_buffer_ieu": 1500000000000000,
+      "nominal_supply_ieu": 100000000000,
+      "peak_load_ieu": 50000000000,
+      "process_load_ieu": 10000000000,
+      "recommended_supply_ieu": 125000000000,
+      "recovery_load_ieu": 2500000000,
+      "utility_load_ieu": 5000000000
+    }
+  ],
+  "supply_margin": "2.5x_peak"
+}

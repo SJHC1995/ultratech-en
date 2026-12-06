@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "minecraft:bucket"
+    },
+    "P": {
+      "item": "ultratech:copper_pipe"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "S": {
+      "item": "ultratech:industrial_steel_block"
+    }
+  },
+  "pattern": [
+    "SRS",
+    "RPR",
+    "SBS"
+  ],
+  "result": {
+    "item": "ultratech:multiblock_fluid_output_port"
+  },
+  "show_notification": true
+}

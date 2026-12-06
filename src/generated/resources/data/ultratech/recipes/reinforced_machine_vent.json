@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:reinforced_thermal_dissipation_component"
+    },
+    "F": {
+      "item": "ultratech:reinforced_mechanical_frame"
+    },
+    "M": {
+      "item": "ultratech:steel_ingot"
+    }
+  },
+  "pattern": [
+    "MCM",
+    "CFC",
+    "MCM"
+  ],
+  "result": {
+    "item": "ultratech:reinforced_machine_vent"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "ultratech:iron_bolt"
+    },
+    "C": {
+      "item": "ultratech:titanium_alloy_casing"
+    },
+    "D": {
+      "item": "ultratech:advanced_circuit"
+    },
+    "H": {
+      "item": "ultratech:controlled_energy_transformer"
+    },
+    "M": {
+      "item": "ultratech:tokamak_ring"
+    },
+    "P": {
+      "item": "ultratech:high_pressure_pipe"
+    },
+    "R": {
+      "item": "ultratech:research_data_stage_24"
+    },
+    "S": {
+      "item": "ultratech:silicon_wafer"
+    }
+  },
+  "pattern": [
+    "SCS",
+    "PMH",
+    "RDB"
+  ],
+  "result": {
+    "item": "ultratech:laser_fusion_chamber"
+  },
+  "show_notification": true
+}

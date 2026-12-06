@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 150,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:industrial_wood_chip"
+      }
+    }
+  ],
+  "machine": "pulp_digester",
+  "processing_time": 240,
+  "results": [
+    {
+      "item": "ultratech:raw_pulp"
+    }
+  ]
+}

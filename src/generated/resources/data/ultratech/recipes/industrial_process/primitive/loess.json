@@ -1,0 +1,35 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 0,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "minecraft:water"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "minecraft:dirt"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "minecraft:clay_ball"
+      }
+    }
+  ],
+  "machine": "primitive_mortar_workbench",
+  "processing_time": 100,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:loess"
+    },
+    {
+      "item": "ultratech:imperfection"
+    }
+  ]
+}

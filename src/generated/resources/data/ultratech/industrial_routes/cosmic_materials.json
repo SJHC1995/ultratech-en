@@ -1,0 +1,60 @@
+{
+  "alternative_route": "quantum_acceleration",
+  "archetype": "endgame_materials",
+  "automation_exit": "controlled_cosmic_processing",
+  "batch_boundary": "cosmic_material_batch",
+  "batch_guideline": "large batch inputs -> scarce terminal material",
+  "capability": "spacetime_and_topology_materials",
+  "core_facility": "cosmic_terminal_megastructure",
+  "core_facility_bottleneck_removed": "terminal_material_fragility_and_isolated_final_projects",
+  "core_facility_operating_constraint": "stability_budget_controlled_energy_and_terminal_output_route",
+  "core_facility_primary_role": "cosmic",
+  "core_facility_recovery_outlet": "terminal_fragment_recovery",
+  "core_facility_secondary_benefit": "terminal_feedback_retrofits_early_factory_infrastructure",
+  "core_facility_startup_contract": "terminal_preforms_stability_reserve_and_recovery_port",
+  "energy_logistics_constraint": "compute_reservation_exotic_containment_and_cross_region_logistics",
+  "evidence_tags": [
+    "separate_compute",
+    "recovery_outlet",
+    "endgame_continuity"
+  ],
+  "failure_recovery_state": "compute_starvation_or_exotic_output_backpressure",
+  "failure_state": "waiting_for_compute_or_containment",
+  "first_consumer": "terminal_compression",
+  "first_stage": 26,
+  "id": "cosmic_materials",
+  "integration_links": [
+    "scifi_cosmic_machine",
+    "final_cosmic_projects"
+  ],
+  "jei_category": "industrial_process",
+  "last_stage": 30,
+  "next_objective": "terminal_preform_compression",
+  "recovery_action": "exotic_waste_reclaim",
+  "recovery_route": "exotic_waste_reclaim",
+  "route_variants": [
+    {
+      "complement_bonus_percent": 20,
+      "disposal_outlet": "terminal_sealing",
+      "energy_multiplier_permille": 1150,
+      "id": "terminal_capital",
+      "kind": "capital_purity",
+      "primary_output_tag": "ultratech:route_materials/terminal_feed",
+      "processing_time_multiplier_permille": 850,
+      "recovery_outlet": "exotic_waste_reclaim",
+      "signature_byproduct": "exotic_fragment"
+    },
+    {
+      "complement_bonus_percent": 20,
+      "disposal_outlet": "terminal_sealing",
+      "energy_multiplier_permille": 850,
+      "id": "terminal_resource",
+      "kind": "resource_circular",
+      "primary_output_tag": "ultratech:route_materials/terminal_feed",
+      "processing_time_multiplier_permille": 1150,
+      "recovery_outlet": "exotic_waste_reclaim",
+      "signature_byproduct": "exotic_fragment"
+    }
+  ],
+  "status_icon": "cosmic"
+}

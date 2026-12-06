@@ -1,0 +1,34 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 500,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:iron_dust"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:zinc_ingot_cast"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:nickel_ingot"
+      }
+    }
+  ],
+  "integration_link": "ceramic_electronics",
+  "machine": "ceramic_high_temperature_sintering_furnace",
+  "processing_time": 360,
+  "research_cost": 1700,
+  "results": [
+    {
+      "item": "ultratech:ferrite_magnetic_core"
+    }
+  ],
+  "unlock_stage": 17
+}

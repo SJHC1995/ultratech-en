@@ -1,0 +1,26 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 120,
+  "fluid_inputs": [
+    {
+      "amount": 400,
+      "fluid": "ultratech:quantum_dot_solvent"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 400,
+      "fluid": "ultratech:quantum_dot_precursor_solution"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:metal_salt_precursor"
+      }
+    }
+  ],
+  "machine": "sol_gel_reactor",
+  "processing_time": 220
+}

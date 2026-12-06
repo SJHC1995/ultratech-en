@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/primitive_kiln"
+    },
+    "facing=north": {
+      "model": "ultratech:block/primitive_kiln",
+      "y": 270
+    },
+    "facing=south": {
+      "model": "ultratech:block/primitive_kiln",
+      "y": 90
+    },
+    "facing=west": {
+      "model": "ultratech:block/primitive_kiln",
+      "y": 180
+    }
+  }
+}

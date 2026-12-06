@@ -1,0 +1,41 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.muon_generator.complete",
+    "research.ultratech.muon_generator.archive"
+  ],
+  "completion_key": "research.ultratech.muon_generator.complete",
+  "compute_cost": 1536000000000000000000,
+  "intro_key": "research.ultratech.muon_generator.intro",
+  "introduction": [
+    "research.ultratech.muon_generator.intro",
+    "research.ultratech.muon_generator.intro_detail"
+  ],
+  "kind": "mainline",
+  "minimum_compute_per_tick": 128000000000000000,
+  "prerequisites": [
+    "stage:24",
+    "theory_inertia_47",
+    "theory_inertia_48"
+  ],
+  "preview_item": "ultratech:muon_generator",
+  "quote_key": "research.ultratech.muon_generator.quote",
+  "required_mods": [],
+  "research_id": "muon_generator",
+  "research_points": {
+    "base": 1000,
+    "factor": 78,
+    "total": 1073741825
+  },
+  "research_points_formula": "1000 * 78",
+  "researchable": true,
+  "stage": 25,
+  "stage_machine": true,
+  "technology_level": "14.0",
+  "theory": false,
+  "tier": "tier_4-0",
+  "title_key": "research.ultratech.muon_generator.title",
+  "unlock_recipes": [
+    "ultratech:muon_generator"
+  ]
+}

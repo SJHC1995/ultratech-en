@@ -1,0 +1,42 @@
+{
+  "type": "ultratech:fusion_assembly",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "extendedcrafting"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mysticalagriculture"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "pneumaticcraft"
+    }
+  ],
+  "facility": "precision_assembly_line",
+  "ingredients": [
+    {
+      "count": 1,
+      "item": "extendedcrafting:ultimate_singularity"
+    },
+    {
+      "count": 1,
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "count": 1,
+      "item": "pneumaticcraft:compressed_iron_ingot"
+    }
+  ],
+  "required_mods": [
+    "extendedcrafting",
+    "mysticalagriculture",
+    "pneumaticcraft"
+  ],
+  "research": "extended_crafting_stage_23",
+  "result": {
+    "item": "ultratech:harvest_condenser_module_4"
+  },
+  "unlock_stage": 23
+}

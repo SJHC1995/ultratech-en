@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "ultratech:item/nuclear_grade_zirconium_oxide_granule"
+  }
+}

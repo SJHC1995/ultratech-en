@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "ultratech:rubber_ultra_high_pressure_seal",
+    "ultratech:silicone_ultra_high_pressure_seal",
+    "ultratech:ptfe_ultra_high_pressure_seal",
+    "ultratech:metal_graphite_ultra_high_pressure_seal",
+    "ultratech:carbon_fiber_ultra_high_pressure_seal",
+    "ultratech:ceramic_ultra_high_pressure_seal",
+    "ultratech:diamond_ultra_high_pressure_seal",
+    "ultratech:boron_nitride_ultra_high_pressure_seal",
+    "ultratech:silicon_carbide_ultra_high_pressure_seal",
+    "ultratech:alumina_ultra_high_pressure_seal"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/sisal_wet_former",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/sisal_wet_former"
+    },
+    "facing=south": {
+      "model": "ultratech:block/sisal_wet_former",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/sisal_wet_former",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,30 @@
+package com.halfsword.ultratech.item;
+
+import com.halfsword.ultratech.content.StorageBoxTier;
+import net.minecraft.network.chat.Component;
+import net.minecraft.world.item.BlockItem;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.TooltipFlag;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.level.block.Block;
+import org.jetbrains.annotations.Nullable;
+
+import java.util.List;
+
+public class StorageBoxBlockItem extends BlockItem {
+    private final StorageBoxTier tier;
+
+    public StorageBoxBlockItem(Block block, Item.Properties properties, StorageBoxTier tier) {
+        super(block, properties);
+        this.tier = tier;
+    }
+
+    @Override
+    public void appendHoverText(ItemStack stack, @Nullable Level level, List<Component> tooltip, TooltipFlag flag) {
+        TechTooltip.stage(tooltip, tier.stage());
+        TechTooltip.info(tooltip, "tooltip.ultratech.storage_box.role");
+        TechTooltip.parameter(tooltip, "tooltip.ultratech.storage_box.pages", tier.pages(), "", TechTooltip.PRIMARY);
+        TechTooltip.parameter(tooltip, "tooltip.ultratech.storage_box.slots", tier.totalSlots(), "", TechTooltip.SECONDARY);
+    }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:quartz"
+    },
+    {
+      "item": "ultratech:nickel_dust"
+    }
+  ],
+  "result": {
+    "count": 2,
+    "item": "ultratech:titanium_dioxide_precursor"
+  }
+}

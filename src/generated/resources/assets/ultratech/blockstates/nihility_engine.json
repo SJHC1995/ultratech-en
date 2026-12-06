@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/nihility_engine",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/nihility_engine"
+    },
+    "facing=south": {
+      "model": "ultratech:block/nihility_engine",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/nihility_engine",
+      "y": 270
+    }
+  }
+}

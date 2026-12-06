@@ -1,0 +1,31 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 400,
+  "fluid_inputs": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:high_purity_hydrogen"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:graphene_oxide"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:carbon_catalyst_substrate"
+      }
+    }
+  ],
+  "machine": "nano_cvd_furnace",
+  "processing_time": 320,
+  "results": [
+    {
+      "item": "ultratech:graphene_powder"
+    }
+  ]
+}

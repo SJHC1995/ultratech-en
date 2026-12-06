@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "ultratech:copper_pipe"
+    },
+    "C": {
+      "item": "ultratech:basic_circuit"
+    },
+    "S": {
+      "item": "ultratech:steel_plate"
+    },
+    "W": {
+      "item": "ultratech:copper_wire"
+    }
+  },
+  "pattern": [
+    "WCW",
+    "CBC",
+    "WSW"
+  ],
+  "result": {
+    "item": "ultratech:grid_regulator_module"
+  },
+  "show_notification": true
+}

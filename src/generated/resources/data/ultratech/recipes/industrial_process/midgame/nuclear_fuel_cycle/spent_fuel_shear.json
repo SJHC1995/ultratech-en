@@ -1,0 +1,20 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 150,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:spent_fuel_assembly"
+      }
+    }
+  ],
+  "machine": "spent_fuel_shear",
+  "processing_time": 220,
+  "results": [
+    {
+      "count": 4,
+      "item": "ultratech:spent_fuel_segments"
+    }
+  ]
+}

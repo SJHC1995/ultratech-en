@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ultratech:steel_plate"
+    },
+    {
+      "item": "ultratech:steel_plate"
+    },
+    {
+      "item": "ultratech:copper_wire"
+    },
+    {
+      "item": "ultratech:copper_wire"
+    }
+  ],
+  "result": {
+    "item": "ultratech:microwave_shielding_panel"
+  }
+}

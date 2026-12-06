@@ -1,0 +1,23 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 24,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:kaolin_slurry"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 250,
+      "fluid": "ultratech:distilled_water"
+    }
+  ],
+  "machine": "mineral_filter_press",
+  "processing_time": 120,
+  "results": [
+    {
+      "item": "ultratech:fine_kaolin"
+    }
+  ]
+}

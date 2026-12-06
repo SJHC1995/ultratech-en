@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 1420,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:time_crystal_seed"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:topological_quantum_material"
+      }
+    }
+  ],
+  "machine": "time_crystal_growth_furnace",
+  "processing_time": 600,
+  "results": [
+    {
+      "item": "ultratech:time_crystal"
+    }
+  ]
+}

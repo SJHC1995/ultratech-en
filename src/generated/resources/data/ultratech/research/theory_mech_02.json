@@ -1,0 +1,38 @@
+{
+  "branch_slot": 2,
+  "completion_archive": [
+    "research.ultratech.theory_mech_02.complete",
+    "research.ultratech.theory_mech_02.archive"
+  ],
+  "completion_key": "research.ultratech.theory_mech_02.complete",
+  "compute_cost": 4500,
+  "intro_key": "research.ultratech.theory_mech_02.intro",
+  "introduction": [
+    "research.ultratech.theory_mech_02.intro",
+    "research.ultratech.theory_mech_02.intro_detail"
+  ],
+  "kind": "key_branch",
+  "minimum_compute_per_tick": 0,
+  "prerequisites": [
+    "animal_power_millstone",
+    "theory_mech_01"
+  ],
+  "preview_item": "ultratech:animal_power_millstone",
+  "quote_key": "research.ultratech.theory_mech_02.quote",
+  "required_mods": [],
+  "research_id": "theory_mech_02",
+  "research_points": {
+    "base": 0,
+    "factor": 1,
+    "total": 4500
+  },
+  "research_points_formula": "0 * 1",
+  "researchable": true,
+  "stage": 1,
+  "stage_machine": false,
+  "technology_level": "1.0",
+  "theory": true,
+  "tier": "tier_1-0",
+  "title_key": "research.ultratech.theory_mech_02.title",
+  "unlock_recipes": []
+}

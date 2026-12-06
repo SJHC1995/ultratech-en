@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "ultratech:block/grid_regulator_module"
+    }
+  }
+}

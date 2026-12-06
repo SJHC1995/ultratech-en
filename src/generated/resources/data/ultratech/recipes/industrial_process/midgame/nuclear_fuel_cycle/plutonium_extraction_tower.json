@@ -1,0 +1,22 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 200,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:uranium_plutonium_nitrate_solution"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 200,
+      "fluid": "ultratech:plutonium_solution"
+    },
+    {
+      "amount": 250,
+      "fluid": "ultratech:purified_uranium_solution"
+    }
+  ],
+  "machine": "plutonium_extraction_tower",
+  "processing_time": 260
+}

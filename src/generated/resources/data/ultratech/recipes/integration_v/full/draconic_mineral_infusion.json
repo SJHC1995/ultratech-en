@@ -1,0 +1,50 @@
+{
+  "type": "ultratech:industrial_process",
+  "compatibility_mode": "full_only",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "draconicevolution"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "brandonscore"
+    }
+  ],
+  "energy_per_tick": 16000,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "draconicevolution:draconium_ingot"
+      }
+    },
+    {
+      "count": 8,
+      "ingredient": {
+        "item": "ultratech:infusion_substrate"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:monster_essence_catalyst"
+      }
+    }
+  ],
+  "integration_route": "three_domain_infusion",
+  "machine": "draconic_mineralizer",
+  "minimum_flops": 8192,
+  "processing_time": 400,
+  "required_mods": [
+    "draconicevolution",
+    "brandonscore"
+  ],
+  "results": [
+    {
+      "count": 4,
+      "item": "ultratech:draconic_mineral_substrate"
+    }
+  ],
+  "unlock_stage": 19
+}

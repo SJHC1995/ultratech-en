@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "ultratech:advanced_circuit"
+    },
+    "B": {
+      "item": "ultratech:iron_bolt"
+    },
+    "C": {
+      "item": "ultratech:copper_plate"
+    },
+    "P": {
+      "item": "ultratech:iron_plate"
+    },
+    "S": {
+      "item": "ultratech:steel_ingot"
+    },
+    "T": {
+      "item": "ultratech:titanium_ingot"
+    }
+  },
+  "pattern": [
+    "ACA",
+    "TPT",
+    "SBS"
+  ],
+  "result": {
+    "item": "ultratech:artifact_analysis_terminal"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,41 @@
+{
+  "branch_slot": 2,
+  "completion_archive": [
+    "research.ultratech.botanic_energy_infusion.complete",
+    "research.ultratech.botanic_energy_infusion.archive"
+  ],
+  "completion_key": "research.ultratech.botanic_energy_infusion.complete",
+  "compute_cost": 24000000000000000,
+  "intro_key": "research.ultratech.botanic_energy_infusion.intro",
+  "introduction": [
+    "research.ultratech.botanic_energy_infusion.intro",
+    "research.ultratech.botanic_energy_infusion.intro_detail"
+  ],
+  "kind": "magic_integration",
+  "minimum_compute_per_tick": 4000000000000,
+  "prerequisites": [
+    "botanic_mana_regulation"
+  ],
+  "preview_item": "ultratech:botanic_metal_substrate",
+  "quote_key": "research.ultratech.botanic_energy_infusion.quote",
+  "required_mods": [
+    "botania"
+  ],
+  "research_id": "botanic_energy_infusion",
+  "research_points": {
+    "base": 1000,
+    "factor": 51,
+    "total": 7200000
+  },
+  "research_points_formula": "1000 * 51",
+  "researchable": true,
+  "stage": 16,
+  "stage_machine": false,
+  "technology_level": "9.1",
+  "theory": false,
+  "tier": "tier_2-2",
+  "title_key": "research.ultratech.botanic_energy_infusion.title",
+  "unlock_recipes": [
+    "ultratech:botanic_metallurgical_infuser"
+  ]
+}

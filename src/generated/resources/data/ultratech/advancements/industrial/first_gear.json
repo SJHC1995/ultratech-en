@@ -1,0 +1,38 @@
+{
+  "parent": "ultratech:industrial/root",
+  "criteria": {
+    "wooden_gear": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:wooden_gear"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.industrial.first_gear.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:wooden_gear"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.industrial.first_gear.title"
+    }
+  },
+  "requirements": [
+    [
+      "wooden_gear"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

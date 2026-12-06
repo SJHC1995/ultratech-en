@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/eucalyptus_tannin_extraction_tank",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/eucalyptus_tannin_extraction_tank"
+    },
+    "facing=south": {
+      "model": "ultratech:block/eucalyptus_tannin_extraction_tank",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/eucalyptus_tannin_extraction_tank",
+      "y": 270
+    }
+  }
+}

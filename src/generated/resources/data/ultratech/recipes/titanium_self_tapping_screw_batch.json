@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": {
+      "tag": "ultratech:future/forming_dies/self_tapping_screw"
+    },
+    "M": {
+      "tag": "ultratech:future/plates/titanium"
+    },
+    "R": {
+      "tag": "ultratech:future/rods/titanium"
+    }
+  },
+  "pattern": [
+    " M ",
+    "RFR",
+    " M "
+  ],
+  "result": {
+    "count": 8,
+    "item": "ultratech:titanium_self_tapping_screw"
+  },
+  "show_notification": true
+}

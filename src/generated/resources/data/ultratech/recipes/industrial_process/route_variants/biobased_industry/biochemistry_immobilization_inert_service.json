@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 180,
+  "fluid_inputs": [
+    {
+      "amount": 100,
+      "fluid": "ultratech:high_purity_nitrogen"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:biochemical_powder"
+      }
+    }
+  ],
+  "integration_route": "biobased_industry",
+  "machine": "enzyme_immobilization_reactor",
+  "minimum_flops": 32,
+  "processing_time": 133,
+  "results": [
+    {
+      "item": "ultratech:immobilized_enzyme"
+    }
+  ],
+  "unlock_stage": 12
+}

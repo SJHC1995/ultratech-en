@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/precious_metal_catalyst_recovery_system",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/precious_metal_catalyst_recovery_system"
+    },
+    "facing=south": {
+      "model": "ultratech:block/precious_metal_catalyst_recovery_system",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/precious_metal_catalyst_recovery_system",
+      "y": 270
+    }
+  }
+}

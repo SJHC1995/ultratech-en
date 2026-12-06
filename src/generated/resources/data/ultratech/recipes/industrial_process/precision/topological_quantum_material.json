@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 1120,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:topological_insulator_film"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:topological_inducer"
+      }
+    }
+  ],
+  "machine": "topological_matter_synthesis_furnace",
+  "processing_time": 540,
+  "results": [
+    {
+      "item": "ultratech:topological_quantum_material"
+    }
+  ]
+}

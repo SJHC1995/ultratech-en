@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/negative_energy_factory",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/negative_energy_factory"
+    },
+    "facing=south": {
+      "model": "ultratech:block/negative_energy_factory",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/negative_energy_factory",
+      "y": 270
+    }
+  }
+}

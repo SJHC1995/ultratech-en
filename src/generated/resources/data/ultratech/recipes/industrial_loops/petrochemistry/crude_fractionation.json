@@ -1,0 +1,24 @@
+{
+  "type": "ultratech:industrial_loop",
+  "byproducts": [
+    {
+      "amount": 480,
+      "fluid": "ultratech:petroleum_heavy_oil"
+    }
+  ],
+  "energy_cost": 11040,
+  "inputs": {
+    "fluids": [
+      {
+        "amount": 1000,
+        "fluid": "ultratech:crude_oil"
+      }
+    ]
+  },
+  "loop_condition": "recipe.ultratech.industrial_loop.petrochemistry.crude_fractionation.condition",
+  "output": {
+    "amount": 420,
+    "fluid": "ultratech:petroleum_naphtha"
+  },
+  "processing_time": 240
+}

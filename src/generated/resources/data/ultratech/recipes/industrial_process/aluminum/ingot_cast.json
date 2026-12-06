@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 36,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:molten_aluminum_charge"
+      }
+    }
+  ],
+  "machine": "aluminum_ingot_caster",
+  "processing_time": 180,
+  "results": [
+    {
+      "item": "ultratech:aluminum_ingot_cast"
+    }
+  ]
+}

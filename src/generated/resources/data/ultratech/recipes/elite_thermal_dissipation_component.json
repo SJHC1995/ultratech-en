@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": {
+      "item": "ultratech:elite_mechanical_frame"
+    },
+    "M": {
+      "item": "ultratech:titanium_alloy_ingot"
+    }
+  },
+  "pattern": [
+    "MMM",
+    "F F",
+    "MMM"
+  ],
+  "result": {
+    "item": "ultratech:elite_thermal_dissipation_component"
+  },
+  "show_notification": true
+}

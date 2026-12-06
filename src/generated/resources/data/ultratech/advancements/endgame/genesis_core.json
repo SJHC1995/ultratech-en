@@ -1,0 +1,38 @@
+{
+  "parent": "ultratech:endgame/endgame_material",
+  "criteria": {
+    "genesis_core": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:genesis_core"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.endgame.genesis_core.description"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:genesis_core"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.endgame.genesis_core.title"
+    }
+  },
+  "requirements": [
+    [
+      "genesis_core"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

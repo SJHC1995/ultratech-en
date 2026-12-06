@@ -1,0 +1,31 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 30,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:washed_quartz_sand"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "minecraft:calcite"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:crushed_salt"
+      }
+    }
+  ],
+  "machine": "silicon_glass_melting_kiln",
+  "processing_time": 200,
+  "results": [
+    {
+      "item": "ultratech:glass_batch"
+    }
+  ]
+}

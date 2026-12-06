@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 400,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:hvof_coated_component"
+      }
+    }
+  ],
+  "machine": "laser_cladding_machine",
+  "processing_time": 300,
+  "results": [
+    {
+      "item": "ultratech:laser_clad_component"
+    }
+  ]
+}

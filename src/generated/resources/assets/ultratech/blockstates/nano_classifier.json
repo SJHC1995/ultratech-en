@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/nano_classifier",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/nano_classifier"
+    },
+    "facing=south": {
+      "model": "ultratech:block/nano_classifier",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/nano_classifier",
+      "y": 270
+    }
+  }
+}

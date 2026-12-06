@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:shadow_self_repairing_casing"
+    },
+    "G": {
+      "tag": "ultratech:future/gears/shadow"
+    },
+    "R": {
+      "tag": "ultratech:future/rods/shadow"
+    }
+  },
+  "pattern": [
+    "CGC",
+    "R R",
+    "CGC"
+  ],
+  "result": {
+    "item": "ultratech:void_structure_frame"
+  },
+  "show_notification": true
+}

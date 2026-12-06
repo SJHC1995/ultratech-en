@@ -1,0 +1,18 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 80,
+  "fluid_inputs": [
+    {
+      "amount": 300,
+      "fluid": "ultratech:crude_eucalyptus_oil"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 260,
+      "fluid": "ultratech:refined_eucalyptus_oil"
+    }
+  ],
+  "machine": "eucalyptus_oil_rectifier",
+  "processing_time": 200
+}

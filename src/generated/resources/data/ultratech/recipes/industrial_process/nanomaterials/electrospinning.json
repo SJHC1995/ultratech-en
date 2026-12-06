@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 180,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:polymer_spinning_solution"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:polymer_spinning_polymer"
+      }
+    }
+  ],
+  "machine": "electrospinning_machine",
+  "processing_time": 240,
+  "results": [
+    {
+      "item": "ultratech:nanofiber_mat"
+    }
+  ]
+}

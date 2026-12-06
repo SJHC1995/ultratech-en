@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "ultratech:iron_bolt"
+    },
+    "C": {
+      "item": "ultratech:titanium_alloy_casing"
+    },
+    "D": {
+      "item": "ultratech:helium3_capsule"
+    },
+    "G": {
+      "item": "ultratech:titanium_alloy_gear"
+    },
+    "H": {
+      "item": "ultratech:controlled_energy_transformer"
+    },
+    "M": {
+      "item": "ultratech:proton_accelerator"
+    },
+    "P": {
+      "item": "ultratech:steel_pressure_vessel"
+    },
+    "R": {
+      "item": "ultratech:research_data_stage_23"
+    }
+  },
+  "pattern": [
+    "CGC",
+    "PMH",
+    "RDB"
+  ],
+  "result": {
+    "item": "ultratech:tokamak_ring"
+  },
+  "show_notification": true
+}

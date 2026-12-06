@@ -1,0 +1,31 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 170,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:precision_dielectric_fluid"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:precision_component"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:edm_electrode"
+      }
+    }
+  ],
+  "machine": "edm_machine",
+  "processing_time": 260,
+  "results": [
+    {
+      "item": "ultratech:high_precision_cavity"
+    }
+  ]
+}

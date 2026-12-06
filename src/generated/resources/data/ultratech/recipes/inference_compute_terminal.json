@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "ultratech:basic_compute_storage"
+    },
+    "C": {
+      "item": "ultratech:basic_circuit"
+    },
+    "H": {
+      "item": "ultratech:copper_heat_sink"
+    },
+    "P": {
+      "item": "ultratech:basic_compute_processor"
+    },
+    "S": {
+      "item": "ultratech:iron_plate"
+    }
+  },
+  "pattern": [
+    "SPS",
+    "CBC",
+    "SHS"
+  ],
+  "result": {
+    "item": "ultratech:inference_compute_terminal"
+  },
+  "show_notification": true
+}

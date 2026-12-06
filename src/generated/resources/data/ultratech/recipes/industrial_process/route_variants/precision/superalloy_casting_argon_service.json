@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 1200,
+  "fluid_inputs": [
+    {
+      "amount": 150,
+      "fluid": "ultratech:high_purity_argon"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:esr_superalloy_ingot"
+      }
+    }
+  ],
+  "integration_route": "precision_campus",
+  "machine": "superalloy_precision_casting_system",
+  "minimum_flops": 8192,
+  "processing_time": 240,
+  "results": [
+    {
+      "item": "ultratech:superalloy_casting"
+    }
+  ],
+  "unlock_stage": 20
+}

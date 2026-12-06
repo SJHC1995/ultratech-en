@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:basic_circuit"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "S": {
+      "item": "ultratech:industrial_steel_block"
+    }
+  },
+  "pattern": [
+    "SRS",
+    "RCR",
+    "SRS"
+  ],
+  "result": {
+    "item": "ultratech:multiblock_energy_port"
+  },
+  "show_notification": true
+}

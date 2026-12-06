@@ -1,0 +1,20 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 130,
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "ultratech:plastic_scrap"
+      }
+    }
+  ],
+  "machine": "plastic_recycling_pelletizer",
+  "processing_time": 220,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:recycled_plastic_pellet"
+    }
+  ]
+}

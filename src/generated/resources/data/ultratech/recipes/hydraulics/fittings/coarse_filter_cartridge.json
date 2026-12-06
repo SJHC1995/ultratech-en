@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    {
+      "item": "ultratech:copper_plate"
+    },
+    {
+      "item": "ultratech:nano_alumina_powder"
+    }
+  ],
+  "result": {
+    "item": "ultratech:coarse_filter_cartridge"
+  }
+}

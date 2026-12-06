@@ -1,0 +1,22 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 0,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "minecraft:copper_ore"
+      }
+    }
+  ],
+  "integration_route": "mechanical_foundation",
+  "machine": "primitive_comminutor",
+  "minimum_flops": 0,
+  "processing_time": 180,
+  "results": [
+    {
+      "item": "ultratech:powder_malachite"
+    }
+  ],
+  "unlock_stage": 2
+}

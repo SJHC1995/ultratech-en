@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "ultratech:item/copper_pine_wood_pulp_fluid_container"
+  }
+}

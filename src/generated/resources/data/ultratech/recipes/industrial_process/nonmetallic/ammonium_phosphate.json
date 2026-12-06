@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 36,
+  "fluid_inputs": [
+    {
+      "amount": 500,
+      "fluid": "ultratech:phosphoric_acid"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:phosphate_concentrate"
+      }
+    }
+  ],
+  "machine": "phosphate_acidulation_tank",
+  "processing_time": 220,
+  "results": [
+    {
+      "item": "ultratech:ammonium_phosphate"
+    }
+  ]
+}

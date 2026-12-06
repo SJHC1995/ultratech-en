@@ -1,0 +1,31 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 200,
+  "fluid_inputs": [
+    {
+      "amount": 100,
+      "fluid": "ultratech:optical_coating_precursor"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:laser_crystal_rod"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:cerium_polishing_powder"
+      }
+    }
+  ],
+  "machine": "laser_crystal_processing_system",
+  "processing_time": 300,
+  "results": [
+    {
+      "item": "ultratech:laser_crystal"
+    }
+  ]
+}

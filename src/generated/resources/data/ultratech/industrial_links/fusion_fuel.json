@@ -1,0 +1,48 @@
+{
+  "byproduct_percent": 0,
+  "destination_stage": 24,
+  "destination_system": "Fusion reactors",
+  "energy_per_tick": 600,
+  "id": "fusion_fuel",
+  "inputs": [
+    {
+      "amount": 100,
+      "fluid": "ultratech:fusion_deuterium_gas"
+    },
+    {
+      "amount": 100,
+      "fluid": "ultratech:fusion_tritium_gas"
+    }
+  ],
+  "machines": [
+    "fusion_fuel_mixer",
+    "fusion_fuel_injector",
+    "helium3_liquefier"
+  ],
+  "manual_fallback": "helium3_fusion",
+  "missing_endpoints": [],
+  "outputs": [
+    {
+      "amount": 200,
+      "fluid": "ultratech:dt_fuel"
+    }
+  ],
+  "processing_time": 240,
+  "recovery_route": "cryogen_and_coil_recovery",
+  "research_cost": 4800,
+  "source_stage": 20,
+  "source_system": "Fusion fuel cycle",
+  "spiral_progression": {
+    "auxiliary_module": "cryogenic_recirculation_module",
+    "bottleneck": "cryogenic_heat_leak",
+    "breakthrough": "coolant_recirculation",
+    "crossing_reward": "cryogenic_legacy_upgrade",
+    "legacy_components": [
+      "steel_pressure_vessel",
+      "copper_pipe"
+    ],
+    "output_multiplier_bps": 12000,
+    "terminal_feedback": false
+  },
+  "unlock_stage": 24
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/fiber_carding_machine",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/fiber_carding_machine"
+    },
+    "facing=south": {
+      "model": "ultratech:block/fiber_carding_machine",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/fiber_carding_machine",
+      "y": 270
+    }
+  }
+}

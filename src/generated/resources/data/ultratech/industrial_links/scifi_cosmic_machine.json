@@ -1,0 +1,52 @@
+{
+  "byproduct_percent": 0,
+  "destination_stage": 30,
+  "destination_system": "Independent cosmic machines",
+  "energy_per_tick": 60000000,
+  "id": "scifi_cosmic_machine",
+  "inputs": [
+    {
+      "amount": 4,
+      "item": "ultratech:cosmic_string_fragment"
+    },
+    {
+      "amount": 250,
+      "fluid": "ultratech:vacuum_energy_liquid"
+    }
+  ],
+  "machines": [
+    "cosmic_string_forge",
+    "pascal_engine",
+    "temporal_translocator"
+  ],
+  "manual_fallback": "quantum_acceleration",
+  "missing_endpoints": [],
+  "outputs": [
+    {
+      "amount": 1,
+      "item": "ultratech:cosmic_string_wire"
+    },
+    {
+      "amount": 1,
+      "item": "ultratech:temporal_completion_capsule"
+    }
+  ],
+  "processing_time": 800,
+  "recovery_route": "exotic_waste_reclaim",
+  "research_cost": 3000,
+  "source_stage": 30,
+  "source_system": "Sci-Fi Industry 2.0",
+  "spiral_progression": {
+    "auxiliary_module": "singularity_retrofit_module",
+    "bottleneck": "terminal_energy_density",
+    "breakthrough": "singularity_retrofit",
+    "crossing_reward": "singularity_legacy_upgrade",
+    "legacy_components": [
+      "wooden_gear",
+      "copper_pipe"
+    ],
+    "output_multiplier_bps": 1000000,
+    "terminal_feedback": true
+  },
+  "unlock_stage": 30
+}

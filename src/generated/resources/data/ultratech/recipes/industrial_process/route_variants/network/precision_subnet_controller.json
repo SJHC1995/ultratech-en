@@ -1,0 +1,40 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 18000,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:industrial_network_core"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:advanced_circuit"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:botanic_metal_substrate"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:hematic_polymer_substrate"
+      }
+    }
+  ],
+  "integration_route": "ae2_factory_fabric",
+  "machine": "industrial_contract_interface",
+  "minimum_flops": 8192,
+  "processing_time": 180,
+  "results": [
+    {
+      "item": "ultratech:factory_subnet_controller"
+    }
+  ],
+  "unlock_stage": 18
+}

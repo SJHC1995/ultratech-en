@@ -1,0 +1,21 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 80,
+  "fluid_inputs": [
+    {
+      "amount": 300,
+      "fluid": "ultratech:crude_rosin"
+    }
+  ],
+  "integration_link": "tree_extract_chemicals",
+  "machine": "rosin_refining_kettle",
+  "processing_time": 300,
+  "research_cost": 1200,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:refined_rosin"
+    }
+  ],
+  "unlock_stage": 12
+}

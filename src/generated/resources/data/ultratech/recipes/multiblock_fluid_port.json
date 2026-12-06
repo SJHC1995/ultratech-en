@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "minecraft:bucket"
+    },
+    "P": {
+      "item": "ultratech:copper_pipe"
+    },
+    "S": {
+      "item": "ultratech:industrial_steel_block"
+    }
+  },
+  "pattern": [
+    "SBS",
+    "BPB",
+    "SBS"
+  ],
+  "result": {
+    "item": "ultratech:multiblock_fluid_port"
+  },
+  "show_notification": true
+}

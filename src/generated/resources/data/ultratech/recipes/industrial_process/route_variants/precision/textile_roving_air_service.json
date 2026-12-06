@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 160,
+  "fluid_inputs": [
+    {
+      "amount": 100,
+      "fluid": "ultratech:pneumatic_service_air"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:drawn_fiber_sliver"
+      }
+    }
+  ],
+  "integration_route": "precision_campus",
+  "machine": "roving_frame",
+  "minimum_flops": 512,
+  "processing_time": 106,
+  "results": [
+    {
+      "item": "ultratech:roving"
+    }
+  ],
+  "unlock_stage": 16
+}

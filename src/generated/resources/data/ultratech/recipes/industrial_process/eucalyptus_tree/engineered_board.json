@@ -1,0 +1,26 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 120,
+  "ingredients": [
+    {
+      "count": 4,
+      "ingredient": {
+        "item": "ultratech:eucalyptus_chip"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:pine_adhesive"
+      }
+    }
+  ],
+  "machine": "eucalyptus_board_press",
+  "processing_time": 300,
+  "results": [
+    {
+      "count": 2,
+      "item": "ultratech:eucalyptus_board"
+    }
+  ]
+}

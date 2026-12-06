@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "tag": "ultratech:future/plates/titanium"
+    },
+    "R": {
+      "tag": "ultratech:future/sealing_rings/titanium"
+    },
+    "S": {
+      "tag": "ultratech:future/screws/titanium"
+    }
+  },
+  "pattern": [
+    "PSP",
+    "SRS",
+    "PSP"
+  ],
+  "result": {
+    "count": 8,
+    "item": "ultratech:titanium_sealed_casing"
+  },
+  "show_notification": true
+}

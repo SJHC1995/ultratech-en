@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 36,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:crude_lead"
+      }
+    }
+  ],
+  "machine": "mineral_reverberatory_furnace",
+  "processing_time": 220,
+  "results": [
+    {
+      "item": "ultratech:refined_lead"
+    }
+  ]
+}

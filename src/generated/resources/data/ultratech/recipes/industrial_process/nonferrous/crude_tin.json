@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 36,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:roasted_tin_ore"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:coke"
+      }
+    }
+  ],
+  "machine": "mineral_reverberatory_furnace",
+  "processing_time": 220,
+  "results": [
+    {
+      "item": "ultratech:crude_tin"
+    }
+  ]
+}

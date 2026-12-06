@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_carbon_fiber_seal": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:carbon_fiber_medium_pressure_seal"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ultratech:flow_2x_fluid_coupler"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_carbon_fiber_seal",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ultratech:flow_2x_fluid_coupler"
+    ]
+  },
+  "sends_telemetry_event": false
+}

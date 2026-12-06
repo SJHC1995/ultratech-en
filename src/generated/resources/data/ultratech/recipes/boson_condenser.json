@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:spacetime_machine_circuit_board"
+    },
+    "F": {
+      "item": "ultratech:spacetime_mechanical_frame"
+    },
+    "S": {
+      "item": "ultratech:superconducting_solenoid_coil"
+    },
+    "X": {
+      "item": "ultratech:time_crystal_ingot"
+    }
+  },
+  "pattern": [
+    "FCF",
+    "XSX",
+    "FCF"
+  ],
+  "result": {
+    "item": "ultratech:boson_condenser"
+  },
+  "show_notification": true
+}

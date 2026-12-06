@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ultratech:chromium_rod"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "item": "ultratech:chromium_screw"
+  }
+}

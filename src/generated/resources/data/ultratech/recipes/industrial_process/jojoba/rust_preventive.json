@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 44,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:precision_lubricant"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:carbon_powder"
+      }
+    }
+  ],
+  "machine": "jojoba_blending_kettle",
+  "processing_time": 220,
+  "results": [
+    {
+      "item": "ultratech:premium_rust_preventive"
+    }
+  ]
+}

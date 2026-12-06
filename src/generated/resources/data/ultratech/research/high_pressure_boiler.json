@@ -1,0 +1,41 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.high_pressure_boiler.complete",
+    "research.ultratech.high_pressure_boiler.archive"
+  ],
+  "completion_key": "research.ultratech.high_pressure_boiler.complete",
+  "compute_cost": 96000000000000,
+  "intro_key": "research.ultratech.high_pressure_boiler.intro",
+  "introduction": [
+    "research.ultratech.high_pressure_boiler.intro",
+    "research.ultratech.high_pressure_boiler.intro_detail"
+  ],
+  "kind": "mainline",
+  "minimum_compute_per_tick": 8000000000,
+  "prerequisites": [
+    "stage:5",
+    "theory_thermo_09",
+    "theory_thermo_10"
+  ],
+  "preview_item": "ultratech:high_pressure_boiler",
+  "quote_key": "research.ultratech.high_pressure_boiler.quote",
+  "required_mods": [],
+  "research_id": "high_pressure_boiler",
+  "research_points": {
+    "base": 1000,
+    "factor": 21,
+    "total": 108000
+  },
+  "research_points_formula": "1000 * 21",
+  "researchable": true,
+  "stage": 6,
+  "stage_machine": true,
+  "technology_level": "4.0",
+  "theory": false,
+  "tier": "tier_1-1",
+  "title_key": "research.ultratech.high_pressure_boiler.title",
+  "unlock_recipes": [
+    "ultratech:high_pressure_boiler"
+  ]
+}

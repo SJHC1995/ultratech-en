@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 24,
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "ultratech:bioplastic_pellet"
+      }
+    }
+  ],
+  "machine": "bioplastic_molder",
+  "processing_time": 160,
+  "results": [
+    {
+      "item": "ultratech:bioplastic_part"
+    }
+  ]
+}

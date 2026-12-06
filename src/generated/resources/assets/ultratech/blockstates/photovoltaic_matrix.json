@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/photovoltaic_matrix",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/photovoltaic_matrix"
+    },
+    "facing=south": {
+      "model": "ultratech:block/photovoltaic_matrix",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/photovoltaic_matrix",
+      "y": 270
+    }
+  }
+}

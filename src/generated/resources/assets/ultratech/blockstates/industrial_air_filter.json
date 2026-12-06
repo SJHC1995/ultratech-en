@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/industrial_air_filter",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/industrial_air_filter"
+    },
+    "facing=south": {
+      "model": "ultratech:block/industrial_air_filter",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/industrial_air_filter",
+      "y": 270
+    }
+  }
+}

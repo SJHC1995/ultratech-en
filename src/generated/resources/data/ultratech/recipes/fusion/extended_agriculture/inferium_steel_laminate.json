@@ -1,0 +1,33 @@
+{
+  "type": "ultratech:fusion_assembly",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mysticalagriculture"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "avaritia"
+    }
+  ],
+  "facility": "l2_4x4",
+  "ingredients": [
+    {
+      "count": 1,
+      "item": "mysticalagriculture:inferium_essence"
+    },
+    {
+      "count": 1,
+      "item": "avaritia:neutron_ingot"
+    }
+  ],
+  "required_mods": [
+    "mysticalagriculture",
+    "avaritia"
+  ],
+  "research": "mystical_agriculture_stage_6",
+  "result": {
+    "item": "ultratech:inferium_steel_laminate"
+  },
+  "unlock_stage": 7
+}

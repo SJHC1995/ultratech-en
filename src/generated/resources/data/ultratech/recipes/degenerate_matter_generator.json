@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "ultratech:iron_bolt"
+    },
+    "C": {
+      "item": "ultratech:quantum_alloy_casing"
+    },
+    "D": {
+      "item": "ultratech:strange_matter_precursor"
+    },
+    "G": {
+      "item": "ultratech:quantum_alloy_gear"
+    },
+    "H": {
+      "item": "ultratech:superconducting_magnet"
+    },
+    "M": {
+      "item": "ultratech:strange_matter_compressor"
+    },
+    "P": {
+      "item": "ultratech:high_pressure_pipe"
+    },
+    "R": {
+      "item": "ultratech:research_data_stage_27"
+    }
+  },
+  "pattern": [
+    "CGC",
+    "PMH",
+    "RDB"
+  ],
+  "result": {
+    "item": "ultratech:degenerate_matter_generator"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "ultratech:singularity_cpu"
+    },
+    "P": {
+      "tag": "ultratech:future/plates/shadow_alloy"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "S": {
+      "tag": "ultratech:future/sensors/sensor"
+    },
+    "W": {
+      "tag": "ultratech:future/cables/shadow_alloy"
+    }
+  },
+  "pattern": [
+    "PCP",
+    "SRS",
+    "PWP"
+  ],
+  "result": {
+    "item": "ultratech:quantum_pressure_sensor"
+  },
+  "show_notification": true
+}

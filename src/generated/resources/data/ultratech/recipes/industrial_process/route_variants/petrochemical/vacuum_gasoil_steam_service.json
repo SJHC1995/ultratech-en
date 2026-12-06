@@ -1,0 +1,25 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 72,
+  "fluid_inputs": [
+    {
+      "amount": 1000,
+      "fluid": "ultratech:petroleum_heavy_oil"
+    },
+    {
+      "amount": 250,
+      "fluid": "ultratech:high_pressure_steam"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 550,
+      "fluid": "ultratech:petroleum_vacuum_gasoil"
+    }
+  ],
+  "integration_route": "petrochemical_platform",
+  "machine": "petroleum_vacuum_distillation_tower",
+  "minimum_flops": 32,
+  "processing_time": 150,
+  "unlock_stage": 12
+}

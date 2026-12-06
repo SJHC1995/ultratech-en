@@ -1,0 +1,19 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 200,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:cellulose_slurry"
+      }
+    }
+  ],
+  "machine": "freeze_dryer",
+  "processing_time": 260,
+  "results": [
+    {
+      "item": "ultratech:freeze_dried_material"
+    }
+  ]
+}

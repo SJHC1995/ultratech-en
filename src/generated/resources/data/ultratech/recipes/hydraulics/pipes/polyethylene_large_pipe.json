@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "P": {
+      "item": "ultratech:polyethylene_pellet_petro"
+    }
+  },
+  "pattern": [
+    "P P",
+    "P P",
+    " P "
+  ],
+  "result": {
+    "count": 8,
+    "item": "ultratech:polyethylene_large_pipe"
+  },
+  "show_notification": true
+}

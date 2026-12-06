@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ultratech:block/avaritia_preform_foundry",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ultratech:block/avaritia_preform_foundry"
+    },
+    "facing=south": {
+      "model": "ultratech:block/avaritia_preform_foundry",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultratech:block/avaritia_preform_foundry",
+      "y": 270
+    }
+  }
+}

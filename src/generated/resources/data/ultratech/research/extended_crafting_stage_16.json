@@ -1,0 +1,39 @@
+{
+  "branch_slot": 0,
+  "completion_archive": [
+    "research.ultratech.extended_crafting_stage_16.complete",
+    "research.ultratech.extended_crafting_stage_16.archive"
+  ],
+  "completion_key": "research.ultratech.extended_crafting_stage_16.complete",
+  "compute_cost": 96000000000000000,
+  "intro_key": "research.ultratech.extended_crafting_stage_16.intro",
+  "introduction": [
+    "research.ultratech.extended_crafting_stage_16.intro",
+    "research.ultratech.extended_crafting_stage_16.intro_detail"
+  ],
+  "kind": "archive",
+  "minimum_compute_per_tick": 4000000000000,
+  "prerequisites": [
+    "stage:16"
+  ],
+  "preview_item": "ultratech:solar_thermal_collector",
+  "quote_key": "research.ultratech.extended_crafting_stage_16.quote",
+  "required_mods": [
+    "extendedcrafting"
+  ],
+  "research_id": "extended_crafting_stage_16",
+  "research_points": {
+    "base": 1000,
+    "factor": 51,
+    "total": 51000
+  },
+  "research_points_formula": "1000 * 51",
+  "researchable": false,
+  "stage": 16,
+  "stage_machine": false,
+  "technology_level": "9.1",
+  "theory": true,
+  "tier": "tier_2-2",
+  "title_key": "research.ultratech.extended_crafting_stage_16.title",
+  "unlock_recipes": []
+}

@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "ultratech:quantum_bolt",
+    "ultratech:quantum_nut",
+    "ultratech:quantum_rivet",
+    "ultratech:quantum_screw",
+    "ultratech:quantum_washer",
+    "ultratech:quantum_pin",
+    "ultratech:quantum_key",
+    "ultratech:quantum_circlip",
+    "ultratech:quantum_expansion_bolt",
+    "ultratech:quantum_self_tapping_screw"
+  ]
+}

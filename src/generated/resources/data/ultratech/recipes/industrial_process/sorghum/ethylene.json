@@ -1,0 +1,18 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 34,
+  "fluid_inputs": [
+    {
+      "amount": 400,
+      "fluid": "ultratech:fuel_ethanol"
+    }
+  ],
+  "fluid_results": [
+    {
+      "amount": 300,
+      "fluid": "ultratech:ethylene"
+    }
+  ],
+  "machine": "ethylene_synthesis_tower",
+  "processing_time": 200
+}

@@ -1,0 +1,28 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 2000,
+  "fluid_inputs": [
+    {
+      "amount": 150,
+      "fluid": "ultratech:high_purity_argon"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:vim_superalloy_ingot"
+      }
+    }
+  ],
+  "integration_route": "precision_campus",
+  "machine": "superalloy_vacuum_arc_remelting_furnace",
+  "minimum_flops": 8192,
+  "processing_time": 306,
+  "results": [
+    {
+      "item": "ultratech:var_superalloy_ingot"
+    }
+  ],
+  "unlock_stage": 20
+}

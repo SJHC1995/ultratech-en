@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ultratech:spacetime_alloy_block"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "item": "ultratech:spacetime_alloy_ingot"
+  }
+}

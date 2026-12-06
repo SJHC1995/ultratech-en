@@ -1,0 +1,38 @@
+{
+  "parent": "ultratech:agriculture/plant_crop",
+  "criteria": {
+    "sorghum": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ultratech:sorghum"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ultratech.agriculture.harvest_sorghum.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "ultratech:sorghum"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ultratech.agriculture.harvest_sorghum.title"
+    }
+  },
+  "requirements": [
+    [
+      "sorghum"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

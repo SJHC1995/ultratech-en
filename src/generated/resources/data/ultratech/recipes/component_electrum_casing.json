@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "item": "ultratech:electrum_plate"
+    },
+    "R": {
+      "item": "ultratech:electrum_ring"
+    },
+    "S": {
+      "item": "ultratech:electrum_screw"
+    }
+  },
+  "pattern": [
+    "PSP",
+    "R R",
+    "PSP"
+  ],
+  "result": {
+    "count": 4,
+    "item": "ultratech:electrum_casing"
+  },
+  "show_notification": true
+}

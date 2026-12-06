@@ -1,0 +1,22 @@
+{
+  "type": "ultratech:industrial_process",
+  "energy_per_tick": 72,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "ultratech:sponge_titanium"
+      }
+    }
+  ],
+  "machine": "vacuum_arc_remelting_furnace",
+  "processing_time": 300,
+  "results": [
+    {
+      "item": "ultratech:titanium_ingot_cast"
+    },
+    {
+      "item": "ultratech:titanium_stock"
+    }
+  ]
+}
