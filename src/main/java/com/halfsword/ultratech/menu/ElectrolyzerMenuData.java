@@ -1,13 +1,10 @@
 package com.halfsword.ultratech.menu;
 
 import com.halfsword.ultratech.blockentity.IndustrialProcessMachineBlockEntity;
-import net.minecraft.core.Direction;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.world.inventory.ContainerData;
 import net.minecraft.world.level.material.Fluid;
-import net.minecraftforge.common.capabilities.ForgeCapabilities;
 import net.minecraftforge.fluids.FluidStack;
-import net.minecraftforge.fluids.capability.IFluidHandler;
 
 /** Server-authoritative, menu-scoped tank samples; full integers use two 16-bit words. */
 public final class ElectrolyzerMenuData {
@@ -26,13 +23,13 @@ public final class ElectrolyzerMenuData {
                     int offset = index - 4;
                     int tank = offset / 6;
                     int field = offset % 6;
-                    IFluidHandler handler = machine.getCapability(ForgeCapabilities.FLUID_HANDLER,
-                            tank < 3 ? Direction.UP : Direction.DOWN).orElse(null);
                     int local = tank % 3;
-                    if (handler == null || local >= handler.getTanks()) return 0;
-                    FluidStack stored = handler.getFluidInTank(local);
-                    value = field < 2 ? BuiltInRegistries.FLUID.getId(stored.getFluid())
-                            : field < 4 ? stored.getAmount() : handler.getTankCapacity(local);
+                    if (field >= 4) {
+                        value = machine.instrumentCapacity(tank >= 3, local);
+                    } else {
+                        FluidStack stored = machine.instrumentFluid(tank >= 3, local);
+                        value = field < 2 ? BuiltInRegistries.FLUID.getId(stored.getFluid()) : stored.getAmount();
+                    }
                 }
                 return (value >>> ((index & 1) * 16)) & 0xffff;
             }

@@ -1,19 +1,78 @@
 {
-  "variants": {
-    "facing=east": {
-      "model": "ultratech:block/electrodialyzer",
-      "y": 90
+  "multipart": [
+    {
+      "apply": {
+        "model": "ultratech:block/electrodialyzer"
+      },
+      "when": {
+        "facing": "north"
+      }
     },
-    "facing=north": {
-      "model": "ultratech:block/electrodialyzer"
+    {
+      "apply": {
+        "model": "ultratech:block/electrodialyzer_indicator"
+      },
+      "when": {
+        "facing": "north",
+        "running": "true"
+      }
     },
-    "facing=south": {
-      "model": "ultratech:block/electrodialyzer",
-      "y": 180
+    {
+      "apply": {
+        "model": "ultratech:block/electrodialyzer",
+        "y": 90
+      },
+      "when": {
+        "facing": "east"
+      }
     },
-    "facing=west": {
-      "model": "ultratech:block/electrodialyzer",
-      "y": 270
+    {
+      "apply": {
+        "model": "ultratech:block/electrodialyzer_indicator",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "running": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "ultratech:block/electrodialyzer",
+        "y": 180
+      },
+      "when": {
+        "facing": "south"
+      }
+    },
+    {
+      "apply": {
+        "model": "ultratech:block/electrodialyzer_indicator",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "running": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "ultratech:block/electrodialyzer",
+        "y": 270
+      },
+      "when": {
+        "facing": "west"
+      }
+    },
+    {
+      "apply": {
+        "model": "ultratech:block/electrodialyzer_indicator",
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "running": "true"
+      }
     }
-  }
+  ]
 }

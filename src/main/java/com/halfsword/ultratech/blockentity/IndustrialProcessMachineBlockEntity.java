@@ -1,6 +1,8 @@
 package com.halfsword.ultratech.blockentity;
 
 import com.halfsword.ultratech.block.IndustrialProcessMachineBlock;
+import com.halfsword.ultratech.block.CentrifugeBlock;
+import com.halfsword.ultratech.block.InstrumentedProcessMachineBlock;
 import com.halfsword.ultratech.content.IndustrialProcessMachine;
 import com.halfsword.ultratech.content.IndustrialProcessModule;
 import com.halfsword.ultratech.content.WaterQualityGrade;
@@ -91,8 +93,7 @@ public class IndustrialProcessMachineBlockEntity extends BlockEntity implements 
     private LazyOptional<IEnergyStorage> lazyEnergy = LazyOptional.empty();
     private LazyOptional<IFluidHandler> lazyInputFluid = LazyOptional.empty();
     private LazyOptional<IFluidHandler> lazyOutputFluid = LazyOptional.empty();
-    private LazyOptional<IFluidHandler> lazySidedInputFluid = LazyOptional.empty();
-    private LazyOptional<IFluidHandler> lazySidedOutputFluid = LazyOptional.empty();
+    private final ProcessAutomation automation;
     private int progress;
     private int maxProgress;
     private int energyPerTick;
@@ -139,6 +140,27 @@ public class IndustrialProcessMachineBlockEntity extends BlockEntity implements 
         }
     };
 
+    // Placement and chunk loading must select the same subclass under the existing registry ID.
+    public static IndustrialProcessMachineBlockEntity create(BlockPos pos, BlockState state) {
+        var machine = resolveMachine(state);
+        return InstrumentedProcessMachineBlock.PLATING_TANK.equals(machine.id())
+                ? new ElectroplatingTankBlockEntity(pos, state, machine)
+                : new IndustrialProcessMachineBlockEntity(pos, state, machine);
+    }
+
+    final IFluidHandler processInputs() { return inputTanks; }
+
+    /** Instrumentation reads storage, never the player-configured external ports. */
+    public FluidStack instrumentFluid(boolean output, int tank) {
+        var storage = output ? outputTanks : inputTanks;
+        return tank >= 0 && tank < storage.getTanks() ? storage.getFluidInTank(tank).copy() : FluidStack.EMPTY;
+    }
+
+    public int instrumentCapacity(boolean output, int tank) {
+        var storage = output ? outputTanks : inputTanks;
+        return tank >= 0 && tank < storage.getTanks() ? storage.getTankCapacity(tank) : 0;
+    }
+
     public IndustrialProcessMachineBlockEntity(BlockPos pos, BlockState state) {
         this(pos, state, resolveMachine(state));
     }
@@ -158,6 +180,7 @@ public class IndustrialProcessMachineBlockEntity extends BlockEntity implements 
                 biomassGenerator ? PALM_BIOMASS_OUTPUT : 0);
         this.inputTanks = new FluidTankArray(machine.inputTankCapacity());
         this.outputTanks = new FluidTankArray(machine.outputTankCapacity());
+        automation = ProcessPorts.supports(machine.id()) ? new ProcessAutomation(this, inputTanks, outputTanks) : null;
     }
 
     private static IndustrialProcessMachine resolveMachine(BlockState state) {
@@ -168,6 +191,16 @@ public class IndustrialProcessMachineBlockEntity extends BlockEntity implements 
     }
 
     public static void serverTick(Level level, BlockPos pos, BlockState state, IndustrialProcessMachineBlockEntity blockEntity) {
+        if (blockEntity.automation == null || blockEntity.automation.tick(level)) {
+            processTick(level, pos, state, blockEntity);
+        } else {
+            blockEntity.energyPerTick = 0;
+            blockEntity.publishActivity(level, pos, state, false, null);
+        }
+        if (blockEntity instanceof ElectroplatingTankBlockEntity bath) bath.publishLevels();
+    }
+
+    private static void processTick(Level level, BlockPos pos, BlockState state, IndustrialProcessMachineBlockEntity blockEntity) {
         blockEntity.machine = resolveMachine(state);
         int previousMonitorSignal = blockEntity.isAnalogMonitor()
                 ? blockEntity.getMachineStatusSecondary() : -1;
@@ -194,6 +227,7 @@ public class IndustrialProcessMachineBlockEntity extends BlockEntity implements 
             }
             blockEntity.progress = 0;
             blockEntity.energyPerTick = 0;
+            blockEntity.publishActivity(level, pos, state, false, recipe.orElse(null));
             setChanged(level, pos, state);
             blockEntity.updateAnalogMonitorSignal(level, pos, state, previousMonitorSignal);
             return;
@@ -206,6 +240,8 @@ public class IndustrialProcessMachineBlockEntity extends BlockEntity implements 
             blockEntity.energyStorage.extractEnergyInternal(blockEntity.energyPerTick);
         }
         blockEntity.progress += blockEntity.catalystProgressGain();
+        // Completing a batch resets progress, but that tick still performed work.
+        blockEntity.publishActivity(level, pos, state, true, current);
         if (blockEntity.progress >= blockEntity.maxProgress) {
             if (blockEntity.complete(current)) {
                 blockEntity.consumeCatalystCycle();
@@ -251,6 +287,21 @@ public class IndustrialProcessMachineBlockEntity extends BlockEntity implements 
                 || stack.is(ModItems.OIL_PALM_ITEMS.get("palm_fiber").get())
                 || stack.is(ModItems.OIL_PALM_ITEMS.get("palm_shell").get())
                 || stack.is(ModItems.OIL_PALM_ITEMS.get("palm_kernel_expeller").get());
+    }
+
+    private void publishActivity(Level level, BlockPos pos, BlockState state, boolean worked, IndustrialProcessRecipe recipe) {
+        if (!(state.getBlock() instanceof CentrifugeBlock)) {
+            InstrumentedProcessMachineBlock.publishActivity(level, pos, state, worked);
+            return;
+        }
+        // Publish both fields atomically. A full output takes priority over insufficient FE.
+        var pause = CentrifugeBlock.Pause.WAITING;
+        if (!worked && recipe != null) {
+            if (integrationOutputBlocked) pause = CentrifugeBlock.Pause.BLOCKED;
+            else if (energyStorage.getEnergyStored() < recipe.energyPerTick()) pause = CentrifugeBlock.Pause.NO_POWER;
+        }
+        var next = state.setValue(InstrumentedProcessMachineBlock.RUNNING, worked).setValue(CentrifugeBlock.PAUSE, pause);
+        if (next != state) level.setBlock(pos, next, net.minecraft.world.level.block.Block.UPDATE_CLIENTS);
     }
 
     private Optional<IndustrialProcessRecipe> findRecipe() {
@@ -776,10 +827,7 @@ public class IndustrialProcessMachineBlockEntity extends BlockEntity implements 
         lazyEnergy = LazyOptional.of(() -> energyStorage);
         lazyInputFluid = LazyOptional.of(() -> inputTanks);
         lazyOutputFluid = LazyOptional.of(() -> outputTanks);
-        if ("water_electrolyzer".equals(machine.id())) {
-            lazySidedInputFluid = LazyOptional.of(() -> new ProcessFluidPort(inputTanks, true));
-            lazySidedOutputFluid = LazyOptional.of(() -> new ProcessFluidPort(outputTanks, false));
-        }
+        if (automation != null) automation.start();
     }
 
     @Override
@@ -789,24 +837,32 @@ public class IndustrialProcessMachineBlockEntity extends BlockEntity implements 
         lazyEnergy.invalidate();
         lazyInputFluid.invalidate();
         lazyOutputFluid.invalidate();
-        lazySidedInputFluid.invalidate();
-        lazySidedOutputFluid.invalidate();
+        if (automation != null) automation.stop();
+    }
+
+    public ContainerData portData() { return automation == null ? null : automation.ports; }
+
+    public boolean configurePort(int id) {
+        if (automation == null || level == null || level.isClientSide || !automation.ports.cycle(id)) return false;
+        if (id < ProcessPorts.PULL_ITEMS) {
+            automation.refresh(Direction.from3DDataValue(id % 6), id >= ProcessPorts.FLUIDS);
+            level.updateNeighborsAt(worldPosition, getBlockState().getBlock());
+        }
+        setChanged();
+        return true;
     }
 
     @Override
     public <T> @NotNull LazyOptional<T> getCapability(@NotNull Capability<T> capability, @Nullable Direction side) {
         if (capability == ForgeCapabilities.ITEM_HANDLER) {
+            if (automation != null && side != null) return automation.items(side).cast();
             return lazyItems.cast();
         }
         if (capability == ForgeCapabilities.ENERGY && machine.energyCapacity() > 0) {
             return lazyEnergy.cast();
         }
         if (capability == ForgeCapabilities.FLUID_HANDLER) {
-            // Keep the established world-face layout and unsided maintenance
-            // access. Only this pilot enforces sided input/output operations.
-            if (side != null && "water_electrolyzer".equals(machine.id())) {
-                return side == Direction.DOWN ? lazySidedOutputFluid.cast() : lazySidedInputFluid.cast();
-            }
+            if (automation != null && side != null) return automation.fluids(side).cast();
             return side == Direction.DOWN ? lazyOutputFluid.cast() : lazyInputFluid.cast();
         }
         return super.getCapability(capability, side);
@@ -815,6 +871,7 @@ public class IndustrialProcessMachineBlockEntity extends BlockEntity implements 
     @Override
     protected void saveAdditional(CompoundTag tag) {
         super.saveAdditional(tag);
+        if (automation != null) automation.ports.save(tag);
         tag.putString("machine", machine.id());
         tag.put("inventory", itemHandler.serializeNBT());
         tag.put("input_fluids", inputTanks.serializeNBT());
@@ -831,6 +888,7 @@ public class IndustrialProcessMachineBlockEntity extends BlockEntity implements 
     @Override
     public void load(CompoundTag tag) {
         super.load(tag);
+        if (automation != null) automation.ports.load(tag);
         machine = IndustrialProcessMachine.byId(tag.getString("machine"));
         itemHandler.deserializeNBT(tag.getCompound("inventory"));
         if (tag.contains("input_fluids", Tag.TAG_LIST)) {
@@ -864,39 +922,6 @@ public class IndustrialProcessMachineBlockEntity extends BlockEntity implements 
 
         void addEnergy(int amount) {
             energy = Math.min(capacity, energy + Math.max(0, amount));
-        }
-    }
-
-    /** Directional automation facade; internal processing still owns both arrays. */
-    private final class ProcessFluidPort implements IFluidHandler {
-        private final IFluidHandler tanks;
-        private final boolean input;
-
-        private ProcessFluidPort(IFluidHandler tanks, boolean input) {
-            this.tanks = tanks;
-            this.input = input;
-        }
-
-        @Override public int getTanks() { return tanks.getTanks(); }
-        @Override public FluidStack getFluidInTank(int tank) { return tanks.getFluidInTank(tank).copy(); }
-        @Override public int getTankCapacity(int tank) { return tanks.getTankCapacity(tank); }
-        @Override public boolean isFluidValid(int tank, FluidStack stack) {
-            return input && tanks.isFluidValid(tank, stack);
-        }
-        @Override public int fill(FluidStack resource, FluidAction action) {
-            int filled = input ? tanks.fill(resource, action) : 0;
-            if (action.execute() && filled > 0) setChanged();
-            return filled;
-        }
-        @Override public FluidStack drain(FluidStack resource, FluidAction action) {
-            FluidStack drained = input ? FluidStack.EMPTY : tanks.drain(resource, action);
-            if (action.execute() && !drained.isEmpty()) setChanged();
-            return drained;
-        }
-        @Override public FluidStack drain(int amount, FluidAction action) {
-            FluidStack drained = input ? FluidStack.EMPTY : tanks.drain(amount, action);
-            if (action.execute() && !drained.isEmpty()) setChanged();
-            return drained;
         }
     }
 

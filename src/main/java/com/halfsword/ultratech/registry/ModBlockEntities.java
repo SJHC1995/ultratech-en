@@ -593,7 +593,7 @@ public class ModBlockEntities {
 
     public static final RegistryObject<BlockEntityType<IndustrialProcessMachineBlockEntity>> INDUSTRIAL_PROCESS_MACHINE =
             BLOCK_ENTITIES.register("industrial_process_machine", () ->
-                    BlockEntityType.Builder.of(IndustrialProcessMachineBlockEntity::new,
+                    BlockEntityType.Builder.of(IndustrialProcessMachineBlockEntity::create,
                             ModBlocks.INDUSTRIAL_PROCESS_MACHINES.entrySet().stream()
                                     .filter(entry -> !entry.getKey().equals("molten_salt_electrolytic_cell"))
                                     .filter(entry -> !entry.getKey().equals("air_fractionation_column"))

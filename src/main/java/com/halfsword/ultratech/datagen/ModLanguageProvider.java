@@ -387,6 +387,37 @@ public final class ModLanguageProvider extends LanguageProvider {
     @Override
     protected void addTranslations() {
         add("gui.ultratech.tank_r2.sides", "Sides");
+        add("gui.ultratech.instrument.paused", "Paused");
+        add("gui.ultratech.instrument.paused.detail", "Waiting for the configured redstone signal.");
+        add("gui.ultratech.electrolyzer.short.paused", "Paused");
+        add("gui.ultratech.electrolyzer.paused", "Waiting for the configured redstone signal.");
+        add("gui.ultratech.ports.title", "Ports");
+        add("gui.ultratech.ports.tab", "I/O");
+        add("gui.ultratech.ports.items", "Items");
+        add("gui.ultratech.ports.fluids", "Fluids");
+        add("gui.ultratech.ports.default", "Default");
+        add("gui.ultratech.ports.input", "Input");
+        add("gui.ultratech.ports.output", "Output");
+        add("gui.ultratech.ports.closed", "Closed");
+        add("gui.ultratech.ports.pull", "Auto pull");
+        add("gui.ultratech.ports.push", "Auto push");
+        add("gui.ultratech.ports.on", "On");
+        add("gui.ultratech.ports.off", "Off");
+        add("gui.ultratech.ports.signal", "Signal");
+        add("gui.ultratech.ports.ignore", "Ignore");
+        add("gui.ultratech.ports.high", "High");
+        add("gui.ultratech.ports.low", "Low");
+        add("gui.ultratech.ports.help", "World directions. Configure items and fluids separately. FE is unchanged.");
+        add("gui.ultratech.ports.face", "%s: %s. Click to cycle. Default keeps the original passive port.");
+        add("gui.ultratech.ports.pull_help", "Pull matching ingredients from adjacent storage on explicit input faces only.");
+        add("gui.ultratech.ports.push_help", "Send products into adjacent storage on explicit output faces only.");
+        add("gui.ultratech.ports.signal_help", "High requires power; Low requires no power. Pauses work and automatic transfers, not external ports.");
+        add("gui.ultratech.ports.down", "Down");
+        add("gui.ultratech.ports.up", "Up");
+        add("gui.ultratech.ports.north", "North");
+        add("gui.ultratech.ports.south", "South");
+        add("gui.ultratech.ports.west", "West");
+        add("gui.ultratech.ports.east", "East");
         add("gui.ultratech.tank_r2.no_fluid", "No fluid");
         add("gui.ultratech.tank_r2.capacity", "of %s");
         add("gui.ultratech.tank_r2.pick", "Pick a side");
@@ -434,6 +465,28 @@ public final class ModLanguageProvider extends LanguageProvider {
         add("gui.ultratech.electrolyzer.short.blocked", "Blocked");
         add("gui.ultratech.electrolyzer.short.recipe_missing", "No data");
         add("gui.ultratech.electrolyzer.in_tag", "IN");
+        add("gui.ultratech.instrument.running", "Running");
+        add("gui.ultratech.instrument.waiting", "Standby");
+        add("gui.ultratech.instrument.blocked", "Blocked");
+        add("gui.ultratech.instrument.no_power", "Low power");
+        add("gui.ultratech.instrument.cycle", "Cycle");
+        add("gui.ultratech.instrument.tank", "Tank %s: %s");
+        add("gui.ultratech.instrument.amount", "%s / %s mB");
+        add("gui.ultratech.instrument.running.detail", "Processing at %s FE/t.");
+        add("gui.ultratech.instrument.waiting.detail", "Waiting for a matching batch.");
+        add("gui.ultratech.instrument.blocked.detail", "Clear the output buffers to resume.");
+        add("gui.ultratech.instrument.no_power.detail", "Not enough FE for the next tick.");
+        add("gui.ultratech.centrifuge.waiting", "Standby");
+        add("gui.ultratech.centrifuge.no_power", "Low power");
+        add("gui.ultratech.centrifuge.running", "Running");
+        add("gui.ultratech.centrifuge.blocked", "Blocked");
+        add("gui.ultratech.centrifuge.waiting.detail", "Waiting for a valid input batch.");
+        add("gui.ultratech.centrifuge.no_power.detail", "Not enough FE for the next tick.");
+        add("gui.ultratech.centrifuge.running.detail", "Processing at %s FE/t.");
+        add("gui.ultratech.centrifuge.blocked.detail", "Clear the output buffers to resume.");
+        add("gui.ultratech.centrifuge.cycle", "Cycle");
+        add("gui.ultratech.centrifuge.shield", "Shield");
+        add("gui.ultratech.centrifuge.dose", "Dose");
         add("gui.ultratech.electrolyzer.out_tag", "OUT");
         add("gui.ultratech.electrolyzer.reaction_cell", "Electrolysis cell - recipe progress");
         add("gui.ultratech.electrolyzer.recipe_input", "Input: %s mB %s");
@@ -2136,6 +2189,7 @@ public final class ModLanguageProvider extends LanguageProvider {
     }
 
     private void midgameIndustryTranslations() {
+        addBlockIfAbsent("uranium_gas_centrifuge_head", "Uranium Gas Centrifuge", "Uranium Gas Centrifuge");
         for (IndustrialProcessMachine machine : IndustrialProcessMachine.MACHINES) {
             if (isMidgameIndustryModule(machine.module())) {
                 addProcessMachine(machine.id(), machine.enName(), machine.zhName());
@@ -3031,6 +3085,7 @@ public final class ModLanguageProvider extends LanguageProvider {
     }
 
     private void addFluid(String id, String english, String chineseText) {
+        addIfAbsent("fluid_type.ultratech." + id, text(english, chineseText));
         addIfAbsent("block.ultratech." + id + "_fluid", text(english, chineseText));
         addItemIfAbsent(id + "_bucket", english + " Bucket", chineseText + "Bucket");
     }

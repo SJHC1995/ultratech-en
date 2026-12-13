@@ -27,8 +27,8 @@ public final class SteelPipeGeometry {
     private static final double BEND = 4.5;
     private static final double ROOT = 2.25;
     private static final double CORNER = Math.sqrt(2) - 1;
-    private static final int STEEL = 0x819BAA, CAST = 0x526B7B, EDGE = 0xC5D4D9;
-    private static final int SEAL = 0x2D3942, BRONZE = 0xBF925D;
+    private static final int STEEL = IndustrialPalette.STEEL, CAST = IndustrialPalette.CAST;
+    private static final int EDGE = IndustrialPalette.LIP, SEAL = IndustrialPalette.DARK;
     private static final Map<Key, Geometry> CACHE = new LinkedHashMap<>(32, .75F, true);
 
     public record Key(int links, int seats) {
@@ -139,7 +139,7 @@ public final class SteelPipeGeometry {
                 Vec3 p = CENTER.add(u.scale(h)).add(v.scale(ROOT));
                 Vec3 q = CENTER.add(v.scale(h)).add(u.scale(ROOT));
                 faces.add(RoundPipeGeometry.outward(List.of(p.add(span), q.add(span),
-                        q.subtract(span), p.subtract(span)), u.add(v), 0x688696));
+                        q.subtract(span), p.subtract(span)), u.add(v), STEEL));
             }
         }
         // Each remaining corner is a planar hexagon: |x| + |y| + |z| = h + ROOT + k.
@@ -169,9 +169,9 @@ public final class SteelPipeGeometry {
             }
             Section neck = axial(d, h + .625, 2.0625);
             Section weld = axial(d, h + 1, 2.0625);
-            join(root, neck, 0x74909E);
+            join(root, neck, STEEL);
             join(neck, weld, CAST);
-            join(weld, axial(d, h + 1.25, RADIUS), 0xA9BFC7);
+            join(weld, axial(d, h + 1.25, RADIUS), IndustrialPalette.BRUSHED);
             arm(d, key.seated(d), h + 1.25, 8, false);
         }
     }
@@ -190,11 +190,11 @@ public final class SteelPipeGeometry {
         Section sleeve = axial(d, end - 1.375, 2.25);
         join(weld, sleeve, CAST);
         Section lock = axial(d, end - 1.125, 2.25);
-        join(sleeve, lock, BRONZE);
+        join(sleeve, lock, IndustrialPalette.BRONZE);
         Section flange = axial(d, end - .875, 3);
         join(lock, flange, EDGE);
         Section lip = axial(d, end - .375, 3);
-        join(flange, lip, 0x9CB1BC);
+        join(flange, lip, IndustrialPalette.HIGHLIGHT);
         Section gasket = axial(d, end - .1875, 2.5);
         join(lip, gasket, CAST);
         // A legacy 4x4 square arm cannot cover the whole octagonal gasket.

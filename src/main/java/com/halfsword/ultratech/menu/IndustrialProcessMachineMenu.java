@@ -1,6 +1,10 @@
 package com.halfsword.ultratech.menu;
 
 import com.halfsword.ultratech.blockentity.IndustrialProcessMachineBlockEntity;
+import com.halfsword.ultratech.blockentity.ProcessPorts;
+import com.halfsword.ultratech.block.CentrifugeBlock;
+import com.halfsword.ultratech.block.InstrumentedProcessMachineBlock;
+import com.halfsword.ultratech.blockentity.RadiologicalProcessMachineBlockEntity;
 import com.halfsword.ultratech.content.IndustrialProcessMachine;
 import com.halfsword.ultratech.registry.ModBlocks;
 import com.halfsword.ultratech.registry.ModMenuTypes;
@@ -24,7 +28,8 @@ public class IndustrialProcessMachineMenu extends BaseMachineContainer {
     private final Level level;
     private final ContainerData data;
     private final boolean primitiveKiln;
-    private final ContainerData electrolyzerData;
+    private final ContainerData instrumentData;
+    private final ContainerData ports;
 
     public IndustrialProcessMachineMenu(int containerId, Inventory playerInventory, FriendlyByteBuf extraData) {
         this(containerId, playerInventory, getBlockEntity(playerInventory, extraData),
@@ -42,29 +47,40 @@ public class IndustrialProcessMachineMenu extends BaseMachineContainer {
         this.level = playerInventory.player.level();
         this.data = data;
         this.primitiveKiln = "primitive_kiln".equals(blockEntity.getMachine().id());
-        this.electrolyzerData = isWaterElectrolyzer()
+        this.instrumentData = isWaterElectrolyzer() || isCentrifuge() || isPlatingTank()
                 ? level.isClientSide ? new SimpleContainerData(ElectrolyzerMenuData.SIZE)
                     : ElectrolyzerMenuData.server(blockEntity, data)
                 : null;
-        if (electrolyzerData != null) addDataSlots(electrolyzerData);
+        if (instrumentData != null) addDataSlots(instrumentData);
+        ports = blockEntity.portData() == null ? null : level.isClientSide
+                ? new SimpleContainerData(ProcessPorts.SIZE) : blockEntity.portData();
+        if (ports != null) addDataSlots(ports);
         addMachineSlots();
-        if (isWaterElectrolyzer()) {
+        if (isWaterElectrolyzer() || isCentrifuge()) {
+            int x = isCentrifuge() ? (CENTRIFUGE_WIDTH - 160) / 2 : WaterElectrolyzerLayout.INVENTORY_X;
+            int y = isCentrifuge() ? CENTRIFUGE_INVENTORY : WaterElectrolyzerLayout.INVENTORY_Y;
+            int hotbar = isCentrifuge() ? y + 58 : WaterElectrolyzerLayout.HOTBAR_Y;
             for (int row = 0; row < 3; row++) {
                 for (int column = 0; column < 9; column++) {
                     addSlot(new Slot(playerInventory, column + row * 9 + 9,
-                            WaterElectrolyzerLayout.INVENTORY_X + column * 18,
-                            WaterElectrolyzerLayout.INVENTORY_Y + row * 18));
+                            x + column * 18, y + row * 18));
                 }
             }
             for (int column = 0; column < 9; column++) {
                 addSlot(new Slot(playerInventory, column,
-                        WaterElectrolyzerLayout.INVENTORY_X + column * 18,
-                        WaterElectrolyzerLayout.HOTBAR_Y));
+                        x + column * 18, hotbar));
             }
-        } else {
+        } else if (primitiveKiln) {
             addStandardPlayerInventory(playerInventory);
+        } else {
+            addStandardPlayerInventory(playerInventory, isPlatingTank() ? PLATING_INVENTORY : INVENTORY_TOP);
         }
     }
+
+    public static final int INVENTORY_TOP = 112;
+    public static final int PLATING_INVENTORY = 130;
+    public static final int CENTRIFUGE_WIDTH = 214;
+    public static final int CENTRIFUGE_INVENTORY = 148;
 
     private static IndustrialProcessMachineBlockEntity getBlockEntity(Inventory playerInventory, FriendlyByteBuf extraData) {
         BlockEntity blockEntity = playerInventory.player.level().getBlockEntity(extraData.readBlockPos());
@@ -112,27 +128,19 @@ public class IndustrialProcessMachineMenu extends BaseMachineContainer {
             });
             return;
         }
-        addSlot(new SlotItemHandler(blockEntity.getItemHandler(), 0, 30, 26));
-        addSlot(new SlotItemHandler(blockEntity.getItemHandler(), 1, 30, 48));
-        addSlot(new SlotItemHandler(blockEntity.getItemHandler(), 2, 30, 70));
-        addSlot(new SlotItemHandler(blockEntity.getItemHandler(), 3, 122, 26) {
-            @Override
-            public boolean mayPlace(ItemStack stack) {
-                return false;
-            }
-        });
-        addSlot(new SlotItemHandler(blockEntity.getItemHandler(), 4, 122, 48) {
-            @Override
-            public boolean mayPlace(ItemStack stack) {
-                return false;
-            }
-        });
-        addSlot(new SlotItemHandler(blockEntity.getItemHandler(), 5, 122, 70) {
-            @Override
-            public boolean mayPlace(ItemStack stack) {
-                return false;
-            }
-        });
+        int slotTop = isCentrifuge() ? 41 : 34;
+        int outputX = isCentrifuge() ? CENTRIFUGE_WIDTH - 28 : 148;
+        for (int row = 0; row < 3; row++) {
+            addSlot(new SlotItemHandler(blockEntity.getItemHandler(), row, 12, slotTop + row * 18));
+        }
+        for (int row = 0; row < 3; row++) {
+            addSlot(new SlotItemHandler(blockEntity.getItemHandler(), row + 3, outputX, slotTop + row * 18) {
+                @Override
+                public boolean mayPlace(ItemStack stack) {
+                    return false;
+                }
+            });
+        }
     }
 
     @Override
@@ -176,21 +184,51 @@ public class IndustrialProcessMachineMenu extends BaseMachineContainer {
 
     public boolean isWaterElectrolyzer() { return "water_electrolyzer".equals(machine().id()); }
 
-    public net.minecraftforge.fluids.FluidStack electrolyzerTank(int tank) {
-        return electrolyzerData == null ? net.minecraftforge.fluids.FluidStack.EMPTY
-                : ElectrolyzerMenuData.fluid(electrolyzerData, tank);
+    public boolean isCentrifuge() { return CentrifugeBlock.ID.equals(machine().id()); }
+
+    public boolean isPlatingTank() { return InstrumentedProcessMachineBlock.PLATING_TANK.equals(machine().id()); }
+
+    public boolean hasPorts() { return ports != null; }
+    public int port(int id) { return ports == null ? 0 : ports.get(id); }
+    public boolean signalPaused() { return port(ProcessPorts.PAUSED) != 0; }
+
+    @Override
+    public boolean clickMenuButton(Player player, int id) {
+        if (ports == null || level.isClientSide || player.containerMenu != this || player.isSpectator()
+                || player.level() != level || blockEntity.isRemoved()
+                || level.getBlockEntity(blockEntity.getBlockPos()) != blockEntity || !stillValid(player)) return false;
+        return blockEntity.configurePort(id);
     }
 
-    public int electrolyzerTankCapacity(int tank) {
-        return electrolyzerData == null ? 0 : ElectrolyzerMenuData.capacity(electrolyzerData, tank);
+    public String platingStatus() {
+        if (signalPaused()) return "paused";
+        var state = blockEntity.getBlockState();
+        if (state.hasProperty(InstrumentedProcessMachineBlock.RUNNING)
+                && state.getValue(InstrumentedProcessMachineBlock.RUNNING)) return "running";
+        if (integrationOutputBlocked()) return "blocked";
+        // For this machine the remaining gate after valid inputs and free outputs is FE.
+        return integrationInputAvailable() ? "no_power" : "waiting";
     }
 
-    public int electrolyzerEnergy() {
-        return electrolyzerData == null ? energy() : ElectrolyzerMenuData.integer(electrolyzerData, 0);
+    public String centrifugeStatus() {
+        if (signalPaused()) return "paused";
+        var state = blockEntity.getBlockState();
+        if (!(state.getBlock() instanceof CentrifugeBlock)) return "waiting";
+        return state.getValue(InstrumentedProcessMachineBlock.RUNNING)
+                ? "running" : state.getValue(CentrifugeBlock.PAUSE).getSerializedName();
     }
 
-    public int electrolyzerEnergyCapacity() {
-        return electrolyzerData == null ? maxEnergy() : ElectrolyzerMenuData.integer(electrolyzerData, 2);
+    public float centrifugeAngle(float partialTick) {
+        return blockEntity instanceof RadiologicalProcessMachineBlockEntity rotor ? rotor.rotorAngle(partialTick) : 0;
+    }
+
+    public net.minecraftforge.fluids.FluidStack processTank(int tank) {
+        return instrumentData == null ? net.minecraftforge.fluids.FluidStack.EMPTY
+                : ElectrolyzerMenuData.fluid(instrumentData, tank);
+    }
+
+    public int processTankCapacity(int tank) {
+        return instrumentData == null ? 0 : ElectrolyzerMenuData.capacity(instrumentData, tank);
     }
 
     public java.util.Optional<com.halfsword.ultratech.recipe.IndustrialProcessRecipe> electrolyzerRecipe() {
@@ -210,11 +248,11 @@ public class IndustrialProcessMachineMenu extends BaseMachineContainer {
     }
 
     public int energy() {
-        return data.get(2);
+        return instrumentData == null ? data.get(2) : ElectrolyzerMenuData.integer(instrumentData, 0);
     }
 
     public int maxEnergy() {
-        return data.get(3);
+        return instrumentData == null ? data.get(3) : ElectrolyzerMenuData.integer(instrumentData, 2);
     }
 
     public int inputFluid() {

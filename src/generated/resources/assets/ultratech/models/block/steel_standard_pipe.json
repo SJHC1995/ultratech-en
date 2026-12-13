@@ -2,7 +2,7 @@
   "parent": "minecraft:block/block",
   "loader": "ultratech:steel_standard_pipe",
   "textures": {
-    "metal": "ultratech:block/conduit/metal",
+    "metal": "ultratech:block/conduit/steel_finish",
     "particle": "ultratech:block/conduit/metal"
   }
 }

@@ -2,6 +2,7 @@ package com.halfsword.ultratech.datagen;
 
 import com.google.common.hash.Hashing;
 import com.halfsword.ultratech.util.FluidTankGeometry;
+import com.halfsword.ultratech.util.IndustrialPalette;
 import java.util.List;
 import java.util.stream.Stream;
 import java.awt.image.BufferedImage;
@@ -29,41 +30,59 @@ public final class ModTankTextureProvider implements DataProvider {
     @Override public CompletableFuture<?> run(CachedOutput cache) {
         return CompletableFuture.runAsync(()-> {
             try {
-                for(String material:ALL) {
-                    BufferedImage image=new BufferedImage(32,32,BufferedImage.TYPE_INT_ARGB);
-                    for(int y=0;y<32;y++)for(int x=0;x<32;x++)image.setRGB(x,y,pixel(material,x,y));
-                    ByteArrayOutputStream stream=new ByteArrayOutputStream();ImageIO.write(image,"PNG",stream);
-                    byte[] data=stream.toByteArray();
-                    cache.writeIfNeeded(output.getOutputFolder().resolve(
-                            "assets/ultratech/textures/block/tank_r1/"+material+".png"),data,Hashing.sha1().hashBytes(data));
-                }
+                for (String material : ALL) writeTile(cache, "tank_r1/", material);
+                for (String tile : CentrifugeFinish.TILES) writeTile(cache, CentrifugeFinish.FOLDER, tile);
+                // The electrolyzer uses the same frame kit. Keep its copper and water tiles authored.
+                for (String material : List.of("bore", "gasket", "plinth", "cell_metal", "pressure_plate", "tie_rod"))
+                    writeTile(cache, "machines/water_electrolyzer/", material);
             } catch(IOException error) {throw new CompletionException(error);}
         });
     }
+    private void writeTile(CachedOutput cache, String folder, String material) throws IOException {
+        BufferedImage image = new BufferedImage(32, 32, BufferedImage.TYPE_INT_ARGB);
+        boolean centrifuge = folder.equals(CentrifugeFinish.FOLDER);
+        for (int y = 0; y < 32; y++) for (int x = 0; x < 32; x++) {
+            image.setRGB(x, y, centrifuge ? 0xFF000000 | CentrifugeFinish.pixel(material, x, y) : pixel(material, x, y));
+        }
+        ByteArrayOutputStream stream = new ByteArrayOutputStream();
+        ImageIO.write(image, "PNG", stream);
+        byte[] data = stream.toByteArray();
+        cache.writeIfNeeded(output.getOutputFolder().resolve(
+                "assets/ultratech/textures/block/" + folder + material + ".png"), data, Hashing.sha1().hashBytes(data));
+    }
+
     private static int pixel(String material,int x,int y) {
         switch(material) {
             case "closed","intake","outlet","duplex" -> { return faceMark(material,x,y); }
             case "scale" -> { return 0xFFE4ECEA; }
+            case "bore" -> { return 0xFF000000 | IndustrialPalette.RECESS; }
+            case "gasket" -> { return 0xFF000000 | IndustrialPalette.INSULATION; }
+            case "plinth" -> { return 0xFF000000 | (y == 28 ? IndustrialPalette.PANEL : IndustrialPalette.CASING); }
+            case "cell_metal" -> { return 0xFF000000 | IndustrialPalette.BRUSHED; }
+            case "pressure_plate" -> { return 0xFF000000 | (y == 0 ? IndustrialPalette.GLINT : IndustrialPalette.HIGHLIGHT); }
+            case "tie_rod" -> { return 0xFF000000 | IndustrialPalette.LIP; }
         }
         int color=switch(material) {
-            case "titanium" -> x<2||x>29?0x354552:x==2?0x8699A3:
-                    y<3||y>28?0x273340:y==3?0x758996:0x4A6173;
-            case "stay" -> x<3||x>28?0x293844:x<7?0x8498A4:x<13?0xC2D2D7:
-                    x<22?0x9AACB7:0x5A6F80;
+            case "titanium" -> x<2||x>29?IndustrialPalette.PANEL:x==2?IndustrialPalette.HIGHLIGHT:
+                    y<3||y>28?IndustrialPalette.CASING:y==3?IndustrialPalette.BRUSHED:IndustrialPalette.CAST;
+            case "stay" -> x<3||x>28?IndustrialPalette.CASING:x<7?IndustrialPalette.HIGHLIGHT:x<13?IndustrialPalette.GLINT:
+                    x<22?IndustrialPalette.LIP:IndustrialPalette.STEEL;
             case "brass" -> {
                 int d=Math.min(Math.min(x,31-x),Math.min(y,31-y));
                 yield d<3?0x4E3B29:d<6?0xE6C486:d<10?0xB58C54:0x71583B;
             }
             case "collar" -> {
                 int d=Math.min(y,31-y);
-                yield d<3?0x172630:d<6?0x526674:y<10?0xC1CFD1:y<22?0x869CA7:0x667B88;
+                yield d<3?IndustrialPalette.DARK:d<6?IndustrialPalette.CAST:y<10?IndustrialPalette.GLINT:
+                        y<22?IndustrialPalette.HIGHLIGHT:IndustrialPalette.BRUSHED;
             }
             case "socket" -> {
                 int dx=Math.min(x,31-x),dy=Math.min(y,31-y);
                 int edge=Math.min(dx,dy);
                 if (dx>=4 && dx<=6 && dy>=4 && dy<=6) yield dy==4?0xD9C299:0x54493E;
-                if (edge>=8) yield edge==8?0x202E38:0x0E161C;
-                yield edge==0?0x15202A:edge==1?0xA0B0BB:edge<4?0x495E6A:0x758D99;
+                if (edge>=8) yield edge==8?IndustrialPalette.DARK:IndustrialPalette.INSULATION;
+                yield edge==0?IndustrialPalette.RECESS:edge==1?IndustrialPalette.LIP:
+                        edge<4?IndustrialPalette.CAST:IndustrialPalette.BRUSHED;
             }
             case "deck" -> y<3||y>28?0x131B22:y==4||y==27?0x657580:0x29333B;
             case "metal" -> y%8==0?0xA8B4BC:y%8==1?0x697B86:0x8999A4;

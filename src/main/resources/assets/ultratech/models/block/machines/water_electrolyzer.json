@@ -16,6 +16,7 @@
     "titanium": "ultratech:block/tank_r1/titanium",
     "socket": "ultratech:block/tank_r1/socket",
     "brass": "ultratech:block/tank_r1/brass",
+    "indicator": "ultratech:block/machine_kit/indicator_idle",
     "particle": "ultratech:block/tank_r1/titanium"
   },
   "elements": [
@@ -2702,7 +2703,43 @@
       }
     },
     {
-      "name": "terminal_back",
+      "name": "process_indicator",
+      "from": [
+        4.5,
+        10.25,
+        0.625
+      ],
+      "to": [
+        11.5,
+        12.25,
+        1.25
+      ],
+      "faces": {
+        "north": {
+          "texture": "#indicator",
+          "uv": [
+            0,
+            0,
+            7,
+            2
+          ]
+        },
+        "up": {
+          "texture": "#cell_metal"
+        },
+        "down": {
+          "texture": "#bore"
+        },
+        "east": {
+          "texture": "#plinth"
+        },
+        "west": {
+          "texture": "#plinth"
+        }
+      }
+    },
+    {
+      "name": "vent_mount",
       "from": [
         4.5,
         6.25,
@@ -2771,7 +2808,7 @@
       }
     },
     {
-      "name": "terminal_face",
+      "name": "vent_rim",
       "from": [
         4.875,
         6.625,
@@ -2831,7 +2868,7 @@
       }
     },
     {
-      "name": "contact_recess",
+      "name": "vent_recess",
       "from": [
         5.375,
         7,
@@ -2891,20 +2928,20 @@
       }
     },
     {
-      "name": "contact",
+      "name": "louver_0",
       "from": [
-        7.625,
-        7,
+        5.5,
+        7.375,
         0
       ],
       "to": [
-        8.375,
-        9,
+        10.5,
+        7.75,
         0.125
       ],
       "faces": {
         "north": {
-          "texture": "#pressure_plate",
+          "texture": "#plinth",
           "uv": [
             0,
             0,
@@ -2913,7 +2950,7 @@
           ]
         },
         "east": {
-          "texture": "#pressure_plate",
+          "texture": "#plinth",
           "uv": [
             0,
             0,
@@ -2922,7 +2959,7 @@
           ]
         },
         "west": {
-          "texture": "#pressure_plate",
+          "texture": "#plinth",
           "uv": [
             0,
             0,
@@ -2931,7 +2968,7 @@
           ]
         },
         "up": {
-          "texture": "#pressure_plate",
+          "texture": "#tie_rod",
           "uv": [
             0,
             0,
@@ -2940,7 +2977,7 @@
           ]
         },
         "down": {
-          "texture": "#pressure_plate",
+          "texture": "#plinth",
           "uv": [
             0,
             0,
@@ -2951,20 +2988,20 @@
       }
     },
     {
-      "name": "bus_contact_0",
+      "name": "louver_1",
       "from": [
-        5.875,
-        7.25,
-        0.0625
+        5.5,
+        8.25,
+        0
       ],
       "to": [
-        7.125,
-        8.75,
+        10.5,
+        8.625,
         0.125
       ],
       "faces": {
         "north": {
-          "texture": "#copper",
+          "texture": "#plinth",
           "uv": [
             0,
             0,
@@ -2973,7 +3010,7 @@
           ]
         },
         "east": {
-          "texture": "#copper",
+          "texture": "#plinth",
           "uv": [
             0,
             0,
@@ -2982,7 +3019,7 @@
           ]
         },
         "west": {
-          "texture": "#copper",
+          "texture": "#plinth",
           "uv": [
             0,
             0,
@@ -2991,7 +3028,7 @@
           ]
         },
         "up": {
-          "texture": "#copper",
+          "texture": "#tie_rod",
           "uv": [
             0,
             0,
@@ -3000,187 +3037,7 @@
           ]
         },
         "down": {
-          "texture": "#copper",
-          "uv": [
-            0,
-            0,
-            16,
-            16
-          ]
-        }
-      }
-    },
-    {
-      "name": "pin_0",
-      "from": [
-        6.125,
-        7.625,
-        0
-      ],
-      "to": [
-        6.875,
-        8.375,
-        0.0625
-      ],
-      "faces": {
-        "north": {
-          "texture": "#brass",
-          "uv": [
-            0,
-            0,
-            16,
-            16
-          ]
-        },
-        "east": {
-          "texture": "#brass",
-          "uv": [
-            0,
-            0,
-            16,
-            16
-          ]
-        },
-        "west": {
-          "texture": "#brass",
-          "uv": [
-            0,
-            0,
-            16,
-            16
-          ]
-        },
-        "up": {
-          "texture": "#brass",
-          "uv": [
-            0,
-            0,
-            16,
-            16
-          ]
-        },
-        "down": {
-          "texture": "#brass",
-          "uv": [
-            0,
-            0,
-            16,
-            16
-          ]
-        }
-      }
-    },
-    {
-      "name": "bus_contact_1",
-      "from": [
-        8.875,
-        7.25,
-        0.0625
-      ],
-      "to": [
-        10.125,
-        8.75,
-        0.125
-      ],
-      "faces": {
-        "north": {
-          "texture": "#copper",
-          "uv": [
-            0,
-            0,
-            16,
-            16
-          ]
-        },
-        "east": {
-          "texture": "#copper",
-          "uv": [
-            0,
-            0,
-            16,
-            16
-          ]
-        },
-        "west": {
-          "texture": "#copper",
-          "uv": [
-            0,
-            0,
-            16,
-            16
-          ]
-        },
-        "up": {
-          "texture": "#copper",
-          "uv": [
-            0,
-            0,
-            16,
-            16
-          ]
-        },
-        "down": {
-          "texture": "#copper",
-          "uv": [
-            0,
-            0,
-            16,
-            16
-          ]
-        }
-      }
-    },
-    {
-      "name": "pin_1",
-      "from": [
-        9.125,
-        7.625,
-        0
-      ],
-      "to": [
-        9.875,
-        8.375,
-        0.0625
-      ],
-      "faces": {
-        "north": {
-          "texture": "#brass",
-          "uv": [
-            0,
-            0,
-            16,
-            16
-          ]
-        },
-        "east": {
-          "texture": "#brass",
-          "uv": [
-            0,
-            0,
-            16,
-            16
-          ]
-        },
-        "west": {
-          "texture": "#brass",
-          "uv": [
-            0,
-            0,
-            16,
-            16
-          ]
-        },
-        "up": {
-          "texture": "#brass",
-          "uv": [
-            0,
-            0,
-            16,
-            16
-          ]
-        },
-        "down": {
-          "texture": "#brass",
+          "texture": "#plinth",
           "uv": [
             0,
             0,

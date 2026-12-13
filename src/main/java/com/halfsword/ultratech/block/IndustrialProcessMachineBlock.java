@@ -78,7 +78,7 @@ public class IndustrialProcessMachineBlock extends BaseEntityBlock implements En
     @Nullable
     @Override
     public BlockEntity newBlockEntity(BlockPos pos, BlockState state) {
-        return new IndustrialProcessMachineBlockEntity(pos, state, machine);
+        return IndustrialProcessMachineBlockEntity.create(pos, state);
     }
 
     @Override

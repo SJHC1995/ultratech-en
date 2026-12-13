@@ -28,6 +28,7 @@ import com.halfsword.ultratech.block.HighPressureSteamBoilerBlock;
 import com.halfsword.ultratech.block.IndustrialCropBlock;
 import com.halfsword.ultratech.block.InferenceComputeTerminalBlock;
 import com.halfsword.ultratech.block.IndustrialProcessMachineBlock;
+import com.halfsword.ultratech.block.InstrumentedProcessMachineBlock;
 import com.halfsword.ultratech.block.KineticOutputShaftBlock;
 import com.halfsword.ultratech.block.LunarFacilityBlock;
 import com.halfsword.ultratech.block.LowPressureSteamBoilerBlock;
@@ -35,6 +36,8 @@ import com.halfsword.ultratech.block.MechanicalGearboxBlock;
 import com.halfsword.ultratech.block.MoltenSaltElectrolyticFurnaceBlock;
 import com.halfsword.ultratech.block.MicrowaveProcessMachineBlock;
 import com.halfsword.ultratech.block.RadiologicalProcessMachineBlock;
+import com.halfsword.ultratech.block.CentrifugeBlock;
+import com.halfsword.ultratech.block.CentrifugeHeadBlock;
 import com.halfsword.ultratech.block.MiningRobotCollectionTerminalBlock;
 import com.halfsword.ultratech.block.MultiblockControllerBlock;
 import com.halfsword.ultratech.block.MultiblockPortBlock;
@@ -712,6 +715,10 @@ public class ModBlocks {
             () -> new TallIndustrialCropBlock(cropProperties(), ModBlocks::sisalSeeds));
     public static final RegistryObject<Block> JOJOBA_CROP = registerBlockWithoutItem("jojoba_crop",
             () -> new IndustrialCropBlock(cropProperties(), ModBlocks::jojobaSeeds));
+    public static final RegistryObject<CentrifugeHeadBlock> CENTRIFUGE_HEAD = registerBlockWithoutItem(
+            CentrifugeHeadBlock.ID, () -> new CentrifugeHeadBlock(BlockBehaviour.Properties.of()
+                    .mapColor(MapColor.METAL).strength(4.4F, 8F).sound(SoundType.METAL)
+                    .requiresCorrectToolForDrops().noLootTable().noOcclusion()));
     public static final Map<String, RegistryObject<Block>> INDUSTRIAL_PROCESS_MACHINES = registerIndustrialProcessMachines();
     public static final Map<String, RegistryObject<Block>> HYDRAULIC_PIPE_BLOCKS = registerHydraulicPipes();
     public static final Map<String, RegistryObject<Block>> HYDRAULIC_DEVICE_BLOCKS = registerHydraulicDevices();
@@ -815,6 +822,8 @@ public class ModBlocks {
                             PlantMultiblockKind.byId(machine.id()))
                             : machine.id().equals("molten_salt_electrolytic_cell")
                             ? new MoltenSaltElectrolyticFurnaceBlock(processMachineProperties(machine), machine)
+                            : CentrifugeBlock.ID.equals(machine.id())
+                            ? new CentrifugeBlock(processMachineProperties(machine), machine)
                             : isRadiologicalMachine(machine.id())
                             ? new RadiologicalProcessMachineBlock(processMachineProperties(machine), machine)
                             : isCryogenicMultiblockMachine(machine.id())
@@ -823,6 +832,8 @@ public class ModBlocks {
                             ? new OpticalMultiblockMachineBlock(processMachineProperties(machine), machine)
                             : isMicrowaveMachine(machine.id())
                             ? new MicrowaveProcessMachineBlock(processMachineProperties(machine), machine)
+                            : InstrumentedProcessMachineBlock.supports(machine.id())
+                            ? new InstrumentedProcessMachineBlock(processMachineProperties(machine), machine)
                             : new IndustrialProcessMachineBlock(processMachineProperties(machine), machine)));
         }
         return Collections.unmodifiableMap(machines);

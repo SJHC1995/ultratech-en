@@ -46,6 +46,9 @@ public class ModOreBlockTagProvider implements DataProvider {
         ModBlocks.MATERIAL_BLOCKS.values().forEach(block -> addBlock(block.get(), pickaxeBlocks, tierBlocks.get(NativeMetal.MiningTier.STONE)));
         // The bundle already requires a correct tool; without this tag no pickaxe can harvest it.
         pickaxeBlocks.add(BuiltInRegistries.BLOCK.getKey(ModBlocks.CONDUIT_BUNDLE.get()).toString());
+        pickaxeBlocks.add(BuiltInRegistries.BLOCK.getKey(ModBlocks.CENTRIFUGE_HEAD.get()).toString());
+        pickaxeBlocks.add(BuiltInRegistries.BLOCK.getKey(ModBlocks.INDUSTRIAL_PROCESS_MACHINES
+                .get("uranium_gas_centrifuge").get()).toString());
         for (PlanetaryResource planet : PlanetaryResource.PLANETS) {
             addBlock(ModBlocks.PLANETARY_SURFACE_BLOCKS.get(planet.id()).get(), pickaxeBlocks, tierBlocks.get(NativeMetal.MiningTier.STONE));
             addBlock(ModBlocks.PLANETARY_RESOURCE_ORES.get(planet.id()).get(), pickaxeBlocks, tierBlocks.get(NativeMetal.MiningTier.STONE));

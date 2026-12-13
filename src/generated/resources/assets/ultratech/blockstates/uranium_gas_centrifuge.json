@@ -1,19 +1,164 @@
 {
-  "variants": {
-    "facing=east": {
-      "model": "ultratech:block/uranium_gas_centrifuge",
-      "y": 90
+  "multipart": [
+    {
+      "apply": {
+        "model": "ultratech:block/uranium_gas_centrifuge"
+      },
+      "when": {
+        "facing": "north"
+      }
     },
-    "facing=north": {
-      "model": "ultratech:block/uranium_gas_centrifuge"
+    {
+      "apply": {
+        "model": "ultratech:block/uranium_gas_centrifuge_indicator"
+      },
+      "when": {
+        "facing": "north",
+        "running": "true"
+      }
     },
-    "facing=south": {
-      "model": "ultratech:block/uranium_gas_centrifuge",
-      "y": 180
+    {
+      "apply": {
+        "model": "ultratech:block/uranium_gas_centrifuge",
+        "y": 90
+      },
+      "when": {
+        "facing": "east"
+      }
     },
-    "facing=west": {
-      "model": "ultratech:block/uranium_gas_centrifuge",
-      "y": 270
+    {
+      "apply": {
+        "model": "ultratech:block/uranium_gas_centrifuge_indicator",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "running": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "ultratech:block/uranium_gas_centrifuge",
+        "y": 180
+      },
+      "when": {
+        "facing": "south"
+      }
+    },
+    {
+      "apply": {
+        "model": "ultratech:block/uranium_gas_centrifuge_indicator",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "running": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "ultratech:block/uranium_gas_centrifuge",
+        "y": 270
+      },
+      "when": {
+        "facing": "west"
+      }
+    },
+    {
+      "apply": {
+        "model": "ultratech:block/uranium_gas_centrifuge_indicator",
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "running": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "ultratech:block/uranium_gas_centrifuge_indicator_waiting"
+      },
+      "when": {
+        "facing": "north",
+        "pause": "waiting",
+        "running": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "ultratech:block/uranium_gas_centrifuge_indicator_waiting",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "pause": "waiting",
+        "running": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "ultratech:block/uranium_gas_centrifuge_indicator_waiting",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "pause": "waiting",
+        "running": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "ultratech:block/uranium_gas_centrifuge_indicator_waiting",
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "pause": "waiting",
+        "running": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "ultratech:block/uranium_gas_centrifuge_indicator_blocked"
+      },
+      "when": {
+        "facing": "north",
+        "pause": "blocked",
+        "running": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "ultratech:block/uranium_gas_centrifuge_indicator_blocked",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "pause": "blocked",
+        "running": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "ultratech:block/uranium_gas_centrifuge_indicator_blocked",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "pause": "blocked",
+        "running": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "ultratech:block/uranium_gas_centrifuge_indicator_blocked",
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "pause": "blocked",
+        "running": "false"
+      }
     }
-  }
+  ]
 }

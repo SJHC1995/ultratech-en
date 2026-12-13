@@ -1,10 +1,19 @@
 package com.halfsword.ultratech.gametest;
 
 import com.halfsword.ultratech.UltraTech;
+import com.halfsword.ultratech.block.InstrumentedProcessMachineBlock;
+import com.halfsword.ultratech.block.CentrifugeBlock;
+import com.halfsword.ultratech.blockentity.RadiologicalProcessMachineBlockEntity;
 import com.halfsword.ultratech.blockentity.ConduitBundleBlockEntity;
 import com.halfsword.ultratech.blockentity.CreativeEnergyCoreBlockEntity;
+import com.halfsword.ultratech.blockentity.ElectroplatingTankBlockEntity;
 import com.halfsword.ultratech.blockentity.FluidTankBlockEntity;
 import com.halfsword.ultratech.blockentity.IndustrialProcessMachineBlockEntity;
+import com.halfsword.ultratech.blockentity.ProcessPorts;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Items;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.entity.BarrelBlockEntity;
 import com.halfsword.ultratech.blockentity.SideModeBlockEntity;
 import com.halfsword.ultratech.content.ConduitKind;
 import com.halfsword.ultratech.content.ConduitTier;
@@ -110,6 +119,7 @@ public final class ElectrolyzerAutomationGameTests {
         seedOutputs(m, stack(recipe, 0, 1320), stack(recipe, 1, 4000), stack(recipe, 1, 4000));
         charge(m, 60_000);
         for (int i = 0; i < 210; i++) tick(m);
+        check(h, !running(m), "Output blockage must extinguish the process indicator");
         check(h, amount(fluids(m, Direction.UP)) == 500 && amount(fluids(m, Direction.DOWN)) == 9320,
                 "Blocked recipe partially consumed or produced fluid");
         check(h, energy(m).getEnergyStored() == 60_000 && m.getData().get(14) == 1,
@@ -117,6 +127,7 @@ public final class ElectrolyzerAutomationGameTests {
         var out = fluids(m, Direction.DOWN);
         check(h, out.drain(stack(recipe, 1, 4000), EXEC).getAmount() == 4000, "Could not release output pressure");
         for (int i = 0; i < 200; i++) tick(m);
+        check(h, running(m), "Recovered batch lost its final active tick");
         check(h, amount(fluids(m, Direction.UP)) == 0 && energy(m).getEnergyStored() == 30_000,
                 "Recovered batch did not consume exactly 500 mB and 30000 FE");
         check(h, fluidAmount(out, stack(recipe, 0, 1)) == 1650
@@ -129,8 +140,10 @@ public final class ElectrolyzerAutomationGameTests {
         var m = machine(h, "water_electrolyzer");
         fluids(m, Direction.UP).fill(water(500), EXEC);
         paidTicks(m, 100);
+        check(h, running(m), "Active batch did not light the indicator");
         check(h, m.getData().get(0) == 100 && energy(m).getEnergyStored() == 0, "Power-cut fixture is not mid-cycle");
         for (int i = 0; i < 210; i++) tick(m);
+        check(h, !running(m), "Indicator retained a stale running state after power loss");
         check(h, m.getData().get(0) == 0 && amount(fluids(m, Direction.UP)) == 500
                 && amount(fluids(m, Direction.DOWN)) == 0, "Power cut consumed materials or retained stale progress");
         // Preserve the established reset-on-interruption behavior, not a new pause policy.
@@ -140,6 +153,169 @@ public final class ElectrolyzerAutomationGameTests {
         check(h, amount(fluids(m, Direction.UP)) == 0 && amount(fluids(m, Direction.DOWN)) == 495,
                 "Power restoration lost or duplicated the restarted batch");
         h.succeed();
+    }
+
+    @GameTest(template = "inventory_safety", batch = "electrolyzer_automation")
+    public static void electrolyzerIndicatorFollowsWork(GameTestHelper h) {
+        var m = machine(h, "water_electrolyzer");
+        var idle = m.getBlockState();
+        var inlet = m.getCapability(ForgeCapabilities.FLUID_HANDLER, Direction.UP);
+        check(h, !running(m), "New machine is running");
+        charge(m, 60_000);
+        fluids(m, Direction.UP).fill(water(499), EXEC);
+        tick(m);
+        check(h, !running(m), "Stored FE and insufficient water lit the panel");
+        fluids(m, Direction.UP).fill(water(501), EXEC);
+        tick(m);
+        check(h, running(m), "First paid tick did not light the panel");
+        var active = m.getBlockState();
+        for (int i = 1; i < 400; i++) {
+            tick(m);
+            check(h, m.getBlockState() == active, "Indicator flickered across consecutive batches");
+        }
+        tick(m);
+        check(h, m.getBlockState() == idle && h.getBlockEntity(M) == m && inlet.isPresent(),
+                "Stopping the indicator changed orientation, replaced the BE or invalidated a port");
+        check(h, amount(fluids(m, Direction.DOWN)) == 990 && energy(m).getEnergyStored() == 0,
+                "Indicator changed the two-batch ledger");
+        h.succeed();
+    }
+
+    @GameTest(template = "inventory_safety", batch = "electrolyzer_automation")
+    public static void electrodialyzerMembraneBatch(GameTestHelper h) {
+        var m = machine(h, "electrodialyzer");
+        var recipe = (IndustrialProcessRecipe) h.getLevel().getRecipeManager().byKey(
+                UltraTech.id("industrial_process/electrochemistry/electrodialysis")).orElseThrow();
+        charge(m, 26_400);
+        tick(m);
+        check(h, !running(m), "Empty membrane press lit up");
+        var salt = recipe.fluidInputs().get(0).fluid();
+        check(h, fluids(m, Direction.UP).fill(new FluidStack(salt, 500), EXEC) == 500, "Salt feed rejected");
+        for (int i = 0; i < 220; i++) {
+            tick(m);
+            check(h, running(m), "Membrane batch lost its activity signal");
+        }
+        tick(m);
+        var out = fluids(m, Direction.DOWN);
+        check(h, !running(m) && energy(m).getEnergyStored() == 0 && amount(fluids(m, Direction.UP)) == 0,
+                "Membrane press did not stop cleanly");
+        check(h, fluidAmount(out, stack(recipe, 0, 1)) == 300 && fluidAmount(out, stack(recipe, 1, 1)) == 200,
+                "Membrane separation changed its water or brine yield");
+        h.succeed();
+    }
+
+    @GameTest(template = "inventory_safety", batch = "electrolyzer_automation")
+    public static void platingLevelsAndOutputs(GameTestHelper h) {
+        var m = machine(h, InstrumentedProcessMachineBlock.PLATING_TANK);
+        var input = fluids(m, Direction.UP);
+        check(h, m instanceof ElectroplatingTankBlockEntity && input.getTanks() == 3, "Bath placement mismatch");
+        String[] metals = {"copper", "nickel", "gold"};
+        for (int i = 0; i < metals.length; i++) {
+            var recipe = (IndustrialProcessRecipe) h.getLevel().getRecipeManager().byKey(
+                    UltraTech.id("industrial_process/electrochemistry/plating/" + metals[i])).orElseThrow();
+            int amount = 4000 >> i;
+            check(h, input.fill(new FluidStack(recipe.fluidInputs().get(0).fluid(), amount), EXEC) == amount,
+                    "Electrolyte fill failed");
+        }
+        charge(m, 18000);
+        tick(m);
+        var tag = m.getUpdateTag();
+        check(h, !running(m) && tag.getInt("level0") == 16 && tag.getInt("level1") == 8
+                && tag.getInt("level2") == 4 && !tag.contains("inventory"), "Wrong idle levels or packet payload");
+        var replica = IndustrialProcessMachineBlockEntity.create(M, m.getBlockState());
+        replica.handleUpdateTag(tag);
+        var baths = replica.getModelData().get(ElectroplatingTankBlockEntity.BATHS);
+        check(h, baths != null && baths.get(1).step() == 8 && baths.get(2).fluid() == input.getFluidInTank(2).getFluid(),
+                "Client bath projection lost a fluid or level");
+        var blank = net.minecraftforge.registries.ForgeRegistries.ITEMS.getValue(UltraTech.id("precision_metal_blank"));
+        m.getItemHandler().setStackInSlot(0, new net.minecraft.world.item.ItemStack(blank));
+        for (int i = 0; i < 180; i++) tick(m);
+        check(h, running(m) && amount(input) == 6750 && energy(m).getEnergyStored() == 0
+                && !m.getItemHandler().getStackInSlot(IndustrialProcessMachineBlockEntity.OUTPUT_START).isEmpty(),
+                "Incorrect plating batch ledger");
+        var after = m.getUpdateTag();
+        check(h, after.getInt("level0") + after.getInt("level1") + after.getInt("level2") == 27,
+                "One batch must consume exactly one visible step");
+        for (int i = 0; i < 3; i++) input.drain(input.getFluidInTank(i).copy(), EXEC);
+        tick(m);
+        replica.handleUpdateTag(m.getUpdateTag());
+        check(h, !running(m) && replica.getModelData().get(ElectroplatingTankBlockEntity.BATHS).stream()
+                .allMatch(b -> b.step() == 0), "Drained bath retained a liquid surface");
+        h.succeed();
+    }
+
+    @GameTest(template = "inventory_safety", batch = "electrolyzer_automation")
+    public static void centrifugeRotorFollowsPaidTicks(GameTestHelper h) {
+        var m = (RadiologicalProcessMachineBlockEntity) machine(h, CentrifugeBlock.ID);
+        var recipe = (IndustrialProcessRecipe) h.getLevel().getRecipeManager().byKey(
+                UltraTech.id("industrial_process/midgame/nuclear_fuel_cycle/" + CentrifugeBlock.ID)).orElseThrow();
+        var feed = new FluidStack(recipe.fluidInputs().get(0).fluid(), recipe.fluidInputs().get(0).amount());
+        int cost = recipe.energyPerTick();
+        charge(m, cost);
+        drive(m);
+        check(h, !running(m) && m.rotorAngle(.75F) == 0, "Power alone spun the rotor");
+        check(h, m.getBlockState().getValue(CentrifugeBlock.PAUSE) == CentrifugeBlock.Pause.WAITING, "Missing idle pilot");
+        var in = fluids(m, Direction.UP);
+        in.fill(feed.copy(), EXEC);
+        drive(m);
+        check(h, running(m) && m.rotorAngle(.75F) > m.rotorAngle(.25F), "Rotor did not interpolate");
+        drive(m);
+        float parked = m.rotorAngle(0);
+        check(h, !running(m) && parked > 0 && parked == m.rotorAngle(.75F), "Rotor jumped home or coasted");
+        check(h, m.getBlockState().getValue(CentrifugeBlock.PAUSE) == CentrifugeBlock.Pause.NO_POWER, "Incorrect power pilot");
+        charge(m, cost);
+        var out = fluids(m, Direction.DOWN);
+        seedOutputs(m, stack(recipe, 0, 4000), stack(recipe, 0, 4000), stack(recipe, 0, 4000));
+        drive(m);
+        check(h, !running(m) && parked == m.rotorAngle(.5F), "Blocked output moved rotor");
+        check(h, m.getBlockState().getValue(CentrifugeBlock.PAUSE) == CentrifugeBlock.Pause.BLOCKED, "Missing output warning");
+        out.drain(stack(recipe, 0, 4000), EXEC);
+        for (int batch = 0; batch < 2; batch++) {
+            if (batch > 0) in.fill(feed.copy(), EXEC);
+            for (int i = 0; i < recipe.processingTime(); i++) {
+                if (i != 0 || batch != 0) charge(m, cost);
+                drive(m);
+                check(h, running(m), "Rotor stopped between paid ticks");
+                if (batch == 0 && i == 0) check(h, m.rotorAngle(0) == parked, "Resume changed the angle");
+            }
+        }
+        drive(m);
+        check(h, !running(m) && amount(in) == 0 && h.getBlockEntity(M) == m, "Batch completion or BE changed");
+        check(h, m.getBlockState().getValue(CentrifugeBlock.PAUSE) == CentrifugeBlock.Pause.WAITING, "Stale warning after completion");
+        h.succeed();
+    }
+
+    private static void drive(RadiologicalProcessMachineBlockEntity m) {
+        RadiologicalProcessMachineBlockEntity.serverTick(m.getLevel(), m.getBlockPos(), m.getBlockState(), m);
+        m.tickRotor(m.getBlockState());
+    }
+
+    @GameTest(template = "inventory_safety", batch = "electrolyzer_automation")
+    public static void centrifugeClearanceAndRemoval(GameTestHelper h) {
+        var block = (CentrifugeBlock) ModBlocks.INDUSTRIAL_PROCESS_MACHINES.get(CentrifugeBlock.ID).get();
+        var pos = h.absolutePos(M);
+        var level = h.getLevel();
+        var hit = new net.minecraft.world.phys.BlockHitResult(net.minecraft.world.phys.Vec3.atCenterOf(pos),
+                Direction.UP, pos, false);
+        var placement = new net.minecraft.world.item.context.BlockPlaceContext(h.makeMockSurvivalPlayer(),
+                net.minecraft.world.InteractionHand.MAIN_HAND, new net.minecraft.world.item.ItemStack(block), hit);
+        h.setBlock(M.above(), net.minecraft.world.level.block.Blocks.STONE);
+        check(h, block.getStateForPlacement(placement) == null, "Machine would overwrite a ceiling");
+        level.removeBlock(pos.above(), false);
+        check(h, block.getStateForPlacement(placement) != null, "Clear placement rejected");
+        h.setBlock(M, block);
+        check(h, level.getBlockState(pos.above()).is(ModBlocks.CENTRIFUGE_HEAD.get())
+                && level.getBlockEntity(pos.above()) == null, "Head missing or owns a duplicate BE");
+        level.removeBlock(pos, false);
+        check(h, level.isEmptyBlock(pos.above()), "Orphan head");
+        h.setBlock(M, block);
+        level.removeBlock(pos.above(), false);
+        check(h, level.isEmptyBlock(pos), "Orphan base");
+        h.succeed();
+    }
+
+    private static boolean running(IndustrialProcessMachineBlockEntity machine) {
+        return machine.getBlockState().getValue(InstrumentedProcessMachineBlock.RUNNING);
     }
 
     @GameTest(template = "inventory_safety", batch = "electrolyzer_automation")
@@ -227,12 +403,123 @@ public final class ElectrolyzerAutomationGameTests {
         m.onLoad();
         check(h, fluids(m, Direction.UP).fill(water(1), EXEC) == 1, "Pilot capability did not recover on load");
         var other = machine(h, "water_softener");
+        check(h, !other.getBlockState().hasProperty(InstrumentedProcessMachineBlock.RUNNING),
+                "The pilot changed unrelated machine state definitions");
         check(h, fluids(other, Direction.DOWN).fill(water(1), EXEC) == 1,
                 "Pilot operation limits leaked into another process-machine output");
         fluids(other, Direction.UP).fill(water(1), EXEC);
         check(h, fluids(other, Direction.UP).drain(1, EXEC).getAmount() == 1,
                 "Pilot operation limits leaked into another process-machine input");
         h.succeed();
+    }
+
+    @GameTest(template = "inventory_safety", batch = "electrolyzer_automation")
+    public static void processPortIsolation(GameTestHelper h) {
+        var m = machine(h, "electroplating_tank");
+        int item = Direction.EAST.ordinal(), fluid = ProcessPorts.FLUIDS + item;
+        var ref = m.getCapability(ForgeCapabilities.ITEM_HANDLER, Direction.EAST);
+        var held = ref.orElseThrow(IllegalStateException::new);
+        var bath = fluids(m, Direction.EAST);
+        check(h, m.configurePort(item) && !ref.isPresent(), "Old item lease was not invalidated");
+        var stack = new ItemStack(Items.IRON_INGOT);
+        check(h, held.insertItem(0, stack, false).isEmpty() && held.extractItem(0, 1, false).isEmpty(), "Reverse input");
+        m.configurePort(item);
+        m.getItemHandler().setStackInSlot(3, stack.copy());
+        check(h, held.extractItem(0, 1, false).isEmpty() && !held.extractItem(3, 1, false).isEmpty()
+                && !held.insertItem(1, stack, true).isEmpty(), "Output stole feed or accepted insertion");
+        m.configurePort(item);
+        check(h, !m.getCapability(ForgeCapabilities.ITEM_HANDLER, Direction.EAST).isPresent()
+                && held.extractItem(0, 1, false).isEmpty(), "Closed face still exported");
+        m.configurePort(fluid);
+        check(h, bath.fill(water(10), EXEC) == 10 && bath.drain(10, EXEC).isEmpty(), "Fluid direction failed");
+        m.configurePort(fluid);
+        check(h, bath.fill(water(1), EXEC) == 0 && !m.configurePort(ProcessPorts.PUSH_FLUID)
+                && !m.configurePort(-1) && !m.configurePort(ProcessPorts.PAUSED), "Invalid setting accepted");
+        var saved = m.saveWithoutMetadata();
+        m.configurePort(item);
+        m.load(saved);
+        check(h, m.portData().get(item) == ProcessPorts.CLOSED && m.portData().get(fluid) == ProcessPorts.CLOSED,
+                "Reload lost port modes");
+        saved.remove("process_ports");
+        m.load(saved);
+        check(h, m.portData().get(item) == ProcessPorts.DEFAULT && bath.drain(10, EXEC).getAmount() == 10,
+                "Legacy save did not regain default access");
+        h.succeed();
+    }
+
+    @GameTest(template = "inventory_safety", batch = "electrolyzer_automation")
+    public static void processSignalPauseResume(GameTestHelper h) {
+        var m = machine(h, "water_electrolyzer");
+        fluids(m, Direction.UP).fill(water(1000), EXEC);
+        charge(m, 900);
+        tick(m);
+        m.configurePort(ProcessPorts.SIGNAL);
+        tick(m);
+        check(h, m.getData().get(0) == 1 && energy(m).getEnergyStored() == 750 && m.getData().get(8) == 0
+                && !m.getBlockState().getValue(InstrumentedProcessMachineBlock.RUNNING), "High mode spent FE while paused");
+        h.setBlock(M.above(), Blocks.REDSTONE_BLOCK);
+        tick(m);
+        check(h, m.getData().get(0) == 2 && energy(m).getEnergyStored() == 600, "High did not resume");
+        m.configurePort(ProcessPorts.SIGNAL);
+        tick(m);
+        check(h, m.getData().get(0) == 2 && m.portData().get(ProcessPorts.PAUSED) == 1, "Low ran while powered");
+        h.setBlock(M.above(), Blocks.AIR);
+        tick(m);
+        check(h, m.getData().get(0) == 3 && energy(m).getEnergyStored() == 450, "Low did not resume");
+        h.succeed();
+    }
+
+    @GameTest(template = "inventory_safety", batch = "electrolyzer_automation")
+    public static void processAutoItems(GameTestHelper h) {
+        var m = machine(h, "electroplating_tank");
+        h.setBlock(M.west(), Blocks.BARREL);
+        h.setBlock(M.east(), Blocks.BARREL);
+        var src = (BarrelBlockEntity) h.getBlockEntity(M.west());
+        var dst = (BarrelBlockEntity) h.getBlockEntity(M.east());
+        var blank = net.minecraftforge.registries.ForgeRegistries.ITEMS.getValue(UltraTech.id("precision_metal_blank"));
+        src.setItem(0, new ItemStack(Items.DIRT));
+        src.setItem(1, new ItemStack(blank));
+        m.getItemHandler().setStackInSlot(3, new ItemStack(Items.COPPER_INGOT));
+        m.configurePort(Direction.WEST.ordinal());
+        m.configurePort(Direction.EAST.ordinal());
+        m.configurePort(Direction.EAST.ordinal());
+        m.configurePort(ProcessPorts.PULL_ITEMS);
+        m.configurePort(ProcessPorts.PUSH_ITEMS);
+        h.runAfterDelay(23, () -> {
+            check(h, src.getItem(0).is(Items.DIRT) && src.getItem(1).isEmpty()
+                    && m.getItemHandler().getStackInSlot(0).is(blank), "Pull failed recipe filtering");
+            check(h, dst.getItem(0).is(Items.COPPER_INGOT) && m.getItemHandler().getStackInSlot(3).isEmpty(),
+                    "Product was lost or duplicated");
+            h.succeed();
+        });
+    }
+
+    @GameTest(template = "inventory_safety", batch = "electrolyzer_automation")
+    public static void processAutoFluids(GameTestHelper h) {
+        var m = machine(h, "water_electrolyzer");
+        h.setBlock(M.west(), ModBlocks.INDUSTRIAL_PROCESS_MACHINES.get("water_electrolyzer").get());
+        h.setBlock(M.east(), ModBlocks.INDUSTRIAL_PROCESS_MACHINES.get("water_electrolyzer").get());
+        var src = (IndustrialProcessMachineBlockEntity) h.getBlockEntity(M.west());
+        var dst = (IndustrialProcessMachineBlockEntity) h.getBlockEntity(M.east());
+        src.onLoad();
+        dst.onLoad();
+        seedOutputs(src, water(50));
+        seedOutputs(m, stack(recipe(h), 0, 50));
+        int west = ProcessPorts.FLUIDS + Direction.WEST.ordinal(), east = ProcessPorts.FLUIDS + Direction.EAST.ordinal();
+        src.configurePort(east);
+        src.configurePort(east);
+        m.configurePort(west);
+        m.configurePort(east);
+        m.configurePort(east);
+        m.configurePort(ProcessPorts.PULL_FLUID);
+        m.configurePort(ProcessPorts.PUSH_FLUID);
+        h.runAfterDelay(23, () -> {
+            check(h, amount(fluids(src, Direction.DOWN)) == 0 && amount(fluids(m, Direction.UP)) == 50,
+                    "Fluid pull did not conserve volume");
+            check(h, amount(fluids(m, Direction.DOWN)) == 0 && amount(fluids(dst, Direction.UP)) == 50,
+                    "Fluid push did not conserve volume");
+            h.succeed();
+        });
     }
 
     private static IndustrialProcessRecipe recipe(GameTestHelper h) {

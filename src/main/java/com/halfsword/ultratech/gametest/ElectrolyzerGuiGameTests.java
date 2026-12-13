@@ -2,6 +2,7 @@ package com.halfsword.ultratech.gametest;
 
 import com.halfsword.ultratech.UltraTech;
 import com.halfsword.ultratech.blockentity.IndustrialProcessMachineBlockEntity;
+import com.halfsword.ultratech.blockentity.ProcessPorts;
 import com.halfsword.ultratech.menu.ElectrolyzerMenuData;
 import com.halfsword.ultratech.menu.IndustrialProcessMachineMenu;
 import com.halfsword.ultratech.menu.WaterElectrolyzerLayout;
@@ -42,7 +43,12 @@ public final class ElectrolyzerGuiGameTests {
                 .orElseThrow(IllegalStateException::new).receiveEnergy(1200, false);
         FakePlayer player = new FakePlayer(helper.getLevel(), new GameProfile(UUID.randomUUID(), "electrolyzer-gui"));
         IndustrialProcessMachineMenu menu = new IndustrialProcessMachineMenu(1, player.getInventory(), machine);
-        SimpleContainerData mirror = new SimpleContainerData(ElectrolyzerMenuData.SIZE);
+        int top = ProcessPorts.FLUIDS + Direction.UP.ordinal();
+        for (int i = 0; i < 3; i++) machine.configurePort(top);
+        machine.configurePort(ProcessPorts.FLUIDS + Direction.DOWN.ordinal());
+        helper.assertTrue(!machine.getCapability(ForgeCapabilities.FLUID_HANDLER, Direction.UP).isPresent(),
+                "Test needs a closed top and remapped bottom");
+        SimpleContainerData mirror = new SimpleContainerData(ElectrolyzerMenuData.SIZE + ProcessPorts.SIZE);
         int[] count = {0};
         menu.setSynchronizer(new ContainerSynchronizer() {
             @Override public void sendInitialData(AbstractContainerMenu container, NonNullList<ItemStack> items,
@@ -55,7 +61,11 @@ public final class ElectrolyzerGuiGameTests {
             @Override public void sendCarriedChange(AbstractContainerMenu container, ItemStack stack) {}
             @Override public void sendDataChange(AbstractContainerMenu container, int index, int value) {}
         });
-        helper.assertTrue(count[0] == 55, "Water-only menu must synchronize 15 base and 40 extra data words");
+        helper.assertTrue(count[0] == 15 + 40 + 18, "Expected base, instrument and port words");
+        helper.assertTrue(mirror.get(ElectrolyzerMenuData.SIZE + top) == ProcessPorts.CLOSED,
+                "Port word did not reach the client mirror");
+        helper.assertTrue(ElectrolyzerMenuData.fluid(mirror, 3).isEmpty(),
+                "Remapping bottom to input must not mirror water in the product gauge");
         helper.assertTrue(ElectrolyzerMenuData.integer(mirror, 0) == 60000,
                 "Energy must survive signed 16-bit container transport");
         helper.assertTrue(ElectrolyzerMenuData.integer(mirror, 2) == 60000, "Capacity sign was lost");

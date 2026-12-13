@@ -25,6 +25,7 @@ public class ModDataGenerators {
         generator.addProvider(event.includeClient(), new ModStageMachineFaceTextureProvider(packOutput));
         generator.addProvider(event.includeClient(), new ModConduitMaterialTextureProvider(packOutput));
         generator.addProvider(event.includeClient(), new ModTankTextureProvider(packOutput));
+        generator.addProvider(event.includeClient(), new ModProcessIndicatorProvider(packOutput));
         generator.addProvider(event.includeClient(), new ModCreativePowerVisualProvider(packOutput));
         generator.addProvider(event.includeClient(), new ModPlanetaryResourceTextureProvider(packOutput));
         generator.addProvider(event.includeClient(), new ModVenusTextureProvider(packOutput));

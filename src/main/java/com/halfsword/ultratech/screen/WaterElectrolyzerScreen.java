@@ -10,18 +10,28 @@ import java.util.Locale;
 import java.util.Optional;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;
-import net.minecraft.client.renderer.texture.TextureAtlas;
-import net.minecraft.client.renderer.texture.TextureAtlasSprite;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.inventory.Slot;
-import net.minecraftforge.client.extensions.common.IClientFluidTypeExtensions;
 import net.minecraftforge.fluids.FluidStack;
 
 /** One native machine GUI: real tank sprites, a split process and unchanged inventory indices. */
 @SuppressWarnings({"deprecation", "removal"})
-public final class WaterElectrolyzerScreen extends AbstractContainerScreen<IndustrialProcessMachineMenu> {
+public final class WaterElectrolyzerScreen extends AbstractContainerScreen<IndustrialProcessMachineMenu> implements ProcessPortPanel.Host {
+    private final ProcessPortPanel ports = new ProcessPortPanel(menu);
+
+    @Override public ProcessPortPanel portPanel() { return ports; }
+
+    @Override protected void init() {
+        super.init();
+        ports.init(leftPos, topPos, this::addRenderableWidget);
+    }
+
+    @Override protected boolean hasClickedOutside(double x, double y, int left, int top, int button) {
+        return !ports.contains(x, y) && super.hasClickedOutside(x, y, left, top, button);
+    }
+
     private static final ResourceLocation ATLAS = UltraTech.id("textures/gui/water_electrolyzer.png");
     private static final int TEXT = 0xffdde6ec, DIM = 0xff98a7b2, OUTLINE = 0xff12181d;
     private static final int AMBER = 0xffe0a63a, RUNNING = 0xff4fd1b5, BLOCKED = 0xffd9603b;
@@ -53,10 +63,11 @@ public final class WaterElectrolyzerScreen extends AbstractContainerScreen<Indus
                 WaterElectrolyzerLayout.ATLAS_SIZE,WaterElectrolyzerLayout.ATLAS_SIZE);
     }
     private String statusKey(IndustrialProcessRecipe recipe) {
+        if(menu.signalPaused())return "paused";
         if(recipe==null)return "recipe_missing";
         if(menu.integrationOutputBlocked())return "blocked";
         if(!menu.integrationInputAvailable())return "waiting";
-        if(menu.electrolyzerEnergy()<recipe.energyPerTick())return "no_power";
+        if(menu.energy()<recipe.energyPerTick())return "no_power";
         return "running";
     }
     private int statusColor(String state) {
@@ -82,7 +93,7 @@ public final class WaterElectrolyzerScreen extends AbstractContainerScreen<Indus
         Component status=tr("short."+state);
         int statusX=168-font.width(status);
         statusLeft=statusX-9; titleWidth=Math.max(12,statusLeft-titleLabelX-4);
-        label(g,Component.literal(font.plainSubstrByWidth(title.getString(),titleWidth)),titleLabelX,titleLabelY,TEXT);
+        label(g,Component.literal(IndustrialUi.fit(font,title.getString(),titleWidth)),titleLabelX,titleLabelY,TEXT);
         int glyph=switch(state) {case "running"->0;case "waiting"->1;case "no_power"->2;case "blocked"->3;default->4;};
         int color=statusColor(state);
         g.setColor(((color>>16)&255)/255f,((color>>8)&255)/255f,(color&255)/255f,1);
@@ -90,7 +101,7 @@ public final class WaterElectrolyzerScreen extends AbstractContainerScreen<Indus
                 WaterElectrolyzerLayout.GLYPH_V,7,7);} finally {g.setColor(1,1,1,1);}
         label(g,status,statusX,6,color);
         centered(g,Component.literal("FE"),18,78,DIM);
-        centered(g,Component.literal(compact(menu.electrolyzerEnergy(),22)),18,87,TEXT);
+        centered(g,Component.literal(compact(menu.energy(),22)),18,87,TEXT);
         centered(g,Component.literal(formula(input(recipe),0)),42,78,DIM);
         centered(g,Component.literal(formula(output(recipe,0),1)),127,78,DIM);
         centered(g,Component.literal(formula(output(recipe,1),2)),153,78,DIM);
@@ -110,7 +121,7 @@ public final class WaterElectrolyzerScreen extends AbstractContainerScreen<Indus
     }
     private void drawEnergy(GuiGraphics g) {
         fill(g,12,31,12,44,OUTLINE);fill(g,13,32,10,42,0xff1f272e);
-        int stored=menu.electrolyzerEnergy(),capacity=menu.electrolyzerEnergyCapacity();
+        int stored=menu.energy(),capacity=menu.maxEnergy();
         int lit=capacity<=0||stored<=0?0:(int)Math.min(10,((long)stored*10+capacity-1)/capacity);
         for(int i=0;i<10;i++) {
             int y=33+(9-i)*4;
@@ -156,10 +167,10 @@ public final class WaterElectrolyzerScreen extends AbstractContainerScreen<Indus
     private Group group(IndustrialProcessRecipe.FluidEntry entry,int start) {
         int amount=0,capacity=0,occupied=0,empty=0,firstEmptyCapacity=0;
         for(int i=start;i<start+3;i++) {
-            FluidStack fluid=menu.electrolyzerTank(i);
-            if(fluid.isEmpty()) {empty++;if(firstEmptyCapacity==0)firstEmptyCapacity=menu.electrolyzerTankCapacity(i);}
+            FluidStack fluid=menu.processTank(i);
+            if(fluid.isEmpty()) {empty++;if(firstEmptyCapacity==0)firstEmptyCapacity=menu.processTankCapacity(i);}
             else if(entry!=null&&fluid.getFluid().isSame(entry.fluid())) {
-                amount+=fluid.getAmount();capacity+=menu.electrolyzerTankCapacity(i);occupied++;
+                amount+=fluid.getAmount();capacity+=menu.processTankCapacity(i);occupied++;
             }
         }
         return new Group(amount,occupied==0?firstEmptyCapacity:capacity,occupied,empty);
@@ -171,17 +182,7 @@ public final class WaterElectrolyzerScreen extends AbstractContainerScreen<Indus
         int height=WaterElectrolyzerLayout.gaugePixels(group.amount,group.capacity);
         if(height>0&&entry!=null&&minecraft!=null) {
             FluidStack fluid=new FluidStack(entry.fluid(),group.amount);
-            IClientFluidTypeExtensions extension=IClientFluidTypeExtensions.of(fluid.getFluid());
-            ResourceLocation texture=extension.getStillTexture(fluid);
-            if(texture!=null) {
-                TextureAtlasSprite sprite=minecraft.getTextureAtlas(TextureAtlas.LOCATION_BLOCKS).apply(texture);
-                int tint=extension.getTintColor(fluid);
-                g.enableScissor(leftPos+x+2,topPos+y+42-height,leftPos+x+18,topPos+y+42);
-                g.setColor(((tint>>16)&255)/255f,((tint>>8)&255)/255f,(tint&255)/255f,((tint>>>24)&255)/255f);
-                try {for(int offset=0;offset<height;offset+=16)
-                    g.blit(leftPos+x+2,topPos+y+42-16-offset,0,16,16,sprite);
-                } finally {g.setColor(1,1,1,1);g.disableScissor();}
-            }
+            IndustrialUi.fluid(g, fluid, leftPos+x+2, topPos+y+42, height);
             // Overlay patterns distinguish products without replacing their
             // real sprite/tint or extending beyond the displayed level.
             int top=y+42-height;
@@ -214,7 +215,7 @@ public final class WaterElectrolyzerScreen extends AbstractContainerScreen<Indus
             if(statusKey(recipe).equals("blocked"))lines.add(tr("aggregate_warning"));
         } else if(isHovering(8,4,titleWidth,11,mouseX,mouseY)) lines.add(title);
         else if(isHovering(6,31,24,65,mouseX,mouseY)) {
-            lines.add(Component.translatable("gui.ultratech.machine.energy",menu.electrolyzerEnergy(),menu.electrolyzerEnergyCapacity()));
+            lines.add(Component.translatable("gui.ultratech.machine.energy",menu.energy(),menu.maxEnergy()));
             if(recipe!=null)lines.add(tr("demand",recipe.energyPerTick()));
             lines.add(tr("energy_note"));
         } else if(isHovering(68,33,36,63,mouseX,mouseY)) {
@@ -238,8 +239,8 @@ public final class WaterElectrolyzerScreen extends AbstractContainerScreen<Indus
                 lines.add(tr("group_amount",group.amount,group.capacity));
                 lines.add(tr(start==0?"input_tanks":"output_tanks"));
                 for(int i=start;i<start+3;i++) {
-                    FluidStack fluid=menu.electrolyzerTank(i);
-                    lines.add(tr("tank",i-start+1,fluid.isEmpty()?tr("empty"):fluid.getDisplayName(),fluid.getAmount(),menu.electrolyzerTankCapacity(i)));
+                    FluidStack fluid=menu.processTank(i);
+                    lines.add(tr("tank",i-start+1,fluid.isEmpty()?tr("empty"):fluid.getDisplayName(),fluid.getAmount(),menu.processTankCapacity(i)));
                 }
                 lines.add(tr("group_note"));lines.add(tr("reserve_note"));lines.add(tr("minimum_fill_note"));
             } else if(hoveredSlot!=null&&menu.slots.indexOf(hoveredSlot)<6)lines.add(tr("buffer_note"));

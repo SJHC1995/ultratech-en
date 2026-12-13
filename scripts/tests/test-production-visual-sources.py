@@ -17,7 +17,10 @@ class ProductionVisualSourceTests(unittest.TestCase):
         parts={e['name']:e for e in model['elements']}
         self.assertEqual(len(parts),len(model['elements']))
         self.assertEqual(len([n for n in parts if n.startswith('cell_')]),7)
-        self.assertEqual(parts['contact']['from'][2],0)
+        self.assertFalse(any(n.startswith(('bus_contact_', 'pin_')) for n in parts))
+        for name in ('louver_0','louver_1'):
+            self.assertEqual(parts[name]['from'][2],0)
+            self.assertEqual(parts[name]['faces']['north']['texture'],'#plinth')
         self.assertEqual(parts['top_seat']['to'][1],16)
         self.assertTrue({'positive_riser','negative_fold','water_supply'} <= parts.keys())
         textures=set(model['textures'].values())

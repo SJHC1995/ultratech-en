@@ -22,7 +22,7 @@ public final class ModConduitMaterialTextureProvider implements DataProvider {
     public CompletableFuture<?> run(CachedOutput cache) {
         return CompletableFuture.runAsync(() -> {
             try {
-                for (String surface : new String[]{"jacket","metal","contact","marker","particle","copper_art"}) {
+                for (String surface : new String[]{"jacket","metal","steel_finish","contact","marker","particle","copper_art"}) {
                     BufferedImage image = new BufferedImage(32,32,BufferedImage.TYPE_INT_ARGB);
                     for (int y=0;y<32;y++) for (int x=0;x<32;x++) image.setRGB(x,y,pixel(surface,x,y));
                     ByteArrayOutputStream stream = new ByteArrayOutputStream();
@@ -42,6 +42,14 @@ public final class ModConduitMaterialTextureProvider implements DataProvider {
         int value=switch(surface) {
             case "jacket" -> grain==0?213:grain<5?225:231;
             case "metal" -> y%6==0?222:grain<3?232:244;
+            // A half-tile repeats on every octagonal facet. Keep its edges neutral
+            // and avoid continuous rows, especially on short elbow segments.
+            case "steel_finish" -> {
+                int u = x % 16, v = y % 16;
+                int fleck = (u * 31 + v * 43 + u * v * 11) % 37;
+                yield u == 0 || u == 15 || v == 0 || v == 15 ? 244 :
+                        fleck < 3 ? 234 : fleck < 6 ? 252 : 244;
+            }
             case "contact" -> x%6==0?157:x%6==1?205:242;
             case "marker" -> (x+y)%8==0?224:248;
             case "particle" -> 0;

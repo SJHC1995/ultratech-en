@@ -18,7 +18,8 @@ except ImportError as exc:
 
 ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ROOT / "src" / "main" / "resources" / "assets"
-FONT_FILE = ASSETS / "ultratech" / "font" / "ultratech_terminal_fallback.ttf"
+FONT_FILE = ASSETS / "ultratech" / "font" / "lato_regular.ttf"
+FALLBACK = FONT_FILE.with_name("ultratech_terminal_fallback.ttf")
 FONT_JSONS = (
     ASSETS / "minecraft" / "font" / "default.json",
     ASSETS / "minecraft" / "font" / "uniform.json",
@@ -77,8 +78,16 @@ def font_codepoints(path: Path) -> set[int]:
 
 def main() -> int:
     problems: list[str] = []
+    if not FONT_FILE.with_name("lato_ofl.txt").is_file():
+        problems.append("Missing Lato license")
     for font_json in FONT_JSONS:
         data = json.loads(font_json.read_text(encoding="utf-8"))
+        providers = data["providers"]
+        if ([p.get("id") or p.get("file") for p in providers[:3]] != [
+                "minecraft:include/space", "ultratech:lato_regular.ttf",
+                "ultratech:ultratech_terminal_fallback.ttf"]
+                or providers[1].get("skip") != " "):
+            problems.append(f"{font_json.name}: expected vanilla space, Lato, then Noto Sans SC")
         for provider in data["providers"]:
             try:
                 path = resource_path(provider)
@@ -97,6 +106,11 @@ def main() -> int:
     else:
         supported = font_codepoints(FONT_FILE)
 
+    if not set(range(33, 127)).issubset(supported):
+        problems.append("Lato must cover every printable ASCII character except space")
+    fallback = font_codepoints(FALLBACK) if FALLBACK.exists() else set()
+    if not all(cp in fallback for cp in (0x4E2D, 0x6587)):
+        problems.append("CJK fallback unavailable")
     characters = read_localized_characters()
     examined = []
     missing = []
@@ -107,10 +121,11 @@ def main() -> int:
             "codepoint": f"U+{ord(char):04X}",
             "character": char,
             "occurrences": characters[char],
-            "primary_font": ord(char) in supported,
+            "primary_font": char != " " and ord(char) in supported,
+            "covered": char == " " or ord(char) in supported or ord(char) in fallback,
         }
         examined.append(item)
-        if not item["primary_font"]:
+        if not item["covered"]:
             missing.append(item)
 
     REPORT.parent.mkdir(exist_ok=True)
@@ -119,7 +134,8 @@ def main() -> int:
             {
                 "font": str(FONT_FILE.relative_to(ROOT)).replace("\\", "/"),
                 "examined_glyphs": len(examined),
-                "missing_from_primary_font": missing,
+                "missing_from_primary_font": [it for it in examined if not it["primary_font"]],
+                "missing_from_chain": missing,
                 "glyphs": examined,
             },
             ensure_ascii=False,
@@ -130,7 +146,7 @@ def main() -> int:
 
     if missing:
         problems.append(
-            f"{len(missing)} localized glyph(s) are absent from the primary font. "
+            f"{len(missing)} localized glyph(s) are absent from the bundled fonts. "
             f"See {REPORT.relative_to(ROOT)}."
         )
 

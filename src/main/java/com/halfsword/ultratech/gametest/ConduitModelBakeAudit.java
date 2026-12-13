@@ -80,6 +80,8 @@ public final class ConduitModelBakeAudit {
             var steel = new SteelPipeModel.Unbaked().bake(new Context(), null, material -> sprite,
                     BlockModelRotation.X0_Y0, ItemOverrides.EMPTY, id);
             int profiles = 0;
+            // Exclude tint and sprite identity so a palette pass can be compared across runs.
+            var fingerprint = com.google.common.hash.Hashing.sha256().newHasher();
             var random = RandomSource.create(0);
             // Each side is closed, pipe-to-pipe or seated: 3^6 distinct profiles.
             for (int links=0; links<64; links++) for (int seats=0; seats<64; seats++) {
@@ -89,6 +91,13 @@ public final class ConduitModelBakeAudit {
                 if (seats == 0 && Integer.bitCount(links) >= 3) checkCasting(key, geometry);
                 var data = SteelPipeModel.withProfile(ModelData.EMPTY,key);
                 var mesh = steel.getQuads(null,null,random,data,null);
+                fingerprint.putInt(links).putInt(seats).putInt(mesh.size());
+                var boxes = geometry.shape().toAabbs();
+                fingerprint.putInt(boxes.size());
+                for (var box : boxes) {
+                    fingerprint.putDouble(box.minX).putDouble(box.minY).putDouble(box.minZ)
+                            .putDouble(box.maxX).putDouble(box.maxY).putDouble(box.maxZ);
+                }
                 if (mesh.isEmpty() || mesh.size()!=geometry.faces().size()+geometry.meshFaces().size()
                         || mesh!=steel.getQuads(null,null,random,data,null))
                     throw new AssertionError("Missing or uncached steel geometry: "+key);
@@ -97,8 +106,22 @@ public final class ConduitModelBakeAudit {
                     if (v.get(1).subtract(v.get(0)).cross(v.get(2).subtract(v.get(0))).dot(face.normal())<=1e-8)
                         throw new AssertionError("Bad pipe winding: "+key);
                 }
+                int index = 0;
                 for (var quad : mesh) {
                     int[] v=quad.getVertices();
+                    int stride = v.length / 4;
+                    fingerprint.putInt(quad.getDirection().ordinal()).putBoolean(quad.isShade());
+                    for (int i = 0; i < v.length; i++) if (i % stride != 3) fingerprint.putInt(v[i]);
+                    if (links == (ConduitVisualState.bit(Direction.WEST) | ConduitVisualState.bit(Direction.EAST))
+                            && seats == 0) {
+                        StringBuilder uv = new StringBuilder();
+                        for (int i = 0; i < 4; i++) {
+                            uv.append(' ').append(Float.intBitsToFloat(v[i * stride + 4]))
+                                    .append('/').append(Float.intBitsToFloat(v[i * stride + 5]));
+                        }
+                        System.out.println("STEEL_STRAIGHT_QUAD " + index++ + " direction=" + quad.getDirection()
+                                + " shade=" + quad.isShade() + " normalizedUV=" + uv);
+                    }
                     for (int i=0;i<4;i++) for (int axis=0;axis<3;axis++) {
                         float value=Float.intBitsToFloat(v[i*(v.length/4)+axis]);
                         if (!Float.isFinite(value) || value<0 || value>1)
@@ -120,6 +143,7 @@ public final class ConduitModelBakeAudit {
                 profiles++;
             }
             if (profiles!=729) throw new AssertionError("Incomplete steel pipe sweep");
+            System.out.println("STEEL_MESH_AND_SHAPE_SHA256=" + fingerprint.hash());
             System.out.println("STEEL_PIPE_MODEL_AUDIT_PASS profiles="+profiles);
             int cases=0, quads=0;
             var states = new java.util.ArrayList<ConduitVisualState>();

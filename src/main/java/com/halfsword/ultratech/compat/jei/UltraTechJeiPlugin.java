@@ -9,6 +9,7 @@ import com.halfsword.ultratech.recipe.SpaceComputeStationAssemblyRecipe;
 import com.halfsword.ultratech.registry.ModBlocks;
 import com.halfsword.ultratech.registry.ModRecipes;
 import com.halfsword.ultratech.screen.InstrumentedFluidTankScreen;
+import com.halfsword.ultratech.screen.ProcessPortPanel;
 import mezz.jei.api.IModPlugin;
 import mezz.jei.api.JeiPlugin;
 import mezz.jei.api.recipe.RecipeType;
@@ -49,8 +50,21 @@ public class UltraTechJeiPlugin implements IModPlugin {
         return UID;
     }
 
+    private static <T extends net.minecraft.client.gui.screens.inventory.AbstractContainerScreen<com.halfsword.ultratech.menu.IndustrialProcessMachineMenu> & ProcessPortPanel.Host>
+    void registerPorts(IGuiHandlerRegistration registration, Class<T> type) {
+        registration.addGuiContainerHandler(type, new IGuiContainerHandler<T>() {
+            @Override public List<net.minecraft.client.renderer.Rect2i> getGuiExtraAreas(T screen) {
+                return screen.portPanel().areas();
+            }
+        });
+    }
+
     @Override
     public void registerGuiHandlers(IGuiHandlerRegistration registration) {
+        registerPorts(registration, com.halfsword.ultratech.screen.IndustrialProcessMachineScreen.class);
+        registerPorts(registration, com.halfsword.ultratech.screen.CentrifugeScreen.class);
+        registerPorts(registration, com.halfsword.ultratech.screen.ElectroplatingScreen.class);
+        registerPorts(registration, com.halfsword.ultratech.screen.WaterElectrolyzerScreen.class);
         registration.addGuiContainerHandler(InstrumentedFluidTankScreen.class,
                 new IGuiContainerHandler<InstrumentedFluidTankScreen>() {
                     @Override public List<net.minecraft.client.renderer.Rect2i> getGuiExtraAreas(InstrumentedFluidTankScreen screen) {

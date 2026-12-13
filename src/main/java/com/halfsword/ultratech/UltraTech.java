@@ -54,6 +54,8 @@ import com.halfsword.ultratech.screen.Helium3CollectorScreen;
 import com.halfsword.ultratech.screen.InferenceComputeTerminalScreen;
 import com.halfsword.ultratech.screen.IndustrialProcessMachineScreen;
 import com.halfsword.ultratech.screen.WaterElectrolyzerScreen;
+import com.halfsword.ultratech.screen.CentrifugeScreen;
+import com.halfsword.ultratech.screen.ElectroplatingScreen;
 import com.halfsword.ultratech.screen.MechanicalGearboxScreen;
 import com.halfsword.ultratech.screen.MiningRobotCollectionTerminalScreen;
 import com.halfsword.ultratech.screen.MultiblockControllerScreen;
@@ -258,6 +260,8 @@ public class UltraTech
                         net.minecraft.client.gui.screens.inventory.AbstractContainerScreen<com.halfsword.ultratech.menu.IndustrialProcessMachineMenu>>register(
                         ModMenuTypes.INDUSTRIAL_PROCESS_MACHINE.get(), (menu, inventory, title) ->
                         menu.isWaterElectrolyzer() ? new WaterElectrolyzerScreen(menu, inventory, title)
+                                : menu.isCentrifuge() ? new CentrifugeScreen(menu, inventory, title)
+                                : menu.isPlatingTank() ? new ElectroplatingScreen(menu, inventory, title)
                                 : new IndustrialProcessMachineScreen(menu, inventory, title));
                 MenuScreens.register(ModMenuTypes.MULTIBLOCK_CONTROLLER.get(), MultiblockControllerScreen::new);
                 MenuScreens.register(ModMenuTypes.PLANT_MULTIBLOCK_CONTROLLER.get(), PlantMultiblockControllerScreen::new);
@@ -267,6 +271,8 @@ public class UltraTech
                 MenuScreens.register(ModMenuTypes.COSMIC_MEGAMACHINE.get(), CosmicMegamachineScreen::new);
                 BlockEntityRenderers.register(ModBlockEntities.ANIMAL_MILL.get(), AnimalMillRenderer::new);
                 BlockEntityRenderers.register(ModBlockEntities.WATER_WHEEL.get(), WaterWheelRenderer::new);
+                BlockEntityRenderers.register(ModBlockEntities.RADIOLOGICAL_PROCESS_MACHINE.get(),
+                        com.halfsword.ultratech.client.renderer.CentrifugeRenderer::new);
                 BlockEntityRenderers.register(ModBlockEntities.WINDMILL_TOWER.get(), WindmillTowerRenderer::new);
                 BlockEntityRenderers.register(ModBlockEntities.CREATIVE_ENERGY_CORE.get(),
                         com.halfsword.ultratech.client.renderer.CreativeEnergyCoreRenderer::new);

@@ -45,7 +45,7 @@ public abstract class BaseMachineScreen<M extends BaseMachineContainer> extends 
 
     @Override
     protected final void renderBg(GuiGraphics graphics, float partialTick, int mouseX, int mouseY) {
-        graphics.blit(MACHINE_BACKGROUND, leftPos, topPos, 0, 0, imageWidth, imageHeight);
+        renderPanel(graphics);
         if (showsBaseMeters()) {
             drawStandardBar(graphics, leftPos + ENERGY_X, topPos + ENERGY_Y, ENERGY_W, ENERGY_H,
                     menu.energyScaled(ENERGY_W), 0xFF102634, 0xFF31BFE6, 0xFFB7F8FF);
@@ -53,6 +53,10 @@ public abstract class BaseMachineScreen<M extends BaseMachineContainer> extends 
                     menu.progressScaled(PROGRESS_W), 0xFF3B2A18, 0xFFF0A342, 0xFFFFE7A3);
         }
         renderCustomElements(graphics, partialTick, mouseX, mouseY);
+    }
+
+    protected void renderPanel(GuiGraphics graphics) {
+        graphics.blit(MACHINE_BACKGROUND, leftPos, topPos, 0, 0, imageWidth, imageHeight);
     }
 
     @Override

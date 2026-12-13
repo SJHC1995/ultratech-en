@@ -1,6 +1,9 @@
 package com.halfsword.ultratech.blockentity;
 
 import com.halfsword.ultratech.content.IndustrialProcessMachine;
+import com.halfsword.ultratech.block.InstrumentedProcessMachineBlock;
+import com.halfsword.ultratech.block.CentrifugeBlock;
+import net.minecraft.world.phys.AABB;
 import com.halfsword.ultratech.registry.ModBlockEntities;
 import net.minecraft.core.BlockPos;
 import net.minecraft.nbt.CompoundTag;
@@ -16,6 +19,26 @@ import net.minecraft.world.level.block.state.BlockState;
 public final class RadiologicalProcessMachineBlockEntity extends IndustrialProcessMachineBlockEntity {
     private int radiationDose;
     private int containment;
+    // Client-only phase in ticks, not saved, sent to the server or inferred from world time.
+    private static final int LOOP_TICKS = 40;
+    private int rotorPhase;
+    private boolean rotating;
+
+    @Override
+    public AABB getRenderBoundingBox() {
+        return getBlockState().getBlock() instanceof CentrifugeBlock
+                ? new AABB(worldPosition, worldPosition.offset(1, 2, 1)) : super.getRenderBoundingBox();
+    }
+
+    public void tickRotor(BlockState state) {
+        // Commit the last interpolated interval before freezing at its endpoint.
+        if (rotating) rotorPhase = (rotorPhase + 1) % LOOP_TICKS;
+        rotating = state.getValue(InstrumentedProcessMachineBlock.RUNNING);
+    }
+
+    public float rotorAngle(float partialTick) {
+        return (rotorPhase + (rotating ? partialTick : 0)) * (360F / LOOP_TICKS);
+    }
 
     public RadiologicalProcessMachineBlockEntity(BlockPos pos, BlockState state, IndustrialProcessMachine machine) {
         super(pos, state, machine, ModBlockEntities.RADIOLOGICAL_PROCESS_MACHINE.get());

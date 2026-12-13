@@ -9,6 +9,9 @@ import com.halfsword.ultratech.block.HandCrankBlock;
 import com.halfsword.ultratech.block.HighPressureSteamBoilerBlock;
 import com.halfsword.ultratech.block.HydraulicDeviceBlock;
 import com.halfsword.ultratech.block.IndustrialProcessMachineBlock;
+import com.halfsword.ultratech.block.InstrumentedProcessMachineBlock;
+import com.halfsword.ultratech.block.CentrifugeBlock;
+import com.halfsword.ultratech.block.CentrifugeHeadBlock;
 import com.halfsword.ultratech.block.KineticOutputShaftBlock;
 import com.halfsword.ultratech.block.ConnectedPipeBlock;
 import com.halfsword.ultratech.block.LowPressureSteamBoilerBlock;
@@ -790,13 +793,18 @@ public class ModBlockStateProvider extends net.minecraftforge.client.model.gener
     }
 
     private void industrialProcessMachineBlocks() {
+        trackGeneratedTexture(ModProcessIndicatorProvider.IDLE);
+        trackGeneratedTexture(ModProcessIndicatorProvider.RUNNING);
         ModBlocks.INDUSTRIAL_PROCESS_MACHINES.forEach((id, block) -> {
+            if (block.get() instanceof IndustrialProcessMachineBlock instrumented
+                    && instrumented.defaultBlockState().hasProperty(InstrumentedProcessMachineBlock.RUNNING)) {
+                instrumentedMachine(instrumented, id);
+                return;
+            }
             trackGeneratedTexture("block/" + id);
             trackGeneratedTexture("block/" + id + "_top");
             trackGeneratedTexture("block/" + id + "_bottom");
-            ModelFile model = id.equals("water_electrolyzer")
-                    ? models().withExistingParent(id,modLoc("block/machines/water_electrolyzer"))
-                    : models().cubeBottomTop(id, modLoc("block/" + id),
+            ModelFile model = models().cubeBottomTop(id, modLoc("block/" + id),
                             modLoc("block/" + id + "_bottom"), modLoc("block/" + id + "_top"));
             getVariantBuilder(block.get()).forAllStates(state -> {
                 int rotation = ((int) state.getValue(IndustrialProcessMachineBlock.FACING).toYRot() + 180) % 360;
@@ -808,13 +816,67 @@ public class ModBlockStateProvider extends net.minecraftforge.client.model.gener
         });
     }
 
+    private void instrumentedMachine(IndustrialProcessMachineBlock machine, String id) {
+        var body = switch (id) {
+            case CentrifugeBlock.ID -> MachineKitModels.centrifuge(
+                    models().withExistingParent(id, mcLoc("block/block")), this::trackGeneratedTexture, "base");
+            case "electrodialyzer" -> MachineKitModels.membranePress(
+                    models().withExistingParent(id, mcLoc("block/block")), this::trackGeneratedTexture);
+            case InstrumentedProcessMachineBlock.PLATING_TANK -> MachineKitModels.platingTank(
+                    models().withExistingParent(id, mcLoc("block/block")), this::trackGeneratedTexture);
+            default -> models().withExistingParent(id, modLoc("block/machines/" + id));
+        };
+        var indicator = models().withExistingParent(id + "_indicator", mcLoc("block/block"))
+                .texture("particle", modLoc(ModProcessIndicatorProvider.IDLE))
+                .texture("window", modLoc(ModProcessIndicatorProvider.RUNNING));
+        // A single inset face, 1/16 model unit ahead of the unlit bezel. No per-frame renderer.
+        indicator.element().from(5, 10.75F, .5625F).to(11, 11.75F, .625F).shade(false)
+                .face(Direction.NORTH).texture("#window").uvs(.5F, .5F, 6.5F, 1.5F)
+                .emissivity(12, 0).end().end();
+        var variants = getMultipartBuilder(machine);
+        for (Direction facing : Direction.Plane.HORIZONTAL) {
+            int rotation = ((int) facing.toYRot() + 180) % 360;
+            variants.part().modelFile(body).rotationY(rotation).addModel()
+                    .condition(IndustrialProcessMachineBlock.FACING, facing).end();
+            variants.part().modelFile(indicator).rotationY(rotation).addModel()
+                    .condition(IndustrialProcessMachineBlock.FACING, facing)
+                    .condition(InstrumentedProcessMachineBlock.RUNNING, true).end();
+        }
+        if (machine instanceof CentrifugeBlock) {
+            // Reuse the running overlay's face and UVs. No power leaves the unlit bezel visible.
+            for (var pause : java.util.List.of(CentrifugeBlock.Pause.WAITING, CentrifugeBlock.Pause.BLOCKED)) {
+                String tile = pause.getSerializedName();
+                var pilot = models().getBuilder(id + "_indicator_" + tile).parent(indicator)
+                        .texture("window", modLoc("block/" + CentrifugeFinish.FOLDER + tile));
+                for (Direction facing : Direction.Plane.HORIZONTAL) {
+                    variants.part().modelFile(pilot).rotationY(((int) facing.toYRot() + 180) % 360).addModel()
+                            .condition(IndustrialProcessMachineBlock.FACING, facing)
+                            .condition(InstrumentedProcessMachineBlock.RUNNING, false)
+                            .condition(CentrifugeBlock.PAUSE, pause).end();
+                }
+            }
+            simpleBlock(ModBlocks.CENTRIFUGE_HEAD.get(), MachineKitModels.centrifuge(
+                    models().withExistingParent(CentrifugeHeadBlock.ID, mcLoc("block/block")),
+                    this::trackGeneratedTexture, "head"));
+            MachineKitModels.centrifuge(models().withExistingParent(CentrifugeBlock.ROTOR, mcLoc("block/block")),
+                    this::trackGeneratedTexture, "rotor");
+            var inventory = MachineKitModels.centrifuge(models().withExistingParent(id + "_inventory", mcLoc("block/block")),
+                    this::trackGeneratedTexture, "inventory");
+            inventory.transforms().transform(net.minecraft.world.item.ItemDisplayContext.GUI)
+                    .rotation(25, 225, 0).scale(.37F);
+            itemModels().withExistingParent(id, modLoc("block/" + id + "_inventory"));
+        } else {
+            itemModels().withExistingParent(id, modLoc("block/" + id));
+        }
+    }
+
     private void hydraulicBlocks() {
         ModBlocks.HYDRAULIC_PIPE_BLOCKS.forEach((id, block) -> {
             if (SteelPipeGeometry.ID.equals(id)) {
-                trackGeneratedTexture("block/conduit/metal");
+                trackGeneratedTexture("block/conduit/steel_finish");
                 ModelFile pipe = models().withExistingParent(id, mcLoc("block/block"))
                         .texture("particle", modLoc("block/conduit/metal"))
-                        .texture("metal", modLoc("block/conduit/metal"))
+                        .texture("metal", modLoc("block/conduit/steel_finish"))
                         .customLoader((builder, helper) -> new net.minecraftforge.client.model.generators.CustomLoaderBuilder<BlockModelBuilder>(
                                 modLoc(SteelPipeGeometry.ID), builder, helper) {}).end();
                 simpleBlockWithItem(block.get(), pipe);

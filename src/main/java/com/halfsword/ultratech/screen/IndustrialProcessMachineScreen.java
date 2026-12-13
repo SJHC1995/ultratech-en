@@ -13,21 +13,63 @@ import net.minecraft.world.entity.player.Inventory;
 import java.util.List;
 import java.util.Optional;
 
-public class IndustrialProcessMachineScreen extends BaseMachineScreen<IndustrialProcessMachineMenu> {
+public class IndustrialProcessMachineScreen extends BaseMachineScreen<IndustrialProcessMachineMenu> implements ProcessPortPanel.Host {
+    private final ProcessPortPanel ports = new ProcessPortPanel(menu);
+
+    @Override public ProcessPortPanel portPanel() { return ports; }
+
+    @Override protected void init() {
+        super.init();
+        ports.init(leftPos, topPos, this::addRenderableWidget);
+    }
+
+    @Override protected boolean hasClickedOutside(double x, double y, int left, int top, int button) {
+        return !ports.contains(x, y) && super.hasClickedOutside(x, y, left, top, button);
+    }
+
     private static final ResourceLocation PRIMITIVE_KILN_TEXTURE = UltraTech.id("textures/gui/primitive_kiln.png");
-    private static final int BAR_X = 54;
-    private static final int BAR_W = 54;
+    private static final int BAR_X = 36;
+    private static final int BAR_W = 104;
+    private static final int INVENTORY_TOP = IndustrialProcessMachineMenu.INVENTORY_TOP;
+    private static final int WORK_Y = 37;
+
+    private enum Meter {
+        ENERGY("energy", IndustrialUi.GOLD), INPUT("input_fluid", IndustrialUi.IN), OUTPUT("output_fluid", IndustrialUi.OUT);
+
+        final String key;
+        final int color;
+
+        Meter(String key, int color) {
+            this.key = "gui.ultratech.industrial_process." + key;
+            this.color = color;
+        }
+    }
 
     public IndustrialProcessMachineScreen(IndustrialProcessMachineMenu menu, Inventory playerInventory, Component title) {
         super(menu, playerInventory, title);
         titleLabelX = 8;
         titleLabelY = 6;
-        inventoryLabelY = 72;
+        if (!menu.isPrimitiveKiln()) {
+            imageHeight = INVENTORY_TOP + 82;
+            inventoryLabelY = INVENTORY_TOP - 14;
+        }
     }
 
     @Override
     protected boolean showsBaseMeters() {
         return false;
+    }
+
+    @Override
+    protected void renderPanel(GuiGraphics g) {
+        if (menu.isPrimitiveKiln()) return; // The kiln supplies its own atlas.
+        int x = leftPos, y = topPos;
+        IndustrialUi.frame(g, x, y, imageWidth, imageHeight, 18, 93);
+        g.fill(x + 12 + font.width(playerInventoryTitle), y + inventoryLabelY + 4,
+                x + 168, y + inventoryLabelY + 5, 0xFF405764);
+        g.drawCenteredString(font, Component.translatable("gui.ultratech.electrolyzer.in_tag"), x + 20, y + 22, 0xFF8EC8EE);
+        g.drawCenteredString(font, Component.translatable("gui.ultratech.electrolyzer.out_tag"), x + 156, y + 22, 0xFF83DDB6);
+        IndustrialUi.slots(g, x, y, menu.slots, imageWidth/2, INVENTORY_TOP);
     }
 
     @Override
@@ -38,18 +80,32 @@ public class IndustrialProcessMachineScreen extends BaseMachineScreen<Industrial
         }
         int x = leftPos;
         int y = topPos;
-        drawBar(guiGraphics, x + BAR_X, y + 32, BAR_W, 10, menu.progressScaled(BAR_W), 0xFF352B18, 0xFFFFB347, 0xFFFFF0A0);
-        drawBar(guiGraphics, x + BAR_X, y + 50, BAR_W, 8, menu.energyScaled(BAR_W), 0xFF142337, 0xFF37D7FF, 0xFFB8FFFF);
-        drawBar(guiGraphics, x + BAR_X, y + 64, BAR_W, 6, menu.inputFluidScaled(BAR_W), 0xFF102838, 0xFF348CFF, 0xFFAFE7FF);
-        drawBar(guiGraphics, x + BAR_X, y + 75, BAR_W, 6, menu.outputFluidScaled(BAR_W), 0xFF123524, 0xFF42E878, 0xFFCCFFD8);
-        guiGraphics.fill(x + 86, y + 44, x + 98, y + 46, 0xFFB8C4D0);
-        guiGraphics.fill(x + 96, y + 42, x + 102, y + 48, 0xFFFFD36A);
-        renderCryogenicReadout(guiGraphics, x, y);
-        renderMicrowaveReadout(guiGraphics, x, y);
-        renderRadiologicalReadout(guiGraphics, x, y);
-        renderWaterTreatmentReadout(guiGraphics, x, y);
-        renderCatalystReadout(guiGraphics, x, y);
-        renderPneumaticReadout(guiGraphics, x, y);
+        drawBar(guiGraphics, x + BAR_X, y + WORK_Y, 5, menu.progressScaled(BAR_W), IndustrialUi.OUT);
+        for (Meter meter : Meter.values()) {
+            int row = meterRow(meter);
+            if (row < 0) continue;
+            int amount = amount(meter);
+            int capacity = capacity(meter);
+            int fill = (int) Math.min(BAR_W, Math.max(0L, (long) amount * BAR_W / capacity));
+            String value = Math.round(100.0 * amount / capacity) + "%";
+            IndustrialUi.readout(guiGraphics, font, Component.translatable(meter.key), value,
+                    x+BAR_X, y+row, BAR_W, meter.color);
+            drawBar(guiGraphics, x + BAR_X, y + row + 10, 3, fill, meter.color);
+        }
+        if (!(isCryogenicMachine() || isMicrowaveMachine() || isRadiologicalMachine()
+                || isWaterTreatmentMachine() || isCatalystMachine() || isPneumaticMachine())) {
+            String percent = menu.progressPercent() + "%";
+            IndustrialUi.readout(guiGraphics, font, Component.translatable("gui.ultratech.industrial_process.progress"),
+                    percent, x+BAR_X, y+24, BAR_W, IndustrialUi.OUT);
+        }
+        guiGraphics.enableScissor(x + BAR_X, y + 19, x + BAR_X + BAR_W, y + 36);
+        renderCryogenicReadout(guiGraphics, x, y + 3);
+        renderMicrowaveReadout(guiGraphics, x, y + 3);
+        renderRadiologicalReadout(guiGraphics, x, y + 3);
+        renderWaterTreatmentReadout(guiGraphics, x, y + 3);
+        renderCatalystReadout(guiGraphics, x, y + 3);
+        renderPneumaticReadout(guiGraphics, x, y + 3);
+        guiGraphics.disableScissor();
         renderIntegrationIndicator(guiGraphics, x, y);
     }
 
@@ -57,7 +113,15 @@ public class IndustrialProcessMachineScreen extends BaseMachineScreen<Industrial
     protected void renderLabels(GuiGraphics guiGraphics, int mouseX, int mouseY) {
         int color = menu.isPrimitiveKiln() ? 0xFF202020 : 0xFFEAF2FF;
         int inventoryColor = menu.isPrimitiveKiln() ? 0xFF202020 : 0xFFB8C4D0;
-        guiGraphics.drawString(font, title, titleLabelX, titleLabelY, color, false);
+        int right = IndustrialIntegrationLink.forMachine(menu.machine().id()).isEmpty() ? imageWidth-8 : 154;
+        if (menu.signalPaused()) {
+            var paused = IndustrialUi.label("paused");
+            right -= font.width(paused);
+            guiGraphics.drawString(font, paused, right, titleLabelY, IndustrialUi.GOLD, false);
+            right -= 6;
+        }
+        guiGraphics.drawString(font, IndustrialUi.fit(font, title.getString(), right-titleLabelX),
+                titleLabelX, titleLabelY, color, false);
         guiGraphics.drawString(font, playerInventoryTitle, inventoryLabelX, inventoryLabelY, inventoryColor, false);
     }
 
@@ -77,13 +141,42 @@ public class IndustrialProcessMachineScreen extends BaseMachineScreen<Industrial
         }
     }
 
-    private void drawBar(GuiGraphics guiGraphics, int x, int y, int width, int height, int fill, int back, int start, int end) {
-        guiGraphics.fill(x - 1, y - 1, x + width + 1, y + height + 1, 0xFF050607);
-        guiGraphics.fill(x, y, x + width, y + height, back);
-        if (fill > 0) {
-            guiGraphics.fillGradient(x, y, x + fill, y + height, start, end);
-            guiGraphics.fill(x, y, x + fill, y + 1, 0x99FFFFFF);
+    private int capacity(Meter meter) {
+        return switch (meter) {
+            case ENERGY -> menu.maxEnergy();
+            case INPUT -> menu.inputCapacity();
+            case OUTPUT -> menu.outputCapacity();
+        };
+    }
+
+    private int amount(Meter meter) {
+        return switch (meter) {
+            case ENERGY -> menu.energy();
+            case INPUT -> menu.inputFluid();
+            case OUTPUT -> menu.outputFluid();
+        };
+    }
+
+    // Layout and hover detection must skip the same unsupported tanks.
+    private int meterRow(Meter target) {
+        if (capacity(target) <= 0) return -1;
+        int count = 0, index = 0;
+        for (Meter meter : Meter.values()) {
+            if (capacity(meter) <= 0) continue;
+            if (meter == target) index = count;
+            count++;
         }
+        return switch (count) {
+            case 1 -> 60;
+            case 2 -> 49 + index * 23;
+            default -> 46 + index * 16;
+        };
+    }
+
+    private void drawBar(GuiGraphics g, int x, int y, int height, int fill, int color) {
+        g.fill(x - 1, y - 1, x + BAR_W + 1, y + height + 1, 0xFF080F15);
+        g.fill(x, y, x + BAR_W, y + height, 0xFF293B46);
+        if (fill > 0) g.fill(x, y, x + fill, y + height, color);
     }
 
     @Override
@@ -95,32 +188,37 @@ public class IndustrialProcessMachineScreen extends BaseMachineScreen<Industrial
             renderPrimitiveKilnInfo(guiGraphics, mouseX, mouseY);
             return;
         }
-        if (isHovering(BAR_X, 32, BAR_W, 10, mouseX, mouseY)) {
-            guiGraphics.renderTooltip(font, Component.translatable("gui.ultratech.industrial_process.progress", menu.progressPercent()), mouseX, mouseY);
-        } else if (isHovering(BAR_X, 50, BAR_W, 8, mouseX, mouseY)) {
-            guiGraphics.renderTooltip(font, List.of(
-                    Component.translatable("gui.ultratech.industrial_process.energy", menu.energy(), menu.maxEnergy()),
-                    Component.translatable("gui.ultratech.industrial_process.energy_per_tick", menu.energyPerTick())
-            ), Optional.empty(), mouseX, mouseY);
-        } else if (isHovering(BAR_X, 64, BAR_W, 6, mouseX, mouseY)) {
-            guiGraphics.renderTooltip(font, Component.translatable("gui.ultratech.industrial_process.input_fluid", menu.inputFluid(), menu.inputCapacity()), mouseX, mouseY);
-        } else if (isHovering(BAR_X, 75, BAR_W, 6, mouseX, mouseY)) {
-            guiGraphics.renderTooltip(font, Component.translatable("gui.ultratech.industrial_process.output_fluid", menu.outputFluid(), menu.outputCapacity()), mouseX, mouseY);
-        } else if (isCryogenicMachine() && isHovering(BAR_X, 17, BAR_W, 9, mouseX, mouseY)) {
+        for (Meter meter : Meter.values()) {
+            int row = meterRow(meter);
+            if (row < 0 || !isHovering(BAR_X, row, BAR_W, 14, mouseX, mouseY)) continue;
+            String unit = meter == Meter.ENERGY ? " FE" : " mB";
+            Component quantity = Component.translatable(meter.key).append(": " + amount(meter) + " / " + capacity(meter) + unit);
+            if (meter == Meter.ENERGY) {
+                renderTooltipLines(guiGraphics, List.of(quantity, Component.translatable(
+                        "gui.ultratech.industrial_process.energy_per_tick").append(": " + menu.energyPerTick() + " FE/t")), mouseX, mouseY);
+            } else {
+                guiGraphics.renderTooltip(font, quantity, mouseX, mouseY);
+            }
+            return;
+        }
+        if (isHovering(BAR_X, WORK_Y, BAR_W, 5, mouseX, mouseY)) {
+            guiGraphics.renderTooltip(font, Component.translatable("gui.ultratech.industrial_process.progress")
+                    .append(": " + menu.progressPercent() + "%"), mouseX, mouseY);
+        } else if (isCryogenicMachine() && isHovering(BAR_X, 20, BAR_W, 9, mouseX, mouseY)) {
             renderCryogenicTooltip(guiGraphics, mouseX, mouseY);
-        } else if (isMicrowaveMachine() && isHovering(BAR_X, 17, BAR_W, 12, mouseX, mouseY)) {
+        } else if (isMicrowaveMachine() && isHovering(BAR_X, 20, BAR_W, 12, mouseX, mouseY)) {
             guiGraphics.renderTooltip(font, Component.translatable("gui.ultratech.microwave.shielding_detail"),
                     mouseX, mouseY);
-        } else if (isRadiologicalMachine() && isHovering(BAR_X, 17, BAR_W, 12, mouseX, mouseY)) {
+        } else if (isRadiologicalMachine() && isHovering(BAR_X, 20, BAR_W, 12, mouseX, mouseY)) {
             guiGraphics.renderTooltip(font, Component.translatable("gui.ultratech.nuclear_fuel.radiation_detail",
                     menu.machineStatusPrimary(), radiationStatus()), mouseX, mouseY);
-        } else if (isWaterTreatmentMachine() && isHovering(BAR_X, 17, BAR_W, 12, mouseX, mouseY)) {
+        } else if (isWaterTreatmentMachine() && isHovering(BAR_X, 20, BAR_W, 12, mouseX, mouseY)) {
             guiGraphics.renderTooltip(font, Component.translatable("gui.ultratech.water_treatment.quality_detail",
                     waterQualityName(), menu.machineStatusSecondary()), mouseX, mouseY);
-        } else if (isCatalystMachine() && isHovering(BAR_X, 17, BAR_W, 12, mouseX, mouseY)) {
+        } else if (isCatalystMachine() && isHovering(BAR_X, 20, BAR_W, 12, mouseX, mouseY)) {
             guiGraphics.renderTooltip(font, Component.translatable("gui.ultratech.catalysis.quality_detail",
                     menu.machineStatusPrimary(), menu.machineStatusSecondary()), mouseX, mouseY);
-        } else if (isPneumaticMachine() && isHovering(BAR_X, 17, BAR_W, 12, mouseX, mouseY)) {
+        } else if (isPneumaticMachine() && isHovering(BAR_X, 20, BAR_W, 12, mouseX, mouseY)) {
             guiGraphics.renderTooltip(font, pneumaticDetail(), mouseX, mouseY);
         } else if (isHovering(158, 6, 10, 10, mouseX, mouseY)) {
             renderIntegrationTooltip(guiGraphics, mouseX, mouseY);

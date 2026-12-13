@@ -11,7 +11,7 @@ import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.state.BlockState;
 import org.jetbrains.annotations.Nullable;
 
-public final class RadiologicalProcessMachineBlock extends IndustrialProcessMachineBlock {
+public class RadiologicalProcessMachineBlock extends IndustrialProcessMachineBlock {
     public RadiologicalProcessMachineBlock(Properties properties, IndustrialProcessMachine machine) {
         super(properties, machine);
     }

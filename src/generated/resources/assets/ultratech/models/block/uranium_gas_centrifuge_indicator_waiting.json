@@ -1,0 +1,6 @@
+{
+  "parent": "ultratech:block/uranium_gas_centrifuge_indicator",
+  "textures": {
+    "window": "ultratech:block/machines/uranium_gas_centrifuge/waiting"
+  }
+}
