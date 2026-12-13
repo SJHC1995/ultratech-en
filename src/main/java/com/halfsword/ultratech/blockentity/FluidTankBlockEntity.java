@@ -39,8 +39,30 @@ public class FluidTankBlockEntity extends BlockEntity implements MenuProvider, S
     private final Map<Direction, LazyOptional<IFluidHandler>> sideCaps = new EnumMap<>(Direction.class);
     private final LazyOptional<IFluidHandler> internalCap;
     private final int[] sideModes = new int[Direction.values().length];
-    private int lastInputMb;
-    private int lastOutputMb;
+    // Publish only a completed world tick. Pipes can execute on either side of our ticker.
+    private long meterTick = Long.MIN_VALUE;
+    private int inputMb, outputMb, previousInputMb, previousOutputMb;
+
+    private void meter(int in, int out) {
+        if (level == null || level.isClientSide || (in <= 0 && out <= 0)) return;
+        long now = level.getGameTime();
+        if (now != meterTick) {
+            previousInputMb = meterTick == now - 1 ? inputMb : 0;
+            previousOutputMb = meterTick == now - 1 ? outputMb : 0;
+            inputMb = outputMb = 0;
+            meterTick = now;
+        }
+        inputMb = (int) Math.min(Integer.MAX_VALUE, (long) inputMb + in);
+        outputMb = (int) Math.min(Integer.MAX_VALUE, (long) outputMb + out);
+    }
+
+    private int rate(boolean input) {
+        if (level == null) return 0;
+        long now = level.getGameTime();
+        if (meterTick == now) return input ? previousInputMb : previousOutputMb;
+        if (meterTick == now - 1) return input ? inputMb : outputMb;
+        return 0;
+    }
 
     private final ContainerData data = new ContainerData() {
         @Override
@@ -49,8 +71,8 @@ public class FluidTankBlockEntity extends BlockEntity implements MenuProvider, S
                 case 0 -> tank.getFluidAmount();
                 case 1 -> tank.getCapacity();
                 case 2 -> tier.transferRateMb();
-                case 3 -> lastInputMb;
-                case 4 -> lastOutputMb;
+                case 3 -> rate(true);
+                case 4 -> rate(false);
                 case 5, 6, 7, 8, 9, 10 -> sideModes[index - 5];
                 default -> 0;
             };
@@ -87,7 +109,7 @@ public class FluidTankBlockEntity extends BlockEntity implements MenuProvider, S
                 }
             }
         };
-        this.internalCap = LazyOptional.of(() -> tank);
+        this.internalCap = LazyOptional.of(() -> new SideFluidHandler(null));
         for (Direction direction : Direction.values()) {
             sideModes[direction.ordinal()] = MODE_BOTH;
             sideHandlers[direction.ordinal()] = new SideFluidHandler(direction);
@@ -99,11 +121,8 @@ public class FluidTankBlockEntity extends BlockEntity implements MenuProvider, S
     }
 
     private void tickServer(Level level, BlockPos pos) {
-        lastInputMb = 0;
-        lastOutputMb = 0;
-        pullFromInputs(level, pos);
-        pushToOutputs(level, pos);
-        setChanged(level, pos, getBlockState());
+        if (tank.getSpace() > 0) pullFromInputs(level, pos);
+        if (!tank.isEmpty()) pushToOutputs(level, pos);
     }
 
     private void pullFromInputs(Level level, BlockPos pos) {
@@ -133,7 +152,7 @@ public class FluidTankBlockEntity extends BlockEntity implements MenuProvider, S
             }
             FluidStack drained = source.drain(Math.min(remaining, accepted), IFluidHandler.FluidAction.EXECUTE);
             int filled = tank.fill(drained, IFluidHandler.FluidAction.EXECUTE);
-            lastInputMb += filled;
+            meter(filled, 0);
             remaining -= filled;
         }
     }
@@ -166,9 +185,9 @@ public class FluidTankBlockEntity extends BlockEntity implements MenuProvider, S
             FluidStack drained = tank.drain(Math.min(remaining, accepted), IFluidHandler.FluidAction.EXECUTE);
             int filled = target.fill(drained, IFluidHandler.FluidAction.EXECUTE);
             if (filled < drained.getAmount()) {
-                tank.fill(new FluidStack(drained.getFluid(), drained.getAmount() - filled), IFluidHandler.FluidAction.EXECUTE);
+                tank.fill(new FluidStack(drained, drained.getAmount() - filled), IFluidHandler.FluidAction.EXECUTE);
             }
-            lastOutputMb += filled;
+            meter(0, filled);
             remaining -= filled;
         }
     }
@@ -198,8 +217,13 @@ public class FluidTankBlockEntity extends BlockEntity implements MenuProvider, S
 
     @Override
     public void setSideMode(Direction direction, int mode) {
-        sideModes[direction.ordinal()] = SideModeBlockEntity.clampMode(mode);
+        int next = SideModeBlockEntity.clampMode(mode);
+        if (sideModes[direction.ordinal()] == next) return;
+        sideModes[direction.ordinal()] = next;
         setChanged();
+        if (level != null && !level.isClientSide) {
+            level.sendBlockUpdated(worldPosition, getBlockState(), getBlockState(), 2);
+        }
     }
 
     @Override
@@ -210,6 +234,9 @@ public class FluidTankBlockEntity extends BlockEntity implements MenuProvider, S
     @Nullable
     @Override
     public AbstractContainerMenu createMenu(int containerId, Inventory playerInventory, Player player) {
+        // Spectator interaction bypasses FluidTankBlock.use and sends a vanilla
+        // open packet without the required BlockPos. Use vanilla's refusal path.
+        if (player.isSpectator()) return null;
         return new FluidTankMenu(containerId, playerInventory, this);
     }
 
@@ -245,8 +272,6 @@ public class FluidTankBlockEntity extends BlockEntity implements MenuProvider, S
         super.saveAdditional(tag);
         tag.put("tank", tank.writeToNBT(new CompoundTag()));
         tag.putIntArray("side_modes", sideModes);
-        tag.putInt("last_input_mb", lastInputMb);
-        tag.putInt("last_output_mb", lastOutputMb);
     }
 
     @Override
@@ -261,8 +286,8 @@ public class FluidTankBlockEntity extends BlockEntity implements MenuProvider, S
                 sideModes[i] = SideModeBlockEntity.clampMode(modes[i]);
             }
         }
-        lastInputMb = tag.getInt("last_input_mb");
-        lastOutputMb = tag.getInt("last_output_mb");
+        // Activity is not inventory. Do not replay stale rates from older saves.
+        meterTick = Long.MIN_VALUE;
     }
 
     @Override
@@ -287,9 +312,9 @@ public class FluidTankBlockEntity extends BlockEntity implements MenuProvider, S
     }
 
     private class SideFluidHandler implements IFluidHandler {
-        private final Direction side;
+        private final @Nullable Direction side;
 
-        private SideFluidHandler(Direction side) {
+        private SideFluidHandler(@Nullable Direction side) {
             this.side = side;
         }
 
@@ -315,26 +340,32 @@ public class FluidTankBlockEntity extends BlockEntity implements MenuProvider, S
 
         @Override
         public int fill(FluidStack resource, FluidAction action) {
-            if (!canSideInput(side)) {
+            if (side != null && !canSideInput(side)) {
                 return 0;
             }
-            return tank.fill(resource, action);
+            int accepted = tank.fill(resource, action);
+            if (action.execute()) meter(accepted, 0);
+            return accepted;
         }
 
         @Override
         public @NotNull FluidStack drain(FluidStack resource, FluidAction action) {
-            if (!canSideOutput(side)) {
+            if (side != null && !canSideOutput(side)) {
                 return FluidStack.EMPTY;
             }
-            return tank.drain(resource, action);
+            FluidStack result = tank.drain(resource, action);
+            if (action.execute()) meter(0, result.getAmount());
+            return result;
         }
 
         @Override
         public @NotNull FluidStack drain(int maxDrain, FluidAction action) {
-            if (!canSideOutput(side)) {
+            if (side != null && !canSideOutput(side)) {
                 return FluidStack.EMPTY;
             }
-            return tank.drain(maxDrain, action);
+            FluidStack result = tank.drain(maxDrain, action);
+            if (action.execute()) meter(0, result.getAmount());
+            return result;
         }
     }
 }

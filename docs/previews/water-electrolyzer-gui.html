@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UltraTech - Water Electrolyzer GUI Study</title>
+<style>
+  :root { color-scheme: dark; font-family: Consolas, monospace; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #171c20; color: #d7dcde; }
+  main { max-width: 1100px; margin: 0 auto; padding: 28px 24px; }
+  header { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
+  h1 { margin: 0; font-size: 18px; font-weight: 500; }
+  .tag { color: #a7b3b8; font-size: 12px; }
+  .toolbar { display: flex; flex-wrap: wrap; gap: 7px; align-items: center; margin: 18px 0; }
+  button, select { font: inherit; font-size: 12px; background: #303a40; color: #d7dcde;
+    border: 1px solid #56636a; padding: 7px 11px; cursor: pointer; border-radius: 0; }
+  button[aria-pressed="true"] { background: #53656b; color: white; border-color: #97b3bc; }
+  button:hover, select:hover { border-color: #b5c5cd; }
+  button:focus-visible, select:focus-visible { outline: 2px solid #c6a470; outline-offset: 2px; }
+  select { margin-left: auto; }
+  .stage { background: #20272c; border: 1px solid #364149; padding: 24px 18px 18px;
+    display: flex; align-items: center; flex-direction: column; overflow: auto; }
+  canvas { image-rendering: pixelated; image-rendering: crisp-edges; display: block; flex: none; }
+  .caption { margin: 16px 0 0; color: #a6b2b7; font-size: 12px; text-align: center; line-height: 1.7; }
+  #tooltip { position: fixed; display: none; max-width: 330px; pointer-events: none;
+    padding: 9px 11px; background: #15191e; border: 1px solid #8d9ba3; color: #e0e5e8;
+    font-size: 12px; line-height: 1.6; white-space: pre-line; z-index: 2; }
+  .notes { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+    margin-top: 14px; color: #84959e; font-size: 11px; line-height: 1.6; }
+  @media (max-width: 650px) { main { padding: 16px 10px; } header { display: block; }
+    .tag { margin-top: 8px; } .stage { align-items: flex-start; } }
+</style>
+</head>
+<body>
+<main>
+  <header><h1>ULTRATECH / WATER ELECTROLYZER</h1><span class="tag">GUI STUDY 01 - NOT AN IN-GAME SCREENSHOT</span></header>
+  <div class="toolbar" aria-label="Simulated preview scenarios">
+    <button data-state="running" aria-pressed="true">Running</button>
+    <button data-state="water" aria-pressed="false">No water</button>
+    <button data-state="power" aria-pressed="false">No power</button>
+    <button data-state="blocked" aria-pressed="false">Oxygen full</button>
+    <select id="scale" aria-label="GUI preview scale"><option value="1">1x scale</option><option value="2">2x scale</option><option value="3" selected>3x scale</option></select>
+  </div>
+  <section class="stage" aria-label="Standalone pixel GUI layout preview">
+    <canvas id="gui" width="256" height="278" role="img" aria-label="Water Electrolyzer layout: energy, water, separate hydrogen and oxygen tanks, optional item buffers, and 36 player inventory slots."></canvas>
+    <p class="caption">STANDALONE LAYOUT PREVIEW - ALL LEVELS AND STATES ARE SIMULATED<br>Hover tanks, meters and slots for details. No game connection or inventory actions.</p>
+  </section>
+  <div class="notes"><span>Existing recipe: 500 mB water &gt; 330 mB hydrogen + 165 mB oxygen.<br>150 FE/t, 200 ticks. No new ingredients or machine controls.</span><span>256 x 278 logical pixels / no external assets<br>Other machine screens are unchanged.</span></div>
+</main>
+<div id="tooltip" role="tooltip"></div>
+<script>
+'use strict';
+// Original 5x7 bitmap lettering. No external fonts, textures or services.
+const alphabet = {
+ A:['01110','10001','10001','11111','10001','10001','10001'],
+ B:['11110','10001','10001','11110','10001','10001','11110'],
+ C:['01111','10000','10000','10000','10000','10000','01111'],
+ D:['11110','10001','10001','10001','10001','10001','11110'],
+ E:['11111','10000','10000','11110','10000','10000','11111'],
+ F:['11111','10000','10000','11110','10000','10000','10000'],
+ G:['01111','10000','10000','10111','10001','10001','01111'],
+ H:['10001','10001','10001','11111','10001','10001','10001'],
+ I:['11111','00100','00100','00100','00100','00100','11111'],
+ J:['00111','00010','00010','00010','10010','10010','01100'],
+ K:['10001','10010','10100','11000','10100','10010','10001'],
+ L:['10000','10000','10000','10000','10000','10000','11111'],
+ M:['10001','11011','10101','10101','10001','10001','10001'],
+ N:['10001','11001','10101','10011','10001','10001','10001'],
+ O:['01110','10001','10001','10001','10001','10001','01110'],
+ P:['11110','10001','10001','11110','10000','10000','10000'],
+ Q:['01110','10001','10001','10001','10101','10010','01101'],
+ R:['11110','10001','10001','11110','10100','10010','10001'],
+ S:['01111','10000','10000','01110','00001','00001','11110'],
+ T:['11111','00100','00100','00100','00100','00100','00100'],
+ U:['10001','10001','10001','10001','10001','10001','01110'],
+ V:['10001','10001','10001','10001','10001','01010','00100'],
+ W:['10001','10001','10001','10101','10101','10101','01010'],
+ X:['10001','10001','01010','00100','01010','10001','10001'],
+ Y:['10001','10001','01010','00100','00100','00100','00100'],
+ Z:['11111','00001','00010','00100','01000','10000','11111'],
+ '0':['01110','10011','10101','10101','11001','10001','01110'],
+ '1':['00100','01100','00100','00100','00100','00100','01110'],
+ '2':['01110','10001','00001','00010','00100','01000','11111'],
+ '3':['11110','00001','00001','01110','00001','00001','11110'],
+ '4':['00010','00110','01010','10010','11111','00010','00010'],
+ '5':['11111','10000','10000','11110','00001','00001','11110'],
+ '6':['01110','10000','10000','11110','10001','10001','01110'],
+ '7':['11111','00001','00010','00100','01000','01000','01000'],
+ '8':['01110','10001','10001','01110','10001','10001','01110'],
+ '9':['01110','10001','10001','01111','00001','00001','01110'],
+ '/':['00001','00010','00010','00100','01000','01000','10000'],
+ '+':['00000','00100','00100','11111','00100','00100','00000'],
+ '>':['10000','01000','00100','00010','00100','01000','10000'],
+ '%':['11001','11010','00010','00100','01000','01011','10011'],
+ '-':['00000','00000','00000','11111','00000','00000','00000'],
+ ':':['00000','00100','00100','00000','00100','00100','00000'],
+ '.':['00000','00000','00000','00000','00000','00100','00100'],
+ ' ':['00000','00000','00000','00000','00000','00000','00000']
+};
+const canvas = document.querySelector('#gui');
+const ctx = canvas.getContext('2d');
+ctx.imageSmoothingEnabled = false;
+const tooltip = document.querySelector('#tooltip');
+const palette = {frame:'#858e91', edge:'#141b1e', panel:'#3d464b', inner:'#323b40',
+  well:'#1c252a', shadow:'#222b30', light:'#647177', text:'#e0e4e5', dim:'#a0afb5',
+  water:'#5b91b7', hydrogen:'#bfd0d7', oxygen:'#6dafa2', energy:'#bfa36c', warning:'#d5a166'};
+const scenarios = {
+ running:{status:'RUNNING',energy:48000,water:3000,hydrogen:1320,oxygen:660,progress:42,reason:'PROCESSING'},
+ water:{status:'NO WATER',energy:48000,water:0,hydrogen:1320,oxygen:660,progress:0,reason:'NEEDS 500 MB WATER'},
+ power:{status:'NO POWER',energy:0,water:3000,hydrogen:1320,oxygen:660,progress:0,reason:'NEEDS 150 FE/T'},
+ // Three output tanks: one partially filled hydrogen tank and two full oxygen
+ // tanks. Oxygen cannot spill into the remaining space in the hydrogen tank.
+ blocked:{status:'BLOCKED',energy:48000,water:3000,hydrogen:1320,oxygen:8000,progress:0,reason:'OXYGEN OUTPUT FULL'}
+};
+let state = 'running';
+let regions = [];
+let labels = [];
+let scale = 3;
+function rect(x,y,w,h,color) { ctx.fillStyle=color; ctx.fillRect(x,y,w,h); }
+function text(value,x,y,color=palette.text,shadow=true) {
+  value=String(value).toUpperCase();
+  labels.push({text:value,x,y,w:Math.max(0,value.length*6-1),h:7});
+  for (let i=0;i<value.length;i++) {
+    const glyph=alphabet[value[i]];
+    if (!glyph) throw new Error('Unimplemented bitmap character: '+value[i]);
+    for(let r=0;r<7;r++) for(let c=0;c<5;c++) if(glyph[r][c]==='1') {
+      if(shadow) rect(x+i*6+c+1,y+r+1,1,1,palette.edge);
+      rect(x+i*6+c,y+r,1,1,color);
+    }
+  }
+}
+function center(value,x,y,color=palette.text) { text(value,x-(String(value).length*6-1)/2|0,y,color); }
+function panel(x,y,w,h) {
+  rect(x,y,w,h,palette.edge); rect(x+1,y+1,w-2,h-2,palette.light);
+  rect(x+1,y+2,w-2,h-3,palette.inner); rect(x+2,y+h-2,w-3,1,palette.shadow);
+}
+function region(id,x,y,w,h,tip) { regions.push({id,x,y,w,h,tip}); }
+function slot(id,x,y,tip) {
+  rect(x,y,18,18,palette.edge); rect(x+1,y+1,16,16,'#273137');
+  rect(x+1,y+1,16,1,'#172025'); rect(x+1,y+1,1,16,'#172025');
+  rect(x+2,y+16,15,1,'#738087'); rect(x+16,y+2,1,14,'#738087');
+  region(id,x,y,18,18,tip);
+}
+function tank(id,x,value,color,label,count=1) {
+  center(label,x+12,35,palette.dim);
+  rect(x,48,24,47,palette.edge); rect(x+1,49,22,45,palette.light);
+  rect(x+2,50,20,43,palette.well);
+  const capacity=count*4000;
+  const height=Math.round(41*value/capacity);
+  if(height) {
+    rect(x+3,92-height,18,height,color);
+    rect(x+4,92-height,16,1,'#d3e0e3');
+    // Sparse sharp pixels, not gradient glass or a fake transparency grid.
+    if(height>9) {rect(x+6,88-height,1,1,palette.well);rect(x+14,86-height,1,2,palette.well);}
+  }
+  for(let y=54;y<91;y+=9) rect(x+20,y,2,1,palette.edge);
+  if(count>1)text('X'+count,x+25,85,palette.dim);
+  center(value+' MB',x+12,101,color);
+  region(id,x,48,24,47,label+'\n'+value+' / '+capacity+' mB - simulated\n'+count+' occupied '+(count===1?'tank':'tanks')+' shown; empty reserve tanks omitted.\nThis is not total machine storage capacity.\nReal implementation needs per-tank server data.');
+}
+function draw() {
+  const data=scenarios[state]; regions=[]; labels=[];
+  rect(0,0,256,278,palette.edge); rect(1,1,254,276,palette.frame);
+  rect(3,3,250,272,palette.panel); rect(4,274,249,1,palette.shadow);
+  rect(6,6,244,18,'#303a40'); text('WATER ELECTROLYZER',11,11);
+  const good=state==='running'; rect(192,11,4,4,good?'#8eb99a':palette.warning);
+  text(data.status,201-(data.status.length>7?6:0),11,good?'#a8c8b0':palette.warning);
+  rect(7,26,242,1,palette.edge); rect(8,27,240,1,palette.light);
+  panel(7,30,242,83);
+  text('FE',12,35,palette.dim);
+  rect(14,48,10,47,palette.edge); rect(15,49,8,45,palette.well);
+  const energyHeight=Math.round(43*data.energy/60000);
+  rect(16,93-energyHeight,6,energyHeight,palette.energy);
+  region('energy',14,48,10,47,'ENERGY\n'+data.energy+' / 60000 FE - simulated\nRecipe demand: 150 FE/t.');
+  tank('water',43,data.water,palette.water,'WATER');
+  tank('hydrogen',145,data.hydrogen,palette.hydrogen,'HYDROGEN');
+  tank('oxygen',207,data.oxygen,palette.oxygen,'OXYGEN',state==='blocked'?2:1);
+  center(data.progress+'%',106,51,good?palette.text:palette.dim);
+  // A single processing arrow; no invented power or valve buttons.
+  rect(80,67,42,8,palette.edge); rect(122,64,3,14,palette.edge);
+  rect(125,67,3,8,palette.edge);rect(128,70,3,2,palette.edge);
+  rect(82,69,Math.round(39*data.progress/100),4,palette.energy);
+  region('progress',80,64,51,14,'PROGRESS\n'+data.progress+'% - simulated\n200 ticks per operation.\nThis is not a live machine status.');
+  center('200 T',106,85,palette.dim);
+  text('500 WATER > 330 H2 + 165 O2',12,119,palette.dim);
+  text('150 FE/T',12,130,palette.energy);
+  text(data.reason,113,130,good?'#acc2b2':palette.warning);
+  rect(8,143,240,1,palette.shadow);
+  text('IN',12,148,palette.dim); text('ITEM BUFFER',95,148,palette.dim);text('OUT',226,148,palette.dim);
+  for(let i=0;i<3;i++) {
+    slot('machine-input-'+i,12+i*18,159,'SHARED INPUT BUFFER '+(i+1)+'\nNot used by the current water electrolysis recipe.\nEmpty preview slot; no new ingredient requirement.');
+    slot('machine-output-'+i,190+i*18,159,'SHARED OUTPUT BUFFER '+(i+1)+'\nNot used by the current water electrolysis recipe.\nNo automatic canister outputs are implied.');
+  }
+  center('NO ITEMS',128,164,palette.dim);
+  rect(8,182,240,1,palette.edge); rect(8,183,240,1,palette.light);
+  text('INVENTORY',47,188,palette.text);
+  for(let row=0;row<3;row++) for(let col=0;col<9;col++)
+    slot('inventory-'+(row*9+col),47+col*18,200+row*18,'PLAYER INVENTORY '+(row*9+col+1)+'\nLayout preview only; no item interaction.');
+  for(let col=0;col<9;col++) slot('hotbar-'+col,47+col*18,256,'HOTBAR '+(col+1)+'\nLayout preview only; no item interaction.');
+  canvas.style.width=(256*scale)+'px';canvas.style.height=(278*scale)+'px';
+  canvas.dataset.state=state;
+}
+function setState(next) {
+  if(!Object.hasOwn(scenarios,next))throw new Error('Unknown scenario');
+  state=next;
+  document.querySelectorAll('button[data-state]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.state===state)));
+  tooltip.style.display='none';draw();
+}
+document.querySelectorAll('button[data-state]').forEach(b=>b.addEventListener('click',()=>setState(b.dataset.state)));
+document.querySelector('#scale').addEventListener('change',e=>{scale=Number(e.target.value);draw();});
+canvas.addEventListener('mousemove',event=>{
+  const box=canvas.getBoundingClientRect();
+  const x=(event.clientX-box.left)*256/box.width,y=(event.clientY-box.top)*278/box.height;
+  const hit=regions.find(r=>x>=r.x&&x<r.x+r.w&&y>=r.y&&y<r.y+r.h);
+  if(!hit){tooltip.style.display='none';return;}
+  tooltip.textContent=hit.tip;tooltip.style.display='block';
+  tooltip.style.left=Math.min(event.clientX+16,window.innerWidth-350)+'px';
+  tooltip.style.top=Math.max(8,Math.min(event.clientY+16,window.innerHeight-tooltip.offsetHeight-10))+'px';
+});
+canvas.addEventListener('mouseleave',()=>{tooltip.style.display='none';});
+// Read-only geometry/data interface for local preview checks, not game APIs.
+window.guiStudy={setState,get state(){return state;},get regions(){return structuredClone(regions);},
+  get labels(){return structuredClone(labels);},get data(){return structuredClone(scenarios[state]);}};
+draw();
+</script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+# Original palette, native diffuse lighting only.
+newmtl graphite
+Ka 0 0 0
+Kd 0.203922 0.270588 0.321569
+map_Kd ultratech:block/creative_power/shell
+
+newmtl steel
+Ka 0 0 0
+Kd 0.423529 0.513725 0.576471
+map_Kd ultratech:block/creative_power/shell
+
+newmtl titanium
+Ka 0 0 0
+Kd 0.643137 0.713725 0.752941
+map_Kd ultratech:block/creative_power/shell
+
+newmtl ceramic
+Ka 0 0 0
+Kd 0.745098 0.776471 0.733333
+map_Kd ultratech:block/creative_power/shell
+
+newmtl amber
+Ka 0 0 0
+Kd 0.737255 0.537255 0.282353
+map_Kd ultratech:block/creative_power/shell
+
+newmtl signal
+Ka 0 0 0
+Kd 0.415686 0.733333 0.803922
+map_Kd ultratech:block/creative_power/shell
+
+newmtl contact
+Ka 0 0 0
+Kd 1.000000 1.000000 1.000000
+map_Kd ultratech:block/creative_power/socket
+
+newmtl core
+Ka 0 0 0
+Kd 1.000000 1.000000 1.000000
+map_Kd ultratech:block/creative_power/core
+

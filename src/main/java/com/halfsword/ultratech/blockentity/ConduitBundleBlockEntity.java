@@ -1,14 +1,20 @@
 package com.halfsword.ultratech.blockentity;
 
 import com.halfsword.ultratech.block.ConnectedPipeBlock;
+import com.halfsword.ultratech.block.ConduitBundleBlock;
 import com.halfsword.ultratech.api.strain.CapabilityStrainEnergy;
 import com.halfsword.ultratech.api.strain.IStrainEnergyStorage;
 import com.halfsword.ultratech.content.ConduitKind;
 import com.halfsword.ultratech.content.ConduitTier;
 import com.halfsword.ultratech.registry.ModBlockEntities;
+import com.halfsword.ultratech.registry.ModItems;
+import com.halfsword.ultratech.util.ConduitLinkRules;
+import com.halfsword.ultratech.util.ConduitVisualState;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.nbt.CompoundTag;
+import net.minecraft.network.Connection;
+import net.minecraft.network.protocol.game.ClientboundBlockEntityDataPacket;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.entity.BlockEntity;
@@ -18,6 +24,7 @@ import net.minecraftforge.energy.IEnergyStorage;
 import net.minecraftforge.fluids.FluidStack;
 import net.minecraftforge.fluids.capability.IFluidHandler;
 import net.minecraftforge.items.IItemHandler;
+import net.minecraftforge.client.model.data.ModelData;
 
 import java.util.ArrayDeque;
 import java.util.ArrayList;
@@ -42,6 +49,8 @@ public class ConduitBundleBlockEntity extends BlockEntity implements SideModeBlo
     private final int[] itemRemainders = new int[ConduitKind.values().length];
     private final int[] lastTransfer = new int[ConduitKind.values().length];
     private int lastRedstoneSignal;
+    private volatile ConduitVisualState visualState = ConduitVisualState.EMPTY;
+    private volatile ModelData modelData = ModelData.builder().with(ConduitVisualState.PROPERTY, visualState).build();
 
     public ConduitBundleBlockEntity(BlockPos pos, BlockState state) {
         super(ModBlockEntities.CONDUIT_BUNDLE.get(), pos, state);
@@ -84,6 +93,12 @@ public class ConduitBundleBlockEntity extends BlockEntity implements SideModeBlo
         return conduitTiers[kind.ordinal()] >= 0;
     }
 
+    /** Shared symmetric edge rule for an adjacent bundle, used by models and traversal. */
+    public boolean canLinkTo(ConduitKind kind, Direction direction, ConduitBundleBlockEntity neighbor) {
+        return ConduitLinkRules.canLink(hasConduit(kind), getSideMode(direction),
+                neighbor.hasConduit(kind), neighbor.getSideMode(direction.getOpposite()));
+    }
+
     public int conduitCount() {
         int count = 0;
         for (int tier : conduitTiers) {
@@ -99,16 +114,26 @@ public class ConduitBundleBlockEntity extends BlockEntity implements SideModeBlo
     }
 
     public boolean addConduit(ConduitKind kind, ConduitTier tier) {
-        if (!canAddConduit(kind)) {
+        int tierIndex = ConduitTier.TIERS.indexOf(tier);
+        if (tierIndex < 0 || !kind.isAvailableFor(tier) || !canAddConduit(kind)
+                || tierIndex <= conduitTiers[kind.ordinal()]) {
             return false;
         }
-        int tierIndex = Math.max(0, ConduitTier.TIERS.indexOf(tier));
-        boolean changed = conduitTiers[kind.ordinal()] != tierIndex;
         conduitTiers[kind.ordinal()] = tierIndex;
-        if (changed) {
-            setChangedAndSync();
-        }
+        setChangedAndSync();
         return true;
+    }
+
+    /** Plain recovery items only; never copy shared modes, counters or timing. */
+    public List<ItemStack> installedConduitDrops() {
+        List<ItemStack> drops = new ArrayList<>();
+        for (ConduitKind kind : ConduitKind.values()) {
+            ConduitTier tier = tierFor(kind);
+            if (tier != null && kind.isAvailableFor(tier)) {
+                drops.add(new ItemStack(ModItems.CONDUIT_ITEMS.get(tier.id()).get(kind.id()).get()));
+            }
+        }
+        return drops;
     }
 
     public ConduitTier tierFor(ConduitKind kind) {
@@ -134,8 +159,102 @@ public class ConduitBundleBlockEntity extends BlockEntity implements SideModeBlo
 
     @Override
     public void setSideMode(Direction direction, int mode) {
-        sideModes[direction.ordinal()] = SideModeBlockEntity.clampMode(mode);
+        int next = SideModeBlockEntity.clampMode(mode);
+        if (sideModes[direction.ordinal()] == next) return;
+        sideModes[direction.ordinal()] = next;
         setChangedAndSync();
+    }
+
+    public ConduitVisualState visualState() { return visualState; }
+
+    @Override
+    public void onLoad() {
+        super.onLoad();
+        if (level != null && level.isClientSide) requestModelDataUpdate();
+        else refreshVisualState();
+    }
+
+    private ConduitVisualState captureVisualState() {
+        int[] links = new int[conduitTiers.length];
+        int[] endpoints = new int[conduitTiers.length];
+        int gasOffsetFaces = 0, gasMachineFaces = 0;
+        int fluidOffsetFaces = 0, fluidMachineFaces = 0;
+        int electricMachineFaces = 0;
+        if (level != null && !level.isClientSide && getBlockState().getBlock() instanceof ConduitBundleBlock block) {
+            for (ConduitKind kind : ConduitKind.values()) {
+                if (!hasConduit(kind)) continue;
+                for (Direction face : Direction.values()) {
+                    // A visual snapshot never requests an unloaded neighbor chunk.
+                    if (!level.hasChunkAt(worldPosition.relative(face))) continue;
+                    int type = block.connectionType(level, worldPosition, face, kind);
+                    if (type != 0) links[kind.ordinal()] |= ConduitVisualState.bit(face);
+                    if (type >= 2) endpoints[kind.ordinal()] |= ConduitVisualState.bit(face);
+                    if(kind==ConduitKind.ELECTRIC && type==2
+                            && !(level.getBlockEntity(worldPosition.relative(face)) instanceof ConduitBundleBlockEntity))
+                        electricMachineFaces |= ConduitVisualState.bit(face);
+                    if ((kind == ConduitKind.GAS || kind == ConduitKind.FLUID) && type != 0) {
+                        BlockEntity neighbor = level.getBlockEntity(worldPosition.relative(face));
+                        if (neighbor instanceof ConduitBundleBlockEntity other) {
+                            if (other.conduitCount() > 1) {
+                                if(kind==ConduitKind.GAS)gasOffsetFaces |= ConduitVisualState.bit(face);
+                                else fluidOffsetFaces |= ConduitVisualState.bit(face);
+                            }
+                        } else if (type == 2) {
+                            if(kind==ConduitKind.GAS)gasMachineFaces |= ConduitVisualState.bit(face);
+                            else fluidMachineFaces |= ConduitVisualState.bit(face);
+                        }
+                    }
+                }
+            }
+        }
+        return new ConduitVisualState(conduitTiers, sideModes, links, endpoints, gasOffsetFaces, gasMachineFaces,
+                fluidOffsetFaces,fluidMachineFaces,electricMachineFaces);
+    }
+
+    public boolean refreshVisualState() {
+        if (level != null && level.isClientSide) return false;
+        ConduitVisualState next = captureVisualState();
+        if (next.equals(visualState)) return false;
+        applyVisualState(next);
+        if (level != null) level.sendBlockUpdated(worldPosition, getBlockState(), getBlockState(), 3);
+        return true;
+    }
+
+    private void applyVisualState(ConduitVisualState next) {
+        if (next.equals(visualState)) return;
+        visualState = next;
+        modelData = ModelData.builder().with(ConduitVisualState.PROPERTY, next).build();
+        if (level != null && level.isClientSide) {
+            requestModelDataUpdate();
+            level.sendBlockUpdated(worldPosition, getBlockState(), getBlockState(), 3);
+        }
+    }
+
+    @Override
+    public ModelData getModelData() { return modelData; }
+
+    @Override
+    public CompoundTag getUpdateTag() {
+        return (level != null && !level.isClientSide ? captureVisualState() : visualState).write();
+    }
+
+    @Override
+    public ClientboundBlockEntityDataPacket getUpdatePacket() { return ClientboundBlockEntityDataPacket.create(this); }
+
+    @Override
+    public void handleUpdateTag(CompoundTag tag) {
+        ConduitVisualState next = ConduitVisualState.read(tag);
+        CompoundTag clean = next.write();
+        int[] tiers = clean.getIntArray("conduit_tiers");
+        int[] modes = clean.getIntArray("side_modes");
+        System.arraycopy(tiers, 0, conduitTiers, 0, conduitTiers.length);
+        System.arraycopy(modes, 0, sideModes, 0, sideModes.length);
+        applyVisualState(next);
+    }
+
+    @Override
+    public void onDataPacket(Connection connection, ClientboundBlockEntityDataPacket packet) {
+        if (packet.getTag() != null) handleUpdateTag(packet.getTag());
     }
 
     @Override
@@ -177,6 +296,7 @@ public class ConduitBundleBlockEntity extends BlockEntity implements SideModeBlo
             }
         }
         lastRedstoneSignal = tag.getInt("last_redstone_signal");
+        applyVisualState(new ConduitVisualState(conduitTiers, sideModes, new int[conduitTiers.length], new int[conduitTiers.length]));
     }
 
     private NetworkView collectNetwork(Level level, BlockPos start, ConduitKind kind) {
@@ -194,11 +314,13 @@ public class ConduitBundleBlockEntity extends BlockEntity implements SideModeBlo
             members.put(current.immutable(), bundle);
             for (Direction direction : Direction.values()) {
                 BlockPos next = current.relative(direction);
-                if (!visited.add(next)) {
+                if (visited.contains(next)) {
                     continue;
                 }
                 BlockEntity nextEntity = level.getBlockEntity(next);
-                if (nextEntity instanceof ConduitBundleBlockEntity nextBundle && nextBundle.hasConduit(kind)) {
+                if (nextEntity instanceof ConduitBundleBlockEntity nextBundle && bundle.canLinkTo(kind, direction, nextBundle)) {
+                    // A rejected edge must not hide a valid alternate route to this node.
+                    visited.add(next);
                     queue.add(next);
                 }
             }
@@ -308,27 +430,28 @@ public class ConduitBundleBlockEntity extends BlockEntity implements SideModeBlo
         int moved = 0;
         outer:
         for (FluidEndpoint source : sources) {
-            FluidStack simulated = source.handler().drain(rate - moved, IFluidHandler.FluidAction.SIMULATE);
-            if (simulated.isEmpty()) {
-                continue;
-            }
-            for (FluidEndpoint target : targets) {
-                if (source.handler() == target.handler()) {
-                    continue;
-                }
-                int accepted = target.handler().fill(simulated, IFluidHandler.FluidAction.SIMULATE);
-                if (accepted <= 0) {
-                    continue;
-                }
-                FluidStack drained = source.handler().drain(Math.min(accepted, rate - moved), IFluidHandler.FluidAction.EXECUTE);
-                int filled = target.handler().fill(drained, IFluidHandler.FluidAction.EXECUTE);
-                moved += filled;
-                if (moved >= rate) {
-                    break outer;
-                }
-                simulated = source.handler().drain(rate - moved, IFluidHandler.FluidAction.SIMULATE);
-                if (simulated.isEmpty()) {
-                    break;
+            // A full destination for tank 0 must not starve another fluid in
+            // tank 1. Request each candidate by exact fluid AND tags, bounded
+            // by the same single network-wide rate budget as before.
+            for (int tank = 0; tank < source.handler().getTanks(); tank++) {
+                FluidStack candidate = source.handler().getFluidInTank(tank).copy();
+                if (candidate.isEmpty()) continue;
+                FluidStack simulated = source.handler().drain(new FluidStack(candidate, rate - moved),
+                        IFluidHandler.FluidAction.SIMULATE);
+                if (simulated.isEmpty()) continue;
+                for (FluidEndpoint target : targets) {
+                    if (source.handler() == target.handler()) continue;
+                    int accepted = target.handler().fill(simulated, IFluidHandler.FluidAction.SIMULATE);
+                    if (accepted <= 0) continue;
+                    FluidStack drained = source.handler().drain(
+                            new FluidStack(candidate, Math.min(accepted, rate - moved)),
+                            IFluidHandler.FluidAction.EXECUTE);
+                    int filled = target.handler().fill(drained, IFluidHandler.FluidAction.EXECUTE);
+                    moved += filled;
+                    if (moved >= rate) break outer;
+                    simulated = source.handler().drain(new FluidStack(candidate, rate - moved),
+                            IFluidHandler.FluidAction.SIMULATE);
+                    if (simulated.isEmpty()) break;
                 }
             }
         }
@@ -473,6 +596,8 @@ public class ConduitBundleBlockEntity extends BlockEntity implements SideModeBlo
     }
 
     private boolean isConduitMember(Level level, BlockPos pipePos, Direction direction, ConduitKind kind) {
+        // Classification is not link openness: closed same-kind neighbors must not
+        // become external endpoints, especially external redstone signal sources.
         return level.getBlockEntity(pipePos.relative(direction)) instanceof ConduitBundleBlockEntity bundle && bundle.hasConduit(kind);
     }
 
@@ -491,7 +616,7 @@ public class ConduitBundleBlockEntity extends BlockEntity implements SideModeBlo
                 pipe.refreshConnections(level, worldPosition);
                 ConnectedPipeBlock.refreshAdjacentPipes(level, worldPosition);
             }
-            level.sendBlockUpdated(worldPosition, getBlockState(), getBlockState(), 3);
+            refreshVisualState();
         }
     }
 

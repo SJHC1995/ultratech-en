@@ -327,6 +327,17 @@ public class WirelessPowerBlockEntity extends BlockEntity implements MenuProvide
         setChanged();
     }
 
+    public void adjustTargetRequestFe(long deltaFe) {
+        // Clamp the delta before addition: the stored target is already bounded.
+        long boundedDelta = Math.max(-MAX_REQUEST_FE, Math.min(MAX_REQUEST_FE, deltaFe));
+        setTargetRequestFe(targetRequestFe + boundedDelta);
+    }
+
+    public boolean canConfigure(Player player) {
+        return player instanceof ServerPlayer && (player.hasPermissions(2)
+                || owner != null && owner.equals(player.getUUID()));
+    }
+
     public long targetRequestFe() {
         return targetRequestFe;
     }
@@ -382,12 +393,17 @@ public class WirelessPowerBlockEntity extends BlockEntity implements MenuProvide
         }
     }
 
-    public void bindCard(ItemStack stack) {
+    public boolean bindCard(Player player, ItemStack stack) {
+        if (!canConfigure(player) || component != WirelessPowerComponent.HUB) {
+            return false;
+        }
         UUID uuid = IdentityCardItem.ownerUuid(stack);
         if (uuid != null) {
             boundPlayers.put(uuid, IdentityCardItem.ownerName(stack));
             setChanged();
+            return true;
         }
+        return false;
     }
 
     public boolean hasCard() {
@@ -428,10 +444,7 @@ public class WirelessPowerBlockEntity extends BlockEntity implements MenuProvide
     @Nullable
     @Override
     public AbstractContainerMenu createMenu(int containerId, Inventory playerInventory, Player player) {
-        if (player instanceof ServerPlayer serverPlayer) {
-            setOwner(serverPlayer);
-        }
-        return new WirelessPowerMenu(containerId, playerInventory, this);
+        return canConfigure(player) ? new WirelessPowerMenu(containerId, playerInventory, this) : null;
     }
 
     @Override

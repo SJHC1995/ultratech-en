@@ -79,10 +79,15 @@ public class WirelessPowerBlock extends BaseEntityBlock implements EntityBlock {
     public InteractionResult use(BlockState state, Level level, BlockPos pos, Player player, InteractionHand hand, BlockHitResult hit) {
         BlockEntity be = level.getBlockEntity(pos);
         if (!(be instanceof WirelessPowerBlockEntity wireless)) return InteractionResult.PASS;
+        if (!level.isClientSide && !wireless.canConfigure(player)) {
+            player.displayClientMessage(net.minecraft.network.chat.Component.translatable(
+                    "container.isLocked", wireless.getDisplayName()), true);
+            return InteractionResult.FAIL;
+        }
         ItemStack held = player.getItemInHand(hand);
         if (!level.isClientSide && held.getItem() instanceof IdentityCardItem && component == WirelessPowerComponent.HUB) {
             if (IdentityCardItem.isBound(held)) {
-                wireless.bindCard(held);
+                if (!wireless.bindCard(player, held)) return InteractionResult.FAIL;
                 player.displayClientMessage(net.minecraft.network.chat.Component.translatable("message.ultratech.wireless_hub.bound"), true);
                 return InteractionResult.CONSUME;
             }

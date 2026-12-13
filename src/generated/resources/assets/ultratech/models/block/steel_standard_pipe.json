@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/block",
+  "loader": "ultratech:steel_standard_pipe",
+  "textures": {
+    "metal": "ultratech:block/conduit/metal",
+    "particle": "ultratech:block/conduit/metal"
+  }
+}

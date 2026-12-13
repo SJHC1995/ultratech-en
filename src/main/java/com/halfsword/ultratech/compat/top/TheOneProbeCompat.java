@@ -5,6 +5,7 @@ import com.halfsword.ultratech.block.WaterWheelBlock;
 import com.halfsword.ultratech.block.WaterWheelPlaceholderBlock;
 import com.halfsword.ultratech.blockentity.BasicCrusherBlockEntity;
 import com.halfsword.ultratech.blockentity.CreativeEnergyCoreBlockEntity;
+import com.halfsword.ultratech.blockentity.ConduitBundleBlockEntity;
 import com.halfsword.ultratech.blockentity.WaterWheelBlockEntity;
 import com.halfsword.ultratech.registry.ModBlocks;
 import mcjty.theoneprobe.api.IBlockDisplayOverride;
@@ -71,12 +72,34 @@ public class TheOneProbeCompat {
                 BlockPos masterPos = WaterWheelBlock.masterFromPart(data.getPos(), blockState);
                 blockEntity = level.getBlockEntity(masterPos);
             }
-            if (blockEntity instanceof BasicCrusherBlockEntity crusher) {
+            if (blockEntity instanceof ConduitBundleBlockEntity bundle) {
+                addConduitInfo(mode, probeInfo, bundle);
+            } else if (blockEntity instanceof BasicCrusherBlockEntity crusher) {
                 addCrusherInfo(probeInfo, crusher);
             } else if (blockEntity instanceof CreativeEnergyCoreBlockEntity core) {
                 addCreativeEnergyCoreInfo(probeInfo, core);
             } else if (blockEntity instanceof WaterWheelBlockEntity wheel) {
                 addWaterWheelInfo(probeInfo, wheel);
+            }
+        }
+
+        private void addConduitInfo(ProbeMode mode, IProbeInfo info, ConduitBundleBlockEntity bundle) {
+            // Read the server-owned installed catalog; never trust picked-stack NBT.
+            // Recovery stacks are plain count-one catalog items and are not consumed.
+            java.util.List<ItemStack> installed = bundle.installedConduitDrops();
+            if (installed.isEmpty()) return;
+            if (installed.size() == 1) {
+                ItemStack stack = installed.get(0);
+                info.horizontal().item(stack).text(stack.getHoverName());
+                return;
+            }
+            info.text(Component.translatable("top.ultratech.conduit_bundle.installed",
+                    installed.size(), ConduitBundleBlockEntity.MAX_CONDUIT_KINDS));
+            if (mode == ProbeMode.EXTENDED || mode == ProbeMode.DEBUG) {
+                for (ItemStack stack : installed) info.horizontal().item(stack).text(stack.getHoverName());
+            } else {
+                IProbeInfo row = info.horizontal();
+                for (ItemStack stack : installed) row.item(stack);
             }
         }
 

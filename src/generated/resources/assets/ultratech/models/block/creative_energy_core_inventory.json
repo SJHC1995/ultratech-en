@@ -1,0 +1,21 @@
+{
+  "parent": "minecraft:block/block",
+  "ambientocclusion": false,
+  "automatic_culling": false,
+  "emissive_ambient": false,
+  "flip_v": false,
+  "loader": "forge:obj",
+  "model": "ultratech:models/block/creative_power_shell_inventory.obj",
+  "render_type": "minecraft:solid",
+  "shade_quads": true,
+  "textures": {
+    "bolt": "ultratech:block/creative_power/bolt",
+    "core": "ultratech:block/creative_power/core",
+    "panel": "ultratech:block/creative_power/panel",
+    "particle": "ultratech:block/creative_power/panel",
+    "rail": "ultratech:block/creative_power/rail",
+    "shell": "ultratech:block/creative_power/shell",
+    "shoulder": "ultratech:block/creative_power/shoulder",
+    "socket": "ultratech:block/creative_power/socket"
+  }
+}

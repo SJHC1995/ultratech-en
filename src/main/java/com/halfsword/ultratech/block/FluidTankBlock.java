@@ -5,6 +5,7 @@ import com.halfsword.ultratech.blockentity.SideModeBlockEntity;
 import com.halfsword.ultratech.content.FluidTankTier;
 import com.halfsword.ultratech.item.WrenchItem;
 import com.halfsword.ultratech.registry.ModBlockEntities;
+import com.halfsword.ultratech.util.FluidTankGeometry;
 import com.halfsword.ultratech.util.FluidContainerTransferHelper;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
@@ -32,7 +33,6 @@ import org.jetbrains.annotations.Nullable;
 @SuppressWarnings({"deprecation", "removal"})
 
 public class FluidTankBlock extends BaseEntityBlock implements EntityBlock {
-    private static final VoxelShape SHAPE = box(2.0D, 0.0D, 2.0D, 14.0D, 16.0D, 14.0D);
     private final FluidTankTier tier;
 
     public FluidTankBlock(Properties properties, FluidTankTier tier) {
@@ -45,13 +45,24 @@ public class FluidTankBlock extends BaseEntityBlock implements EntityBlock {
     }
 
     @Override
+    public boolean skipRendering(BlockState state, BlockState adjacent, net.minecraft.core.Direction side) {
+        // Only the two rim extensions have cullface metadata. The structural
+        // shell, port and gauge must stay visible even against another tank.
+        if (FluidTankGeometry.forTier(tier.id()) == FluidTankGeometry.ADVANCED
+                && side.getAxis().isHorizontal()) {
+            return !adjacent.isAir() && !(adjacent.getBlock() instanceof HydraulicPipeBlock);
+        }
+        return super.skipRendering(state, adjacent, side);
+    }
+
+    @Override
     public RenderShape getRenderShape(BlockState state) {
         return RenderShape.MODEL;
     }
 
     @Override
     public VoxelShape getShape(BlockState state, net.minecraft.world.level.BlockGetter level, BlockPos pos, CollisionContext context) {
-        return SHAPE;
+        return FluidTankGeometry.forTier(tier.id()).shape();
     }
 
     @Nullable

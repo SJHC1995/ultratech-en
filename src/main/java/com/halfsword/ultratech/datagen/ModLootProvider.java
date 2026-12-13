@@ -3,6 +3,7 @@ package com.halfsword.ultratech.datagen;
 import com.google.gson.JsonArray;
 import com.google.gson.JsonObject;
 import com.halfsword.ultratech.UltraTech;
+import com.halfsword.ultratech.block.ConduitBundleBlock;
 import com.halfsword.ultratech.content.NativeMetal;
 import com.halfsword.ultratech.content.OreHost;
 import com.halfsword.ultratech.content.PlanetaryResource;
@@ -107,7 +108,7 @@ public class ModLootProvider implements DataProvider {
         for (FluidTankTier tier : FluidTankTier.TIERS) {
             dropSelf(futures, output, ModBlocks.FLUID_TANK_BLOCKS.get(tier.id()).get());
         }
-        dropSelf(futures, output, ModBlocks.CONDUIT_BUNDLE.get());
+        conduitBundleLoot(futures, output);
         for (StorageBoxTier tier : StorageBoxTier.TIERS) {
             dropSelf(futures, output, ModBlocks.STORAGE_BOX_BLOCKS.get(tier.id()).get());
         }
@@ -371,6 +372,15 @@ public class ModLootProvider implements DataProvider {
         }
         table.add("pools", pools);
         save(futures, output, crop, table);
+    }
+
+    private void conduitBundleLoot(List<CompletableFuture<?>> futures, CachedOutput output) {
+        JsonObject table = singlePool(itemName(ModBlocks.CONDUIT_BUNDLE.get()));
+        JsonObject entry = table.getAsJsonArray("pools").get(0).getAsJsonObject()
+                .getAsJsonArray("entries").get(0).getAsJsonObject();
+        entry.addProperty("type", "minecraft:dynamic");
+        entry.addProperty("name", ConduitBundleBlock.INSTALLED_CONDUITS.toString());
+        save(futures, output, ModBlocks.CONDUIT_BUNDLE.get(), table);
     }
 
     private JsonObject singlePool(String itemName) {

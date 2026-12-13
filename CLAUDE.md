@@ -57,12 +57,14 @@ current Windows user profile or embed local credentials in distributable files.
 - `src/generated/resources/`: generated assets and data; fix their producer first.
 - `docs/`: static blog, plans, historical research, and development records.
 - `scripts/`: audits, content exporters, texture processing, and packaging tools.
-- `AiImageAudit/`: independent Forge client audit mod.
-- `tools/image_studio/`: UltraTexture Studio, its MCP bridge, strategies, and tests.
-- `tools/deepseek_harness_client/`: separate desktop tooling; do not mix its build
-  or release lifecycle into the Minecraft mod.
+- `libs/AiImageAudit-1.1.0.jar`: pinned independent client audit companion.
+- `src/gametest/`: text fixtures for real-server inventory safety regressions.
+- `scripts/tests/`: standard-library regression tests for repository checks.
+- Companion/tool source trees (`AiImageAudit/`, `tools/image_studio/`, and the
+  desktop harness) are intentionally outside this standalone repository.
 
-This checkout uses sparse checkout / partial clone. Before treating a missing
+This snapshot is a full checkout. Other clones can use sparse checkout or a
+partial clone. Before treating a missing
 asset as an implementation defect, inspect `git sparse-checkout list` and fetch
 or materialize its path. Source resources override generated resources at the
 same runtime path; inspect the resource-copy configuration before fixing a
@@ -107,13 +109,9 @@ has been manually tested. Recheck the latest validation report and game logs.
 
 ## AiImageAudit dependency handling
 
-Build the independent project before updating the local dependency:
-
-```powershell
-Push-Location AiImageAudit
-.\gradlew.bat build --no-daemon
-Pop-Location
-```
+The independent companion's source tree is not included here. Build it in its
+own source repository before replacing the pinned local runtime dependency.
+Do not run `Push-Location AiImageAudit` assuming this checkout contains it.
 
 The root project consumes `libs/AiImageAudit-1.1.0.jar` using ForgeGradle
 `fg.deobf("local.aiimageaudit:AiImageAudit:1.1.0")`. Confirm that version against
@@ -138,6 +136,8 @@ and `runClient` jobs have previously contended for Gradle file-hash locks.
 & .\scripts\verify-research-branch-tree.ps1
 & .\scripts\verify-progression-audit.ps1
 python scripts/verify-english-text.py
+python -B -m unittest discover -s scripts/tests -v
+.\gradlew.bat runGameTestServer --no-daemon -Dultratech.textureSmokeClient=true
 ```
 
 The historical `verify-generated-zh-cn.ps1` filename is retained for command
@@ -149,9 +149,14 @@ changes need missing-prerequisite, missing-energy, interruption/resume, owner,
 dimension, and multiplayer checks. Audit UI changes need keyboard input, cancel,
 pass/fail persistence, repeated review, and creative-state restoration checks.
 
-For Studio, run its local unit-test suite with Qt's offscreen backend when no
-interactive GUI is required. Preserve AiMaMi compatibility, strategy presets,
-single-request sprite sheets, OCR gating, and image-history accounting.
+GameTests run against actual block entities in `run-gametest/`, not player saves;
+their classes are excluded from the distributable mod jar. They are not run by
+the default Gradle `test` task. CI runs them explicitly.
+
+For external Studio work, run its own suite in its own repository. Historical
+Studio test counts are not validation of this mod snapshot. Preserve AiMaMi,
+strategy presets, single-request sheets, OCR gating, and billing contracts when
+working on that separate tool.
 
 ## Texture and release boundaries
 
@@ -180,6 +185,13 @@ modpack to the author merely because the author developed community additions.
 Keep source references and uncertainty; do not invent issue numbers or quotes.
 
 ## Before handing off
+
+For an independent preview refactor, start with
+`docs/PREVIEW_REFACTOR_HANDOFF.md` and `docs/REFACTOR_PLAN_2026-12-06.md`.
+The first deliverable is a read-only review. Current local fixes and extraction
+are not on the remote until explicitly committed and pushed. Industrial
+megastructure designs and current-code client validation are not accepted by
+the server regression results alone.
 
 The English migration record is `docs/ENGLISH_MIGRATION_2026-12-06.md`. Historical
 long-form prose is marked as an automatic migration draft, not a fully reviewed

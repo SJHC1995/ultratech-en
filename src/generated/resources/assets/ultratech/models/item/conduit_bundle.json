@@ -1,3 +1,6 @@
 {
-  "parent": "ultratech:block/conduit_bundle_center"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "ultratech:item/conduit_bundle"
+  }
 }

@@ -1,10 +1,10 @@
 package com.halfsword.ultratech.network;
 
 import com.halfsword.ultratech.blockentity.WirelessPowerBlockEntity;
+import com.halfsword.ultratech.menu.WirelessPowerMenu;
 import net.minecraft.core.BlockPos;
 import net.minecraft.network.FriendlyByteBuf;
 import net.minecraft.server.level.ServerPlayer;
-import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraftforge.network.NetworkEvent;
 
 import java.util.function.Supplier;
@@ -24,21 +24,23 @@ public record ServerboundWirelessEnergyReceiverPacket(BlockPos pos, int action) 
 
     public static void handle(ServerboundWirelessEnergyReceiverPacket packet, Supplier<NetworkEvent.Context> contextSupplier) {
         NetworkEvent.Context context = contextSupplier.get();
-        context.enqueueWork(() -> {
-            ServerPlayer player = context.getSender();
-            if (player == null || !player.level().isLoaded(packet.pos) || player.blockPosition().distSqr(packet.pos) > 64.0D) {
-                return;
-            }
-            BlockEntity blockEntity = player.level().getBlockEntity(packet.pos);
-            if (blockEntity instanceof WirelessPowerBlockEntity wireless && wireless.component().isEnergyReceiver()) {
-                wireless.setOwner(player);
-                if (packet.action == CYCLE_PRIORITY) {
-                    wireless.cycleReceiverPriority();
-                } else if (packet.action == TOGGLE_STANDBY) {
-                    wireless.toggleReceiverStandby();
-                }
-            }
-        });
+        context.enqueueWork(() -> handleOnServer(context.getSender(), packet));
         context.setPacketHandled(true);
     }
+
+    /** Validates and applies a decoded request on the server thread. */
+    public static void handleOnServer(ServerPlayer player, ServerboundWirelessEnergyReceiverPacket packet) {
+        if (packet.action != CYCLE_PRIORITY && packet.action != TOGGLE_STANDBY) {
+            return;
+        }
+        WirelessPowerBlockEntity wireless = WirelessPowerMenu.configurationTarget(player, packet.pos);
+        if (wireless != null && wireless.component().isEnergyReceiver()) {
+            if (packet.action == CYCLE_PRIORITY) {
+                wireless.cycleReceiverPriority();
+            } else if (packet.action == TOGGLE_STANDBY) {
+                wireless.toggleReceiverStandby();
+            }
+        }
+    }
+
 }

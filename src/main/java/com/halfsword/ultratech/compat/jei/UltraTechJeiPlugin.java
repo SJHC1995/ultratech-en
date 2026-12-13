@@ -8,12 +8,15 @@ import com.halfsword.ultratech.recipe.IndustrialProcessRecipe;
 import com.halfsword.ultratech.recipe.SpaceComputeStationAssemblyRecipe;
 import com.halfsword.ultratech.registry.ModBlocks;
 import com.halfsword.ultratech.registry.ModRecipes;
+import com.halfsword.ultratech.screen.InstrumentedFluidTankScreen;
 import mezz.jei.api.IModPlugin;
 import mezz.jei.api.JeiPlugin;
 import mezz.jei.api.recipe.RecipeType;
 import mezz.jei.api.registration.IRecipeCatalystRegistration;
 import mezz.jei.api.registration.IRecipeCategoryRegistration;
 import mezz.jei.api.registration.IRecipeRegistration;
+import mezz.jei.api.registration.IGuiHandlerRegistration;
+import mezz.jei.api.gui.handlers.IGuiContainerHandler;
 import mezz.jei.api.runtime.IJeiRuntime;
 import net.minecraft.client.Minecraft;
 import net.minecraft.resources.ResourceLocation;
@@ -44,6 +47,16 @@ public class UltraTechJeiPlugin implements IModPlugin {
     @Override
     public ResourceLocation getPluginUid() {
         return UID;
+    }
+
+    @Override
+    public void registerGuiHandlers(IGuiHandlerRegistration registration) {
+        registration.addGuiContainerHandler(InstrumentedFluidTankScreen.class,
+                new IGuiContainerHandler<InstrumentedFluidTankScreen>() {
+                    @Override public List<net.minecraft.client.renderer.Rect2i> getGuiExtraAreas(InstrumentedFluidTankScreen screen) {
+                        return screen.sideConfigAreas();
+                    }
+                });
     }
 
     @Override

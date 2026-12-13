@@ -18,6 +18,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.Optional;
 import java.util.Set;
+import java.util.function.Predicate;
 import java.util.stream.Collectors;
 
 /**
@@ -109,8 +110,7 @@ public final class RuntimeRecipeVerifier {
                         integration.getAsJsonArray("required_mods").forEach(mod -> requiredMods.add(mod.getAsString()));
                     }
                 }
-                boolean integrationAvailable = requiredMods.stream().allMatch(mod -> ModList.get().isLoaded(mod));
-                if (!expectedRuntime && (!integrationAvailable || requiredMods.isEmpty())) {
+                if (!expectedAtRuntime(expectedRuntime, requiredMods, mod -> ModList.get().isLoaded(mod))) {
                     continue;
                 }
                 result.put(ResourceLocation.parse(entry.getKey()), new ExpectedRecipe(
@@ -121,6 +121,12 @@ public final class RuntimeRecipeVerifier {
         } catch (IOException | IllegalStateException exception) {
             return Map.of();
         }
+    }
+
+    static boolean expectedAtRuntime(boolean expectedRuntime, List<String> requiredMods, Predicate<String> modLoaded) {
+        // A default runtime expectation never overrides Forge's dependency conditions.
+        // Compatibility-only entries with no declared dependencies remain excluded.
+        return (expectedRuntime || !requiredMods.isEmpty()) && requiredMods.stream().allMatch(modLoaded);
     }
 
     public record Verification(int expectedRecipeCount, int activeUltraTechRecipeCount,

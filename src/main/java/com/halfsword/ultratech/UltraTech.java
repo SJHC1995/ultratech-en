@@ -53,6 +53,7 @@ import com.halfsword.ultratech.screen.FusionAssemblyWorkbenchScreen;
 import com.halfsword.ultratech.screen.Helium3CollectorScreen;
 import com.halfsword.ultratech.screen.InferenceComputeTerminalScreen;
 import com.halfsword.ultratech.screen.IndustrialProcessMachineScreen;
+import com.halfsword.ultratech.screen.WaterElectrolyzerScreen;
 import com.halfsword.ultratech.screen.MechanicalGearboxScreen;
 import com.halfsword.ultratech.screen.MiningRobotCollectionTerminalScreen;
 import com.halfsword.ultratech.screen.MultiblockControllerScreen;
@@ -227,7 +228,7 @@ public class UltraTech
                 MenuScreens.register(ModMenuTypes.HIGH_PRESSURE_STEAM_BOILER.get(), HighPressureSteamBoilerScreen::new);
                 MenuScreens.register(ModMenuTypes.STEAM_TURBINE.get(), SteamTurbineScreen::new);
                 MenuScreens.register(ModMenuTypes.ADVANCED_KINETIC_BUFFER.get(), AdvancedKineticBufferScreen::new);
-                MenuScreens.register(ModMenuTypes.FLUID_TANK.get(), FluidTankScreen::new);
+                MenuScreens.register(ModMenuTypes.FLUID_TANK.get(), com.halfsword.ultratech.screen.InstrumentedFluidTankScreen::create);
                 MenuScreens.register(ModMenuTypes.STORAGE_BOX.get(), StorageBoxScreen::new);
                 MenuScreens.register(ModMenuTypes.CREATIVE_INFINITE_FLUID_TANK.get(), CreativeInfiniteFluidTankScreen::new);
                 MenuScreens.register(ModMenuTypes.RESEARCH_TERMINAL.get(), ResearchTerminalScreen::new);
@@ -253,7 +254,11 @@ public class UltraTech
                 MenuScreens.register(ModMenuTypes.CERES_MINING_OUTPOST.get(), CeresMiningOutpostScreen::new);
                 MenuScreens.register(ModMenuTypes.CERES_ICE_DRILL.get(), CeresIceDrillScreen::new);
                 MenuScreens.register(ModMenuTypes.WIRELESS_POWER.get(), WirelessPowerScreen::new);
-                MenuScreens.register(ModMenuTypes.INDUSTRIAL_PROCESS_MACHINE.get(), IndustrialProcessMachineScreen::new);
+                MenuScreens.<com.halfsword.ultratech.menu.IndustrialProcessMachineMenu,
+                        net.minecraft.client.gui.screens.inventory.AbstractContainerScreen<com.halfsword.ultratech.menu.IndustrialProcessMachineMenu>>register(
+                        ModMenuTypes.INDUSTRIAL_PROCESS_MACHINE.get(), (menu, inventory, title) ->
+                        menu.isWaterElectrolyzer() ? new WaterElectrolyzerScreen(menu, inventory, title)
+                                : new IndustrialProcessMachineScreen(menu, inventory, title));
                 MenuScreens.register(ModMenuTypes.MULTIBLOCK_CONTROLLER.get(), MultiblockControllerScreen::new);
                 MenuScreens.register(ModMenuTypes.PLANT_MULTIBLOCK_CONTROLLER.get(), PlantMultiblockControllerScreen::new);
                 MenuScreens.register(ModMenuTypes.SUPERCONDUCTING_FACTORY_CONTROLLER.get(), SuperconductingFactoryControllerScreen::new);
@@ -263,6 +268,10 @@ public class UltraTech
                 BlockEntityRenderers.register(ModBlockEntities.ANIMAL_MILL.get(), AnimalMillRenderer::new);
                 BlockEntityRenderers.register(ModBlockEntities.WATER_WHEEL.get(), WaterWheelRenderer::new);
                 BlockEntityRenderers.register(ModBlockEntities.WINDMILL_TOWER.get(), WindmillTowerRenderer::new);
+                BlockEntityRenderers.register(ModBlockEntities.CREATIVE_ENERGY_CORE.get(),
+                        com.halfsword.ultratech.client.renderer.CreativeEnergyCoreRenderer::new);
+                BlockEntityRenderers.register(ModBlockEntities.FLUID_TANK.get(),
+                        com.halfsword.ultratech.client.renderer.FluidTankRenderer::new);
             });
 
         }

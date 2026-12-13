@@ -1,0 +1,13 @@
+{
+  "parent": "minecraft:block/block",
+  "loader": "ultratech:conduit_bundle",
+  "fixed_copper_item": true,
+  "textures": {
+    "particle": "ultratech:block/conduit/particle",
+    "jacket": "ultratech:block/conduit/jacket",
+    "metal": "ultratech:block/conduit/metal",
+    "contact": "ultratech:block/conduit/contact",
+    "marker": "ultratech:block/conduit/marker",
+    "copper_art": "ultratech:block/conduit/copper_art"
+  }
+}

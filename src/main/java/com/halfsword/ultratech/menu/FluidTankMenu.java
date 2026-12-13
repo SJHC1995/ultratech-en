@@ -25,11 +25,12 @@ public class FluidTankMenu extends AbstractContainerMenu {
     private final ContainerData data;
 
     public FluidTankMenu(int containerId, Inventory playerInventory, FriendlyByteBuf extraData) {
-        this(containerId, playerInventory, getBlockEntity(playerInventory, extraData), new SimpleContainerData(11));
+        this(containerId, playerInventory, getBlockEntity(playerInventory, extraData), new SimpleContainerData(FluidTankMenuData.SIZE));
     }
 
     public FluidTankMenu(int containerId, Inventory playerInventory, FluidTankBlockEntity blockEntity) {
-        this(containerId, playerInventory, blockEntity, blockEntity.getTankData());
+        this(containerId, playerInventory, blockEntity,
+                FluidTankMenuData.server(blockEntity.getTankData(), blockEntity::getFluidStack));
     }
 
     private FluidTankMenu(int containerId, Inventory playerInventory, FluidTankBlockEntity blockEntity, ContainerData data) {
@@ -113,19 +114,20 @@ public class FluidTankMenu extends AbstractContainerMenu {
                 ModBlocks.FLUID_TANK_BLOCKS.get(blockEntity.tier().id()).get());
     }
 
-    public int amount() { return data.get(0); }
-    public int capacity() { return data.get(1); }
-    public int transferRate() { return data.get(2); }
-    public int inputRate() { return data.get(3); }
-    public int outputRate() { return data.get(4); }
-    public int sideMode(int ordinal) { return data.get(5 + ordinal); }
-    public FluidStack fluidStack() { return blockEntity.getFluidStack(); }
+    public int amount() { return FluidTankMenuData.integer(data, 0); }
+    public int capacity() { return FluidTankMenuData.integer(data, 1); }
+    public int transferRate() { return FluidTankMenuData.integer(data, 2); }
+    public int inputRate() { return FluidTankMenuData.integer(data, 3); }
+    public int outputRate() { return FluidTankMenuData.integer(data, 4); }
+    public int sideMode(int ordinal) { return ordinal < 0 || ordinal >= 6 ? 0 : data.get(12 + ordinal); }
+    public FluidStack fluidStack() { return FluidTankMenuData.fluid(data); }
+    public com.halfsword.ultratech.content.FluidTankTier tier() { return blockEntity.tier(); }
 
     public int tankScaled(int height) {
-        return capacity() <= 0 ? 0 : Math.min(height, (int) ((long) amount() * height / capacity()));
+        return FluidTankMenuData.gaugePixels(amount(), capacity(), height);
     }
 
     public int rateScaled(int width, int rate) {
-        return transferRate() <= 0 ? 0 : Math.min(width, rate * width / transferRate());
+        return transferRate() <= 0 ? 0 : (int) Math.max(0, Math.min(width, (long) rate * width / transferRate()));
     }
 }

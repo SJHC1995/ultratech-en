@@ -1,57 +1,196 @@
 {
-  "multipart": [
-    {
-      "apply": {
-        "model": "ultratech:block/conduit_bundle_center"
-      }
+  "variants": {
+    "down=false,east=false,north=false,south=false,up=false,west=false": {
+      "model": "ultratech:block/conduit_bundle"
     },
-    {
-      "apply": {
-        "model": "ultratech:block/conduit_bundle_arm_north"
-      },
-      "when": {
-        "north": "true"
-      }
+    "down=false,east=false,north=false,south=false,up=false,west=true": {
+      "model": "ultratech:block/conduit_bundle"
     },
-    {
-      "apply": {
-        "model": "ultratech:block/conduit_bundle_arm_south"
-      },
-      "when": {
-        "south": "true"
-      }
+    "down=false,east=false,north=false,south=false,up=true,west=false": {
+      "model": "ultratech:block/conduit_bundle"
     },
-    {
-      "apply": {
-        "model": "ultratech:block/conduit_bundle_arm_east"
-      },
-      "when": {
-        "east": "true"
-      }
+    "down=false,east=false,north=false,south=false,up=true,west=true": {
+      "model": "ultratech:block/conduit_bundle"
     },
-    {
-      "apply": {
-        "model": "ultratech:block/conduit_bundle_arm_west"
-      },
-      "when": {
-        "west": "true"
-      }
+    "down=false,east=false,north=false,south=true,up=false,west=false": {
+      "model": "ultratech:block/conduit_bundle"
     },
-    {
-      "apply": {
-        "model": "ultratech:block/conduit_bundle_arm_up"
-      },
-      "when": {
-        "up": "true"
-      }
+    "down=false,east=false,north=false,south=true,up=false,west=true": {
+      "model": "ultratech:block/conduit_bundle"
     },
-    {
-      "apply": {
-        "model": "ultratech:block/conduit_bundle_arm_down"
-      },
-      "when": {
-        "down": "true"
-      }
+    "down=false,east=false,north=false,south=true,up=true,west=false": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=false,east=false,north=false,south=true,up=true,west=true": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=false,east=false,north=true,south=false,up=false,west=false": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=false,east=false,north=true,south=false,up=false,west=true": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=false,east=false,north=true,south=false,up=true,west=false": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=false,east=false,north=true,south=false,up=true,west=true": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=false,east=false,north=true,south=true,up=false,west=false": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=false,east=false,north=true,south=true,up=false,west=true": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=false,east=false,north=true,south=true,up=true,west=false": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=false,east=false,north=true,south=true,up=true,west=true": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=false,east=true,north=false,south=false,up=false,west=false": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=false,east=true,north=false,south=false,up=false,west=true": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=false,east=true,north=false,south=false,up=true,west=false": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=false,east=true,north=false,south=false,up=true,west=true": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=false,east=true,north=false,south=true,up=false,west=false": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=false,east=true,north=false,south=true,up=false,west=true": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=false,east=true,north=false,south=true,up=true,west=false": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=false,east=true,north=false,south=true,up=true,west=true": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=false,east=true,north=true,south=false,up=false,west=false": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=false,east=true,north=true,south=false,up=false,west=true": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=false,east=true,north=true,south=false,up=true,west=false": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=false,east=true,north=true,south=false,up=true,west=true": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=false,east=true,north=true,south=true,up=false,west=false": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=false,east=true,north=true,south=true,up=false,west=true": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=false,east=true,north=true,south=true,up=true,west=false": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=false,east=true,north=true,south=true,up=true,west=true": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=true,east=false,north=false,south=false,up=false,west=false": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=true,east=false,north=false,south=false,up=false,west=true": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=true,east=false,north=false,south=false,up=true,west=false": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=true,east=false,north=false,south=false,up=true,west=true": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=true,east=false,north=false,south=true,up=false,west=false": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=true,east=false,north=false,south=true,up=false,west=true": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=true,east=false,north=false,south=true,up=true,west=false": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=true,east=false,north=false,south=true,up=true,west=true": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=true,east=false,north=true,south=false,up=false,west=false": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=true,east=false,north=true,south=false,up=false,west=true": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=true,east=false,north=true,south=false,up=true,west=false": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=true,east=false,north=true,south=false,up=true,west=true": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=true,east=false,north=true,south=true,up=false,west=false": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=true,east=false,north=true,south=true,up=false,west=true": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=true,east=false,north=true,south=true,up=true,west=false": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=true,east=false,north=true,south=true,up=true,west=true": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=true,east=true,north=false,south=false,up=false,west=false": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=true,east=true,north=false,south=false,up=false,west=true": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=true,east=true,north=false,south=false,up=true,west=false": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=true,east=true,north=false,south=false,up=true,west=true": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=true,east=true,north=false,south=true,up=false,west=false": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=true,east=true,north=false,south=true,up=false,west=true": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=true,east=true,north=false,south=true,up=true,west=false": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=true,east=true,north=false,south=true,up=true,west=true": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=true,east=true,north=true,south=false,up=false,west=false": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=true,east=true,north=true,south=false,up=false,west=true": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=true,east=true,north=true,south=false,up=true,west=false": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=true,east=true,north=true,south=false,up=true,west=true": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=true,east=true,north=true,south=true,up=false,west=false": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=true,east=true,north=true,south=true,up=false,west=true": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=true,east=true,north=true,south=true,up=true,west=false": {
+      "model": "ultratech:block/conduit_bundle"
+    },
+    "down=true,east=true,north=true,south=true,up=true,west=true": {
+      "model": "ultratech:block/conduit_bundle"
     }
-  ]
+  }
 }

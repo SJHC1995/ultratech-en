@@ -53,11 +53,12 @@ dependencies, signed release archives, local caches, or player saves.
 | `src/generated/resources/` | DataGen outputs included in the resource set |
 | `docs/` | Static website, development records, research, plans |
 | `scripts/` | Audits, exporters, packaging, texture processing |
-| `AiImageAudit/` | Independent creative-inventory texture review mod |
-| `tools/image_studio/` | UltraTexture Studio and its local MCP service |
+| `libs/AiImageAudit-1.1.0.jar` | Pinned independent client audit companion |
+| `src/gametest/` | Text fixtures for isolated real-server regressions |
+| `scripts/tests/` | Standard-library quality-gate regressions |
 
-This checkout uses sparse checkout / partial clone. Inspect
-`git sparse-checkout list` before declaring a non-materialized resource missing.
+This standalone snapshot is a full checkout. Other clones may use sparse
+checkout; check that setting before declaring a resource missing.
 Authored resources override generated resources at the same runtime path. Fix
 the DataGen producer rather than editing generated JSON alone.
 
@@ -78,6 +79,7 @@ Useful audits:
 
 ```powershell
 python scripts/verify-english-text.py
+python -B -m unittest discover -s scripts/tests -v
 & .\scripts\verify-language-keys.ps1
 & .\scripts\verify-generated-zh-cn.ps1
 & .\scripts\verify-research-branch-tree.ps1
@@ -88,6 +90,20 @@ python scripts/verify-english-text.py
 The historical `zh_cn` audit command now verifies English alias parity. A build
 is not a manual gameplay test. Inspect the actual interaction and logs when
 changing menus, ownership, rendering, processing, or synchronization.
+
+The real-server regression suite runs in a disposable `run-gametest/` world:
+
+```powershell
+.\gradlew.bat runGameTestServer --no-daemon -x downloadAssets -Dultratech.textureSmokeClient=true
+```
+
+Its Java classes are development-only and excluded from the distributable jar.
+The headless server does not need client language, sound, or texture downloads.
+`gradlew test` alone is not evidence that those GameTests ran. The separate
+UltraTexture Studio test suite is not included in this repository.
+
+See [the current quality review](docs/QUALITY_REVIEW_2026-12-06.md) for confirmed
+defects, validation limits, and the proposed first-playtest priorities.
 
 ## Content completeness
 
@@ -103,7 +119,10 @@ trace the complete registration/resource chain first.
 
 ## Independent audit mod
 
-Build AiImageAudit independently. Its jar must pass through ForgeGradle's
+AiImageAudit source and Studio source are maintained outside this checkout;
+there is no tracked `AiImageAudit/` or `tools/image_studio/` subproject here.
+Build the companion in its own source repository when updating the pinned jar.
+Its jar must pass through ForgeGradle's
 `fg.deobf` pipeline in the UltraTech development client. Do not load the raw
 production jar through `run/mods`, or load duplicate copies. Consult `CLAUDE.md`
 and the current build files for artifact names and versions.

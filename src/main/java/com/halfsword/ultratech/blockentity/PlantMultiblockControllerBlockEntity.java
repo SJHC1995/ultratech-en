@@ -13,6 +13,7 @@ import com.halfsword.ultratech.multiblock.PlantMultiblockKind;
 import com.halfsword.ultratech.recipe.IndustrialProcessRecipe;
 import com.halfsword.ultratech.registry.ModBlockEntities;
 import com.halfsword.ultratech.registry.ModRecipes;
+import com.halfsword.ultratech.util.ItemOutputInventory;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.nbt.CompoundTag;
@@ -197,91 +198,54 @@ public class PlantMultiblockControllerBlockEntity extends BlockEntity implements
         if (level == null) {
             return Optional.empty();
         }
-        SimpleContainer container = new SimpleContainer(INPUT_COUNT);
-        for (int slot = 0; slot < INPUT_COUNT; slot++) {
-            container.setItem(slot, inventory.getStackInSlot(slot));
-        }
+        SimpleContainer container = inputContainer();
         return level.getRecipeManager().getAllRecipesFor(ModRecipes.INDUSTRIAL_PROCESS_TYPE).stream()
                 .filter(recipe -> recipe.machine().equals(kind.id()))
                 .filter(recipe -> recipe.matches(container, level))
+                .filter(recipe -> recipe.planFluidInputs(inputFluids.contents()).isPresent())
                 .findFirst();
+    }
+
+    private SimpleContainer inputContainer() {
+        SimpleContainer container = new SimpleContainer(INPUT_COUNT);
+        for (int slot = 0; slot < INPUT_COUNT; slot++) container.setItem(slot, inventory.getStackInSlot(slot));
+        return container;
     }
 
     private boolean canRun(IndustrialProcessRecipe recipe) {
         if (energy.getEnergyStored() < recipe.energyPerTick()) {
             return false;
         }
-        for (IndustrialProcessRecipe.FluidEntry entry : recipe.fluidInputs()) {
-            if (!inputFluids.contains(entry.fluid(), entry.amount())) {
-                return false;
-            }
-        }
+        if (recipe.planFluidInputs(inputFluids.contents()).isEmpty()) return false;
         return canInsertAllOutputs(recipe.itemResults()) && outputFluids.canFillAll(recipe.fluidResults());
     }
 
     private boolean canInsertAllOutputs(List<ItemStack> results) {
-        ItemStack[] simulated = new ItemStack[OUTPUT_COUNT];
-        for (int index = 0; index < OUTPUT_COUNT; index++) {
-            simulated[index] = inventory.getStackInSlot(OUTPUT_START + index).copy();
-        }
-        for (ItemStack result : results) {
-            ItemStack remainder = result.copy();
-            for (ItemStack stack : simulated) {
-                if (!stack.isEmpty() && ItemStack.isSameItemSameTags(stack, remainder)) {
-                    int moved = Math.min(remainder.getCount(), stack.getMaxStackSize() - stack.getCount());
-                    stack.grow(moved);
-                    remainder.shrink(moved);
-                }
-            }
-            for (int index = 0; index < simulated.length && !remainder.isEmpty(); index++) {
-                if (simulated[index].isEmpty()) {
-                    int moved = Math.min(remainder.getCount(), remainder.getMaxStackSize());
-                    simulated[index] = remainder.copyWithCount(moved);
-                    remainder.shrink(moved);
-                }
-            }
-            if (!remainder.isEmpty()) {
-                return false;
-            }
-        }
-        return true;
+        return ItemOutputInventory.canFit(inventory, OUTPUT_START, OUTPUT_COUNT, results);
     }
 
     private void complete(IndustrialProcessRecipe recipe) {
-        consumeInputs(recipe);
-        recipe.fluidInputs().forEach(entry -> inputFluids.drain(entry.fluid(), entry.amount(), IFluidHandler.FluidAction.EXECUTE));
-        recipe.itemResults().forEach(this::insertOutput);
-        recipe.fluidResults().forEach(entry ->
-                outputFluids.fill(new FluidStack(entry.fluid(), entry.amount()), IFluidHandler.FluidAction.EXECUTE));
-    }
-
-    private void consumeInputs(IndustrialProcessRecipe recipe) {
-        for (IndustrialProcessRecipe.CountedIngredient ingredient : recipe.countedIngredients()) {
-            int remaining = ingredient.count();
-            for (int slot = INPUT_START; slot < OUTPUT_START && remaining > 0; slot++) {
-                ItemStack stack = inventory.getStackInSlot(slot);
-                if (ingredient.ingredient().test(stack)) {
-                    int amount = Math.min(remaining, stack.getCount());
-                    stack.shrink(amount);
-                    remaining -= amount;
-                }
+        Optional<List<ItemStack>> inputs = recipe.planItemInputs(inputContainer());
+        Optional<List<FluidStack>> fluids = recipe.planFluidInputs(inputFluids.contents());
+        if (inputs.isEmpty() || fluids.isEmpty()) return;
+        ItemStackHandler stagedItems = new ItemStackHandler(SLOT_COUNT);
+        for (int slot = 0; slot < SLOT_COUNT; slot++) stagedItems.setStackInSlot(slot, inventory.getStackInSlot(slot).copy());
+        for (int slot = 0; slot < INPUT_COUNT; slot++) stagedItems.setStackInSlot(slot, inputs.get().get(slot));
+        if (!ItemOutputInventory.insertAll(stagedItems, OUTPUT_START, OUTPUT_COUNT, recipe.itemResults())) return;
+        TankArray stagedOutputs = outputFluids.copy();
+        for (IndustrialProcessRecipe.FluidEntry entry : recipe.fluidResults()) {
+            if (stagedOutputs.fill(new FluidStack(entry.fluid(), entry.amount()), IFluidHandler.FluidAction.EXECUTE)
+                    != entry.amount()) return;
+        }
+        for (int slot = 0; slot < SLOT_COUNT; slot++) {
+            ItemStack before = inventory.getStackInSlot(slot);
+            ItemStack after = stagedItems.getStackInSlot(slot);
+            if (before.getCount() != after.getCount() || !ItemStack.isSameItemSameTags(before, after)) {
+                inventory.setStackInSlot(slot, after);
             }
         }
-    }
-
-    private void insertOutput(ItemStack result) {
-        ItemStack remainder = result.copy();
-        for (int slot = OUTPUT_START; slot < SLOT_COUNT && !remainder.isEmpty(); slot++) {
-            ItemStack existing = inventory.getStackInSlot(slot);
-            if (existing.isEmpty()) {
-                inventory.setStackInSlot(slot, remainder.copy());
-                remainder = ItemStack.EMPTY;
-            } else if (ItemStack.isSameItemSameTags(existing, remainder)) {
-                int moved = Math.min(remainder.getCount(), existing.getMaxStackSize() - existing.getCount());
-                existing.grow(moved);
-                remainder.shrink(moved);
-            }
-        }
+        inputFluids.replaceContents(fluids.get());
+        outputFluids.replaceContents(stagedOutputs.contents());
     }
 
     private MultiblockValidationResult validateStructure() {
@@ -502,50 +466,25 @@ public class PlantMultiblockControllerBlockEntity extends BlockEntity implements
         }
 
         boolean canFillAll(List<IndustrialProcessRecipe.FluidEntry> entries) {
-            FluidStack[] simulated = new FluidStack[tanks.length];
-            for (int index = 0; index < tanks.length; index++) {
-                simulated[index] = tanks[index].getFluid().copy();
-            }
+            TankArray staged = copy();
             for (IndustrialProcessRecipe.FluidEntry entry : entries) {
-                int remainder = entry.amount();
-                for (int index = 0; index < simulated.length && remainder > 0; index++) {
-                    if (!simulated[index].isEmpty() && simulated[index].getFluid().isSame(entry.fluid())) {
-                        int moved = Math.min(remainder, tanks[index].getCapacity() - simulated[index].getAmount());
-                        simulated[index].grow(moved);
-                        remainder -= moved;
-                    }
-                }
-                for (int index = 0; index < simulated.length && remainder > 0; index++) {
-                    if (simulated[index].isEmpty()) {
-                        int moved = Math.min(remainder, tanks[index].getCapacity());
-                        simulated[index] = new FluidStack(entry.fluid(), moved);
-                        remainder -= moved;
-                    }
-                }
-                if (remainder > 0) {
-                    return false;
-                }
+                if (staged.fill(new FluidStack(entry.fluid(), entry.amount()), FluidAction.EXECUTE) != entry.amount()) return false;
             }
             return true;
         }
 
-        FluidStack drain(net.minecraft.world.level.material.Fluid fluid, int amount, FluidAction action) {
-            FluidStack result = FluidStack.EMPTY;
-            int remainder = amount;
-            for (FluidTank tank : tanks) {
-                if (remainder <= 0) {
-                    break;
-                }
-                FluidStack drained = tank.drain(new FluidStack(fluid, remainder), action);
-                if (!drained.isEmpty()) {
-                    if (result.isEmpty()) {
-                        result = drained.copy();
-                    } else {
-                        result.grow(drained.getAmount());
-                    }
-                    remainder -= drained.getAmount();
-                }
-            }
+        List<FluidStack> contents() {
+            return java.util.Arrays.stream(tanks).map(tank -> tank.getFluid().copy()).toList();
+        }
+
+        void replaceContents(List<FluidStack> contents) {
+            if (contents.size() != tanks.length) throw new IllegalArgumentException("Tank snapshot size changed");
+            for (int index = 0; index < tanks.length; index++) tanks[index].setFluid(contents.get(index).copy());
+        }
+
+        TankArray copy() {
+            TankArray result = new TankArray(tanks.length, tanks.length == 0 ? 0 : tanks[0].getCapacity());
+            result.replaceContents(contents());
             return result;
         }
 
@@ -604,7 +543,20 @@ public class PlantMultiblockControllerBlockEntity extends BlockEntity implements
 
         @Override
         public FluidStack drain(FluidStack resource, FluidAction action) {
-            return resource.isEmpty() ? FluidStack.EMPTY : drain(resource.getFluid(), resource.getAmount(), action);
+            if (resource.isEmpty()) return FluidStack.EMPTY;
+            int remaining = resource.getAmount();
+            FluidStack result = FluidStack.EMPTY;
+            for (FluidTank tank : tanks) {
+                if (remaining > 0 && tank.getFluid().isFluidEqual(resource)) {
+                    FluidStack drained = tank.drain(new FluidStack(resource, remaining), action);
+                    if (!drained.isEmpty()) {
+                        if (result.isEmpty()) result = drained.copy();
+                        else result.grow(drained.getAmount());
+                        remaining -= drained.getAmount();
+                    }
+                }
+            }
+            return result;
         }
 
         @Override

@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/block",
+  "loader": "ultratech:conduit_bundle",
+  "textures": {
+    "contact": "ultratech:block/conduit/contact",
+    "copper_art": "ultratech:block/conduit/copper_art",
+    "jacket": "ultratech:block/conduit/jacket",
+    "marker": "ultratech:block/conduit/marker",
+    "metal": "ultratech:block/conduit/metal",
+    "particle": "ultratech:block/conduit/particle"
+  }
+}

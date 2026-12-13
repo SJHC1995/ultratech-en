@@ -9,8 +9,8 @@
       ],
       "entries": [
         {
-          "type": "minecraft:item",
-          "name": "ultratech:conduit_bundle"
+          "type": "minecraft:dynamic",
+          "name": "ultratech:installed_conduits"
         }
       ],
       "rolls": 1.0

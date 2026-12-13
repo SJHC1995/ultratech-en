@@ -24,9 +24,11 @@ public class IndustrialProcessMachineMenu extends BaseMachineContainer {
     private final Level level;
     private final ContainerData data;
     private final boolean primitiveKiln;
+    private final ContainerData electrolyzerData;
 
     public IndustrialProcessMachineMenu(int containerId, Inventory playerInventory, FriendlyByteBuf extraData) {
-        this(containerId, playerInventory, getBlockEntity(playerInventory, extraData), new SimpleContainerData(15));
+        this(containerId, playerInventory, getBlockEntity(playerInventory, extraData),
+                new SimpleContainerData(IndustrialProcessMachineBlockEntity.DATA_COUNT));
     }
 
     public IndustrialProcessMachineMenu(int containerId, Inventory playerInventory, IndustrialProcessMachineBlockEntity blockEntity) {
@@ -40,8 +42,28 @@ public class IndustrialProcessMachineMenu extends BaseMachineContainer {
         this.level = playerInventory.player.level();
         this.data = data;
         this.primitiveKiln = "primitive_kiln".equals(blockEntity.getMachine().id());
+        this.electrolyzerData = isWaterElectrolyzer()
+                ? level.isClientSide ? new SimpleContainerData(ElectrolyzerMenuData.SIZE)
+                    : ElectrolyzerMenuData.server(blockEntity, data)
+                : null;
+        if (electrolyzerData != null) addDataSlots(electrolyzerData);
         addMachineSlots();
-        addStandardPlayerInventory(playerInventory);
+        if (isWaterElectrolyzer()) {
+            for (int row = 0; row < 3; row++) {
+                for (int column = 0; column < 9; column++) {
+                    addSlot(new Slot(playerInventory, column + row * 9 + 9,
+                            WaterElectrolyzerLayout.INVENTORY_X + column * 18,
+                            WaterElectrolyzerLayout.INVENTORY_Y + row * 18));
+                }
+            }
+            for (int column = 0; column < 9; column++) {
+                addSlot(new Slot(playerInventory, column,
+                        WaterElectrolyzerLayout.INVENTORY_X + column * 18,
+                        WaterElectrolyzerLayout.HOTBAR_Y));
+            }
+        } else {
+            addStandardPlayerInventory(playerInventory);
+        }
     }
 
     private static IndustrialProcessMachineBlockEntity getBlockEntity(Inventory playerInventory, FriendlyByteBuf extraData) {
@@ -53,6 +75,19 @@ public class IndustrialProcessMachineMenu extends BaseMachineContainer {
     }
 
     private void addMachineSlots() {
+        if (isWaterElectrolyzer()) {
+            for (int slot = 0; slot < 3; slot++) {
+                addSlot(new SlotItemHandler(blockEntity.getItemHandler(), slot,
+                        WaterElectrolyzerLayout.inputX(slot), WaterElectrolyzerLayout.BUFFER_Y));
+            }
+            for (int slot = 0; slot < 3; slot++) {
+                addSlot(new SlotItemHandler(blockEntity.getItemHandler(), slot + 3,
+                        WaterElectrolyzerLayout.outputX(slot), WaterElectrolyzerLayout.BUFFER_Y) {
+                    @Override public boolean mayPlace(ItemStack stack) { return false; }
+                });
+            }
+            return;
+        }
         if (primitiveKiln) {
             addSlot(new SlotItemHandler(blockEntity.getItemHandler(), 0, 43, 16));
             addSlot(new SlotItemHandler(blockEntity.getItemHandler(), 1, 67, 16));
@@ -111,10 +146,11 @@ public class IndustrialProcessMachineMenu extends BaseMachineContainer {
                 if (!moveItemStackTo(sourceStack, MACHINE_SLOT_COUNT, slots.size(), true)) {
                     return ItemStack.EMPTY;
                 }
-            } else if (primitiveKiln && ForgeHooks.getBurnTime(sourceStack, RecipeType.SMELTING) > 0
-                    && !moveItemStackTo(sourceStack, IndustrialProcessMachineBlockEntity.KILN_FUEL_SLOT,
-                    IndustrialProcessMachineBlockEntity.KILN_FUEL_SLOT + 1, false)) {
-                return ItemStack.EMPTY;
+            } else if (primitiveKiln && ForgeHooks.getBurnTime(sourceStack, RecipeType.SMELTING) > 0) {
+                if (!moveItemStackTo(sourceStack, IndustrialProcessMachineBlockEntity.KILN_FUEL_SLOT,
+                        IndustrialProcessMachineBlockEntity.KILN_FUEL_SLOT + 1, false)) {
+                    return ItemStack.EMPTY;
+                }
             } else if (!moveItemStackTo(sourceStack, IndustrialProcessMachineBlockEntity.INPUT_START,
                     IndustrialProcessMachineBlockEntity.INPUT_START + IndustrialProcessMachineBlockEntity.INPUT_COUNT, false)) {
                 return ItemStack.EMPTY;
@@ -136,6 +172,33 @@ public class IndustrialProcessMachineMenu extends BaseMachineContainer {
 
     public IndustrialProcessMachine machine() {
         return blockEntity.getMachine();
+    }
+
+    public boolean isWaterElectrolyzer() { return "water_electrolyzer".equals(machine().id()); }
+
+    public net.minecraftforge.fluids.FluidStack electrolyzerTank(int tank) {
+        return electrolyzerData == null ? net.minecraftforge.fluids.FluidStack.EMPTY
+                : ElectrolyzerMenuData.fluid(electrolyzerData, tank);
+    }
+
+    public int electrolyzerTankCapacity(int tank) {
+        return electrolyzerData == null ? 0 : ElectrolyzerMenuData.capacity(electrolyzerData, tank);
+    }
+
+    public int electrolyzerEnergy() {
+        return electrolyzerData == null ? energy() : ElectrolyzerMenuData.integer(electrolyzerData, 0);
+    }
+
+    public int electrolyzerEnergyCapacity() {
+        return electrolyzerData == null ? maxEnergy() : ElectrolyzerMenuData.integer(electrolyzerData, 2);
+    }
+
+    public java.util.Optional<com.halfsword.ultratech.recipe.IndustrialProcessRecipe> electrolyzerRecipe() {
+        return level.getRecipeManager().byKey(com.halfsword.ultratech.UltraTech.id(
+                        "industrial_process/electrochemistry/water_electrolysis"))
+                .filter(recipe -> recipe instanceof com.halfsword.ultratech.recipe.IndustrialProcessRecipe)
+                .map(recipe -> (com.halfsword.ultratech.recipe.IndustrialProcessRecipe) recipe)
+                .filter(recipe -> recipe.machine().equals(machine().id()));
     }
 
     public int inputFluidScaled(int width) {

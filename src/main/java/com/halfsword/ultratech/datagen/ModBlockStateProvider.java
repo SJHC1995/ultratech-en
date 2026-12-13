@@ -43,6 +43,8 @@ import com.halfsword.ultratech.content.PlanetaryResource;
 import com.halfsword.ultratech.content.StorageBoxTier;
 import com.halfsword.ultratech.content.SpiralAuxiliaryKind;
 import com.halfsword.ultratech.registry.ModBlocks;
+import com.halfsword.ultratech.util.FluidTankGeometry;
+import com.halfsword.ultratech.util.SteelPipeGeometry;
 import com.halfsword.ultratech.registry.ModFluids;
 import net.minecraft.data.PackOutput;
 import net.minecraft.core.Direction;
@@ -377,6 +379,27 @@ public class ModBlockStateProvider extends net.minecraftforge.client.model.gener
     private void fluidTankBlocks() {
         for (FluidTankTier tier : FluidTankTier.TIERS) {
             String id = tier.blockName();
+            var geometry = FluidTankGeometry.forTier(tier.id());
+            if (geometry.instrumented()) {
+                BlockModelBuilder sample=models().withExistingParent(id,mcLoc("block/block"));
+                for(String material:ModTankTextureProvider.materials(geometry)) {
+                    String path="block/tank_r1/"+material;
+                    trackGeneratedTexture(path);sample.texture(material,modLoc(path));
+                }
+                sample.texture("particle",modLoc("block/tank_r1/" + (geometry == FluidTankGeometry.ADVANCED ? "titanium" : "vessel")));
+                for(var cube:geometry.cubes()) {
+                    var element=sample.element().from((float)cube.x0(),(float)cube.y0(),(float)cube.z0())
+                            .to((float)cube.x1(),(float)cube.y1(),(float)cube.z1());
+                    for (Direction face : Direction.values()) {
+                        if (cube.overhang() && face == cube.rimSide().getOpposite()) continue;
+                        element.face(face).texture("#"+cube.material()).uvs(0,0,16,16)
+                                .cullface(cube.rimSide()).end();
+                    }
+                    element.end();
+                }
+                simpleBlockWithItem(ModBlocks.FLUID_TANK_BLOCKS.get(tier.id()).get(),sample);
+                continue;
+            }
             trackGeneratedTexture("block/" + id);
             trackGeneratedTexture("block/" + id + "_top");
             trackGeneratedTexture("block/" + id + "_bottom");
@@ -411,9 +434,40 @@ public class ModBlockStateProvider extends net.minecraftforge.client.model.gener
     private void conduitStorageBlocks() {
         trackGeneratedTexture("block/conduit_bundle_side");
         trackGeneratedTexture("block/conduit_bundle_end");
-        connectedSimplePipeBlock(ModBlocks.CONDUIT_BUNDLE.get(), "conduit_bundle", "conduit_bundle_side", "conduit_bundle_end");
-        trackGeneratedTexture("block/creative_energy_core");
-        simpleBlockWithItem(ModBlocks.CREATIVE_ENERGY_CORE.get(), models().cubeAll("creative_energy_core", modLoc("block/creative_energy_core")));
+        for (String surface : new String[]{"particle","jacket","metal","contact","marker","copper_art"}) trackGeneratedTexture("block/conduit/"+surface);
+        ModelFile bundleModel = models().withExistingParent("conduit_bundle", mcLoc("block/block"))
+                .texture("particle", modLoc("block/conduit/particle"))
+                .texture("jacket", modLoc("block/conduit/jacket"))
+                .texture("metal", modLoc("block/conduit/metal"))
+                .texture("contact", modLoc("block/conduit/contact"))
+                .texture("marker", modLoc("block/conduit/marker"))
+                .texture("copper_art", modLoc("block/conduit/copper_art"))
+                .customLoader((builder, helper) -> new net.minecraftforge.client.model.generators.CustomLoaderBuilder<net.minecraftforge.client.model.generators.BlockModelBuilder>(
+                        modLoc("conduit_bundle"), builder, helper) {}).end();
+        getVariantBuilder(ModBlocks.CONDUIT_BUNDLE.get()).forAllStates(state ->
+                new net.minecraftforge.client.model.generators.ConfiguredModel[]{new net.minecraftforge.client.model.generators.ConfiguredModel(bundleModel)});
+        // A block-entity ModelData fallback is not a readable inventory/TOP icon.
+        // Keep the empty mounting clip in the world, but give the item its own art.
+        trackGeneratedTexture("item/conduit_bundle");
+        itemModels().withExistingParent("conduit_bundle", mcLoc("item/generated"))
+                .texture("layer0", modLoc("item/conduit_bundle"));
+        BlockModelBuilder creativePower = models().getBuilder("creative_energy_core")
+                .parent(models().getExistingFile(mcLoc("block/block")));
+        for (String surface : ModCreativePowerVisualProvider.SURFACES) {
+            String texture = ModCreativePowerVisualProvider.PREFIX + surface;
+            trackGeneratedTexture(texture);
+            creativePower.texture(surface, modLoc(texture));
+        }
+        creativePower.texture("particle", modLoc(ModCreativePowerVisualProvider.PREFIX + "panel"));
+        ModCreativePowerVisualProvider.buildModel(creativePower, false, existingFileHelper);
+        simpleBlock(ModBlocks.CREATIVE_ENERGY_CORE.get(), creativePower);
+        BlockModelBuilder creativePowerInventory = models().getBuilder("creative_energy_core_inventory")
+                .parent(models().getExistingFile(mcLoc("block/block")));
+        for (String surface : ModCreativePowerVisualProvider.SURFACES)
+            creativePowerInventory.texture(surface, modLoc(ModCreativePowerVisualProvider.PREFIX + surface));
+        creativePowerInventory.texture("particle", modLoc(ModCreativePowerVisualProvider.PREFIX + "panel"));
+        ModCreativePowerVisualProvider.buildModel(creativePowerInventory, true, existingFileHelper);
+        simpleBlockItem(ModBlocks.CREATIVE_ENERGY_CORE.get(), creativePowerInventory);
         for (StorageBoxTier tier : StorageBoxTier.TIERS) {
             String id = tier.blockName();
             trackGeneratedTexture("block/" + id);
@@ -740,10 +794,10 @@ public class ModBlockStateProvider extends net.minecraftforge.client.model.gener
             trackGeneratedTexture("block/" + id);
             trackGeneratedTexture("block/" + id + "_top");
             trackGeneratedTexture("block/" + id + "_bottom");
-            ModelFile model = models().cubeBottomTop(id,
-                    modLoc("block/" + id),
-                    modLoc("block/" + id + "_bottom"),
-                    modLoc("block/" + id + "_top"));
+            ModelFile model = id.equals("water_electrolyzer")
+                    ? models().withExistingParent(id,modLoc("block/machines/water_electrolyzer"))
+                    : models().cubeBottomTop(id, modLoc("block/" + id),
+                            modLoc("block/" + id + "_bottom"), modLoc("block/" + id + "_top"));
             getVariantBuilder(block.get()).forAllStates(state -> {
                 int rotation = ((int) state.getValue(IndustrialProcessMachineBlock.FACING).toYRot() + 180) % 360;
                 return new net.minecraftforge.client.model.generators.ConfiguredModel[]{
@@ -755,8 +809,19 @@ public class ModBlockStateProvider extends net.minecraftforge.client.model.gener
     }
 
     private void hydraulicBlocks() {
-        ModBlocks.HYDRAULIC_PIPE_BLOCKS.forEach((id, block) ->
-                connectedSimplePipeBlock(block.get(), id, id + "_side", id + "_end"));
+        ModBlocks.HYDRAULIC_PIPE_BLOCKS.forEach((id, block) -> {
+            if (SteelPipeGeometry.ID.equals(id)) {
+                trackGeneratedTexture("block/conduit/metal");
+                ModelFile pipe = models().withExistingParent(id, mcLoc("block/block"))
+                        .texture("particle", modLoc("block/conduit/metal"))
+                        .texture("metal", modLoc("block/conduit/metal"))
+                        .customLoader((builder, helper) -> new net.minecraftforge.client.model.generators.CustomLoaderBuilder<BlockModelBuilder>(
+                                modLoc(SteelPipeGeometry.ID), builder, helper) {}).end();
+                simpleBlockWithItem(block.get(), pipe);
+            } else {
+                connectedSimplePipeBlock(block.get(), id, id + "_side", id + "_end");
+            }
+        });
         ModBlocks.PNEUMATIC_PIPE_BLOCKS.forEach((id, block) ->
                 connectedSimplePipeBlock(block.get(), id, id + "_side", id + "_end"));
         ModBlocks.HYDRAULIC_DEVICE_BLOCKS.forEach((id, block) ->

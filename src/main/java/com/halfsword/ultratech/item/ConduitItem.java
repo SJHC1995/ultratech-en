@@ -40,8 +40,9 @@ public class ConduitItem extends Item {
     public InteractionResult useOn(UseOnContext context) {
         Level level = context.getLevel();
         BlockPos clickedPos = context.getClickedPos();
-        if (tryAddToBundle(level, clickedPos, context)) {
-            return InteractionResult.sidedSuccess(level.isClientSide);
+        InteractionResult bundleResult = tryAddToBundle(level, clickedPos, context);
+        if (bundleResult != null) {
+            return bundleResult;
         }
         BlockPlaceContext placeContext = new BlockPlaceContext(context);
         BlockPos placePos = level.getBlockState(clickedPos).canBeReplaced(placeContext) ? clickedPos : clickedPos.relative(context.getClickedFace());
@@ -61,28 +62,29 @@ public class ConduitItem extends Item {
         return InteractionResult.sidedSuccess(level.isClientSide);
     }
 
-    private boolean tryAddToBundle(Level level, BlockPos pos, UseOnContext context) {
+    private @Nullable InteractionResult tryAddToBundle(Level level, BlockPos pos, UseOnContext context) {
         if (!(level.getBlockEntity(pos) instanceof ConduitBundleBlockEntity bundle)) {
-            return false;
+            return null;
         }
         if (!bundle.canAddConduit(kind)) {
             if (!level.isClientSide && context.getPlayer() != null) {
                 context.getPlayer().displayClientMessage(Component.translatable("message.ultratech.conduit_bundle_full"), true);
             }
-            return true;
+            return InteractionResult.FAIL;
         }
         if (!level.isClientSide) {
-            if (bundle.addConduit(kind, tier)) {
-                if (context.getPlayer() == null || !context.getPlayer().getAbilities().instabuild) {
-                    context.getItemInHand().shrink(1);
-                }
-                if (context.getPlayer() != null) {
-                    context.getPlayer().displayClientMessage(Component.translatable("message.ultratech.conduit_added",
-                            Component.translatable("conduit_kind.ultratech." + kind.id())), true);
-                }
+            if (!bundle.addConduit(kind, tier)) {
+                return InteractionResult.FAIL;
+            }
+            if (context.getPlayer() == null || !context.getPlayer().getAbilities().instabuild) {
+                context.getItemInHand().shrink(1);
+            }
+            if (context.getPlayer() != null) {
+                context.getPlayer().displayClientMessage(Component.translatable("message.ultratech.conduit_added",
+                        Component.translatable("conduit_kind.ultratech." + kind.id())), true);
             }
         }
-        return true;
+        return InteractionResult.sidedSuccess(level.isClientSide);
     }
 
     @Override

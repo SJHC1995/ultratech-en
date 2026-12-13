@@ -161,7 +161,14 @@ public class ResearchWoodenTableBlockEntity extends BlockEntity implements MenuP
                 items.extractItem(i, 1, false);
             }
         }
+        // The same slot holds the finished book, so return every unused input book.
+        // Copy before replacement to preserve any custom NBT on the remainder.
+        ItemStack remainder = book.copy();
+        remainder.shrink(1);
         items.setStackInSlot(BOOK_SLOT, KnowledgeBookItem.create(unlocked));
+        if (!remainder.isEmpty() && !player.getInventory().add(remainder)) {
+            player.drop(remainder, false);
+        }
         setStatus(8);
         return true;
     }

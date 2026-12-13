@@ -57,6 +57,16 @@ def inspect(path: Path) -> list[dict]:
         return [{'path': path.relative_to(ROOT).as_posix(), 'line': 0,
                  'kind': 'invalid-utf8', 'detail': str(exc)}]
     rel = path.relative_to(ROOT).as_posix()
+    # ASCII also contains invisible controls. In particular, an accidentally
+    # interpreted backslash-b or bare CR can corrupt a path while passing a
+    # non-ASCII-only scan. Ordinary tabs and CRLF/LF line endings remain valid.
+    for match in re.finditer(r'[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]|\r(?!\n)', text):
+        if match[0] == '\x0c' and path.name.lower() in {'license', 'license.txt', 'license.md'}:
+            # Preserve conventional page breaks in verbatim license documents.
+            continue
+        findings.append({'path': rel, 'line': text.count('\n', 0, match.start()) + 1,
+                         'kind': 'invalid-control-character',
+                         'detail': f'U+{ord(match[0]):04X}'})
     for line_no, line in enumerate(text.splitlines(), 1):
         bad = sorted({ord(char) for char in line if ord(char) > 127})
         if bad:

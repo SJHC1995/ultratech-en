@@ -4,6 +4,7 @@ import com.google.gson.JsonArray;
 import com.google.gson.JsonObject;
 import com.halfsword.ultratech.registry.ModRecipes;
 import com.halfsword.ultratech.content.StageBalanceProfile;
+import com.halfsword.ultratech.util.ProcessInputInventory;
 import net.minecraft.core.NonNullList;
 import net.minecraft.core.RegistryAccess;
 import net.minecraft.network.FriendlyByteBuf;
@@ -19,9 +20,11 @@ import net.minecraft.world.item.crafting.ShapedRecipe;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.material.Fluid;
 import net.minecraftforge.registries.ForgeRegistries;
+import net.minecraftforge.fluids.FluidStack;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Optional;
 
 public class IndustrialProcessRecipe implements Recipe<Container> {
     public static final int DEFAULT_PROCESSING_TIME = 160;
@@ -69,19 +72,15 @@ public class IndustrialProcessRecipe implements Recipe<Container> {
 
     @Override
     public boolean matches(Container container, Level level) {
-        for (CountedIngredient counted : ingredients) {
-            int found = 0;
-            for (int slot = 0; slot < container.getContainerSize(); slot++) {
-                ItemStack stack = container.getItem(slot);
-                if (counted.ingredient().test(stack)) {
-                    found += stack.getCount();
-                }
-            }
-            if (found < counted.count()) {
-                return false;
-            }
-        }
-        return true;
+        return planItemInputs(container).isPresent();
+    }
+
+    public Optional<List<ItemStack>> planItemInputs(Container container) {
+        return ProcessInputInventory.planItems(container, ingredients);
+    }
+
+    public Optional<List<FluidStack>> planFluidInputs(List<FluidStack> stored) {
+        return ProcessInputInventory.planFluids(stored, fluidInputs);
     }
 
     public String machine() {

@@ -6,16 +6,20 @@ import com.halfsword.ultratech.item.IdentityCardItem;
 import com.halfsword.ultratech.registry.ModBlocks;
 import com.halfsword.ultratech.registry.ModMenuTypes;
 import net.minecraft.network.FriendlyByteBuf;
+import net.minecraft.core.BlockPos;
+import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.inventory.AbstractContainerMenu;
 import net.minecraft.world.inventory.ContainerData;
+import net.minecraft.world.inventory.ClickType;
 import net.minecraft.world.inventory.SimpleContainerData;
 import net.minecraft.world.inventory.Slot;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraftforge.items.SlotItemHandler;
+import org.jetbrains.annotations.Nullable;
 
 public class WirelessPowerMenu extends AbstractContainerMenu {
     public static final int MACHINE_SLOT_COUNT = 1;
@@ -39,7 +43,13 @@ public class WirelessPowerMenu extends AbstractContainerMenu {
         if (!blockEntity.component().isEnergyNetworkTerminal()) {
             addSlot(new SlotItemHandler(blockEntity.getItemHandler(), WirelessPowerBlockEntity.CARD_SLOT, 80, 36) {
                 @Override
-                public boolean mayPlace(ItemStack stack) { return stack.getItem() instanceof IdentityCardItem; }
+                public boolean mayPlace(ItemStack stack) {
+                    return mayInteract(playerInventory.player) && isActive() && stack.getItem() instanceof IdentityCardItem;
+                }
+                @Override
+                public boolean mayPickup(Player player) {
+                    return mayInteract(player) && isActive() && super.mayPickup(player);
+                }
                 @Override
                 public boolean isActive() { return component() == WirelessPowerComponent.CARD_READER; }
             });
@@ -71,6 +81,7 @@ public class WirelessPowerMenu extends AbstractContainerMenu {
 
     @Override
     public ItemStack quickMoveStack(Player player, int index) {
+        if (!mayInteract(player) || index < 0 || index >= slots.size()) return ItemStack.EMPTY;
         ItemStack copy = ItemStack.EMPTY;
         Slot source = slots.get(index);
         if (!source.hasItem()) return ItemStack.EMPTY;
@@ -91,7 +102,33 @@ public class WirelessPowerMenu extends AbstractContainerMenu {
 
     @Override
     public boolean stillValid(Player player) {
+        if (player.level() != level || blockEntity.isRemoved() || !level.isLoaded(blockEntity.getBlockPos())
+                || level.getBlockEntity(blockEntity.getBlockPos()) != blockEntity) {
+            return false;
+        }
+        if (!level.isClientSide && !blockEntity.canConfigure(player)) return false;
         return stillValid(net.minecraft.world.inventory.ContainerLevelAccess.create(level, blockEntity.getBlockPos()), player, blockEntity.getBlockState().getBlock());
+    }
+
+    private boolean mayInteract(Player player) {
+        // Clients predict their UI; the server validates every actual mutation.
+        return level.isClientSide || stillValid(player);
+    }
+
+    @Override
+    public void clicked(int slot, int button, ClickType clickType, Player player) {
+        if (mayInteract(player)) super.clicked(slot, button, clickType, player);
+    }
+
+    /** Shared server-side target validation for both wireless configuration messages. */
+    public static @Nullable WirelessPowerBlockEntity configurationTarget(@Nullable ServerPlayer player, BlockPos pos) {
+        if (player == null || !player.level().isLoaded(pos)
+                || player.blockPosition().distSqr(pos) > 64.0D
+                || !(player.containerMenu instanceof WirelessPowerMenu menu)
+                || !menu.blockPos().equals(pos) || !menu.stillValid(player)) {
+            return null;
+        }
+        return menu.blockEntity;
     }
 
     public WirelessPowerComponent component() { return WirelessPowerComponent.values()[Math.max(0, Math.min(WirelessPowerComponent.values().length - 1, data.get(6)))]; }

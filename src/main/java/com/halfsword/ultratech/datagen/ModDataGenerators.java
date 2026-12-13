@@ -23,6 +23,9 @@ public class ModDataGenerators {
         generator.addProvider(event.includeClient(), new ModStageTwoTextureProvider(packOutput));
         generator.addProvider(event.includeClient(), new ModStageFourTextureProvider(packOutput));
         generator.addProvider(event.includeClient(), new ModStageMachineFaceTextureProvider(packOutput));
+        generator.addProvider(event.includeClient(), new ModConduitMaterialTextureProvider(packOutput));
+        generator.addProvider(event.includeClient(), new ModTankTextureProvider(packOutput));
+        generator.addProvider(event.includeClient(), new ModCreativePowerVisualProvider(packOutput));
         generator.addProvider(event.includeClient(), new ModPlanetaryResourceTextureProvider(packOutput));
         generator.addProvider(event.includeClient(), new ModVenusTextureProvider(packOutput));
         generator.addProvider(event.includeClient(), new ModCeresTextureProvider(packOutput));
@@ -35,6 +38,7 @@ public class ModDataGenerators {
         generator.addProvider(event.includeClient(), new ModVisualOverhaulTextureProvider(packOutput));
         generator.addProvider(event.includeClient(), new ModRuinTextureProvider(packOutput));
         generator.addProvider(event.includeClient(), new ModMachineGuiTextureProvider(packOutput));
+        generator.addProvider(event.includeClient(), new ModElectrolyzerGuiTextureProvider(packOutput));
         generator.addProvider(event.includeClient(), new ModSciFiMegastructureTextureProvider(packOutput));
         generator.addProvider(event.includeClient(), new ModConceptMachineTextureProvider(packOutput));
         generator.addProvider(event.includeClient(), new ModCosmicMegamachineTextureProvider(packOutput));

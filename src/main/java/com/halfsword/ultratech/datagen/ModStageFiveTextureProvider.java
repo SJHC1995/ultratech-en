@@ -191,6 +191,8 @@ public class ModStageFiveTextureProvider implements DataProvider {
                     point(image, 7, 7, 0xFF78F7FF);
                     point(image, 8, 8, 0xFFFFFFFF);
                 });
+                // Neutral empty bundle clamp: no implied installed conduit or powered state.
+                saveItem32(cachedOutput, "conduit_bundle", this::conduitBundleIcon32);
                 // Texture: creative energy core, a 32px containment cage around a stabilized singularity.
                 saveBlock32(cachedOutput, "creative_energy_core", this::creativeEnergyCore32);
                 for (ConduitTier tier : ConduitTier.TIERS) {
@@ -448,6 +450,26 @@ public class ModStageFiveTextureProvider implements DataProvider {
             point(image, 6, 6, lighten(frame, 80));
             point(image, 25, 25, 0xFF030405);
         });
+    }
+
+    private void conduitBundleIcon32(BufferedImage image) {
+        fill(image, 0x00000000);
+        // Broad U silhouette stays readable after 32 -> 16 px item downsampling.
+        polygon(image, new int[]{3,8,12,12,9,3}, new int[]{6,3,5,23,28,25}, 0xFF121A21);
+        polygon(image, new int[]{5,8,10,10,8,5}, new int[]{7,5,6,23,25,23}, 0xFF758794);
+        line(image, 5,7,5,22,0xFFB7C6CF);
+        polygon(image, new int[]{20,24,28,28,24,20}, new int[]{5,3,6,25,29,26}, 0xFF121A21);
+        polygon(image, new int[]{22,24,26,26,24,22}, new int[]{7,5,7,23,26,24}, 0xFF758794);
+        line(image, 22,7,22,22,0xFFB7C6CF);
+        polygon(image, new int[]{7,12,25,27,23,7}, new int[]{23,20,21,25,29,27}, 0xFF121A21);
+        polygon(image, new int[]{9,13,24,25,22,9}, new int[]{23,22,23,25,27,25}, 0xFF697B87);
+        line(image, 10,23,23,23,0xFFA7BAC6);
+        rect(image, 7,8,10,10,0xFF34434E);
+        rect(image, 23,8,26,10,0xFF34434E);
+        point(image, 8,8,0xFFD1DCE2);
+        point(image, 24,8,0xFFD1DCE2);
+        point(image, 11,25,0xFF26343F);
+        point(image, 22,25,0xFF26343F);
     }
 
     private void conduitItemTexture(CachedOutput cachedOutput, String name, int tierColor, ConduitKind kind) throws IOException {

@@ -15,6 +15,8 @@ logs/
 *.iml
 *.ipr
 *.iws
+**/__pycache__/
+*.py[cod]
 # Backups / exports / tooling
 tmp/
 dist/
